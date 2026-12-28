@@ -1,7 +1,53 @@
 {
   "fieldId": "space",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "825efa812e34",
+    "headline": "AI Conquers Cosmology as NASA Prepares Artemis III for Pad Tests",
+    "overview": "Artificial intelligence is making massive waves in space science after helping researchers win a top deep-space image analysis contest. Meanwhile, NASA is rolling out the Artemis III SLS rocket to the launch pad today for crucial hydrogen leak testing.",
+    "keyPoints": [
+      "AI-driven agents partnered with scientists to win a competitive deep-space image analysis contest.",
+      "NASA is rolling out the 'short stack' Artemis III SLS rocket to the launch pad to test for hydrogen leaks.",
+      "Astronomical research continues to focus on the James Webb Space Telescope's mysterious Little Red Dots.",
+      "Stunning atmospheric optics created a moon corona, halo, and arcs over Manitoba in recent imagery."
+    ],
+    "sources": [
+      {
+        "name": "Space.com",
+        "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
+      },
+      {
+        "name": "NASA Breaking",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:25:10.521Z"
+  },
   "items": [
+    {
+      "id": "10cf783bb29f",
+      "title": "AI agents helped researchers beat human competitors in top cosmology contest",
+      "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest",
+      "source": "Space.com",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
+      "excerpt": "Every picture humanity has ever glimpsed of deep space, in some sense, has been a little off.\n\nGravity warps space-time over the great distances that light must travel to get information back to us from the depths of the cosmos. This causes a slightly skewed perspective in those beautifully haunting images from NASA's James Webb and Hubble space telescopes.\n\nScientists working in cosmology are tasked with gaining insight into our greater universe, and aside from having to rely on gravity-distorted information, the sheer amount of information that space telescopes provide makes data analysis a daunting job.\n\nIn the last few years, scientists have been using machine learning (ML), a form of artificial intelligence (AI), to help them analyze massive datasets harvested from deep space. Earlier this year, a research team won at a prestigious contest called the FAIR Universe competition, which tasks competitors with using ML models for cosmology tests dealing with those deep-space images warped by gravity.\n\nBut the research team won with a model they didn't build. Instead, AI agents built it for them.\n\nThe competition, which is backed by the U.S. Department of Energy and the Lawrence Berkeley National Laboratory, held a workshop on Dec. 12 at the 40th annual Conference on Neural Information Processing Systems, a long-running AI conference.\n\nAt the workshop, competitors had a chance to show-off all their ML models. The team that used the AI agents to build their model consisted of researchers from the University of Cambridge and ENS Paris.\n\n\"Our original motivation was to demonstrate that AI ca…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AI-driven agents successfully partnered with researchers to win a competitive deep-space image analysis contest.",
+      "tldr": [
+        "AI agents helped researchers build a winning machine learning model.",
+        "The model successfully analyzes complex deep-space images in a top contest."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "e674f1bd60bc",
       "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",

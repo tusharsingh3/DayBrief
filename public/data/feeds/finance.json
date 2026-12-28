@@ -1,7 +1,154 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "234b28861bb0",
+    "headline": "Markets Slide on U.S. Strike in Cuba and Escalating Geopolitical Tensions",
+    "overview": "Dow futures tumbled 200 points as a U.S. military strike on Cuba and escalating Middle East conflicts rattled investors. Meanwhile, markets weighed fresh trade threats, including potential 50% tariffs on Canadian auto parts.",
+    "keyPoints": [
+      "Dow futures fell 200 points following a U.S. precision military strike on a drone facility in Cuba.",
+      "The U.S. closed commercial airspace over Cuba, while escalating strikes in Lebanon heightened global risks.",
+      "President Trump threatened a 50% tariff on Canadian vehicles and auto parts starting January 1.",
+      "Trump labeled the Federal Reserve the U.S. 'most dangerous enemy' while demanding lower interest rates."
+    ],
+    "sources": [
+      {
+        "name": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+      },
+      {
+        "name": "MarketWatch",
+        "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories"
+      },
+      {
+        "name": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:24:32.219Z"
+  },
   "items": [
+    {
+      "id": "2ff42141341d",
+      "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T13:21:32.000Z",
+      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Dow futures tumbled 200 points following a U.S. military strike on Cuba and mounting inflation worries.",
+      "tldr": [
+        "Dow futures fell 200 points amid a U.S. strike on Cuba.",
+        "Tech and chip stocks declined alongside ongoing inflation worries."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3c7ecbbeb993",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T13:15:25.000Z",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "excerpt": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Donald Trump publicly labeled the Federal Reserve the country's biggest enemy while calling for lower interest rates.",
+      "tldr": [
+        "Trump called the Federal Reserve the most dangerous enemy of the U.S.",
+        "The remarks included a direct call for lower interest rates."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2395f1777a1d",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T13:15:00.000Z",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A personal finance column featuring a Walmart worker became the most popular Moneyist piece of 2026.",
+      "tldr": [
+        "The top 2026 Moneyist column featured a man in his 70s working at Walmart.",
+        "Other popular letters focused on Social Security and travel disputes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "59140a722fde",
+      "title": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
+      "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T13:13:01.000Z",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Premarket trading highlights show significant movement for major stocks like Nvidia, CoreWeave, and Coinbase.",
+      "tldr": [
+        "CNBC tracked premarket movers including Nvidia, CoreWeave, and Coinbase."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "11c3f79a98c7",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T13:00:41.000Z",
+      "summary": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "excerpt": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "President Trump threatened to hike tariffs on Canadian vehicles and auto parts to 50% starting January 1.",
+      "tldr": [
+        "Trump threatened a 50% tariff on Canadian vehicles and auto parts.",
+        "The proposed deadline is January 1 amid stalled trade talks."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "a3c8aaea9a04",
       "title": "U.S. closes Cuba airspace to commercial flights after attack",
@@ -14,9 +161,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The U.S. closed airspace to commercial flights over Cuba following a military strike.",
+      "tldr": [
+        "U.S. airspace to Cuba was closed for commercial flights following an attack.",
+        "American Airlines operates heavily between the U.S. and Cuba."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a0e11766ee6f",
@@ -34,7 +189,8 @@
       "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
-        "3 sources"
+        "3 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -47,7 +203,13 @@
           "title": "US launches strike against Cuba, Trump says",
           "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
         }
-      ]
+      ],
+      "whyItMatters": "The U.S. launched a precision military strike against a drone-building facility in Cuba.",
+      "tldr": [
+        "Trump confirmed a U.S. precision strike against a military facility in Cuba.",
+        "The facility was reportedly used to build attack drones threatening the U.S."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0e85638bf746",
@@ -63,41 +225,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "59140a722fde",
-      "title": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
-      "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T12:39:15.000Z",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "2ff42141341d",
-      "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T12:37:58.000Z",
-      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "ai"
+      ],
+      "whyItMatters": "Bank of America suggests lagging fintech stock SS&C Technologies could rebound after falling 6% in 2026.",
+      "tldr": [
+        "SS&C Technologies shares lagged the market with a roughly 6% drop in 2026.",
+        "Bank of America analysts suggest the software stock could soon bounce back."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ee850fb75934",
@@ -111,9 +247,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "U.S. airstrikes against Cuba coincide with tightening tech restrictions and Wall Street's final trading week.",
+      "tldr": [
+        "U.S. military strikes on Cuba occurred as Wall Street kicked off its final trading week of 2026.",
+        "Tech stocks faced pressure amid ongoing restrictions on chip exports."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c8e9350f63f2",
@@ -127,9 +271,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google's Gemini models staged a surprise AI comeback following previous missed deadlines and share selloffs.",
+      "tldr": [
+        "Google's Gemini models re-entered the AI race after previous share selloffs.",
+        "The comeback follows earlier missed deadlines for Alphabet's AI offerings."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5e30fd6b8f0e",
@@ -145,7 +297,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An op-ed highlights how the U.S. measles resurgence threatens business and the broader economy.",
+      "tldr": [
+        "The U.S. measles resurgence poses risks to public health and business operations.",
+        "Authors Jay Timmons and Jerome Adams warn of hidden economic costs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "abcdc15b65a8",
@@ -161,7 +321,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A family property dispute arises as a brother evicts his sisters from their family home by March 2027.",
+      "tldr": [
+        "A family dispute emerged over the eviction of sisters from a family home.",
+        "The family member managing the property set a move-out deadline of March 2027."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "3ef416060d8e",
@@ -177,7 +345,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Property Brothers star Jonathan Scott showcases the holiday decor of his L.A. home with Zooey Deschanel.",
+      "tldr": [
+        "Jonathan Scott and Zooey Deschanel showed off their $9.5 million L.A. home.",
+        "The feature highlighted the couple's lavish Christmas decorations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f7985c751db6",
@@ -193,7 +369,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Singer James Taylor revealed the likely cause of the fire that destroyed his Massachusetts home.",
+      "tldr": [
+        "James Taylor identified the suspected cause of the fire at his Massachusetts home.",
+        "The blaze reduced his longtime property to ashes earlier this month."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "de5ab5422150",
@@ -209,7 +393,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Consumers have specific rights for holiday returns and exchanges, though many shops offer extra leniency.",
+      "tldr": [
+        "Consumers retain various legal rights for returns, exchanges, and refunds.",
+        "Retailers often provide extended flexibility during the holiday season."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5fb0a309ed8f",
@@ -223,9 +415,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Donald Trump will allow a strict AI chip export limit bill to become law without his signature.",
+      "tldr": [
+        "Trump stated he will not sign the bill capping AI chip exports to China.",
+        "The legislation will still move forward and become law without his signature."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5abde78ceaa6",
@@ -241,7 +441,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ultra-wealthy investors are becoming selective with AI bets and divided on private credit heading into 2027.",
+      "tldr": [
+        "The world's wealthiest investors are turning selective on AI investments for 2027.",
+        "Private credit remains a point of divided opinion among top investors."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "254497205c6f",
@@ -258,7 +466,8 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources"
+        "2 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -266,23 +475,13 @@
           "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
         }
-      ]
-    },
-    {
-      "id": "8695fe737934",
-      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T03:51:54.000Z",
-      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-      "excerpt": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-      "score": 0,
-      "fields": [
-        "finance"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Singapore charged former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds tied to server transfers.",
+      "tldr": [
+        "Megaspeed was charged in Singapore over $161.84 million in alleged crime proceeds.",
+        "The charges involve conspiring to transfer 576 Nvidia-powered servers."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "176ea3f75694",
@@ -296,25 +495,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "3c7ecbbeb993",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T02:29:02.000Z",
-      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-      "excerpt": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-      "score": 0,
-      "fields": [
-        "finance"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Singapore became the first country to charge Megaspeed in an escalating Nvidia chip smuggling scandal.",
+      "tldr": [
+        "Singapore became the first country to file charges against Megaspeed.",
+        "The firm faces scrutiny over alleged chip smuggling and executive conduct."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "645c1c50532b",
@@ -328,9 +519,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Japan's megabanks are making billion-dollar investments to capitalize on India's credit boom.",
+      "tldr": [
+        "Japanese banking giants are placing billion-dollar bets on India's growth.",
+        "Western lenders continue to take a more cautious approach to the market."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "288d91610a8a",
@@ -346,7 +545,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A review of Asia in 2026 highlights notable winners and losers, from farmers to K-pop star Lisa.",
+      "tldr": [
+        "Asia's 2026 review contrasts tough conditions for farmers with success for K-pop star Lisa."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9805718d0a2a",
@@ -362,7 +568,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A property seller seeks advice on replacing $150,000 in annual rental income after selling a home for $2.5 million.",
+      "tldr": [
+        "An investor sold a property for $2.5 million and needs to replace $150,000 in rental income.",
+        "The seller relies on Social Security as their only other income source."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b5613691af47",
@@ -378,7 +592,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The NSA warns that self-improving rogue AI agents could potentially overwhelm current financial and security defenses.",
+      "tldr": [
+        "The NSA warned that self-improving AI capabilities could outpace security defenses.",
+        "Fears persist regarding the security of bank accounts against advanced AI threats."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a84f35ba83c4",
@@ -394,7 +616,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A consumer worries that buying an SUV could break their insurance rate lock and double their premiums.",
+      "tldr": [
+        "A car buyer faces potential doubling of insurance costs if their rate lock is broken.",
+        "The consumer has maintained a rate lock with a major insurer for years."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "10510f02a618",
@@ -408,9 +638,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An export-control bill on chips will automatically become law without Trump's signature after the 10-day window.",
+      "tldr": [
+        "Trump will neither sign nor veto the chip export-control bill within 10 days.",
+        "The legislation will automatically pass into law without his signature."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "cd576ba723ac",
@@ -426,7 +664,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Evaluating key lifestyle and purpose questions helps ensure a smoother transition into retirement.",
+      "tldr": [
+        "Retirement requires finding new reasons to get out of bed beyond a regular paycheck.",
+        "Answering five specific questions helps gauge readiness for a happy post-work life."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7af0d8aceee6",
@@ -440,25 +686,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "d03fdc5c998c",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-27T21:54:00.000Z",
-      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "score": 0,
-      "fields": [
-        "finance"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Federal Reserve meeting minutes provide critical insights for upcoming stock market trends.",
+      "tldr": [
+        "Investors are closely watching upcoming events in the stock market for the week ahead.",
+        "The Federal Reserve's December meeting minutes serve as the week's main event."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5252244f4828",
@@ -476,7 +714,8 @@
       "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
-        "2 sources"
+        "2 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -484,7 +723,13 @@
           "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
           "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
         }
-      ]
+      ],
+      "whyItMatters": "Escalating military strikes in Lebanon risk broader geopolitical and market instability.",
+      "tldr": [
+        "Israel launched a wave of strikes on eastern Lebanon following a targeted killing.",
+        "Hezbollah military commander Mohammed Ali Sharf was killed in an Israeli strike."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "16889f5f0d91",
@@ -498,9 +743,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe travel disruptions in the UK impact regional transit and economic activity.",
+      "tldr": [
+        "Rail authorities warned of severe disruption on popular routes in northern England and Scotland.",
+        "Passengers in affected parts of the UK are urged to avoid traveling."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "42f8f8bd74be",
@@ -516,7 +769,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The closure of a 170-year-old landmark highlights ongoing pressures in the retail sector.",
+      "tldr": [
+        "The historic Paris BHV department store has closed after operating for 170 years.",
+        "The closure follows years of financial difficulties and failed takeover bids."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "58f47530f3e0",
@@ -530,9 +791,17 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Strengthened nuclear activities and barred inspectors elevate global geopolitical tensions.",
+      "tldr": [
+        "Iran's atomic energy chief stated that the country's nuclear activities are stronger than before.",
+        "Iran currently has no plans to allow international inspectors into the country."
+      ],
+      "aiEnriched": true
     }
   ]
 }

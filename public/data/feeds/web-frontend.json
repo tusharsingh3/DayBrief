@@ -1,7 +1,51 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "699bea638a3a",
+    "headline": "Supply Chain Risks and Security Loopholes Threaten Modern Web Apps",
+    "overview": "Today's developer landscape is dominated by critical security warnings, ranging from malicious AI agent skills and third-party supply chain vulnerabilities to pre-launch checkout flaws and Laravel DoS patches. Alongside these risks, teams are tackling complex database migrations and payment idempotency challenges to ensure production resilience.",
+    "keyPoints": [
+      "Malicious code disguised as AI agent skills poses active supply chain risks to development workflows.",
+      "Third-party breaches and pre-launch audit failures show apps can be compromised despite zero local vulnerabilities.",
+      "Laravel 11 requires urgent backporting to address the critical CVE-2026-142612 DoS vulnerability.",
+      "Implementing idempotency keys on payment APIs like UPI is vital to prevent accidental double-charging."
+    ],
+    "sources": [
+      {
+        "name": "Dev.to",
+        "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:22:52.054Z"
+  },
   "items": [
+    {
+      "id": "77142e02bd7c",
+      "title": "Wiring Physical Maschine+ Drum Pads to a 3D Cloud Run Rhythm Game Over Bidirectional Web MIDI (Built on Google Antigravity Apps at $0)",
+      "url": "https://dev.to/pulsar-k/wiring-physical-maschine-drum-pads-to-a-3d-cloud-run-rhythm-game-over-bidirectional-web-midi-4321",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:07:12.000Z",
+      "summary": "When Google Antigravity launched Antigravity Apps (autonomous full-stack app building and zero-card...",
+      "excerpt": "When Google Antigravity launched Antigravity Apps (autonomous full-stack app building and zero-card...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates connecting physical MIDI drum pads to a cloud rhythm game using Web MIDI and Google Antigravity Apps.",
+      "tldr": [
+        "Wired physical Maschine+ drum pads to a 3D Cloud Run rhythm game.",
+        "Uses bidirectional Web MIDI for real-time interaction.",
+        "Built on Google Antigravity Apps at zero cost."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "f753fc89c3cc",
       "title": "🗳️ Help Name CrowdWide's Virtual Currency!",
@@ -10,19 +54,46 @@
       "publishedAt": "2026-12-28T12:02:39.000Z",
       "summary": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
       "excerpt": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
-      "score": 48,
+      "score": 50,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 1,
+      "priorityScore": 3,
       "priorityReasons": [
+        "high engagement",
         "ai"
       ],
       "whyItMatters": "Community engagement project seeking a virtual currency name for CrowdWide.",
       "tldr": [
         "Building CrowdWide as a community platform for earning and spending virtual currency.",
         "Seeking suggestions to properly name the in-platform currency."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b6e70e4c4b75",
+      "title": "7 PostgreSQL Migration Lock Traps That Cause Silent Downtime (With Safe Before/After SQL)",
+      "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:51:28.000Z",
+      "summary": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
+      "excerpt": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Exposes hidden PostgreSQL migration lock traps that pass staging but cause silent production downtime.",
+      "tldr": [
+        "Identifies seven dangerous PostgreSQL migration lock traps.",
+        "Explains how valid SQL can freeze production despite quick staging tests.",
+        "Provides safe before-and-after SQL alternatives to prevent outages."
       ],
       "aiEnriched": true
     },
@@ -100,30 +171,6 @@
       "aiEnriched": true
     },
     {
-      "id": "26e1ddde7e55",
-      "title": "setInterval does not wait for your async callback",
-      "url": "https://dev.to/yehiaalzayet/setinterval-does-not-wait-for-your-async-callback-2h34",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:22:18.000Z",
-      "summary": "setInterval fires on the clock. It has no idea whether your callback finished, and an async callback...",
-      "excerpt": "setInterval fires on the clock. It has no idea whether your callback finished, and an async callback...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains a common JavaScript timing pitfall involving asynchronous callbacks in setInterval.",
-      "tldr": [
-        "setInterval fires strictly on the clock without waiting for async callbacks.",
-        "This can lead to overlapping executions if the async task takes longer than the interval."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "84755df2520d",
       "title": "Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations",
       "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907",
@@ -155,7 +202,7 @@
       "publishedAt": "2026-12-28T09:59:06.000Z",
       "summary": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
       "excerpt": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
-      "score": 2,
+      "score": 3,
       "fields": [
         "web-frontend"
       ],
@@ -192,30 +239,6 @@
       "tldr": [
         "An AI agent was tasked with fixing 232 accessibility issues in a Next.js blog.",
         "A second AI agent reviewed and rejected most of the first agent's code."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "eb1e74065d7e",
-      "title": "Streaming Multi-GB MBOX Files to Searchable PDFs in Browser Memory",
-      "url": "https://dev.to/beyenai/streaming-multi-gb-mbox-files-to-searchable-pdfs-in-browser-memory-2h42",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:01:15.000Z",
-      "summary": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
-      "excerpt": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates browser-memory processing for multi-gigabyte MBOX files.",
-      "tldr": [
-        "Parsing massive Google Takeout .mbox exports inside a browser tab requires streaming techniques.",
-        "Converts multi-GB mail archives into searchable PDFs directly in browser memory."
       ],
       "aiEnriched": true
     },
@@ -419,7 +442,7 @@
       "publishedAt": "2026-12-28T02:56:27.000Z",
       "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
       "excerpt": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
-      "score": 23,
+      "score": 25,
       "fields": [
         "web-frontend"
       ],
@@ -539,7 +562,7 @@
       "publishedAt": "2026-12-27T18:47:31.000Z",
       "summary": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
       "excerpt": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
-      "score": 18,
+      "score": 19,
       "fields": [
         "web-frontend"
       ],
@@ -617,7 +640,16 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents a high-performance Node.js benchmark auditing domains for DNS, SPF truncation, and content signals.",
+      "tldr": [
+        "Audited 50 real domains in 12 seconds using pure Node.js.",
+        "Analyzed UDP SPF truncation and HTML truncation bugs without a browser.",
+        "Explores modern protocols including llms.txt and Content-Signal."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9e051fcadc99",
@@ -627,15 +659,22 @@
       "publishedAt": "2026-12-27T14:22:00.000Z",
       "summary": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
       "excerpt": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
-      "score": 55,
+      "score": 56,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high engagement"
-      ]
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Argues for practical keyboard testing of AI coding assistants rather than relying on abstract accessibility labels.",
+      "tldr": [
+        "Demonstrates practical keyboard testing scenarios for AI tools.",
+        "Highlights limitations of relying purely on accessibility adjectives."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9031be69d1e4",
@@ -649,11 +688,18 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 5,
       "priorityReasons": [
-        "trending"
-      ]
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Explains calendar edge cases and date handling quirks without blaming JavaScript itself.",
+      "tldr": [
+        "Examines unusual calendar behaviors around year-end scheduling.",
+        "Clarifies that such edge cases are not bugs in JavaScript."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2e82b6e27183",
@@ -669,7 +715,16 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reviews the adoption status of llms.txt across local sites and clarifies how it differs from traditional SEO tools.",
+      "tldr": [
+        "Found llms.txt missing on 70 out of 100 audited local sites.",
+        "Notes that Google currently ignores the llms.txt standard.",
+        "Differentiates the roles of robots.txt, sitemaps, schema, and llms.txt."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "bf5ec1e6b861",
@@ -685,7 +740,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Breaks down cubic-bezier easing curves to help developers craft snappy and natural web animations.",
+      "tldr": [
+        "Explains how cubic-bezier curves alter the feel of web animations.",
+        "Covers standard presets like ease and ease-in-out alongside custom curves."
+      ],
+      "aiEnriched": true
     }
   ]
 }

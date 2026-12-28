@@ -1,6 +1,24 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "64add56aa796",
+    "headline": "Mobile Briefing: Store Compliance, Billing Pitfalls, and Cloud Architecture Shifts",
+    "overview": "Mobile developers face a crunch period with upcoming App Store and Google Play policy deadlines, alongside tricky billing rejections related to currency display and team subscriptions. Meanwhile, teams are rethinking backend architecture after moving off frameworks like Spring Boot, while tackling day-to-day mobile hurdles in Flutter and cloud storage management.",
+    "keyPoints": [
+      "Track critical App Store and Google Play policy deadlines coming up over the next 30, 60, and 90 days.",
+      "New billing updates address Google Play subscription rejections and Apple's team app subscription changes.",
+      "A production case study highlights architecture lessons and breakage points from leaving Spring Boot.",
+      "Practical developer guides tackle common Flutter fixes, local iPhone storage cleanup, and localhost Wi-Fi setup."
+    ],
+    "sources": [
+      {
+        "name": "Dev.to",
+        "url": "https://dev.to/codenameone/we-moved-our-production-cloud-off-spring-boot-heres-what-broke-4m01"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:23:58.165Z"
+  },
   "items": [
     {
       "id": "b7617a662f80",
@@ -616,7 +634,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Helps users personalize and streamline their new Mac setup process.",
+      "tldr": [
+        "Highlights preferred settings for a new Mac.",
+        "Focuses on macOS customization options."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1935f8e24fe5",
@@ -630,9 +656,17 @@
       "fields": [
         "mobile"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Apple's App Store changes alter how subscription apps handle team billing.",
+      "tldr": [
+        "Apple shipped two monetization updates on December 14.",
+        "Allows one person to pay for a team app subscription."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a0c4cbf19920",
@@ -648,7 +682,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifies common pitfalls that cause app store subscription rejections.",
+      "tldr": [
+        "Lists 12 recurring blockers for subscription apps.",
+        "Aims to help developers avoid App Store rejections."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a6fe31c5b18e",
@@ -664,7 +706,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides accessory recommendations to improve the iPhone Duo user experience.",
+      "tldr": [
+        "Recommends five essential accessories for iPhone Duo.",
+        "Highlights the importance of kickstands for large devices."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a438b91551d4",
@@ -680,7 +730,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates solving edge cases in natural language date parsing for Android apps.",
+      "tldr": [
+        "Turkish suffixes broke a developer's date parser.",
+        "Collected 410 test sentences to fix an Android planner app."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9a1eb2591a88",
@@ -696,7 +754,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores gamification and AI features to improve fitness app engagement.",
+      "tldr": [
+        "Added an animated AI gym bro to a workout app.",
+        "Includes plate math, PR charts, and document AI features."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7e4b933a369d",
@@ -712,7 +778,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers technical insights into optimizing storage scanning and POSIX usage in iOS.",
+      "tldr": [
+        "Discusses scanning iCloud Drive without XPC hangs.",
+        "Explores why iOS settings misreport free storage space."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "44e30c57dd44",
@@ -726,9 +800,17 @@
       "fields": [
         "mobile"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares migration challenges and architecture lessons from leaving Spring Boot.",
+      "tldr": [
+        "Codename One moved its production cloud off Spring Boot.",
+        "The cutover caused downtime and required a rollback."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "645efdd6186b",
@@ -744,7 +826,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides free seasonal wallpapers released ahead of Apple's Japan New Year sale.",
+      "tldr": [
+        "Apple released five free Daruma wallpapers for 2027.",
+        "Available for iPhone, iPad, Mac, and Apple Watch."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a78150083444",
@@ -760,7 +850,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes market data from thousands of successful apps to evaluate profitability.",
+      "tldr": [
+        "Examines data from 8,343 apps earning over $10K monthly.",
+        "Assesses whether building an app remains profitable."
+      ],
+      "aiEnriched": true
     }
   ]
 }

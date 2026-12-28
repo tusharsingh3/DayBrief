@@ -1,7 +1,49 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "084a192be92c",
+    "headline": "Extreme Weather Devastation and Climate Adaptation Define 2026",
+    "overview": "Global climate impacts reached critical levels in 2026, marked by unprecedented fires, floods, and a super El Niño reshaping coasts and wildlife habitats. Amidst these mounting environmental crises, innovative solutions emerged, from proposals for a UK youth climate service to urban green energy initiatives.",
+    "keyPoints": [
+      "Unprecedented 2026 extreme weather drove global devastation, severe UK droughts, and coastal destruction in the US.",
+      "A super El Niño event drastically reshaped landscapes and threatened properties along the US west coast.",
+      "A proposed UK climate and nature service aims to create green jobs while tackling youth unemployment.",
+      "Urban innovations explore turning local stadiums and sports venues into community clean energy hotspots."
+    ],
+    "sources": [
+      {
+        "name": "The Guardian Environment",
+        "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:25:08.785Z"
+  },
   "items": [
+    {
+      "id": "4e3fe6005b68",
+      "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+      "url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-28T13:00:21.000Z",
+      "summary": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed…",
+      "excerpt": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed\n\nAt Swayambhunath, an ancient Buddhist complex perched on a hill west of Kathmandu, mindfulness comes with a side order of monkeys. Hundreds of rhesus macaques, a species of old world monkey, peer out from behind stupas, feast on temple offerings of rice and swing from prayer flags. The primates are so notorious that Swayambhunath is often better known among tourists as Monkey Temple.\n\nThe ubiquity of rhesus macaques ( Macaca mulatta ) extends far beyond Nepal. No other primate – besides us – boasts such a sweeping geography. The macaques can be found across a remarkable range of habitats in Asia, from tropical forests to ice-capped mountain ranges reaching heights of more than 4,000 metres (13,000ft), from semi-desert to humid swamps. They call some of the continent’s largest metropolises home , stealing through cities on power lines like tightrope walkers. Widely accepted as a fixture of the environment, people often fail to appreciate the monkeys’ unusual success in a world remade by humans.",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding how rhesus macaques adapt to human environments offers clues on which traits help species survive amidst urbanization.",
+      "tldr": [
+        "Most global primate populations are currently in decline.",
+        "Rhesus macaques have uniquely adapted to life alongside humans."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "35654073ee8c",
       "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
@@ -119,31 +161,6 @@
       "tldr": [
         "A super El Niño fueled extreme weather and unpredictable oceans across the US west.",
         "Impacts include crumbling mansions, destroyed piers, and the return of an ephemeral lake."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0936cea37f6a",
-      "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
-      "source": "The Guardian Environment",
-      "publishedAt": "2026-12-27T14:00:55.000Z",
-      "summary": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid Get our breaking news email ,…",
-      "excerpt": "With new transmission lines facing growing opposition in rural Australia, some architects argue it’s time to rethink the look of the electricity grid\n\nGet our breaking news email , free app or daily news podcast\n\nThe superhuman figures stand strong and heroic in a sequence of power poses. Some reach up and out, others kneel down with arms open, or seem poised to run, as they haul high voltage cables across fields, through valleys and over fjords.\n\nSimultaneously godlike and human-made, the award-winning Land of Giants concept by the architectural practice Choi+Shine reimagines a seemingly unremarkable piece of infrastructure, the electricity pylon, as a monument in the landscape.",
-      "score": 0,
-      "fields": [
-        "climate"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Suggests architectural redesigns for electricity pylons to overcome rural opposition in Australia.",
-      "tldr": [
-        "New transmission lines face growing opposition from rural communities in Australia.",
-        "Architects argue that redesigning the look of the electricity grid could ease public resistance."
       ],
       "aiEnriched": true
     }

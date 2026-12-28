@@ -1,6 +1,6 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
   "items": [
     {
       "id": "060114bb1b67",
@@ -767,29 +767,6 @@
       "tldr": [
         "Builds a zero-dependency background job queue using node:sqlite.",
         "Leverages Node.js 24 and native TypeScript for transactional task processing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "25161bf0ca6f",
-      "title": "Vistara: Making CXL Real",
-      "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T21:23:09.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses real-world implementations and developments surrounding the CXL memory interconnect standard.",
-      "tldr": [
-        "Focuses on bringing Compute Express Link (CXL) technology into practical reality."
       ],
       "aiEnriched": true
     },

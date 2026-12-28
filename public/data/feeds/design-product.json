@@ -1,6 +1,24 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "8cdc745b32ed",
+    "headline": "Engineering Robust UI: From State Management to Conversion Friction",
+    "overview": "Today's design and engineering insights focus on eliminating hidden friction across the stack. From fixing e-commerce conversion killers and state-leaking recipes to leveraging AI for pre-ship UI reviews, developers and designers are sharpening their focus on robust user experiences.",
+    "keyPoints": [
+      "Real-world poll data reveals mobile dominance with QR codes outperforming typed links five to one.",
+      "Leverage AI tools to review your UI code and catch deployment issues early.",
+      "Prevent state leaking across dynamic components by carefully choosing between index-keyed and recipe-keyed state.",
+      "Identify and fix silent UX friction points that quietly drain e-commerce conversion rates."
+    ],
+    "sources": [
+      {
+        "name": "Dev.to",
+        "url": "https://dev.to/chobonggi3/an-ingredient-checklist-that-leaks-across-recipes-index-keyed-vs-recipe-keyed-state-simulated-on-1n8j"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:24:03.747Z"
+  },
   "items": [
     {
       "id": "e3e33df0b0a1",
@@ -616,7 +634,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AI-generated UI designs often lean towards flashy ad-like layouts rather than functional, minimalist interfaces.",
+      "tldr": [
+        "AI was asked to review a newly built app settings screen.",
+        "The generated layout was criticized for resembling an advertisement."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "fa677a245fcf",
@@ -632,7 +658,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding shop floor resistance helps product teams build tools that workers will actually adopt.",
+      "tldr": [
+        "Examined five primary reasons manufacturing workers reject new software.",
+        "Insights stem from the author's real experience as a machine operator and foreman."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e80930367f41",
@@ -648,7 +682,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Real-world engagement metrics show mobile dominance and a 5-to-1 preference for QR codes over typed links.",
+      "tldr": [
+        "Live-poll production data reveals 89% mobile device usage.",
+        "QR codes outperformed typed links by a margin of 5 to 1."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "8a74850f21e4",
@@ -664,7 +706,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Observing real users interact with an application uncovers critical bugs that automated tests routinely miss.",
+      "tldr": [
+        "Automated tests remain essential but cannot replace live user observation.",
+        "A stranger testing the app successfully exposed hidden bugs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "eedecb7937d6",
@@ -680,7 +730,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Capturing oral history preserves crucial family voices, recipes, and context that photos miss.",
+      "tldr": [
+        "Families capture thousands of photos but often lose audio context and voices.",
+        "The tool focuses on preserving laughter, recipes, and personal stories."
+      ],
+      "aiEnriched": true
     }
   ]
 }

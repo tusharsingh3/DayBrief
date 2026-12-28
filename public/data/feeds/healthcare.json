@@ -1,6 +1,32 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "30efdd8fd3e2",
+    "headline": "Global Outbreaks, Policy Hurdles, and Longevity Hype Dominate Healthcare",
+    "overview": "Today's healthcare landscape is defined by critical public health crises and sweeping policy shifts. Congo's confirmed Ebola cases have surpassed 14,000, while systemic policy bottlenecks continue to hinder HIV prevention efforts. Meanwhile, researchers weigh the anti-aging potential of GLP-1s against mounting clinical caution.",
+    "keyPoints": [
+      "Confirmed Ebola cases in Congo have officially surpassed 14,000 amid mounting fatalities.",
+      "Researchers are investigating whether popular GLP-1 metabolic drugs could double as longevity treatments.",
+      "Outdated American health policies are reportedly obstructing access to crucial HIV prevention tools.",
+      "California is set to expand genetic privacy protections against life and disability insurance on Jan. 1."
+    ],
+    "sources": [
+      {
+        "name": "NPR Health",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      },
+      {
+        "name": "STAT News",
+        "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage"
+      },
+      {
+        "name": "BBC Health",
+        "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:25:06.110Z"
+  },
   "items": [
     {
       "id": "49a2bc67737e",

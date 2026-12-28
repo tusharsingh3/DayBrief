@@ -1,6 +1,24 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "b6b46f133af5",
+    "headline": "History Made at PDC Worlds as NFL Heats Up",
+    "overview": "Beau Greaves made history by reaching the PDC World Championship last 16, while NFL Week 16 delivered standout athletic feats and crucial bounce-back wins for the Chiefs. Elsewhere, South Africa issued a formal apology after a thrown bat accidentally struck a fan during action against England.",
+    "keyPoints": [
+      "Beau Greaves makes history by reaching the PDC World Championship last 16.",
+      "South Africa apologizes after Aiden Markram's thrown bat accidentally strikes an England fan.",
+      "NFL Week 16 features standout one-handed grabs and key wins for the Chiefs and Jaguars.",
+      "England bolsters its squad with a last-minute spinner recall of Leach for the third Test."
+    ],
+    "sources": [
+      {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:25:33.993Z"
+  },
   "items": [
     {
       "id": "49b0c57b52c2",
@@ -16,7 +34,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights standout athletic feats from the NFL Sunday games.",
+      "tldr": [
+        "Baltimore Raven's Ja'Kobi Lane made a brilliant one-handed catch.",
+        "The play was highlighted as one of the best from NFL Sunday."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "08f56f85a170",
@@ -32,7 +58,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ulster's head coach praises his team's momentum following a decisive win.",
+      "tldr": [
+        "Ulster secured a bonus-point win over Connacht.",
+        "Head coach Richie Murphy praised the team's ruthless performance."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1798a921785c",
@@ -48,7 +82,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a comprehensive mid-season analysis of Premier League teams.",
+      "tldr": [
+        "BBC Sport chief football writer Phil McNulty delivers a half-term report.",
+        "Evaluates how every Premier League team has fared so far this season."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "154dc9a851d0",
@@ -64,7 +106,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details a near-historic marathon milestone achieved just outside the record.",
+      "tldr": [
+        "Yomif Kejelcha broke the two-hour marathon barrier on his debut.",
+        "He finished 11 seconds slower than the record holder."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b368715e38a4",
@@ -80,7 +130,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers a reflective alphabetical journey through Scottish football in 2026.",
+      "tldr": [
+        "Chronicles a dramatic and event-filled 12 months in Scottish football.",
+        "Written by BBC Scotland's chief sports writer Tom English."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e42b01b7b59a",
@@ -96,7 +154,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "England bolsters its Test squad with a last-minute spinner recall.",
+      "tldr": [
+        "Jack Leach was added to the England squad for the third Test against South Africa.",
+        "The call-up comes shortly after he travelled home with the England Lions."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "3c12fbe7a7c2",
@@ -112,7 +178,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the financial and operational reality of player loans in football.",
+      "tldr": [
+        "Examines 'player farming' and loyalty bonuses within the loan market.",
+        "Highlights how loans have become big business for Premier League clubs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "fb65ce4a8f5f",
@@ -128,7 +202,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recaps key results from Week 16 of the NFL season.",
+      "tldr": [
+        "The Kansas City Chiefs bounced back against the 49ers.",
+        "The Jacksonville Jaguars secured a victory over the Cowboys."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a5e7135afb51",
@@ -144,7 +226,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides daily sports trivia for fans to test their knowledge.",
+      "tldr": [
+        "Features 'Who Am I?', 'Five in Five', and brainteaser quizzes.",
+        "Designed for readers to test their ball knowledge."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ff8e0aef8216",
@@ -160,7 +250,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Showcases a unique training approach for an aspiring British Para-athlete.",
+      "tldr": [
+        "World record holder Mike Jenkins is using bowling pins in his training.",
+        "He aims to be the first British Para-athlete to compete in an Olympic athletics event."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2e00f40ee401",
@@ -176,7 +274,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines grounds for optimism in Welsh rugby heading into 2027.",
+      "tldr": [
+        "Gareth Rhys Owen reflects on lessons learned from Welsh rugby in 2026.",
+        "Argues that pessimism is not always rewarded."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "23a12ff02d79",
@@ -192,7 +298,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents Troy Deeney's weekly selection of top Premier League performers.",
+      "tldr": [
+        "Troy Deeney shares his Premier League team of the week.",
+        "Published after every round of matches this season."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ab15518c7735",
@@ -206,9 +320,17 @@
       "fields": [
         "sports"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Beau Greaves makes history by reaching the PDC World Championship last 16.",
+      "tldr": [
+        "Beau Greaves became the first woman to reach the PDC World Championship last 16.",
+        "Secured an impressive 4-2 win over Jack Drayton."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1fe5677738f7",
@@ -224,7 +346,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes Arsenal's defensive struggles despite leading the league table.",
+      "tldr": [
+        "Arsenal currently sits at the top of the Premier League.",
+        "A run of nine games without a clean sheet gives hope to title rivals."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "75d65dd099ac",
@@ -240,7 +370,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights Marcus Rashford's tactical impact in Manchester United's attack.",
+      "tldr": [
+        "Dion Dublin discusses Marcus Rashford's impressive performance as a number nine.",
+        "Rashford scored his first goal back at Manchester United."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0d2407d7159e",
@@ -256,7 +394,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Crystal Palace manager questions officiating standards after drawing with Arsenal.",
+      "tldr": [
+        "Thomas Frank praised his side's performance against league leaders Arsenal.",
+        "Argued that Arsenal's goal should have been disallowed for handball."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "54dcef0350f1",
@@ -272,7 +418,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Pundits analyze controversial refereeing decisions in the Premier League.",
+      "tldr": [
+        "Dion Dublin and Martin Keown dissect Kai Havertz's goal against Crystal Palace.",
+        "Evaluated whether the build-up involved a handball."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "3f51a098b546",
@@ -288,7 +442,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tiger Woods outlines his competitive goals for the upcoming golf season.",
+      "tldr": [
+        "Tiger Woods aims to play in golf's major championships in 2027.",
+        "Reflected on his long journey back to the sport's elite level."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2235ff7b2a6c",
@@ -304,7 +466,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Manager reiterates referee grievance following a hard-fought league draw.",
+      "tldr": [
+        "Thomas Frank stated that Arsenal's goal was clearly a handball.",
+        "Expressed satisfaction as Crystal Palace fought back for a draw at Selhurst Park."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "167af5bf2cb6",
@@ -320,7 +490,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Mikel Arteta voices frustration over Arsenal's messy draw against Crystal Palace.",
+      "tldr": [
+        "Arsenal drew 1-1 away at Selhurst Park against Crystal Palace.",
+        "Manager Mikel Arteta criticized his side's messy performance."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ca2d205127a7",
@@ -336,7 +514,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Munster edges Leinster in a tense United Rugby Championship clash.",
+      "tldr": [
+        "Munster defeated Leinster in a grueling match at Thomond Park.",
+        "The encounter was marked by intense and sometimes bad-tempered play."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "dd48d63c1a96",
@@ -352,7 +538,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Arsenal's lead at the top of the Premier League narrows after a draw.",
+      "tldr": [
+        "Disasi scored a header to earn Crystal Palace a draw against Arsenal.",
+        "Arsenal's advantage at the top of the Premier League is reduced to four points."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "edd5335de771",
@@ -368,7 +562,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Manchester United climbs out of the relegation zone with a crucial win.",
+      "tldr": [
+        "Marcus Rashford scored a stunning goal in a win over Nottingham Forest.",
+        "Manchester United secured just their third win of the season at Old Trafford."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0d7e109f8377",
@@ -384,7 +586,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Joao Pedro's hat-trick boosts Chelsea's push for the top four.",
+      "tldr": [
+        "Joao Pedro scored a hat-trick in Chelsea's win at Coventry.",
+        "The victory helps Chelsea close the gap on the Premier League's top four."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0ec1bfc8e0c1",
@@ -400,7 +610,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Joao Pedro makes an immediate scoring return for Chelsea.",
+      "tldr": [
+        "Joao Pedro returned from a two-month absence with a goal.",
+        "Sparked discussions over a prior Fantasy Premier League reveal by Morgan Rogers."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "afbd0b5f51a9",
@@ -416,7 +634,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Manager Oliver Glasner took full blame for Nottingham Forest's 2-0 defeat against Manchester United.",
+      "tldr": [
+        "Nottingham Forest lost 2-0 to Manchester United at Old Trafford.",
+        "Boss Oliver Glasner admitted he was to blame for the conceded goals."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "8814f0921736",
@@ -432,7 +658,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Marcus Rashford finally scored his first Manchester United goal after a 756-day wait.",
+      "tldr": [
+        "Marcus Rashford ended a 756-day drought for Manchester United.",
+        "Analysts note that despite the goal, wider team turning points are yet to be seen."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ce3ca0f23af3",
@@ -448,7 +682,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Transfer rumors circulate regarding Gianluigi Donnarumma and Kenan Yildiz.",
+      "tldr": [
+        "Inter Milan is reportedly considering a move for Manchester City goalkeeper Gianluigi Donnarumma.",
+        "Arsenal has revived interest in Juventus winger Kenan Yildiz."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "56b911ae7695",
@@ -464,7 +706,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Leicester reclaimed the top spot in the Premiership after a dominant win over Bath.",
+      "tldr": [
+        "Leicester scored four tries before halftime against Bath.",
+        "The victory propelled Leicester back to the top of the Premiership table."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0ef63893cdbc",
@@ -480,7 +730,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ulster secured a bonus-point comeback win over Connacht in the URC derby.",
+      "tldr": [
+        "Ulster came from behind to defeat Connacht in an entertaining festive derby.",
+        "The bonus-point win extends Ulster's ongoing winning run."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "dd4b32e4b2d0",
@@ -496,7 +754,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Mauricio Pochettino praised his squad after a solid 2-0 victory against Nottingham Forest.",
+      "tldr": [
+        "Manchester United head coach Mauricio Pochettino expressed joy following the win.",
+        "He described the 2-0 result at Old Trafford as taking 'one step forward'."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0cfd596690e3",
@@ -512,7 +778,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exeter edged Saracens 20-19 with a dramatic late penalty in the Premiership.",
+      "tldr": [
+        "Exeter secured a narrow 20-19 victory over Saracens.",
+        "A late penalty kick ensured Exeter held on for the dramatic win."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9eea0a5aad50",
@@ -526,9 +800,17 @@
       "fields": [
         "sports"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "South Africa issued an apology after a thrown bat accidentally struck an England fan.",
+      "tldr": [
+        "Aiden Markram's thrown bat rebounded and struck an England supporter.",
+        "The incident occurred on the second day of the second Test."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b46d5af9a62b",
@@ -544,7 +826,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Gus Atkinson cemented his status as a true all-rounder for England's future.",
+      "tldr": [
+        "Gus Atkinson rescued England with a standout performance against South Africa.",
+        "His display removed any doubts about his selection for the upcoming Ashes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1fd91aea6bde",
@@ -560,7 +850,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Hearts triumphed in the Edinburgh derby while highlighting Hibernian's ongoing struggles.",
+      "tldr": [
+        "Hearts found a way to win amidst chaotic derby conditions.",
+        "An X-factor moment from Jordi Altena exposed the gulf between the two sides."
+      ],
+      "aiEnriched": true
     }
   ]
 }

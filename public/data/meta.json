@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,10 +7,10 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 432,
-  "criticalCount": 14,
-  "highCount": 46,
-  "aiEnrichedCount": 204,
+  "totalItems": 433,
+  "criticalCount": 29,
+  "highCount": 87,
+  "aiEnrichedCount": 433,
   "fields": [
     {
       "id": "ai-ml",
@@ -72,7 +72,7 @@
       "id": "backend-apis",
       "label": "Backend & APIs",
       "group": "Engineering",
-      "count": 46,
+      "count": 45,
       "sources": [
         {
           "name": "Hacker News",
@@ -87,7 +87,7 @@
         {
           "name": "Lobsters",
           "ok": true,
-          "count": 16
+          "count": 15
         }
       ]
     },
@@ -233,7 +233,7 @@
       "id": "startups-tech",
       "label": "Startups & Tech",
       "group": "Business",
-      "count": 14,
+      "count": 15,
       "sources": [
         {
           "name": "TechCrunch",
@@ -248,7 +248,7 @@
         {
           "name": "Ars Technica",
           "ok": true,
-          "count": 1
+          "count": 2
         }
       ]
     },
@@ -279,7 +279,7 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 49,
+      "count": 48,
       "sources": [
         {
           "name": "BBC World",
@@ -289,7 +289,7 @@
         {
           "name": "NPR World",
           "ok": true,
-          "count": 8
+          "count": 7
         },
         {
           "name": "Al Jazeera",
@@ -302,7 +302,7 @@
       "id": "science",
       "label": "Science",
       "group": "World",
-      "count": 14,
+      "count": 15,
       "sources": [
         {
           "name": "BBC Science",
@@ -317,7 +317,7 @@
         {
           "name": "Phys.org",
           "ok": true,
-          "count": 8
+          "count": 9
         }
       ]
     },
@@ -366,12 +366,12 @@
       "id": "space",
       "label": "Space",
       "group": "World",
-      "count": 5,
+      "count": 6,
       "sources": [
         {
           "name": "Space.com",
           "ok": true,
-          "count": 3
+          "count": 4
         },
         {
           "name": "NASA Breaking",

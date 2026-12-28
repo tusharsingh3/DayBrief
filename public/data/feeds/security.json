@@ -1,6 +1,28 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "b61c8eab7996",
+    "headline": "Critical RCE Flaws and High-Profile Breaches Shake Enterprise Security",
+    "overview": "A wave of critical vulnerabilities—including unauthenticated RCE risks in Apache ActiveMQ and HaloPSA—has forced emergency platform shutdowns. Meanwhile, major enterprise and telecom giants like Springer Nature, Mistral AI, Vodafone UK, and Rogers are grappling with damaging cyberattacks and data breaches.",
+    "keyPoints": [
+      "Critical flaws in Apache ActiveMQ and Cacti allow unauthenticated RCE and admin creation on vulnerable setups.",
+      "Halo took its hosted PSA platform offline following a public no-login remote code execution exploit.",
+      "Academic publisher Springer Nature and AI firm Mistral AI both suffered system breaches and potential data exposure.",
+      "Vodafone UK and Rogers Communications reported significant data breaches impacting customer banking and personal info."
+    ],
+    "sources": [
+      {
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+      },
+      {
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:23:53.020Z"
+  },
   "items": [
     {
       "id": "70c82b26d1d0",
@@ -14,9 +36,17 @@
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Springer Nature took systems offline following a cyberattack detected on Christmas Eve.",
+      "tldr": [
+        "Springer Nature detected a cyberattack on Christmas Eve.",
+        "Some systems and digital platforms were taken offline for investigation."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ebbd21dbb85f",
@@ -30,9 +60,17 @@
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A critical Cacti flaw allows unauthenticated attackers to create admin accounts on specific Nginx setups.",
+      "tldr": [
+        "A flaw in Cacti lets unauthenticated users create admin accounts.",
+        "The issue specifically impacts certain Nginx configurations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b8ecf05da1d9",
@@ -46,9 +84,17 @@
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An intruder breached Mistral AI's Vibe sandboxes, potentially exposing customer code and secrets.",
+      "tldr": [
+        "Mistral AI notified customers of an unauthorized intrusion in early November.",
+        "The breach affected a limited number of Vibe sandboxes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "28c1c0e3862a",
@@ -62,11 +108,18 @@
       "fields": [
         "security"
       ],
-      "priority": "high",
+      "priority": "critical",
       "priorityScore": 6,
       "priorityReasons": [
-        "critical signal"
-      ]
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "A critical Apache ActiveMQ vulnerability enables unauthenticated remote code execution via WebSockets.",
+      "tldr": [
+        "Apache ActiveMQ Classic contains a critical unauthenticated RCE flaw.",
+        "The vulnerability impacts brokers with WebSocket connectors enabled."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e0e651f89c24",
@@ -80,11 +133,18 @@
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Halo took its hosted PSA platform offline after a public exploit allowed unauthenticated remote code execution.",
+      "tldr": [
+        "A no-login exploit chain for HaloPSA was published publicly.",
+        "Halo responded by taking its entire hosted PSA platform offline."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1535b36aa7ac",
@@ -98,9 +158,17 @@
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A Vim text editor vulnerability allows arbitrary command execution when opening crafted files.",
+      "tldr": [
+        "Opening crafted text files in vulnerable Vim versions can execute OS commands.",
+        "The exploit works despite strict modeline security checks."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "16a70c9f32a9",
@@ -117,8 +185,15 @@
       "priority": "high",
       "priorityScore": 6,
       "priorityReasons": [
-        "critical signal"
-      ]
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "A Vodafone UK data breach exposed personal information and banking details for thousands of customers.",
+      "tldr": [
+        "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers.",
+        "Exposed data includes personal details, bank accounts, and partial payment cards."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6f46d6998f04",
@@ -135,8 +210,15 @@
       "priority": "high",
       "priorityScore": 6,
       "priorityReasons": [
-        "critical signal"
-      ]
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "Rogers Communications warned internet and TV customers of a data breach compromising internal systems.",
+      "tldr": [
+        "Rogers Communications warned customers about a recent data breach.",
+        "Attackers accessed an internal system containing customer information."
+      ],
+      "aiEnriched": true
     }
   ]
 }

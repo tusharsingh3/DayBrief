@@ -1,6 +1,24 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "455030856e73",
+    "headline": "Hidden DB Traps: Postgres Locks, Unicode Gotchas, and False Cache Security",
+    "overview": "Today's database insights reveal how seemingly minor technical details—like open transactions during fast Postgres migrations or Unicode normalization mismatches—can trigger unexpected downtime and data bugs. Meanwhile, developers are reminded that a 99% Redis cache hit rate can still mask severe underlying primary database overloads.",
+    "keyPoints": [
+      "Open transactions can cause fast Postgres migrations to lock tables and cause severe production downtime.",
+      "A 99% Redis cache hit rate can create a false sense of security while your primary database remains overloaded.",
+      "Unicode normalization differences between client and database can cause duplicate customer accounts.",
+      "Postgres may bypass existing indexes in favor of sequential scans due to stats, predicates, and heap fetches."
+    ],
+    "sources": [
+      {
+        "name": "Dev.to",
+        "url": "https://dev.to/thenorthlinestudio/this-migration-takes-3-ms-it-took-the-app-down-for-9-seconds-2151"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:23:10.266Z"
+  },
   "items": [
     {
       "id": "eccccda0e52a",
@@ -23,6 +41,30 @@
       "tldr": [
         "Queries that should use indices sometimes execute sequential scans.",
         "A step-by-step checklist helps diagnose why Postgres skips your index."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "adc1910444dc",
+      "title": "A green sitemap job can still skip a published URL",
+      "url": "https://dev.to/perfectwebgroup/a-green-sitemap-job-can-still-skip-a-published-url-2f6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:40:46.000Z",
+      "summary": "Reproduce an offset pagination gap with four rows and two batches.",
+      "excerpt": "Reproduce an offset pagination gap with four rows and two batches.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights pagination gaps in offset-based queries that can cause missing data.",
+      "tldr": [
+        "Demonstrates an offset pagination gap using four rows across two batches.",
+        "Explains why green sitemap jobs can skip published URLs."
       ],
       "aiEnriched": true
     },
@@ -51,30 +93,6 @@
       "aiEnriched": true
     },
     {
-      "id": "34f262a8b5c2",
-      "title": "Learn SQL joins with two restaurant tables, clear diagrams, and query results. Compare INNER, LEFT, RIGHT, FULL OUTER, and CROSS JOIN in VisuaLeaf.",
-      "url": "https://dev.to/roxana_haidiner/learn-sql-joins-with-two-restaurant-tables-clear-diagrams-and-query-results-compare-inner-left-3gn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:02:24.000Z",
-      "summary": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS ...",
-      "excerpt": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS ...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Master SQL joins easily using restaurant table analogies, clear diagrams, and practical query result comparisons.",
-      "tldr": [
-        "VisuaLeaf provides clear diagrams and query results for SQL joins.",
-        "Compares INNER, LEFT, RIGHT, FULL OUTER, and CROSS JOIN using two restaurant tables."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "b6e70e4c4b75",
       "title": "7 PostgreSQL Migration Lock Traps That Cause Silent Downtime (With Safe Before/After SQL)",
       "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p",
@@ -82,7 +100,7 @@
       "publishedAt": "2026-12-28T11:51:28.000Z",
       "summary": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
       "excerpt": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
-      "score": 0,
+      "score": 3,
       "fields": [
         "databases"
       ],
@@ -124,6 +142,30 @@
       "aiEnriched": true
     },
     {
+      "id": "463708e8f633",
+      "title": "pgx 5.14 adds a host name check to verify-ca and changes LoadTypes",
+      "url": "https://dev.to/importstatic/pgx-514-adds-a-host-name-check-to-verify-ca-and-changes-loadtypes-2pgb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:35:39.000Z",
+      "summary": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
+      "excerpt": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Version 5.14 of pgx introduces important security updates and type loading changes for Go apps.",
+      "tldr": [
+        "Adds a host name check to verify-ca for secure PostgreSQL connections.",
+        "Includes modifications to LoadTypes in the Go driver."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "4469d43a843d",
       "title": "MongoDB Vector Search Tutorial with AI Embedding Providers",
       "url": "https://dev.to/visualeaf/mongodb-vector-search-tutorial-with-ai-embedding-providers-4g86",
@@ -144,54 +186,6 @@
       "tldr": [
         "Covers MongoDB Vector Search implementation alongside AI embedding providers.",
         "Addresses real-world support and database ticketing scenarios."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "79123928582c",
-      "title": "UUID v4 vs UUID v7 for Database Primary Keys",
-      "url": "https://dev.to/toolpeko/uuid-v4-vs-uuid-v7-for-database-primary-keys-13o1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:08:16.000Z",
-      "summary": "Use UUID v7 for most new database primary keys. Its timestamp prefix keeps new rows near each other...",
-      "excerpt": "Use UUID v7 for most new database primary keys. Its timestamp prefix keeps new rows near each other...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Choosing UUID v7 over v4 for database primary keys optimizes row locality thanks to timestamp prefixes.",
-      "tldr": [
-        "Recommend UUID v7 for most new database primary keys.",
-        "Timestamp prefixes keep newly inserted rows close to each other in storage."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "880bf8608913",
-      "title": "Portable SQL dumps without DEFINER and a clean Stop button in Navidog",
-      "url": "https://dev.to/antocl/portable-sql-dumps-without-definer-and-a-clean-stop-button-in-navidog-1c09",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:57:05.000Z",
-      "summary": "Starting an SQL dump on a large table or over a slow remote tunnel only to realize you picked...",
-      "excerpt": "Starting an SQL dump on a large table or over a slow remote tunnel only to realize you picked...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Navidog simplifies database maintenance by offering portable SQL dumps without DEFINER and a clean stop button.",
-      "tldr": [
-        "Large SQL dumps over slow remote tunnels often lack easy cancellation.",
-        "Navidog introduces portable SQL dumps without DEFINER and a responsive stop control."
       ],
       "aiEnriched": true
     },
@@ -268,30 +262,6 @@
       "aiEnriched": true
     },
     {
-      "id": "446acc23e633",
-      "title": "Supabase Vault: how secrets leak to the public key",
-      "url": "https://dev.to/zaichenko/supabase-vault-how-secrets-leak-to-the-public-key-5487",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:10:49.000Z",
-      "summary": "Supabase Vault keeps secrets encrypted, but a grant or a wrapper function can hand them to the public key. What my local test showed, and how to avoid it.",
-      "excerpt": "Supabase Vault keeps secrets encrypted, but a grant or a wrapper function can hand them to the public key. What my local test showed, and how to avoid it.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Secure your Supabase Vault secrets by avoiding overly permissive grants and wrapper functions that expose public keys.",
-      "tldr": [
-        "Supabase Vault encrypts secrets, but bad grants or wrapper functions can leak them.",
-        "Local testing demonstrates how public keys can inadvertently expose secure secrets."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "65fb5e501495",
       "title": "The Lock Worked. Seat F12 Was Still Sold Twice. Can You Name the Culprit?",
       "url": "https://dev.to/yaja_digital_71dd47ac7a58/the-lock-worked-seat-f12-was-still-sold-twice-can-you-name-the-culprit-23a6",
@@ -340,6 +310,30 @@
       "aiEnriched": true
     },
     {
+      "id": "c9ee0a0b4252",
+      "title": "Half A Year Back From The Archive",
+      "url": "https://dev.to/anton_brilliantov/half-a-year-back-from-the-archive-3109",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:29:02.000Z",
+      "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
+      "excerpt": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with statuses, a copy into the receiver in one transaction, an insert that does not duplicate. The first attempt through the application collected twenty-one review points; the second was a one-off branch from a tag that must never be merged.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares a practical real-world data recovery story using isolated database backups and task queues.",
+      "tldr": [
+        "Restored a lost half-year data payload from a backup into a separate schema.",
+        "Used a custom task queue to successfully pour the data back."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "a799b0ad3413",
       "title": "How to Know When a Business Has Outgrown Spreadsheets",
       "url": "https://dev.to/mindsols/how-to-know-when-a-business-has-outgrown-spreadsheets-e7k",
@@ -360,6 +354,30 @@
       "tldr": [
         "Spreadsheets are foundational tools for nearly all early-stage small businesses.",
         "Explores indicators that show when a business has outgrown spreadsheet workflows."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e0d14c10b7cf",
+      "title": "Your migration passes on an empty database. Replay it on a copy of production",
+      "url": "https://dev.to/julesrobineau/your-migration-passes-on-an-empty-database-replay-it-on-a-copy-of-production-2f51",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:03:00.000Z",
+      "summary": "CI tests your SQL on an empty database. Four ordinary migrations pass there, three fail on a filled one and the fourth blocks the table.",
+      "excerpt": "CI tests your SQL on an empty database. Four ordinary migrations pass there, three fail on a filled one and the fourth blocks the table.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reminds developers that empty-database CI tests fail to catch migration locking and failure issues.",
+      "tldr": [
+        "Migrations passing on empty databases can fail or block tables on filled data.",
+        "Recommends replaying migrations on production database copies during CI."
       ],
       "aiEnriched": true
     },

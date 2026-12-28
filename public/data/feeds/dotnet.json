@@ -1,6 +1,24 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "059bce50190f",
+    "headline": "Performance Optimization, Modern C# Features, and Practical .NET Architecture",
+    "overview": "Today's .NET and C# developments focus heavily on cutting-edge performance, from upcoming C# 14 features and Span optimizations to ultra-efficient JSON parsing. Developers are also sharing practical solutions for modernizing containerized workflows, deploying MCP servers, and building synchronized web apps with SignalR.",
+    "keyPoints": [
+      "C# 14 and .NET 10 introduce performance optimizations like expression-bodied local functions with Spans.",
+      "Using Utf8JsonReader and CollectionsMarshal.AsSpan helps avoid costly memory copies and parsing overhead.",
+      "New guides cover deploying MCP servers with Docker and Azure, plus optimizing devcontainer sizes.",
+      "Real-world .NET projects demonstrate building SignalR-based watch parties and RTX-powered video speaker detection."
+    ],
+    "sources": [
+      {
+        "name": "Dev.to",
+        "url": "https://dev.to/marc_noon/shrinking-a-recur-enabled-devcontainer-from-156-gb-to-404-gb-177"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:23:21.900Z"
+  },
   "items": [
     {
       "id": "2fdfcc14032e",
@@ -16,7 +34,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Helps developers understand hosting constraints for ASP.NET Core applications on Hostinger.",
+      "tldr": [
+        "ASP.NET Core is supported on Hostinger via VPS infrastructure.",
+        "Shared hosting plans do not support running ASP.NET Core applications."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "eedad9ec5cc2",
@@ -32,7 +58,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores upcoming C# 14 and .NET 10 performance optimizations for high-throughput string parsing.",
+      "tldr": [
+        "Covers expression-bodied local functions with spans in C# 14 and .NET 10.",
+        "Aids in writing high-performance parsers and string manipulation routines."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "497e97bb5b2f",
@@ -48,7 +82,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows how to avoid costly struct copying in C# collections using CollectionsMarshal.AsSpan.",
+      "tldr": [
+        "Iterating over a List of structs via foreach quietly copies every element.",
+        "CollectionsMarshal.AsSpan avoids copying and allows mutation."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "34cf11f7cdc0",
@@ -64,7 +106,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates performance gains when using Utf8JsonReader over full document parsing for webhooks.",
+      "tldr": [
+        "JsonDocument indexes entire JSON bodies even when only reading a single top-level field.",
+        "Utf8JsonReader allows early bailing and outperforms full indexing for webhook routing."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "bdb6e3176cd5",
@@ -80,7 +130,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates advanced .NET multimedia processing using NVIDIA Active Speaker Detection and RTX GPUs.",
+      "tldr": [
+        "Integrates NVIDIA Active Speaker Detection into a .NET application.",
+        "Detects faces, identifies active speakers per frame, and matches audio tracks."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ddd13be04622",
@@ -96,7 +154,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores practical options for integrating WhatsApp billing features into a VB.NET application.",
+      "tldr": [
+        "Compares free links versus Cloud API for sending bills on WhatsApp.",
+        "Aimed at helping shopkeepers instantly send invoices after saving them."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ff19a993bd43",
@@ -112,7 +178,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides .NET developers on containerizing and deploying Model Context Protocol servers.",
+      "tldr": [
+        "Part of a 20-Day MCP Series for .NET Developers.",
+        "Covers deploying MCP servers using Docker and Azure."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "09f0c00ee5f7",
@@ -128,7 +202,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines real-world UI and workflow challenges in building campground point-of-sale systems.",
+      "tldr": [
+        "Uses a firewood order to test campground POS workflows.",
+        "Bridges online booking site orders with store fulfillment."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f0d589e483e4",
@@ -144,7 +226,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides practical optimization techniques for shrinking bloated development container images.",
+      "tldr": [
+        "Reduces universal devcontainer image size from 15.6 GB down to 4.04 GB.",
+        "Addresses excess bloat found in general-purpose container images."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2a419068cada",
@@ -160,7 +250,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights the value of robust test suites in catching edge-case data-loss bugs in open-source libraries.",
+      "tldr": [
+        "A user discovered a data-loss bug in the open-source .NET library DbSignal.",
+        "The library's original test suite failed to catch the issue."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "26b6da309cba",
@@ -176,7 +274,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares practical developer insights on balancing code security with application maintainability in .NET.",
+      "tldr": [
+        "Discusses the real-world challenges of full application obfuscation in .NET.",
+        "Explores alternative strategies for protecting intellectual property."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "dfbebc82a72d",
@@ -192,7 +298,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Showcases enterprise architecture patterns using .NET 10 alongside modern frontend frameworks.",
+      "tldr": [
+        "Details the deployment of seven live enterprise SaaS and ERP platforms.",
+        "Built using a technology stack comprising .NET 10, Next.js, and Flutter."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "85650d363063",
@@ -208,7 +322,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how to build synchronized web applications using SignalR and WebAssembly without media uploads.",
+      "tldr": [
+        "Eliminates the need for users to upload media files for watch parties.",
+        "Leverages SignalR and WebAssembly to achieve synchronized video playback."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a6834ab0b613",
@@ -225,8 +347,15 @@
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Announces new observability and diagnostics features in the latest NGB Platform release.",
+      "tldr": [
+        "NGB Platform v3.6.0 has been officially released.",
+        "Focuses specifically on observability and diagnostics improvements."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5637d2c772a5",
@@ -242,7 +371,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights concurrency and credit limit race condition challenges in wholesale e-commerce systems.",
+      "tldr": [
+        "Addresses race conditions in 'buy now, pay in 30 days' wholesale ordering.",
+        "Manages multiple orders against a single customer credit limit."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "8e63604921a4",
@@ -258,7 +395,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves backend reliability by replacing fragile retry logic with durable workflows in .NET.",
+      "tldr": [
+        "Builds reliable .NET pipelines using Temporal instead of fragile retry loops.",
+        "Aimed at transitioning applications to durable workflow execution."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "28c283a20a6f",
@@ -275,8 +420,15 @@
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Provides a Blazor solution for transferring canvas image data back to C# without payload limits.",
+      "tldr": [
+        "Helps pass marked-up canvas pictures from Blazor to C# code.",
+        "Avoids breaking SignalR connections caused by large payload sizes."
+      ],
+      "aiEnriched": true
     }
   ]
 }

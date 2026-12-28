@@ -1,45 +1,39 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "4eb184f37c9d",
+    "headline": "U.S. Strikes Havana Port as Global Conflicts Escalately Sharply",
+    "overview": "A sudden U.S. precision military strike on a Havana naval facility marks a dramatic regional escalation, drawing sharp condemnation from Cuba. Meanwhile, escalating Middle East violence sees an Israeli strike kill a Hezbollah military chief, and humanitarian crises deepen with a deadly concert crush in Cameroon and Congo's Ebola outbreak surpassing 14,000 cases.",
+    "keyPoints": [
+      "U.S. forces launched a precision strike on a Havana naval facility, sparking international concern and regional tensions.",
+      "An Israeli strike killed a Hezbollah military chief near Beirut, significantly escalating cross-border warfare.",
+      "A tragic crowd crush at a Tiakola concert in Cameroon left 21 people dead, leading to organizer detentions.",
+      "Congo's worsening Ebola outbreak has officially surpassed 14,000 confirmed cases, straining health infrastructure."
+    ],
+    "sources": [
+      {
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss"
+      },
+      {
+        "name": "NPR World",
+        "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:24:40.192Z"
+  },
   "items": [
-    {
-      "id": "0f37b9472c2f",
-      "title": "Former diplomat at the U.S. embassy in Havana discusses the U.S. strikes on Cuba",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba",
-      "source": "NPR World",
-      "publishedAt": "2026-12-28T12:57:54.000Z",
-      "summary": "NPR's Leila Fadel speaks with Jeffrey DeLaurentis, who served as chief of mission at the U.S. embassy in Havana from 2015 to 2017, about the U.S. strikes on Cuba.",
-      "excerpt": "NPR's Leila Fadel speaks with Jeffrey DeLaurentis, who served as chief of mission at the U.S. embassy in Havana from 2015 to 2017, about the U.S. strikes on Cuba.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-          "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
-        }
-      ],
-      "whyItMatters": "Former U.S. diplomats analyze the geopolitical fallout and motivations behind the sudden U.S. military strikes on Cuba.",
-      "tldr": [
-        "NPR spoke with former U.S. chief of mission Jeffrey DeLaurentis.",
-        "Discussion focused on the recent U.S. military strikes against Cuba."
-      ],
-      "aiEnriched": true
-    },
     {
       "id": "4a29f4e016f5",
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-28T12:28:29.000Z",
+      "publishedAt": "2026-12-28T13:10:17.000Z",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
       "score": 0,
@@ -56,6 +50,30 @@
       "tldr": [
         "President Trump confirmed the U.S. struck a naval facility in Havana.",
         "The action follows days of speculation regarding potential military intervention."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4f078d6dacb7",
+      "title": "US strikes Cuba: What we know so far",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T12:30:11.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "US military strikes against Cuba mark a dramatic escalation in international relations.",
+      "tldr": [
+        "US military targets Cuba in sudden strikes.",
+        "Details and international reactions are emerging."
       ],
       "aiEnriched": true
     },
@@ -138,8 +156,8 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-28T11:43:04.000Z",
-      "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
-      "excerpt": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+      "summary": "Several officials condemn US strikes as a violation of international law and an attack on Cuba's sovereignty.",
+      "excerpt": "Several officials condemn US strikes as a violation of international law and an attack on Cuba's sovereignty.",
       "score": 0,
       "fields": [
         "world"
@@ -265,17 +283,9 @@
         "world"
       ],
       "priority": "normal",
-      "priorityScore": 4,
+      "priorityScore": 0,
       "priorityReasons": [
-        "2 sources",
         "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "NPR World",
-          "title": "Former diplomat at the U.S. embassy in Havana discusses the U.S. strikes on Cuba",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba"
-        }
       ],
       "whyItMatters": "Reviewing historical tensions provides crucial context for understanding the recent sudden military escalation between the U.S. and Cuba.",
       "tldr": [
@@ -544,6 +554,12 @@
         "3 sources",
         "ai"
       ],
+      "whyItMatters": "Conflicting justifications between Washington and Havana over the Havana airstrikes raise fears of wider regional escalation.",
+      "tldr": [
+        "Trump stated the US launched a precision strike to eliminate drone and missile programs.",
+        "Cuba condemned the attack as unjustified while seeking to avoid escalation."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "CNBC Top News",
@@ -555,13 +571,7 @@
           "title": "US launches strike against Cuba, Trump says",
           "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
         }
-      ],
-      "whyItMatters": "Conflicting justifications between Washington and Havana over the Havana airstrikes raise fears of wider regional escalation.",
-      "tldr": [
-        "Trump stated the US launched a precision strike to eliminate drone and missile programs.",
-        "Cuba condemned the attack as unjustified while seeking to avoid escalation."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "7e54c5f25370",
@@ -647,9 +657,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "US fighter jets attacking the Havana port marks a severe escalation in US-Cuba tensions.",
+      "tldr": [
+        "US fighter jets executed 32 strikes on Havana port and military sites.",
+        "President Trump hailed the port attack while global condemnation mounted."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9383efc3b846",
@@ -663,9 +681,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Japan carries out executions, including the perpetrator of one of its deadliest mass killings.",
+      "tldr": [
+        "Japan executed two men on death row.",
+        "One inmate was jailed for stabbing 19 people in a care home."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c668deaba0e0",
@@ -683,7 +709,8 @@
       "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
-        "3 sources"
+        "3 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -696,7 +723,13 @@
           "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
         }
-      ]
+      ],
+      "whyItMatters": "A direct US strike on Cuba represents a major geopolitical crisis and violation of international law.",
+      "tldr": [
+        "The US launched a military strike against Cuba, confirmed by President Trump.",
+        "Cuban President Miguel Diaz-Canel reports one injury and condemns the aggression."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a4a3d392a409",
@@ -710,9 +743,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Active military strikes disrupting live news broadcasts highlight escalating regional conflict.",
+      "tldr": [
+        "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon.",
+        "The blast interrupted a live television news report."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0184bf29ff93",
@@ -726,9 +767,16 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The movement of a deposed prime minister to the border signals ongoing political instability in Bangladesh.",
+      "tldr": [
+        "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the India border."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "740ddc616f2e",
@@ -744,7 +792,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fan protests target club sponsors, putting pressure on Manchester United management.",
+      "tldr": [
+        "Protest groups urge global fans to boycott Premier League club sponsors.",
+        "Demonstrations reflect ongoing fan discontent with club leadership."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "469cdf00105f",
@@ -760,7 +816,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An opinion piece outlines paths for governments to move beyond protests toward practical solutions.",
+      "tldr": [
+        "The article frames 2026 as a year of protest and 2027 as a potential year of solutions.",
+        "Calls for governments to expand social service investments and taxation policies."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1e5e5fc74eb2",
@@ -777,7 +841,8 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources"
+        "2 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -785,7 +850,13 @@
           "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
           "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
         }
-      ]
+      ],
+      "whyItMatters": "Singapore's charges against Megaspeed escalate international legal scrutiny over illicit Nvidia AI chip transfers.",
+      "tldr": [
+        "Megaspeed International was charged in Singapore over alleged fraudulent purchases and chip transfers.",
+        "The firm sits at the center of a US investigation involving Nvidia."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b9e276ce1405",
@@ -799,25 +870,16 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "17afab96b08f",
-      "title": "Red rebellion: Fans protest as United climb off bottom of table",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T05:19:36.000Z",
-      "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
-      "excerpt": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
-      "score": 0,
-      "fields": [
-        "world"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Historic river levels displace residents, highlighting severe climate-related flooding in Paraguay.",
+      "tldr": [
+        "Residents in Asuncion fled submerged homes as the Paraguay River surpassed record levels."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "176ea3f75694",
@@ -831,9 +893,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Singapore becomes the first jurisdiction to formally press charges in the high-profile Nvidia chip scandal.",
+      "tldr": [
+        "Singapore charged Megaspeed over alleged illegal transfers of Nvidia AI chips.",
+        "The company faces scrutiny regarding chip smuggling allegations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1829b34c4596",
@@ -847,9 +917,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A student-led movement claims a landslide presidential election victory in Serbia.",
+      "tldr": [
+        "Student List candidate Radomir Saičić secured 83.7% of the vote.",
+        "Preliminary data from pollster CRTA indicates a decisive victory."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0acab085b340",
@@ -863,9 +941,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A massive crowd crush at a Cameroon concert results in 21 deaths, prompting organizer detentions.",
+      "tldr": [
+        "Twenty-one people died in a crush at the Tiakola concert at Ngoa-Ekelle military stadium.",
+        "Event organizers were detained after attendance vastly exceeded venue capacity."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4228a7be445e",
@@ -879,9 +965,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ukraine's successful deployment of home-made ballistic missiles marks a major milestone in its defense capabilities.",
+      "tldr": [
+        "Zelensky hailed a strike on Russia utilizing solely Ukrainian ballistic and cruise missiles.",
+        "Ukraine successfully put home-made ballistic missiles into operational use."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f904532cbb48",
@@ -895,9 +989,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Extreme weather and record Himalayan precipitation trigger fatal avalanches and landslides.",
+      "tldr": [
+        "At least 12 people died in the Himalayan region over 48 hours.",
+        "Experts link heavier precipitation and avalanches to El Niño."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "44cccc89f131",
@@ -914,8 +1016,14 @@
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "An Indian nun who accused a bishop of rape starts a new clothing venture.",
+      "tldr": [
+        "The nun launched a clothing brand named 'Stand By Me'."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f3660c7f3d11",
@@ -929,9 +1037,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Congressional warnings and military exercises near Cuba highlight escalating US-Cuba geopolitical friction.",
+      "tldr": [
+        "Lawmakers are warning Trump against attacking Cuba amidst rising tensions.",
+        "The US military is conducting exercises near Cuba as Cuban leadership vows resistance."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5a3b93d83b4f",
@@ -945,9 +1061,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Congo's worsening Ebola outbreak surpasses 14,000 confirmed cases with thousands of deaths.",
+      "tldr": [
+        "Congo recorded 14,001 Ebola cases since May.",
+        "The Health Ministry reports a total of 7,066 deaths."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "823179e7a71b",
@@ -961,10 +1085,11 @@
       "fields": [
         "world"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources"
+        "2 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -972,7 +1097,13 @@
           "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
           "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
         }
-      ]
+      ],
+      "whyItMatters": "Astronauts successfully execute critical maintenance work on the International Space Station.",
+      "tldr": [
+        "Anil Menon and Joshua Kutryk completed a six-hour spacewalk.",
+        "The astronauts successfully fixed a faulty pump on the ISS."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9f92ca6717ab",
@@ -986,9 +1117,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A high-profile funeral follows a major Israeli targeted assassination of a Hezbollah commander.",
+      "tldr": [
+        "A funeral was held for the Hezbollah commander killed in an Israeli strike.",
+        "The event follows the most significant Israeli attack on Hezbollah under the current administration."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9027f02aff57",
@@ -1002,9 +1141,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Large crowds gather for a defiant funeral procession following the assassination of a top Hezbollah commander.",
+      "tldr": [
+        "Mourners gathered for the funeral procession of a top Hezbollah military commander.",
+        "The commander was assassinated by the Israeli military in an air strike south of Beirut."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "42f8f8bd74be",
@@ -1020,7 +1167,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The permanent closure of Paris's historic BHV department store ends a 170-year commercial legacy.",
+      "tldr": [
+        "The historic Paris BHV department store has closed after operating since 1856.",
+        "The shutdown follows years of financial difficulties and failed takeover bids."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "8e38cba3fd59",
@@ -1034,10 +1189,11 @@
       "fields": [
         "world"
       ],
-      "priority": "high",
+      "priority": "critical",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources"
+        "2 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -1045,7 +1201,13 @@
           "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
           "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
         }
-      ]
+      ],
+      "whyItMatters": "An Israeli strike killing a Hezbollah military chief near Beirut significantly escalates cross-border warfare.",
+      "tldr": [
+        "The Israeli military killed a senior Hezbollah military wing member near Beirut.",
+        "This marks the closest Israeli attack to the Lebanese capital in the current conflict."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "592a876d217e",
@@ -1059,9 +1221,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe El Niño-driven temperatures in Bolivia result in multiple fatalities.",
+      "tldr": [
+        "An El Niño-linked heatwave in Bolivia has killed 13 people.",
+        "Temperatures reached 40C across the affected region."
+      ],
+      "aiEnriched": true
     }
   ]
 }

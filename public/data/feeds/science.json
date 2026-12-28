@@ -1,7 +1,53 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-28T13:03:12.775Z",
+  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "brief": {
+    "signature": "35ad9e84ebea",
+    "headline": "Extreme Weather Impacts Earth as Astronauts Tackle Space Station Repairs",
+    "overview": "Severe weather events dominate the globe today, from a powerful nor'easter threatening the US northeast to a deadly El Niño-linked heatwave in Bolivia. Meanwhile, in low-Earth orbit, International Space Station astronauts successfully completed a grueling six-hour spacewalk to fix a faulty cooling system pump.",
+    "keyPoints": [
+      "Major US northeast cities are bracing for flooding ahead of a powerful nor'easter storm.",
+      "An El Niño-linked heatwave in Bolivia has caused 13 deaths as temperatures hit 40°C.",
+      "ISS astronauts successfully completed a six-hour spacewalk to repair a faulty cooling system pump.",
+      "New studies reveal insights ranging from ancient straw dating in China's Library Cave to seafloor spreading."
+    ],
+    "sources": [
+      {
+        "name": "BBC Science",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html"
+      }
+    ],
+    "generatedAt": "2026-12-28T13:25:03.054Z"
+  },
   "items": [
+    {
+      "id": "049658803af3",
+      "title": "Bits of straw reveal when China's Library Cave was sealed",
+      "url": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T13:20:01.000Z",
+      "summary": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up,…",
+      "excerpt": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up, plastered over it and repainted the corridor outside.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analysis of straw in China's Library Cave helps date when over 60,000 hidden manuscripts were sealed.",
+      "tldr": [
+        "Straw and materials used to wall up a Buddhist cave in China were analyzed.",
+        "The discovery sheds light on when tens of thousands of manuscripts were hidden."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "7fffa192ce45",
       "title": "The initial stages of seafloor spreading are not necessarily hot",
@@ -16,7 +62,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Seismic surveys reveal that initial stages of seafloor spreading are not necessarily hot.",
+      "tldr": [
+        "Researchers conducted high-precision reflection seismic surveys in the Okinawa region.",
+        "Data showed that initial seafloor spreading processes can be relatively cool."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4acd31f39aff",
@@ -32,7 +86,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Real-world study of the zombifying fungus from 'The Last of Us' shows infected ant corpses persist.",
+      "tldr": [
+        "A study investigated the real-world fungus that inspired the TV series.",
+        "Researchers found that zombifying fungi leave long-lasting ant corpses."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "93477d68b7df",
@@ -48,7 +110,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A lens-inspired approach enables the preparation of giant quantum states with over 10,000 photons.",
+      "tldr": [
+        "New methods allow precise control over the quantum states of light.",
+        "The technique could advance sensitive measurement tools and quantum information."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "215023a9094a",
@@ -62,9 +132,17 @@
       "fields": [
         "science"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "ISS astronauts performed a second spacewalk to address a broken cooling system.",
+      "tldr": [
+        "Two astronauts undertook a spacewalk Sunday to repair the ISS cooling system.",
+        "A further excursion is still required to complete the repairs, according to NASA."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "33a665dec4a8",
@@ -80,7 +158,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Creeping saltwater intrusion is severely damaging crops and agriculture in Gambia.",
+      "tldr": [
+        "Farmers in Gambia face failing peanut fields and rice paddies due to saltwater.",
+        "Salt crusts in the soil are causing widespread agricultural hardship."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c1affd856d14",
@@ -94,9 +180,17 @@
       "fields": [
         "science"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Major US northeast cities brace for flooding and a powerful nor'easter storm.",
+      "tldr": [
+        "Cities including New York, Philadelphia, and Washington face flood watches.",
+        "A powerful nor'easter is forecast to sweep through the region."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "8a4e4264343c",
@@ -112,7 +206,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Study suggests kea parrots and dolphins may use play calls to express joy.",
+      "tldr": [
+        "Research compared expressions of joy across three socially complex species.",
+        "The findings suggest play calls communicate positive emotional states."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9defaf17cb95",
@@ -129,7 +231,8 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources"
+        "2 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -137,7 +240,13 @@
           "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
           "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
         }
-      ]
+      ],
+      "whyItMatters": "Astronauts completed a six-hour spacewalk to fix a faulty pump on the ISS.",
+      "tldr": [
+        "Anil Menon and Joshua Kutryk conducted a spacewalk on the space station.",
+        "The astronauts spent several hours repairing a faulty pump."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7fa5650a940a",
@@ -153,7 +262,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Sex change capabilities may protect anemonefish populations against extinction risks.",
+      "tldr": [
+        "Anemonefish live in strict social hierarchies on coral reefs.",
+        "Ability to change sex could help buffer populations from extinction."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "823179e7a71b",
@@ -167,9 +284,17 @@
       "fields": [
         "science"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Astronauts successfully executed a six-hour spacewalk to fix a faulty pump on the ISS.",
+      "tldr": [
+        "Anil Menon and Joshua Kutryk worked for hours outside the space station.",
+        "The spacewalk was aimed at fixing a faulty pump on the ISS."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d66b264cfd4e",
@@ -185,7 +310,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Switching to regular table salt alternatives can help lower blood pressure.",
+      "tldr": [
+        "A simple salt substitute helps millions control blood pressure.",
+        "Few people currently take advantage of this dietary adjustment."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "dc78af40260b",
@@ -201,7 +334,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Mummified remains sold online can harbor dangerous fungal spores and toxic chemicals.",
+      "tldr": [
+        "Scientists warn that ancient mummy curses have a biological basis.",
+        "Online mummified remains may contain toxic embalming chemicals and spores."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f930121209e9",
@@ -217,7 +358,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Historical climate events and vanishing beavers may have shaped Eurasian language spread.",
+      "tldr": [
+        "The 4.2 ka climate event altered landscapes and cultures across Eurasia.",
+        "Changes may relate to the early spread of ancestral Finnish and Hungarian."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "592a876d217e",
@@ -231,9 +380,17 @@
       "fields": [
         "science"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An El Niño-linked heatwave in Bolivia caused 13 deaths as temperatures hit 40°C.",
+      "tldr": [
+        "President Rodrigo Paz confirmed 13 deaths due to extreme heat.",
+        "Temperatures in the affected areas reached 40°C amid an El Niño event."
+      ],
+      "aiEnriched": true
     }
   ]
 }
