@@ -13,7 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { ArticleModal } from './components/ArticleModal';
-import { BriefCard } from './components/BriefCard';
+import { BriefCard, type BriefOption } from './components/BriefCard';
 import { FieldPickerModal } from './components/FieldPickerModal';
 import { PriorityBadge } from './components/PriorityBadge';
 import { SourceHealthModal } from './components/SourceHealthModal';
@@ -395,18 +395,22 @@ export function App() {
     setSelectedFields((prev) => prev.filter((f) => f !== id));
   };
 
-  const activeBrief = useMemo(() => {
-    if (savedOnly) return null;
+  const briefOptions = useMemo<BriefOption[]>(() => {
+    if (savedOnly) return [];
     if (activeFilterField !== 'all' && activeFilterField !== 'custom') {
       const b = briefs[activeFilterField];
-      return b ? { fieldLabel: fieldMap.get(activeFilterField) ?? activeFilterField, brief: b } : null;
+      return b
+        ? [{ id: activeFilterField, label: fieldMap.get(activeFilterField) ?? activeFilterField, brief: b }]
+        : [];
     }
+    const list: BriefOption[] = [];
     for (const id of selectedFields) {
-      if (briefs[id]) {
-        return { fieldLabel: fieldMap.get(id) ?? id, brief: briefs[id]! };
+      const b = briefs[id];
+      if (b) {
+        list.push({ id, label: fieldMap.get(id) ?? id, brief: b });
       }
     }
-    return null;
+    return list;
   }, [savedOnly, activeFilterField, selectedFields, briefs, fieldMap]);
 
   return (
@@ -621,9 +625,7 @@ export function App() {
           </div>
         )}
 
-        {activeBrief && !loading && (
-          <BriefCard fieldLabel={activeBrief.fieldLabel} brief={activeBrief.brief} />
-        )}
+        {briefOptions.length > 0 && !loading && <BriefCard options={briefOptions} />}
 
         {loading && !savedOnly ? (
           <div className="divide-y divide-stone-200/70 dark:divide-stone-800/70">
