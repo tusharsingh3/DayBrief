@@ -1,6 +1,6 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
       "id": "a9826d738f0c",
@@ -9,10 +9,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:20:54.000Z",
       "summary": "Finance spreadsheets routinely model an Employer of Record (EOR) quote with a single additive...",
+      "excerpt": "Finance spreadsheets routinely model an Employer of Record (EOR) quote with a single additive...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4dd17193356a",
@@ -21,10 +25,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:20:04.000Z",
       "summary": "Build one Go cron job three ways — stdlib time.Ticker, robfig/cron, and persistent River periodic jobs in Postgres — with real run outputs.",
+      "excerpt": "Build one Go cron job three ways — stdlib time.Ticker, robfig/cron, and persistent River periodic jobs in Postgres — with real run outputs.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "57dfde052218",
@@ -33,10 +41,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-28T11:08:43.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2e2e065c0321",
@@ -45,10 +57,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:51:18.000Z",
       "summary": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it,…",
+      "excerpt": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it, normalized at the edge, and cleaned up 212 duplicate accounts.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c88643450767",
@@ -57,10 +73,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:51:02.000Z",
       "summary": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
+      "excerpt": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
       "score": 1,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "20b8d2ea5ff1",
@@ -69,10 +89,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-28T10:19:54.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2eb995eadeb1",
@@ -81,10 +105,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-28T10:19:09.000Z",
       "summary": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+      "excerpt": "What are you doing this week? Feel free to share!\n\nKeep in mind it’s OK to do nothing at all, too.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5b665ca629df",
@@ -93,10 +121,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:59:12.000Z",
       "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
+      "excerpt": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without a module-level variable that corrupts under concurrent requests.",
       "score": 1,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c9ee0a0b4252",
@@ -105,10 +137,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:29:02.000Z",
       "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
+      "excerpt": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with statuses, a copy into the receiver in one transaction, an insert that does not duplicate. The first attempt through the application collected twenty-one review points; the second was a one-off branch from a tag that must never be merged.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "22de8ee3ae25",
@@ -117,10 +153,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:06:20.000Z",
       "summary": "Connecting a marketing site, payment gateway, booking widget, and internal CRM sounds simple on a...",
+      "excerpt": "Connecting a marketing site, payment gateway, booking widget, and internal CRM sounds simple on a...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ed52cc0c2cf4",
@@ -129,10 +169,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:05:52.000Z",
       "summary": "كيف ترسل قاعدة البيانات الرئيسية تغييراتها إلى النسخ التابعة، ولماذا تتأخر هذه النسخ، وكيف تقرأ منها دون أن تفاجئ المستخدمين.",
+      "excerpt": "كيف ترسل قاعدة البيانات الرئيسية تغييراتها إلى النسخ التابعة، ولماذا تتأخر هذه النسخ، وكيف تقرأ منها دون أن تفاجئ المستخدمين.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "1a6816a8f30d",
@@ -141,10 +185,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:03:52.000Z",
       "summary": "A cheat sheet of Kafka's four core ideas, topics, partitions, offsets and consumer groups, and how they fit together in one flow.",
+      "excerpt": "A cheat sheet of Kafka's four core ideas, topics, partitions, offsets and consumer groups, and how they fit together in one flow.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "fc225e357755",
@@ -153,10 +201,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:01:39.000Z",
       "summary": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
-      "score": 29,
+      "excerpt": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
+      "score": 31,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
     },
     {
       "id": "29c8a8ce4ac3",
@@ -165,10 +217,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:48:42.000Z",
       "summary": "Node.js 22 stops getting security fixes on 30 April 2027. What that means for your web app or API, which version to move to, and a safe upgrade plan.",
+      "excerpt": "Node.js 22 stops getting security fixes on 30 April 2027. What that means for your web app or API, which version to move to, and a safe upgrade plan.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4f96612e50b0",
@@ -177,10 +233,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:37:27.000Z",
       "summary": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
+      "excerpt": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a6e7b0a138e9",
@@ -189,10 +249,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:36:19.000Z",
       "summary": "Six API decisions that decide whether your delivery app survives its first 100 captains Most...",
+      "excerpt": "Six API decisions that decide whether your delivery app survives its first 100 captains Most...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "26d5bd53bfde",
@@ -201,10 +265,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:33:13.000Z",
       "summary": "A post by Rachel Washington",
+      "excerpt": "A post by Rachel Washington",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "85b8815ffcc6",
@@ -213,10 +281,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:22:55.000Z",
       "summary": "A public chat with 5,000 members receives 50 messages in one second. If each message is delivered...",
+      "excerpt": "A public chat with 5,000 members receives 50 messages in one second. If each message is delivered...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "21c4d14e6093",
@@ -225,10 +297,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-28T06:20:18.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "85f80ac0256b",
@@ -237,10 +313,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:00:54.000Z",
       "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
+      "excerpt": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
       "score": 1,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "044d1a8329de",
@@ -249,10 +329,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:46:14.000Z",
       "summary": "A school fee module usually starts as one Payments table and a Balance column on the student. Six...",
+      "excerpt": "A school fee module usually starts as one Payments table and a Balance column on the student. Six...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "3bb8f3e58515",
@@ -261,10 +345,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:30:00.000Z",
       "summary": "{\"error\": \"Something went wrong\"} Somebody is looking at that line right now, at half past six, with...",
+      "excerpt": "{\"error\": \"Something went wrong\"} Somebody is looking at that line right now, at half past six, with...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7ef0fda18596",
@@ -273,10 +361,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-28T05:02:39.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4b5af37754a8",
@@ -285,10 +377,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:00:18.000Z",
       "summary": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
+      "excerpt": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2d50cb670685",
@@ -297,10 +393,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:58:50.000Z",
       "summary": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
+      "excerpt": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "e3f931ae6bf3",
@@ -309,10 +409,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-28T03:42:03.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "e20741bf313f",
@@ -321,10 +425,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:31:18.000Z",
       "summary": "Many sitemap generators fill in lastmod with the time the sitemap was built. So every page, on every...",
+      "excerpt": "Many sitemap generators fill in lastmod with the time the sitemap was built. So every page, on every...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "95d28ac19828",
@@ -333,10 +441,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:01:49.000Z",
       "summary": "Direct Cloudflare R2 uploads kept timing out on Indian 5G (os=ETIMEDOUT) and how a 22-line...",
+      "excerpt": "Direct Cloudflare R2 uploads kept timing out on Indian 5G (os=ETIMEDOUT) and how a 22-line...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "931090fa4fb7",
@@ -345,10 +457,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:00:00.000Z",
       "summary": "A resume that finished too early Picture a Repost Item Valuation running overnight on a...",
+      "excerpt": "A resume that finished too early Picture a Repost Item Valuation running overnight on a...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5e34c5faf5bd",
@@ -357,10 +473,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T01:30:22.000Z",
       "summary": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
+      "excerpt": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "41011784dddc",
@@ -369,10 +489,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T01:20:17.000Z",
       "summary": "In foreign trade, a shipment can be physically ready and still be delayed because a document is...",
+      "excerpt": "In foreign trade, a shipment can be physically ready and still be delayed because a document is...",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d531caf03cf3",
@@ -381,10 +505,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:23:26.000Z",
       "summary": "Most Node.js applications do not process 50,000 background jobs per second. They send transactional...",
+      "excerpt": "Most Node.js applications do not process 50,000 background jobs per second. They send transactional...",
       "score": 2,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "25161bf0ca6f",
@@ -393,10 +521,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T21:23:09.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c15c34ef0fca",
@@ -405,10 +537,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T21:14:02.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "95dbe8d346c2",
@@ -417,10 +553,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T20:01:38.000Z",
       "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
+      "excerpt": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
       "score": 4,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "51a830e9c2e4",
@@ -429,10 +569,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T20:01:30.000Z",
       "summary": "Most payment dashboards scream bright green when healthy and lump operator workflow straight onto the gate's status badge. Rolling 72h baselines, separate error records, and muted…",
+      "excerpt": "Most payment dashboards scream bright green when healthy and lump operator workflow straight onto the gate's status badge. Rolling 72h baselines, separate error records, and muted ISA-101 colors make ops actually readable.",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ca258285d4ec",
@@ -441,10 +585,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T18:10:59.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ef49ddc4c90a",
@@ -453,10 +601,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T18:09:04.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "fa5bb7cd5707",
@@ -465,10 +617,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T17:05:54.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "53084d857203",
@@ -477,10 +633,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T16:49:14.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "b27becc4f4d5",
@@ -489,10 +649,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:29:18.000Z",
       "summary": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
+      "excerpt": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
       "score": 15,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
     },
     {
       "id": "995d396526e7",
@@ -501,10 +665,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T16:16:47.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "6935f5cc7559",
@@ -513,10 +681,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:37:25.000Z",
       "summary": "Midnight, December 12. An online shop drops 50,000 VND (about $2) into every customer's wallet, just...",
+      "excerpt": "Midnight, December 12. An online shop drops 50,000 VND (about $2) into every customer's wallet, just...",
       "score": 2,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9544241178be",
@@ -525,10 +697,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T13:50:58.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "18ac9562055d",
@@ -537,10 +713,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T13:49:48.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f4605bf85003",
@@ -549,10 +729,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T13:48:43.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7fc22c94836f",
@@ -561,10 +745,14 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-27T12:36:57.000Z",
       "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

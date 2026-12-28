@@ -10,6 +10,7 @@ import {
   Sun,
   X,
 } from 'lucide-react';
+import { ArticleModal } from './components/ArticleModal';
 import { FieldPickerModal } from './components/FieldPickerModal';
 import type { Article, FieldFeed, MetaData, SortMode } from './types';
 import {
@@ -42,6 +43,8 @@ export function App() {
   const [activeFilterField, setActiveFilterField] = useState<string>('all');
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState<SortMode>('latest');
+  const [highOnly, setHighOnly] = useState(false);
+  const [openArticle, setOpenArticle] = useState<Article | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -152,6 +155,10 @@ export function App() {
     }
 
     let list = [...deduped.values()];
+    if (highOnly) {
+      list = list.filter((a) => a.priority === 'critical' || a.priority === 'high');
+    }
+
     const q = search.trim().toLowerCase();
     if (q) {
       list = list.filter(
@@ -162,14 +169,22 @@ export function App() {
       );
     }
 
-    if (sort === 'top') {
+    if (sort === 'priority') {
+      const rank = (p?: string) => (p === 'critical' ? 2 : p === 'high' ? 1 : 0);
+      list.sort(
+        (a, b) =>
+          rank(b.priority) - rank(a.priority) ||
+          (b.priorityScore ?? 0) - (a.priorityScore ?? 0) ||
+          Date.parse(b.publishedAt) - Date.parse(a.publishedAt)
+      );
+    } else if (sort === 'top') {
       list.sort((a, b) => b.score - a.score || Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
     } else {
       list.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
     }
 
     return list;
-  }, [feeds, selectedFields, activeFilterField, search, sort, meta?.windowHours]);
+  }, [feeds, selectedFields, activeFilterField, search, sort, highOnly, meta?.windowHours]);
 
   const markRead = (id: string) => {
     if (readSet.has(id)) return;
@@ -312,29 +327,55 @@ export function App() {
             </button>
           </div>
 
-          <div className="flex shrink-0 items-center rounded-lg border border-stone-200 bg-white p-0.5 text-xs dark:border-stone-800 dark:bg-stone-900">
+          <div className="flex shrink-0 items-center gap-1.5">
             <button
               type="button"
-              onClick={() => setSort('latest')}
-              className={`rounded-md px-2 py-1 font-medium transition ${
-                sort === 'latest'
-                  ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                  : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+              onClick={() => setHighOnly((v) => !v)}
+              className={`rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                highOnly
+                  ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                  : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
               }`}
+              title="Show only Critical and High priority stories"
             >
-              Latest
+              High+
             </button>
-            <button
-              type="button"
-              onClick={() => setSort('top')}
-              className={`rounded-md px-2 py-1 font-medium transition ${
-                sort === 'top'
-                  ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                  : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
-              }`}
-            >
-              Top
-            </button>
+
+            <div className="flex items-center rounded-lg border border-stone-200 bg-white p-0.5 text-xs dark:border-stone-800 dark:bg-stone-900">
+              <button
+                type="button"
+                onClick={() => setSort('latest')}
+                className={`rounded-md px-2 py-1 font-medium transition ${
+                  sort === 'latest'
+                    ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                    : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                }`}
+              >
+                Latest
+              </button>
+              <button
+                type="button"
+                onClick={() => setSort('top')}
+                className={`rounded-md px-2 py-1 font-medium transition ${
+                  sort === 'top'
+                    ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                    : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                }`}
+              >
+                Top
+              </button>
+              <button
+                type="button"
+                onClick={() => setSort('priority')}
+                className={`rounded-md px-2 py-1 font-medium transition ${
+                  sort === 'priority'
+                    ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                    : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                }`}
+              >
+                Priority
+              </button>
+            </div>
           </div>
         </div>
       </header>
@@ -406,16 +447,29 @@ export function App() {
                     </time>
                   </div>
 
-                  <a
-                    href={item.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => markRead(item.id)}
-                    className="inline-flex items-start gap-1 text-[16px] leading-snug font-semibold tracking-[-0.01em] text-stone-900 decoration-stone-300 underline-offset-4 transition hover:underline dark:text-stone-100 dark:decoration-stone-600"
-                  >
-                    <span>{item.title}</span>
-                    <ArrowUpRight className="mt-0.5 h-3.5 w-3.5 shrink-0 text-stone-400 opacity-0 transition group-hover:opacity-100" />
-                  </a>
+                  <div className="flex items-start gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        markRead(item.id);
+                        setOpenArticle(item);
+                      }}
+                      className="text-left text-[16px] leading-snug font-semibold tracking-[-0.01em] text-stone-900 decoration-stone-300 underline-offset-4 transition hover:underline dark:text-stone-100 dark:decoration-stone-600"
+                    >
+                      {item.title}
+                    </button>
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => markRead(item.id)}
+                      className="mt-1 shrink-0 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:hover:text-stone-200"
+                      title="Open original"
+                      aria-label="Open original article"
+                    >
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  </div>
 
                   {item.summary && (
                     <p className="mt-1 line-clamp-2 text-[13.5px] leading-relaxed text-stone-600 dark:text-stone-400">
@@ -424,6 +478,16 @@ export function App() {
                   )}
 
                   <div className="mt-2 flex flex-wrap items-center gap-2 text-[11.5px]">
+                    {item.priority === 'critical' && (
+                      <span className="rounded-md bg-rose-100 px-1.5 py-0.5 font-semibold tracking-wide text-rose-700 uppercase dark:bg-rose-950 dark:text-rose-300">
+                        Critical
+                      </span>
+                    )}
+                    {item.priority === 'high' && (
+                      <span className="rounded-md bg-amber-100 px-1.5 py-0.5 font-semibold tracking-wide text-amber-800 uppercase dark:bg-amber-950 dark:text-amber-300">
+                        High
+                      </span>
+                    )}
                     {item.fields.map((fid) => (
                       <span
                         key={fid}
@@ -484,6 +548,14 @@ export function App() {
         fields={meta?.fields ?? []}
         selected={selectedFields}
         onChange={setSelectedFields}
+      />
+
+      <ArticleModal
+        article={openArticle}
+        fieldMap={fieldMap}
+        copied={openArticle !== null && copiedId === openArticle.id}
+        onCopy={() => openArticle && copyLink(openArticle.id, openArticle.url)}
+        onClose={() => setOpenArticle(null)}
       />
     </div>
   );

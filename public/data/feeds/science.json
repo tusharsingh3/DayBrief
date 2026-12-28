@@ -1,7 +1,23 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
+    {
+      "id": "4acd31f39aff",
+      "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",
+      "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T12:00:01.000Z",
+      "summary": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant…",
+      "excerpt": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant corpses to \"hang on\"—both literally and figuratively—far longer than was previously expected.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "93477d68b7df",
       "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
@@ -9,10 +25,14 @@
       "source": "Phys.org",
       "publishedAt": "2026-12-28T11:40:01.000Z",
       "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information…",
+      "excerpt": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particles).",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "215023a9094a",
@@ -21,10 +41,14 @@
       "source": "Phys.org",
       "publishedAt": "2026-12-28T10:50:10.000Z",
       "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA…",
+      "excerpt": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "33a665dec4a8",
@@ -33,10 +57,14 @@
       "source": "Phys.org",
       "publishedAt": "2026-12-28T10:48:45.000Z",
       "summary": "Mollifa Sanneh pointed to a patch of salt in the dirt while walking between his worn-out peanut field and his neighbors' mostly failed rice paddies, a crusty symbol of hardship in…",
+      "excerpt": "Mollifa Sanneh pointed to a patch of salt in the dirt while walking between his worn-out peanut field and his neighbors' mostly failed rice paddies, a crusty symbol of hardship in his rural Gambian village.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c1affd856d14",
@@ -45,10 +73,14 @@
       "source": "BBC Science",
       "publishedAt": "2026-12-27T22:04:40.000Z",
       "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "8a4e4264343c",
@@ -57,10 +89,14 @@
       "source": "Phys.org",
       "publishedAt": "2026-12-27T22:00:01.000Z",
       "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the…",
+      "excerpt": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9defaf17cb95",
@@ -69,10 +105,14 @@
       "source": "BBC Science",
       "publishedAt": "2026-12-27T21:44:10.000Z",
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7fa5650a940a",
@@ -81,10 +121,14 @@
       "source": "Phys.org",
       "publishedAt": "2026-12-27T20:20:01.000Z",
       "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only…",
+      "excerpt": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "823179e7a71b",
@@ -93,10 +137,14 @@
       "source": "BBC Science",
       "publishedAt": "2026-12-27T19:07:14.000Z",
       "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d66b264cfd4e",
@@ -105,10 +153,14 @@
       "source": "ScienceDaily",
       "publishedAt": "2026-12-27T16:03:59.000Z",
       "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute…",
+      "excerpt": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "dc78af40260b",
@@ -117,10 +169,14 @@
       "source": "ScienceDaily",
       "publishedAt": "2026-12-27T15:58:36.000Z",
       "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals.…",
+      "excerpt": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of the public to these hidden hazards.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f930121209e9",
@@ -129,10 +185,14 @@
       "source": "Phys.org",
       "publishedAt": "2026-12-27T15:00:01.000Z",
       "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral…",
+      "excerpt": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "592a876d217e",
@@ -141,10 +201,14 @@
       "source": "BBC Science",
       "publishedAt": "2026-12-27T13:34:38.000Z",
       "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
       "score": 0,
       "fields": [
         "science"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

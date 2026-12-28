@@ -1,6 +1,6 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
       "id": "2fdfcc14032e",
@@ -9,10 +9,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:11:56.000Z",
       "summary": "Short answer: you can run ASP.NET Core on Hostinger, but only on a VPS. Hostinger's shared web...",
+      "excerpt": "Short answer: you can run ASP.NET Core on Hostinger, but only on a VPS. Hostinger's shared web...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "eedad9ec5cc2",
@@ -21,10 +25,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:52:37.000Z",
       "summary": "Production Context When writing high-performance parsers or string manipulation routines...",
+      "excerpt": "Production Context When writing high-performance parsers or string manipulation routines...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "497e97bb5b2f",
@@ -33,10 +41,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:14:13.000Z",
       "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
+      "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "34cf11f7cdc0",
@@ -45,10 +57,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:15:40.000Z",
       "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
+      "excerpt": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the real cost turned out to be CPU, not allocations.",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "bdb6e3176cd5",
@@ -57,10 +73,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:03:58.000Z",
       "summary": "NVIDIA Active Speaker Detection in a .NET app: find the faces, see which one is talking in each frame and match every microphone track to its face.",
+      "excerpt": "NVIDIA Active Speaker Detection in a .NET app: find the faces, see which one is talking in each frame and match every microphone track to its face.",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ddd13be04622",
@@ -69,10 +89,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:25:56.000Z",
       "summary": "Shopkeepers want to send the bill to the customer on WhatsApp right after saving it. There are two...",
+      "excerpt": "Shopkeepers want to send the bill to the customer on WhatsApp right after saving it. There are two...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ff19a993bd43",
@@ -81,10 +105,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T02:30:00.000Z",
       "summary": "🔔 Day 19 of our 20-Day MCP Series for .NET Developers is here! How do you take an MCP server from...",
+      "excerpt": "🔔 Day 19 of our 20-Day MCP Series for .NET Developers is here! How do you take an MCP server from...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "09f0c00ee5f7",
@@ -93,10 +121,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T01:38:37.000Z",
       "summary": "A firewood order is a good test for a campground POS. The guest orders on the booking site, the store...",
+      "excerpt": "A firewood order is a good test for a campground POS. The guest orders on the booking site, the store...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f0d589e483e4",
@@ -105,10 +137,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T00:12:14.000Z",
       "summary": "Universal devcontainer images are convenient, but a general-purpose image can carry far more than a...",
+      "excerpt": "Universal devcontainer images are convenient, but a general-purpose image can carry far more than a...",
       "score": 6,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2a419068cada",
@@ -117,10 +153,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T22:47:49.000Z",
       "summary": "In August I wrote about DbSignal, my open-source .NET library that tells your app when another...",
+      "excerpt": "In August I wrote about DbSignal, my open-source .NET library that tells your app when another...",
       "score": 2,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "26b6da309cba",
@@ -129,10 +169,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T22:43:10.000Z",
       "summary": "Most of us learn about code protection the hard way: we build a .NET application, realize anyone can...",
+      "excerpt": "Most of us learn about code protection the hard way: we build a .NET application, realize anyone can...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "dfbebc82a72d",
@@ -141,10 +185,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:30:33.000Z",
       "summary": "At Ayat Technologies, we recently built and deployed 7 live enterprise SaaS & ERP...",
+      "excerpt": "At Ayat Technologies, we recently built and deployed 7 live enterprise SaaS & ERP...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "85650d363063",
@@ -153,10 +201,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T17:01:24.000Z",
       "summary": "Why Zero-Upload Synced Cinema? Most watch-party tools force users to either upload...",
+      "excerpt": "Why Zero-Upload Synced Cinema? Most watch-party tools force users to either upload...",
       "score": 2,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a6834ab0b613",
@@ -165,9 +217,15 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:19:03.000Z",
       "summary": "I've just released NGB Platform v3.6.0 — Observability & Diagnostics. This is a technical...",
+      "excerpt": "I've just released NGB Platform v3.6.0 — Observability & Diagnostics. This is a technical...",
       "score": 0,
       "fields": [
         "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
       ]
     },
     {
@@ -177,10 +235,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T15:58:46.000Z",
       "summary": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
+      "excerpt": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "8e63604921a4",
@@ -189,10 +251,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T15:50:00.000Z",
       "summary": "From Fragile Retry Loops to Durable Workflows: Building Reliable .NET Pipelines with Temporal Tags:...",
+      "excerpt": "From Fragile Retry Loops to Durable Workflows: Building Reliable .NET Pipelines with Temporal Tags:...",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "28c283a20a6f",
@@ -201,21 +267,15 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T15:31:59.000Z",
       "summary": "How to get a marked-up picture from a canvas back to C# without breaking the SignalR connection, and a component that does it for you.",
+      "excerpt": "How to get a marked-up picture from a canvas back to C# without breaking the SignalR connection, and a component that does it for you.",
       "score": 0,
       "fields": [
         "dotnet"
-      ]
-    },
-    {
-      "id": "961270009f34",
-      "title": "Garbage Collector Regional Memory Allocation in .NET 11",
-      "url": "https://dev.to/maayurdahake/garbage-collector-regional-memory-allocation-in-net-11-165e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T11:57:42.000Z",
-      "summary": "Production Context High-throughput .NET backend services running on many-core hardware...",
-      "score": 0,
-      "fields": [
-        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
       ]
     }
   ]

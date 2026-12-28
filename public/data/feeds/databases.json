@@ -1,6 +1,6 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
       "id": "463708e8f633",
@@ -9,10 +9,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:35:39.000Z",
       "summary": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
+      "excerpt": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4469d43a843d",
@@ -21,10 +25,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:10:40.000Z",
       "summary": "A customer writes, “I paid twice.” Your support database has tickets titled “Extra card payment with...",
+      "excerpt": "A customer writes, “I paid twice.” Your support database has tickets titled “Extra card payment with...",
       "score": 3,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2e2e065c0321",
@@ -33,10 +41,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:51:18.000Z",
       "summary": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it,…",
+      "excerpt": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it, normalized at the edge, and cleaned up 212 duplicate accounts.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "959f2c515401",
@@ -45,10 +57,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:29:07.000Z",
       "summary": "Our background worker had almost nothing to do, and it was still the busiest client of our...",
+      "excerpt": "Our background worker had almost nothing to do, and it was still the busiest client of our...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "843582faf4b5",
@@ -57,10 +73,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:20:35.000Z",
       "summary": "A SQL formatter is supposed to change whitespace and nothing else. You paste a one-line query, get it...",
+      "excerpt": "A SQL formatter is supposed to change whitespace and nothing else. You paste a one-line query, get it...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "65fb5e501495",
@@ -69,10 +89,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:48:40.000Z",
       "summary": "A theatre in Vienna, ten minutes before the curtain goes up. Two people are standing in front of the...",
+      "excerpt": "A theatre in Vienna, ten minutes before the curtain goes up. Two people are standing in front of the...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4351a7992032",
@@ -81,10 +105,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:41:00.000Z",
       "summary": "A few years ago, I wrote about building a columnar, in-memory store in Go. There's a somewhat...",
+      "excerpt": "A few years ago, I wrote about building a columnar, in-memory store in Go. There's a somewhat...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c9ee0a0b4252",
@@ -93,10 +121,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:29:02.000Z",
       "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
+      "excerpt": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with statuses, a copy into the receiver in one transaction, an insert that does not duplicate. The first attempt through the application collected twenty-one review points; the second was a one-off branch from a tag that must never be merged.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a799b0ad3413",
@@ -105,10 +137,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:02:12.000Z",
       "summary": "Spreadsheets are one of the best pieces of software ever built. Almost every small business starts on...",
+      "excerpt": "Spreadsheets are one of the best pieces of software ever built. Almost every small business starts on...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a32cc8b66f51",
@@ -117,10 +153,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:07:53.000Z",
       "summary": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
+      "excerpt": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "13a30c90e284",
@@ -129,10 +169,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:53:01.000Z",
       "summary": "Your customers say their nightly report exports arrive on some nights and go missing on others. The...",
+      "excerpt": "Your customers say their nightly report exports arrive on some nights and go missing on others. The...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ac6a115caffd",
@@ -141,10 +185,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:59:10.000Z",
       "summary": "The new app can read the new schema. The old worker still has three jobs open. For a few minutes...",
+      "excerpt": "The new app can read the new schema. The old worker still has three jobs open. For a few minutes...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "77fa91f69a4e",
@@ -153,10 +201,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:52:31.000Z",
       "summary": "A paged read in Memos could miss a row if another was deleted at the wrong moment. The cause, the fix, and a test that doesn't wait for luck.",
+      "excerpt": "A paged read in Memos could miss a row if another was deleted at the wrong moment. The cause, the fix, and a test that doesn't wait for luck.",
       "score": 2,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "aaee82af6f78",
@@ -165,10 +217,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:47:39.000Z",
       "summary": "Laravel JSON column on Postgres: a GIN index skipped where('meta->plan'). I tested 1M rows with GIN and expression indexes, plus a text-compare bug.",
+      "excerpt": "Laravel JSON column on Postgres: a GIN index skipped where('meta->plan'). I tested 1M rows with GIN and expression indexes, plus a text-compare bug.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "88cf3fb1b26f",
@@ -177,10 +233,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:19:16.000Z",
       "summary": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
+      "excerpt": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9731ae6c3c03",
@@ -189,10 +249,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:17:17.000Z",
       "summary": "Restaurant menus look simple until you try to treat them as a dataset. The same item can appear with...",
+      "excerpt": "Restaurant menus look simple until you try to treat them as a dataset. The same item can appear with...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "881df94b652d",
@@ -201,10 +265,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:01:30.000Z",
       "summary": "TL;DR: Apache TsFile is the time-series file format used by Apache IoTDB, but its value extends...",
+      "excerpt": "TL;DR: Apache TsFile is the time-series file format used by Apache IoTDB, but its value extends...",
       "score": 5,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "aa565bd54e2e",
@@ -213,10 +281,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:00:00.000Z",
       "summary": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager…",
+      "excerpt": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager loading is the wrong fix.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "eaaa9e06c957",
@@ -225,10 +297,14 @@
       "source": "Planet PostgreSQL",
       "publishedAt": "2026-12-28T00:00:00.000Z",
       "summary": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take? You ask three times and get three answers. 58 days of work. 133. And,…",
+      "excerpt": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take?\n\nYou ask three times and get three answers. 58 days of work. 133. And, with the help of AI, anything between 77 and 224.\n\nI didn’t make these numbers up. They all belong to the same database, which I built to test migration tools . The tools count the code. They know nothing about your team: how fast it works, which questions it has answered before, and how it proves that the new database gives the same results as the old one.\n\nWith one database, you can live with that. With ten, or with a new customer every few months, you need more than a good project. You need a practice: people, rules, templates and tests that make the tenth migration a routine.\n\nMy migration guide takes you through one migration, from the first assessment to the day you switch Oracle off. This article is for companies with more than one ahead of them, their own or their customers’. It has a plan in five steps, my toolkit, an Excel workbook with templates , and a list of what the Microsoft ecosystem does for you and what it leaves to you.\n\nI’ve led or advised on more than 30 migrations to PostgreSQL. Today I work at Microsoft, where I support partners on the technical side. So the examples come from Azure, and I don’t review the services of other providers. The advice is mine, not Microsoft’s. The numbers come from my lab, the database of an invented retailer, and not from a customer. The facts about products and programs are from the end of December 2026. They change often, so follow the links before you…",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7bcc222474be",
@@ -237,10 +313,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T23:01:23.000Z",
       "summary": "Postgres connection pool size: why the same test gave opposite answers on two machines, and how to pick yours from measurements.",
+      "excerpt": "Postgres connection pool size: why the same test gave opposite answers on two machines, and how to pick yours from measurements.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "71004b99e6ea",
@@ -249,10 +329,14 @@
       "source": "Planet PostgreSQL",
       "publishedAt": "2026-12-27T23:00:12.000Z",
       "summary": "Measured on PostgreSQL 17 and 18: eight setups give the same 25006 text. How to tell a standby from a read-only setting, and why SET fails.",
+      "excerpt": "Measured on PostgreSQL 17 and 18: eight setups give the same 25006 text. How to tell a standby from a read-only setting, and why SET fails.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d96c380fea7f",
@@ -261,10 +345,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T22:44:28.000Z",
       "summary": "Originally published at nuclr.dev. You want Claude Code to tell you why orders failed last night,...",
+      "excerpt": "Originally published at nuclr.dev. You want Claude Code to tell you why orders failed last night,...",
       "score": 5,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "95dbe8d346c2",
@@ -273,10 +361,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T20:01:38.000Z",
       "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
+      "excerpt": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
       "score": 4,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7d92ae062911",
@@ -285,10 +377,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:22:16.000Z",
       "summary": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and…",
+      "excerpt": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and partition maintenance fail the reader when it goes back to the extent map, a reader can return every old row of a table that is already empty, an index survives REBUILD ONLINE only until its space is reused, and SHRINK SPACE raises ORA-10632, which WHEN OTHERS doesn't catch. Nothing is corrupt. With a lab that proves each step.",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "31d97e007fd8",
@@ -297,10 +393,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T17:12:10.000Z",
       "summary": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one…",
+      "excerpt": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one setting that would have saved us.",
       "score": 10,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "184ce3cca9dd",
@@ -309,10 +409,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:00:00.000Z",
       "summary": "One hypothetical deletion request, followed from the button to the backups. Foreign keys, soft delete leaks, anonymisation, tombstones, and how to prove the job actually finished.",
+      "excerpt": "One hypothetical deletion request, followed from the button to the backups. Foreign keys, soft delete leaks, anonymisation, tombstones, and how to prove the job actually finished.",
       "score": 8,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5637d2c772a5",
@@ -321,10 +425,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T15:58:46.000Z",
       "summary": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
+      "excerpt": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9c87e3355a4e",
@@ -333,10 +441,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:30:06.000Z",
       "summary": "A lot of browser-based developer tools claim to be \"local-first\" or \"zero-upload.\" Open Chrome...",
+      "excerpt": "A lot of browser-based developer tools claim to be \"local-first\" or \"zero-upload.\" Open Chrome...",
       "score": 2,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "215e5255167a",
@@ -345,10 +457,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T13:44:45.000Z",
       "summary": "Most people who search for \"postgres index types\" already have a query that is slow, and they want to...",
+      "excerpt": "Most people who search for \"postgres index types\" already have a query that is slow, and they want to...",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4cb99f7c5589",
@@ -357,10 +473,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T13:30:00.000Z",
       "summary": "A seq scan with a perfectly good index nearby is usually a clue, not a bug. A clinic for selectivity, stale stats, mismatched predicates, composite order, and Heap Fetches.",
+      "excerpt": "A seq scan with a perfectly good index nearby is usually a clue, not a bug. A clinic for selectivity, stale stats, mismatched predicates, composite order, and Heap Fetches.",
       "score": 8,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9a9abac01594",
@@ -369,10 +489,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T12:20:37.000Z",
       "summary": "My query engine spends most of its time on one shape of query. Filter rows, then sum what survives....",
+      "excerpt": "My query engine spends most of its time on one shape of query. Filter rows, then sum what survives....",
       "score": 0,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5bdfddedc3b7",
@@ -381,10 +505,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T12:18:32.000Z",
       "summary": "Most migration incidents are not caused by broken SQL. The statement is valid and runs fine on a...",
+      "excerpt": "Most migration incidents are not caused by broken SQL. The statement is valid and runs fine on a...",
       "score": 2,
       "fields": [
         "databases"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

@@ -11,7 +11,20 @@ const FEEDS_DIR = path.join(OUT_DIR, 'feeds');
 
 const FETCH_TIMEOUT_MS = 12_000;
 const MAX_ITEMS_PER_FIELD = 60;
-const USER_AGENT = 'DayBriefBot/1.0 (+https://daybrief.local)';
+const USER_AGENT = 'DayBriefBot/1.0 (+https://daybrief.tushar-singh.com)';
+
+const CRITICAL_KEYWORDS =
+  /\b(cve-\d{4}-\d+|zero[- ]day|0[- ]day|rce|remote code execution|ransomware|data breach|major outage|global outage|critical vulnerability|actively exploited|supply[- ]chain attack)\b/i;
+
+const HIGH_KEYWORDS =
+  /\b(breach|exploit|vulnerability|security flaw|outage|downtime|incident|deprecated|deprecation|end[- ]of[- ]life|eol|acquired|acquisition|merger|ipo|bankrupt|antitrust|lawsuit|breaking|released|release|launches|launched|announces|announced|ga\b|general availability|breakthrough|rate cut|rate hike|interest rate|inflation|earnings|layoffs|recall)\b/i;
+
+const STOP_WORDS = new Set([
+  'the', 'and', 'for', 'with', 'that', 'this', 'from', 'into', 'over', 'after',
+  'your', 'you', 'are', 'was', 'were', 'has', 'have', 'had', 'not', 'but',
+  'about', 'how', 'why', 'what', 'when', 'where', 'new', 'more', 'most', 'now',
+  'out', 'off', 'can', 'will', 'just', 'all', 'its', 'our', 'their', 'using',
+]);
 
 function decodeEntities(input = '') {
   return input
@@ -34,11 +47,40 @@ function stripHtml(input = '') {
     .trim();
 }
 
+function extractParagraphs(input = '', maxChars = 1400) {
+  const decoded = decodeEntities(input)
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<\/(p|div|li|h[1-6]|blockquote)>/gi, '\n\n')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ');
+
+  const parts = decoded
+    .split(/\n{2,}/)
+    .map((p) => p.replace(/\s+/g, ' ').trim())
+    .filter((p) => p.length > 20);
+
+  const result = [];
+  let total = 0;
+  for (const part of parts) {
+    if (total >= maxChars) break;
+    const remaining = maxChars - total;
+    if (part.length <= remaining) {
+      result.push(part);
+      total += part.length;
+    } else {
+      result.push(truncate(part, remaining));
+      break;
+    }
+  }
+  return result.join('\n\n');
+}
+
 function truncate(text = '', max = 180) {
   if (text.length <= max) return text;
   const sliced = text.slice(0, max);
   const lastSpace = sliced.lastIndexOf(' ');
-  return `${(lastSpace > 80 ? sliced.slice(0, lastSpace) : sliced).trim()}…`;
+  return `${(lastSpace > 60 ? sliced.slice(0, lastSpace) : sliced).trim()}…`;
 }
 
 function canonicalizeUrl(raw = '') {
@@ -50,8 +92,7 @@ function canonicalizeUrl(raw = '') {
         u.searchParams.delete(key);
       }
     }
-    const clean = u.toString().replace(/\/$/, '');
-    return clean;
+    return u.toString().replace(/\/$/, '');
   } catch {
     return raw.trim();
   }
@@ -59,6 +100,48 @@ function canonicalizeUrl(raw = '') {
 
 function makeId(url) {
   return createHash('sha1').update(url).digest('hex').slice(0, 12);
+}
+
+function titleTokens(title = '') {
+  return new Set(
+    title
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length >= 4 && !STOP_WORDS.has(w))
+  );
+}
+
+function computePriority(item, crossSourceCount) {
+  let pts = 0;
+  const reasons = [];
+  const text = `${item.title} ${item.summary}`;
+
+  if (CRITICAL_KEYWORDS.test(text)) {
+    pts += 6;
+    reasons.push('critical signal');
+  } else if (HIGH_KEYWORDS.test(text)) {
+    pts += 3;
+    reasons.push('high-impact keyword');
+  }
+
+  if (crossSourceCount >= 2) {
+    pts += Math.min(4, crossSourceCount * 2);
+    reasons.push(`${crossSourceCount} sources`);
+  }
+
+  if (item.score >= 150) {
+    pts += 5;
+    reasons.push('trending');
+  } else if (item.score >= 50) {
+    pts += 3;
+    reasons.push('high engagement');
+  } else if (item.score >= 15) {
+    pts += 1;
+  }
+
+  const level = pts >= 7 ? 'critical' : pts >= 4 ? 'high' : 'normal';
+  return { priority: level, priorityScore: pts, priorityReasons: reasons };
 }
 
 function extractTag(block, tagName) {
@@ -96,13 +179,20 @@ function parseXmlFeed(xml, sourceName) {
     const parsedDate = dateStr ? new Date(decodeEntities(dateStr)) : null;
     if (!parsedDate || Number.isNaN(parsedDate.getTime())) continue;
 
-    const rawSummary =
+    const rawLong =
+      extractTag(block, 'content:encoded') ||
+      extractTag(block, 'content') ||
+      extractTag(block, 'description') ||
+      extractTag(block, 'summary');
+
+    const rawShort =
       extractTag(block, 'description') ||
       extractTag(block, 'summary') ||
-      extractTag(block, 'content:encoded') ||
-      extractTag(block, 'content');
+      rawLong;
 
-    const summary = truncate(stripHtml(rawSummary));
+    const summaryText = stripHtml(rawShort.slice(0, 4000));
+    const summary = summaryText && summaryText !== title ? truncate(summaryText, 180) : '';
+    const excerpt = extractParagraphs(rawLong.slice(0, 12000), 1600);
 
     items.push({
       id: makeId(url),
@@ -110,7 +200,8 @@ function parseXmlFeed(xml, sourceName) {
       url,
       source: sourceName,
       publishedAt: parsedDate.toISOString(),
-      summary: summary && summary !== title ? summary : '',
+      summary,
+      excerpt: excerpt && excerpt !== title ? excerpt : summary,
       score: 0,
     });
   }
@@ -126,7 +217,9 @@ async function fetchWithTimeout(url, asJson = false) {
       signal: controller.signal,
       headers: {
         'User-Agent': USER_AGENT,
-        Accept: asJson ? 'application/json' : 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+        Accept: asJson
+          ? 'application/json'
+          : 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
       },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -150,13 +243,15 @@ async function fetchSource(source, cutoffMs) {
       .filter((h) => h.title && (h.url || h.objectID))
       .map((h) => {
         const url = canonicalizeUrl(h.url || `https://news.ycombinator.com/item?id=${h.objectID}`);
+        const storyText = h.story_text ? extractParagraphs(String(h.story_text), 1400) : '';
         return {
           id: makeId(url),
           title: String(h.title).trim(),
           url,
           source: source.name,
           publishedAt: new Date(h.created_at_i * 1000).toISOString(),
-          summary: '',
+          summary: truncate(stripHtml(h.story_text || ''), 180),
+          excerpt: storyText,
           score: Number(h.points ?? 0) + Number(h.num_comments ?? 0),
           commentsUrl: `https://news.ycombinator.com/item?id=${h.objectID}`,
         };
@@ -174,13 +269,15 @@ async function fetchSource(source, cutoffMs) {
       .filter((a) => a.title && a.url && a.published_timestamp)
       .map((a) => {
         const url = canonicalizeUrl(a.url);
+        const desc = stripHtml(a.description || '');
         return {
           id: makeId(url),
           title: String(a.title).trim(),
           url,
           source: source.name,
           publishedAt: new Date(a.published_timestamp).toISOString(),
-          summary: truncate(stripHtml(a.description || '')),
+          summary: truncate(desc, 180),
+          excerpt: desc,
           score: Number(a.public_reactions_count ?? 0) + Number(a.comments_count ?? 0) * 2,
         };
       });
@@ -203,7 +300,8 @@ async function main() {
   await mkdir(FEEDS_DIR, { recursive: true });
 
   const metaFields = [];
-  let totalItems = 0;
+  const fieldItemsMap = new Map();
+  const allForClustering = [];
 
   for (const field of config.fields) {
     const results = await Promise.allSettled(
@@ -224,8 +322,13 @@ async function main() {
           const existing = seen.get(item.url);
           if (!existing) {
             seen.set(item.url, { ...item, fields: [field.id] });
-          } else if (item.score > existing.score) {
-            seen.set(item.url, { ...existing, score: item.score, commentsUrl: item.commentsUrl || existing.commentsUrl });
+          } else {
+            seen.set(item.url, {
+              ...existing,
+              score: Math.max(existing.score, item.score),
+              excerpt: item.excerpt.length > existing.excerpt.length ? item.excerpt : existing.excerpt,
+              commentsUrl: item.commentsUrl || existing.commentsUrl,
+            });
           }
         }
         sourceStats.push({ name: src.name, ok: true, count: recent.length });
@@ -238,12 +341,11 @@ async function main() {
       .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt))
       .slice(0, MAX_ITEMS_PER_FIELD);
 
-    totalItems += items.length;
-
-    await writeFile(
-      path.join(FEEDS_DIR, `${field.id}.json`),
-      JSON.stringify({ fieldId: field.id, updatedAt: new Date(nowMs).toISOString(), items }, null, 2)
-    );
+    console.log(`  fetched [${field.id}] (${items.length} items)`);
+    fieldItemsMap.set(field.id, items);
+    for (const item of items) {
+      allForClustering.push({ source: item.source, tokens: titleTokens(item.title) });
+    }
 
     metaFields.push({
       id: field.id,
@@ -252,11 +354,49 @@ async function main() {
       count: items.length,
       sources: sourceStats,
     });
+  }
 
-    const okCount = sourceStats.filter((s) => s.ok).length;
-    console.log(`[${field.id}] ${items.length} items (${okCount}/${sourceStats.length} sources ok)`);
-    for (const s of sourceStats) {
-      if (!s.ok) console.warn(`  ! ${s.name}: ${s.error}`);
+  let totalItems = 0;
+  let criticalCount = 0;
+  let highCount = 0;
+
+  for (const field of config.fields) {
+    const rawItems = fieldItemsMap.get(field.id) ?? [];
+    const items = rawItems.map((item) => {
+      const tok = titleTokens(item.title);
+      const matchedSources = new Set([item.source]);
+      if (tok.size >= 3) {
+        for (const other of allForClustering) {
+          if (other.source === item.source || other.tokens.size < 3) continue;
+          let overlap = 0;
+          for (const w of tok) {
+            if (other.tokens.has(w)) overlap++;
+          }
+          if (overlap >= 3 && overlap / Math.min(tok.size, other.tokens.size) >= 0.5) {
+            matchedSources.add(other.source);
+          }
+        }
+      }
+      const p = computePriority(item, matchedSources.size);
+      if (p.priority === 'critical') criticalCount++;
+      else if (p.priority === 'high') highCount++;
+      return { ...item, ...p };
+    });
+
+    totalItems += items.length;
+    await writeFile(
+      path.join(FEEDS_DIR, `${field.id}.json`),
+      JSON.stringify({ fieldId: field.id, updatedAt: new Date(nowMs).toISOString(), items }, null, 2)
+    );
+
+    const metaField = metaFields.find((m) => m.id === field.id);
+    if (metaField) {
+      const okCount = metaField.sources.filter((s) => s.ok).length;
+      const hi = items.filter((i) => i.priority !== 'normal').length;
+      console.log(`[${field.id}] ${items.length} items (${okCount}/${metaField.sources.length} ok, ${hi} high+)`);
+      for (const s of metaField.sources) {
+        if (!s.ok) console.warn(`  ! ${s.name}: ${s.error}`);
+      }
     }
   }
 
@@ -265,11 +405,13 @@ async function main() {
     windowHours,
     defaultFields: config.defaultFields,
     totalItems,
+    criticalCount,
+    highCount,
     fields: metaFields,
   };
 
   await writeFile(path.join(OUT_DIR, 'meta.json'), JSON.stringify(meta, null, 2));
-  console.log(`\nDone. ${totalItems} total items across ${config.fields.length} fields.`);
+  console.log(`\nDone. ${totalItems} items (${criticalCount} critical, ${highCount} high) across ${config.fields.length} fields.`);
 }
 
 main().catch((err) => {

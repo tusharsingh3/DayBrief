@@ -1,6 +1,6 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
       "id": "7202689b44d2",
@@ -9,10 +9,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:20:24.000Z",
       "summary": "The receipt is on my screen. Why is the AI assistant asking me to pay again? You can reproduce this...",
+      "excerpt": "The receipt is on my screen. Why is the AI assistant asking me to pay again? You can reproduce this...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "141a8823abbd",
@@ -21,10 +25,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:24:51.000Z",
       "summary": "Every SMS your phone shows you was allowed to be shown. One kind isn't: a message the network...",
+      "excerpt": "Every SMS your phone shows you was allowed to be shown. One kind isn't: a message the network...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c43cf6e9680c",
@@ -33,10 +41,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:49:47.000Z",
       "summary": "A phone left on a bedside table overnight is in one of the most private places in a home. If an app...",
+      "excerpt": "A phone left on a bedside table overnight is in one of the most private places in a home. If an app...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "b9ce82235a2c",
@@ -45,10 +57,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:34:11.000Z",
       "summary": "Introduction Your tracker draws a clean route while the app is open. Then the driver locks...",
+      "excerpt": "Introduction Your tracker draws a clean route while the app is open. Then the driver locks...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d2b00d12282f",
@@ -57,10 +73,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:29:26.000Z",
       "summary": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
+      "excerpt": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "72b7b3f58654",
@@ -69,10 +89,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:50:19.000Z",
       "summary": "\"Ruler\" and \"car maintenance\" get the same search demand in the US App Store: 42 out of 100. The...",
+      "excerpt": "\"Ruler\" and \"car maintenance\" get the same search demand in the US App Store: 42 out of 100. The...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "b06fa7fcc55e",
@@ -81,10 +105,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:27:09.000Z",
       "summary": "A family app has an unusual sync problem. The data is small, but it's edited by several people on...",
+      "excerpt": "A family app has an unusual sync problem. The data is small, but it's edited by several people on...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "1b9addb50ecf",
@@ -93,10 +121,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:21:28.000Z",
       "summary": "App Store and Google Play policy deadlines are spread across policy pages, help docs, news posts, and...",
+      "excerpt": "App Store and Google Play policy deadlines are spread across policy pages, help docs, news posts, and...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "e5578242bc92",
@@ -105,10 +137,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:13:03.000Z",
       "summary": "Near-duplicates everywhere So you decided to go with server-driven UI. Your API no longer...",
+      "excerpt": "Near-duplicates everywhere So you decided to go with server-driven UI. Your API no longer...",
       "score": 2,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "94ea7ed521f1",
@@ -117,10 +153,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:10:54.000Z",
       "summary": "Have you ever encountered this error while developing a Flutter application? setState() called...",
+      "excerpt": "Have you ever encountered this error while developing a Flutter application? setState() called...",
       "score": 1,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c569a7dde1c8",
@@ -129,10 +169,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:52:21.000Z",
       "summary": "Four camera attempts before the mirror appears: 170 lines that tell a denied permission from...",
+      "excerpt": "Four camera attempts before the mirror appears: 170 lines that tell a denied permission from...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5e9472adc3f1",
@@ -141,10 +185,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:41:51.000Z",
       "summary": "A customer opens your page from an Instagram ad and sees a shrunken desktop site. They pinch, zoom,...",
+      "excerpt": "A customer opens your page from an Instagram ad and sees a shrunken desktop site. They pinch, zoom,...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5e0899ae049a",
@@ -153,10 +201,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:50:01.000Z",
       "summary": "One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks...",
+      "excerpt": "One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4160614bc521",
@@ -165,10 +217,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:22:49.000Z",
       "summary": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
+      "excerpt": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "88cf3fb1b26f",
@@ -177,10 +233,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:19:16.000Z",
       "summary": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
+      "excerpt": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ab0e88b6f5ab",
@@ -189,10 +249,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:13:27.000Z",
       "summary": "A picture QR code has two jobs that fight each other. It has to look like a logo, a photo, or a piece...",
+      "excerpt": "A picture QR code has two jobs that fight each other. It has to look like a logo, a photo, or a piece...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "6bbaed63cf40",
@@ -201,10 +265,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T02:48:28.000Z",
       "summary": "A 2× zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel...",
+      "excerpt": "A 2× zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "286371f4a7c5",
@@ -213,10 +281,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T02:45:10.000Z",
       "summary": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds...",
+      "excerpt": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "50b896db0f28",
@@ -225,10 +297,14 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-28T02:39:52.000Z",
       "summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified…",
+      "excerpt": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer.\n\nNow, because of the memory crisis, the M6 Mac mini starts at $899 for the same amount of storage and memory. It’s unfortunately no longer a great value. Could Apple fix that?",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "66147e048e99",
@@ -237,10 +313,14 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-28T02:25:44.000Z",
       "summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
+      "excerpt": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music.",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0bb32152db80",
@@ -249,10 +329,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T00:27:43.000Z",
       "summary": "Before quoting a rebuild, I spend five minutes on a site to find out whether it needs a rebuild at...",
+      "excerpt": "Before quoting a rebuild, I spend five minutes on a site to find out whether it needs a rebuild at...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "79e5022196fa",
@@ -261,10 +345,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T23:33:20.000Z",
       "summary": "When a dance clip looks \"off\" next to the original, there are usually two different causes: the shape...",
+      "excerpt": "When a dance clip looks \"off\" next to the original, there are usually two different causes: the shape...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "690bc05c7663",
@@ -273,10 +361,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T22:53:14.000Z",
       "summary": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to...",
+      "excerpt": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "245567e17696",
@@ -285,10 +377,14 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-27T22:31:57.000Z",
       "summary": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my…",
+      "excerpt": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work.\n\nFrom System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my favorite tips for getting started with a new Mac.",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7f78c62d406c",
@@ -297,10 +393,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:36:01.000Z",
       "summary": "Six changes are already on the App Store calendar for 2027, and none of them is a rumor. Each comes...",
+      "excerpt": "Six changes are already on the App Store calendar for 2027, and none of them is a rumor. Each comes...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a0c4cbf19920",
@@ -309,10 +409,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:32:12.000Z",
       "summary": "Most subscription app rejections are not about your idea or your design. They are about a short list...",
+      "excerpt": "Most subscription app rejections are not about your idea or your design. They are about a short list...",
       "score": 4,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a6fe31c5b18e",
@@ -321,10 +425,14 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-27T21:11:54.000Z",
       "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the…",
+      "excerpt": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too.\n\nHere are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months.",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "dc505bf6dd88",
@@ -333,10 +441,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T19:54:24.000Z",
       "summary": "Earlier this month I was getting billy, my React Native bill-splitting app, ready for the App...",
+      "excerpt": "Earlier this month I was getting billy, my React Native bill-splitting app, ready for the App...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a438b91551d4",
@@ -345,10 +457,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T19:48:15.000Z",
       "summary": "I'm building a planner for Android. You type \"dentist tomorrow at 3pm\" and it lands on your calendar....",
+      "excerpt": "I'm building a planner for Android. You type \"dentist tomorrow at 3pm\" and it lands on your calendar....",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9a1eb2591a88",
@@ -357,10 +473,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:30:58.000Z",
       "summary": "Tracking sets is easy. Staying consistent when you are tired, sore, or unsure what weight to load...",
+      "excerpt": "Tracking sets is easy. Staying consistent when you are tired, sore, or unsure what weight to load...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7e4b933a369d",
@@ -369,10 +489,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:05:42.000Z",
       "summary": "Over the past week, while shipping versions 1.2 through 1.2.3 of Pulizia (a 2.2 MB native SwiftUI...",
+      "excerpt": "Over the past week, while shipping versions 1.2 through 1.2.3 of Pulizia (a 2.2 MB native SwiftUI...",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "44e30c57dd44",
@@ -381,10 +505,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:02:42.000Z",
       "summary": "The Codename One build cloud ran on Spring Boot and GraalVM. It now runs on our own backend, the one we ship to you. The cutover took the site down once, rolled back once and…",
+      "excerpt": "The Codename One build cloud ran on Spring Boot and GraalVM. It now runs on our own backend, the one we ship to you. The cutover took the site down once, rolled back once and broke a handful of endpoints. Every failure became a fix in the runtime, a",
       "score": 11,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "645efdd6186b",
@@ -393,10 +521,14 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-27T15:30:32.000Z",
       "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in.…",
+      "excerpt": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in.",
       "score": 0,
       "fields": [
         "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a78150083444",
@@ -405,22 +537,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:00:00.000Z",
       "summary": "Is making an app worth it? Yes, if you build for a job people already pay for and treat choosing that...",
+      "excerpt": "Is making an app worth it? Yes, if you build for a job people already pay for and treat choosing that...",
       "score": 1,
       "fields": [
         "mobile"
-      ]
-    },
-    {
-      "id": "505e661b8414",
-      "title": "CMDeviceMotion gravity is wrong in a turning plane",
-      "url": "https://dev.to/bahadirgezer/cmdevicemotion-gravity-is-wrong-in-a-turning-plane-4mkb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T11:54:34.000Z",
-      "summary": "In a turn, an iPhone's gravity reading was up to 19° wrong. Let the gyroscope carry down, and the accelerometer correct it only while they agree: about 1°.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

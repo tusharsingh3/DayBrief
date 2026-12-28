@@ -1,7 +1,41 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
+    {
+      "id": "a0e11766ee6f",
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T12:01:42.000Z",
+      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "excerpt": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "c8e9350f63f2",
+      "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+      "url": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+      "excerpt": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "2ff42141341d",
       "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
@@ -9,9 +43,15 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T11:36:52.000Z",
       "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
       "score": 0,
       "fields": [
         "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
       ]
     },
     {
@@ -21,22 +61,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T11:00:01.000Z",
       "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+      "excerpt": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
       "score": 0,
       "fields": [
         "finance"
-      ]
-    },
-    {
-      "id": "a0e11766ee6f",
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T10:52:09.000Z",
-      "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "abcdc15b65a8",
@@ -45,10 +77,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-28T10:30:00.000Z",
       "summary": "“He has given them until March 2027 to move out.”",
+      "excerpt": "“He has given them until March 2027 to move out.”",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "3ef416060d8e",
@@ -57,10 +93,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-28T10:02:00.000Z",
       "summary": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
+      "excerpt": "“Property Brothers” star Jonathan Scott has opened the doors of the Los Angeles home he shares with fiancé, Zooey Deschanel, to show off the couple’s lavish Christmas decorations.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f7985c751db6",
@@ -69,10 +109,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-28T09:58:00.000Z",
       "summary": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
+      "excerpt": "Legendary singer James Taylor has revealed what he believes sparked the devastating fire that reduced his longtime Massachusetts home to ashes earlier this month.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "de5ab5422150",
@@ -81,10 +125,14 @@
       "source": "BBC Business",
       "publishedAt": "2026-12-28T09:25:52.000Z",
       "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5fb0a309ed8f",
@@ -93,10 +141,14 @@
       "source": "BBC Business",
       "publishedAt": "2026-12-28T08:29:23.000Z",
       "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5abde78ceaa6",
@@ -105,10 +157,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T06:00:01.000Z",
       "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+      "excerpt": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "254497205c6f",
@@ -117,10 +173,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T04:04:59.000Z",
       "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "excerpt": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "8695fe737934",
@@ -129,10 +189,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T03:51:54.000Z",
       "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "excerpt": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "176ea3f75694",
@@ -141,10 +205,14 @@
       "source": "BBC Business",
       "publishedAt": "2026-12-28T03:37:58.000Z",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "3c7ecbbeb993",
@@ -153,10 +221,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T02:29:02.000Z",
       "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "excerpt": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "645c1c50532b",
@@ -165,10 +237,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T02:01:54.000Z",
       "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "excerpt": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "288d91610a8a",
@@ -177,10 +253,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-28T01:54:58.000Z",
       "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "excerpt": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9805718d0a2a",
@@ -189,10 +269,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-28T01:02:00.000Z",
       "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "excerpt": "“I have no other income beyond Social Security, which I started receiving at 62.”",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "b5613691af47",
@@ -201,10 +285,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-28T00:30:00.000Z",
       "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a84f35ba83c4",
@@ -213,10 +301,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-28T00:15:00.000Z",
       "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "excerpt": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "10510f02a618",
@@ -225,10 +317,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-27T22:58:31.000Z",
       "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "excerpt": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "cd576ba723ac",
@@ -237,10 +333,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-27T22:56:00.000Z",
       "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "excerpt": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7af0d8aceee6",
@@ -249,10 +349,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-27T22:30:10.000Z",
       "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "excerpt": "The Federal Reserve's December meeting minutes are the main event.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d03fdc5c998c",
@@ -261,10 +365,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-27T21:54:00.000Z",
       "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "5252244f4828",
@@ -273,9 +381,15 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-27T19:33:03.000Z",
       "summary": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
+      "excerpt": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
       "score": 0,
       "fields": [
         "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
       ]
     },
     {
@@ -285,10 +399,14 @@
       "source": "BBC Business",
       "publishedAt": "2026-12-27T19:16:26.000Z",
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "8017b1d6586c",
@@ -297,22 +415,14 @@
       "source": "MarketWatch",
       "publishedAt": "2026-12-27T18:29:00.000Z",
       "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "excerpt": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
       "score": 0,
       "fields": [
         "finance"
-      ]
-    },
-    {
-      "id": "2395f1777a1d",
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "42f8f8bd74be",
@@ -321,10 +431,14 @@
       "source": "BBC Business",
       "publishedAt": "2026-12-27T16:09:39.000Z",
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "58f47530f3e0",
@@ -333,10 +447,14 @@
       "source": "CNBC Top News",
       "publishedAt": "2026-12-27T13:42:06.000Z",
       "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "excerpt": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
       "score": 0,
       "fields": [
         "finance"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

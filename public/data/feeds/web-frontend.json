@@ -1,18 +1,40 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
-      "id": "836674f1721d",
-      "title": "My Lottie looked perfect in preview. The bug was at frame 8.5",
-      "url": "https://dev.to/romanherenow/my-lottie-looked-perfect-in-preview-the-bug-was-at-frame-85-2ni6",
+      "id": "b6e70e4c4b75",
+      "title": "7 PostgreSQL Migration Lock Traps That Cause Silent Downtime (With Safe Before/After SQL)",
+      "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "summary": "I'm a motion designer. I make small Lottie animations for interfaces in After Effects, and I have a...",
+      "publishedAt": "2026-12-28T11:51:28.000Z",
+      "summary": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
+      "excerpt": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
       "score": 0,
       "fields": [
         "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
       ]
+    },
+    {
+      "id": "f929ed9e0195",
+      "title": "I built a CLI that turns any web page into a smooth scrolling video",
+      "url": "https://dev.to/sardor_aloyev/i-built-a-cli-that-turns-any-web-page-into-a-smooth-scrolling-video-3oi7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:48:29.000Z",
+      "summary": "I like showing websites as short scrolling videos. They work well in a portfolio, in a README or in a...",
+      "excerpt": "I like showing websites as short scrolling videos. They work well in a portfolio, in a README or in a...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "83fdc39e4ce7",
@@ -21,9 +43,15 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:40:53.000Z",
       "summary": "Laravel 11 never got the fix for the TrimStrings DoS (CVE-2026-142612). Here is the backport: one small middleware, a cap checked on real traffic, and tests.",
+      "excerpt": "Laravel 11 never got the fix for the TrimStrings DoS (CVE-2026-142612). Here is the backport: one small middleware, a cap checked on real traffic, and tests.",
       "score": 1,
       "fields": [
         "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal"
       ]
     },
     {
@@ -33,10 +61,30 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:17:44.000Z",
       "summary": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
+      "excerpt": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
       "score": 5,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "06e06adb91ce",
+      "title": "How to animate your GitHub profile README without JavaScript",
+      "url": "https://dev.to/rakshit_sharma/how-to-animate-your-github-profile-readme-without-javascript-4462",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:41:02.000Z",
+      "summary": "First published on my site. My GitHub profile has a banner that draws itself, a badge swinging on a...",
+      "excerpt": "First published on my site. My GitHub profile has a banner that draws itself, a badge swinging on a...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "82e7ef48ea3b",
@@ -45,10 +93,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:27:26.000Z",
       "summary": "A few things I actually learned from keeping the graph green every day: Small daily progress beats...",
+      "excerpt": "A few things I actually learned from keeping the graph green every day: Small daily progress beats...",
       "score": 5,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "18ab92ee7af2",
@@ -57,46 +109,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:12:54.000Z",
       "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
+      "excerpt": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
       "score": 12,
       "fields": [
         "web-frontend"
-      ]
-    },
-    {
-      "id": "eb1e74065d7e",
-      "title": "Streaming Multi-GB MBOX Files to Searchable PDFs in Browser Memory",
-      "url": "https://dev.to/beyenai/streaming-multi-gb-mbox-files-to-searchable-pdfs-in-browser-memory-2h42",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:01:15.000Z",
-      "summary": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ]
-    },
-    {
-      "id": "845a6b46934d",
-      "title": "Streaming Multi-GB MBOX Files to Searchable PDFs in Browser Memory",
-      "url": "https://dev.to/beyenai/streaming-multi-gb-mbox-files-to-searchable-pdfs-in-browser-memory-2o0m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:01:15.000Z",
-      "summary": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ]
-    },
-    {
-      "id": "5b665ca629df",
-      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
-      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:59:12.000Z",
-      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "497e97bb5b2f",
@@ -105,22 +125,46 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:14:13.000Z",
       "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
+      "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
-      "id": "eb39d68deb15",
-      "title": "How We Built 17 Zero-Signup Astronomy, BaZi & Tarot Calculators in 145 KiB on Cloudflare Workers (4ms Cold Start)",
-      "url": "https://dev.to/jommas_xu/how-we-built-17-zero-signup-astronomy-bazi-tarot-calculators-in-145-kib-on-cloudflare-workers-55cp",
+      "id": "d89d303356fa",
+      "title": "How I built a 1080p browser video maker with WebCodecs, a 3KB WebGL shader, and zero video servers",
+      "url": "https://dev.to/limber/how-i-built-a-1080p-browser-video-maker-with-webcodecs-a-3kb-webgl-shader-and-zero-video-servers-2ibi",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:53:23.000Z",
-      "summary": "When we split our public tools and editorial pages out of a monolithic Next.js Docker container onto...",
+      "publishedAt": "2026-12-28T08:07:11.000Z",
+      "summary": "Most online slideshow and montage tools work the same way: you upload a folder of personal photos to...",
+      "excerpt": "Most online slideshow and montage tools work the same way: you upload a folder of personal photos to...",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "464e8e47ca44",
+      "title": "Our website was lying to Google in three languages, and every page looked fine",
+      "url": "https://dev.to/phamphutai/our-website-was-lying-to-google-in-three-languages-and-every-page-looked-fine-1055",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:06:35.000Z",
+      "summary": "Our site had three languages, a working language switcher and no errors in the console. As far as we...",
+      "excerpt": "Our site had three languages, a working language switcher and no errors in the console. As far as we...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "34cf11f7cdc0",
@@ -129,10 +173,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:15:40.000Z",
       "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
+      "excerpt": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the real cost turned out to be CPU, not allocations.",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f295ca3f28a7",
@@ -141,10 +189,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:03:25.000Z",
       "summary": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
+      "excerpt": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
       "score": 2,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "85f80ac0256b",
@@ -153,10 +205,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:00:54.000Z",
       "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
+      "excerpt": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
       "score": 1,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4403566cc47c",
@@ -165,10 +221,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:46:48.000Z",
       "summary": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
+      "excerpt": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "6415d4cf34d3",
@@ -177,10 +237,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:30:39.000Z",
       "summary": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
+      "excerpt": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7d1ee11d5877",
@@ -189,10 +253,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:50:36.000Z",
       "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
+      "excerpt": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
       "score": 9,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9851a7104f25",
@@ -201,10 +269,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:30:00.000Z",
       "summary": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
+      "excerpt": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f13efa3cba8e",
@@ -213,10 +285,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T02:56:27.000Z",
       "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+      "excerpt": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
       "score": 23,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
     },
     {
       "id": "f8296b7851cd",
@@ -225,10 +301,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T01:30:34.000Z",
       "summary": "We run a small paid web service (Four Pillars / saju readings in five languages) with three checkout...",
+      "excerpt": "We run a small paid web service (Four Pillars / saju readings in five languages) with three checkout...",
       "score": 3,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c9c891e44580",
@@ -237,10 +317,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T01:23:01.000Z",
       "summary": "Most \"Generative Engine Optimization (GEO)\" advice online falls into two traps: Overpromising:...",
+      "excerpt": "Most \"Generative Engine Optimization (GEO)\" advice online falls into two traps: Overpromising:...",
       "score": 4,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "bd3b544fdea4",
@@ -249,10 +333,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T00:46:38.000Z",
       "summary": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
+      "excerpt": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
       "score": 7,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2b8e427f4474",
@@ -261,10 +349,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:34:44.000Z",
       "summary": "I published a guide to slow dashboards this month. It has a section on exports, and one of its rules...",
+      "excerpt": "I published a guide to slow dashboards this month. It has a section on exports, and one of its rules...",
       "score": 1,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "1e3c6275d65a",
@@ -273,10 +365,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:47:31.000Z",
       "summary": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
+      "excerpt": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
       "score": 16,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
     },
     {
       "id": "51e020eb15e0",
@@ -285,10 +381,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:45:44.000Z",
       "summary": "By Eyad Arshad · GitHub · SpriteForge When I built SpriteForge, I wanted the entire 2D sprite...",
+      "excerpt": "By Eyad Arshad · GitHub · SpriteForge When I built SpriteForge, I wanted the entire 2D sprite...",
       "score": 5,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "af00a784babd",
@@ -297,10 +397,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:44:53.000Z",
       "summary": "I write things down all the time, but finding them later is another story. That's what inspired me...",
+      "excerpt": "I write things down all the time, but finding them later is another story. That's what inspired me...",
       "score": 1,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0d3b2db3d5c4",
@@ -309,10 +413,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T15:13:52.000Z",
       "summary": "Real benchmark auditing 50 domains with pure Node.js HTTP/DNS/TLS (no browser): why resolveTxt missed Shopify SPF records, 220KB HTML truncation bugs, llms.txt & Content-Signal…",
+      "excerpt": "Real benchmark auditing 50 domains with pure Node.js HTTP/DNS/TLS (no browser): why resolveTxt missed Shopify SPF records, 220KB HTML truncation bugs, llms.txt & Content-Signal stats, and actual $0.000796 cloud cost.",
       "score": 5,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9e051fcadc99",
@@ -321,9 +429,15 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:22:00.000Z",
       "summary": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
+      "excerpt": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
       "score": 55,
       "fields": [
         "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement"
       ]
     },
     {
@@ -333,9 +447,15 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:09:43.000Z",
       "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "score": 157,
+      "excerpt": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "score": 165,
       "fields": [
         "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 5,
+      "priorityReasons": [
+        "trending"
       ]
     },
     {
@@ -345,10 +465,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:07:14.000Z",
       "summary": "Seventy local sites out of 100 scored zero for llms.txt in an audit collected on 21 December 2026....",
+      "excerpt": "Seventy local sites out of 100 scored zero for llms.txt in an audit collected on 21 December 2026....",
       "score": 7,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "bf5ec1e6b861",
@@ -357,10 +481,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T14:00:00.000Z",
       "summary": "Two animations with the same duration can feel completely different: one snappy and natural, the...",
+      "excerpt": "Two animations with the same duration can feel completely different: one snappy and natural, the...",
       "score": 0,
       "fields": [
         "web-frontend"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

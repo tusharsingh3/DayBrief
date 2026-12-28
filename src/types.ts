@@ -18,8 +18,12 @@ export interface MetaData {
   windowHours: number;
   defaultFields: string[];
   totalItems: number;
+  criticalCount?: number;
+  highCount?: number;
   fields: FieldMeta[];
 }
+
+export type PriorityLevel = 'critical' | 'high' | 'normal';
 
 export interface Article {
   id: string;
@@ -28,9 +32,13 @@ export interface Article {
   source: string;
   publishedAt: string;
   summary: string;
+  excerpt?: string;
   score: number;
   fields: string[];
   commentsUrl?: string;
+  priority?: PriorityLevel;
+  priorityScore?: number;
+  priorityReasons?: string[];
 }
 
 export interface FieldFeed {
@@ -39,4 +47,4 @@ export interface FieldFeed {
   items: Article[];
 }
 
-export type SortMode = 'latest' | 'top';
+export type SortMode = 'latest' | 'top' | 'priority';

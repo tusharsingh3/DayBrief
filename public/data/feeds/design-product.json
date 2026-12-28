@@ -1,6 +1,6 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
       "id": "e3e33df0b0a1",
@@ -9,10 +9,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:21:29.000Z",
       "summary": "Long menu pages and product lists benefit from a back-to-top button, but it should not cover content...",
+      "excerpt": "Long menu pages and product lists benefit from a back-to-top button, but it should not cover content...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "87faaa3e6324",
@@ -21,10 +25,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T10:07:42.000Z",
       "summary": "AI is good at generating UI code. It can be just as useful for reviewing the code you already...",
+      "excerpt": "AI is good at generating UI code. It can be just as useful for reviewing the code you already...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "df060b1673a7",
@@ -33,10 +41,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:10:26.000Z",
       "summary": "I've been posting pins for a side project of mine (a small browser tool for year-in-review cards,...",
+      "excerpt": "I've been posting pins for a side project of mine (a small browser tool for year-in-review cards,...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f2bb1284666c",
@@ -45,10 +57,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:07:31.000Z",
       "summary": "Most personal quiz sites lose half their players before question one. They either force the quiz...",
+      "excerpt": "Most personal quiz sites lose half their players before question one. They either force the quiz...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ba3cc5cf5653",
@@ -57,10 +73,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:00:07.000Z",
       "summary": "When an online store's conversion rate dips, the conversation almost always turns to ad targeting,...",
+      "excerpt": "When an online store's conversion rate dips, the conversation almost always turns to ad targeting,...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d2b00d12282f",
@@ -69,10 +89,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:29:26.000Z",
       "summary": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
+      "excerpt": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d6a4433a9c88",
@@ -81,10 +105,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:56:49.000Z",
       "summary": "Every audit tool leads with the same trap: one big coloured health score. Developers fall for it too....",
+      "excerpt": "Every audit tool leads with the same trap: one big coloured health score. Developers fall for it too....",
       "score": 2,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "15fb454fd150",
@@ -93,10 +121,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:29:15.000Z",
       "summary": "Copy this one-page UX audit template: 20 checks, a card for each problem, a score from 0 to 4 and a finished example to follow on your own site.",
+      "excerpt": "Copy this one-page UX audit template: 20 checks, a card for each problem, a score from 0 to 4 and a finished example to follow on your own site.",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2bb958cf93a4",
@@ -105,10 +137,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:28:47.000Z",
       "summary": "Plenty of families have an old iPad in a drawer. We wanted Haven, our family organizer, to turn that...",
+      "excerpt": "Plenty of families have an old iPad in a drawer. We wanted Haven, our family organizer, to turn that...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "fd5092606102",
@@ -117,10 +153,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:26:48.000Z",
       "summary": "Many small business forms look clean because the field names sit inside the boxes as grey placeholder...",
+      "excerpt": "Many small business forms look clean because the field names sit inside the boxes as grey placeholder...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4160614bc521",
@@ -129,10 +169,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:22:49.000Z",
       "summary": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
+      "excerpt": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "1c05c804688d",
@@ -141,10 +185,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:16:09.000Z",
       "summary": "A quick disclosure before we start: I'm with Orbix, and AI helped draft and structure this post. The...",
+      "excerpt": "A quick disclosure before we start: I'm with Orbix, and AI helped draft and structure this post. The...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "46f633eba34a",
@@ -153,10 +201,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T04:07:40.000Z",
       "summary": "I built an AI meme tool and learned that almost none of the difficulty is in the image. The image is...",
+      "excerpt": "I built an AI meme tool and learned that almost none of the difficulty is in the image. The image is...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0c092c869b02",
@@ -165,10 +217,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:31:27.000Z",
       "summary": "Typing on a phone is slow. Every field in a lead form is a chance for someone to give up. Yet the...",
+      "excerpt": "Typing on a phone is slow. Every field in a lead form is a chance for someone to give up. Yet the...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "94446a953f86",
@@ -177,10 +233,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:24:41.000Z",
       "summary": "When someone wakes up at 3:14 a.m. and types a vivid dream into a website, the last thing they want...",
+      "excerpt": "When someone wakes up at 3:14 a.m. and types a vivid dream into a website, the last thing they want...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "944a2bf3eae8",
@@ -189,10 +249,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:18:08.000Z",
       "summary": "A game map usually means tiles: a folder of 256px images, a zoom pyramid, a library to stitch them. I...",
+      "excerpt": "A game map usually means tiles: a folder of 256px images, a zoom pyramid, a library to stitch them. I...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "91794859a9d7",
@@ -201,10 +265,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:16:25.000Z",
       "summary": "People upload a photo into an \"AI photo editor\", press generate, and get back a stranger wearing the...",
+      "excerpt": "People upload a photo into an \"AI photo editor\", press generate, and get back a stranger wearing the...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f58cb3d9de67",
@@ -213,10 +281,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T01:00:00.000Z",
       "summary": "A booking form gets a driver into the diary. A reminder is what gets the car into the bay. The weak...",
+      "excerpt": "A booking form gets a driver into the diary. A reminder is what gets the car into the bay. The weak...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ac6d3e32b76e",
@@ -225,10 +297,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T22:17:15.000Z",
       "summary": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state,...",
+      "excerpt": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state,...",
       "score": 3,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0b8fd929a781",
@@ -237,10 +313,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:30:00.000Z",
       "summary": "I gave my roommate [ship]ping and let him figure it out. He recorded an introduction, played it back...",
+      "excerpt": "I gave my roommate [ship]ping and let him figure it out. He recorded an introduction, played it back...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "6067298c206e",
@@ -249,10 +329,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:26:35.000Z",
       "summary": "I kept shipping demos that worked and still felt wrong. Tests told me what was broken, not the moment...",
+      "excerpt": "I kept shipping demos that worked and still felt wrong. Tests told me what was broken, not the moment...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f0ce979b6d1a",
@@ -261,10 +345,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T20:20:18.000Z",
       "summary": "Someone trying our app for the first time asked, in Hindi, when he could cash out his...",
+      "excerpt": "Someone trying our app for the first time asked, in Hindi, when he could cash out his...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c1f56d330197",
@@ -273,10 +361,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T20:04:33.000Z",
       "summary": "In our 30-second demo, Nala catches the mouse pointer. Then she steals the word “work” and sneezes it...",
+      "excerpt": "In our 30-second demo, Nala catches the mouse pointer. Then she steals the word “work” and sneezes it...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "6c3fe96712cd",
@@ -285,10 +377,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T19:24:14.000Z",
       "summary": "Back in 2023, ChatGPT was already brilliant, a tool where you can throw any question and find an...",
+      "excerpt": "Back in 2023, ChatGPT was already brilliant, a tool where you can throw any question and find an...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a072ae3aaad0",
@@ -297,10 +393,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T17:17:30.000Z",
       "summary": "This is how a lot of sale banners get their deadline: const end = new Date(Date.now() + 24 * 60 *...",
+      "excerpt": "This is how a lot of sale banners get their deadline: const end = new Date(Date.now() + 24 * 60 *...",
       "score": 3,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0053d8611d4f",
@@ -309,10 +409,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T17:16:25.000Z",
       "summary": "Ask an AI to build you a settings screen and the first pass usually works. Every toggle is there....",
+      "excerpt": "Ask an AI to build you a settings screen and the first pass usually works. Every toggle is there....",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "fa677a245fcf",
@@ -321,10 +425,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:51:57.000Z",
       "summary": "Before I started building software, I worked in manufacturing as a machine operator, a foreman and a...",
+      "excerpt": "Before I started building software, I worked in manufacturing as a machine operator, a foreman and a...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "e80930367f41",
@@ -333,10 +441,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:00:00.000Z",
       "summary": "Observed ratios from production live polls and quizzes: mobile share, QR vs typed links, completion, and what response counts really mean.",
+      "excerpt": "Observed ratios from production live polls and quizzes: mobile share, QR vs typed links, completion, and what response counts really mean.",
       "score": 2,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "8a74850f21e4",
@@ -345,10 +457,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T15:34:18.000Z",
       "summary": "Automated tests are important, but they can't replace watching someone use your app for the first...",
+      "excerpt": "Automated tests are important, but they can't replace watching someone use your app for the first...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "eedecb7937d6",
@@ -357,10 +473,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T13:45:06.000Z",
       "summary": "Inspiration Families take thousands of photos every year, yet the laughter, recipes, and context ...",
+      "excerpt": "Inspiration Families take thousands of photos every year, yet the laughter, recipes, and context ...",
       "score": 0,
       "fields": [
         "design-product"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
     {
       "id": "af0b05d797ce",
@@ -9,10 +9,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:40:58.000Z",
       "summary": "In September 2025, two npm incidents landed a week apart. On 8 September, a phished maintainer...",
+      "excerpt": "In September 2025, two npm incidents landed a week apart. On 8 September, a phished maintainer...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "47378243effc",
@@ -21,10 +25,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T11:19:25.000Z",
       "summary": "The deploy read the last heartbeat from my server. It was 15.010 seconds old. The server was up. It...",
+      "excerpt": "The deploy read the last heartbeat from my server. It was 15.010 seconds old. The server was up. It...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "8d0ff27e839d",
@@ -33,10 +41,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:51:22.000Z",
       "summary": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown…",
+      "excerpt": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed.",
       "score": 6,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "97d56f2ce59b",
@@ -45,10 +57,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:38:36.000Z",
       "summary": "The architecture diagram on the wiki is usually correct on the day someone draws it. After that,...",
+      "excerpt": "The architecture diagram on the wiki is usually correct on the day someone draws it. After that,...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ec5732f37603",
@@ -57,10 +73,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:38:31.000Z",
       "summary": "An exception class that overrides equals() or hashCode() can make Log4j drop the stack trace, or the...",
+      "excerpt": "An exception class that overrides equals() or hashCode() can make Log4j drop the stack trace, or the...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2ff2868d782c",
@@ -69,10 +89,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:20:02.000Z",
       "summary": "TLS private keys end up in Docker images, git history, CI logs, and Terraform state far more often than teams admit. Once anyone reports one, the Baseline Requirements give the CA…",
+      "excerpt": "TLS private keys end up in Docker images, git history, CI logs, and Terraform state far more often than teams admit. Once anyone reports one, the Baseline Requirements give the CA 24 hours to revoke. Here's how keys leak, how to find them first, and",
       "score": 2,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "1fe56e476df8",
@@ -81,10 +105,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T09:01:58.000Z",
       "summary": "One of 280 wakes took 23 seconds instead of half a second. The app was fine, the firewall was fine, and udev had changed a MAC address.",
+      "excerpt": "One of 280 wakes took 23 seconds instead of half a second. The app was fine, the firewall was fine, and udev had changed a MAC address.",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d52e42516bb4",
@@ -93,10 +121,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:47:30.000Z",
       "summary": "Put a build and a web server on the same Linux machine and the web server gets slower. On my 8-CPU...",
+      "excerpt": "Put a build and a web server on the same Linux machine and the web server gets slower. On my 8-CPU...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d79968d1d480",
@@ -105,10 +137,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T08:37:06.000Z",
       "summary": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
+      "excerpt": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
       "score": 8,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "b53a7c90dcdd",
@@ -117,10 +153,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T07:21:09.000Z",
       "summary": "A personal AI agent with real access, a cloud front and a home VM, visas for the whole family, and the layers that keep it safe - allowlist, explicit yes, separate Unix users,…",
+      "excerpt": "A personal AI agent with real access, a cloud front and a home VM, visas for the whole family, and the layers that keep it safe - allowlist, explicit yes, separate Unix users, git-crypt, evals as a release gate.",
       "score": 1,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ae63c851e58a",
@@ -129,10 +169,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T06:30:00.000Z",
       "summary": "A stale feature flag is not harmless config. It doubles your code paths, hides dead branches, and leaves an untested switch in production. Here is how to audit flags by type, age,…",
+      "excerpt": "A stale feature flag is not harmless config. It doubles your code paths, hides dead branches, and leaves an untested switch in production. Here is how to audit flags by type, age, and owner, and why a flag with no expiry and no owner should fail review.",
       "score": 1,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "4403566cc47c",
@@ -141,10 +185,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T05:46:48.000Z",
       "summary": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
+      "excerpt": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "9851a7104f25",
@@ -153,10 +201,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T03:30:00.000Z",
       "summary": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
+      "excerpt": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ea7bfd348429",
@@ -165,10 +217,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T02:00:53.000Z",
       "summary": "Most PostgreSQL backup pipelines look healthy right up until the day you actually need them. Your...",
+      "excerpt": "Most PostgreSQL backup pipelines look healthy right up until the day you actually need them. Your...",
       "score": 2,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7ef902754a47",
@@ -177,10 +233,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T00:04:35.000Z",
       "summary": "If you route production traffic through third-party LLM gateways, aggregators, or multi-provider...",
+      "excerpt": "If you route production traffic through third-party LLM gateways, aggregators, or multi-provider...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0b85544b8c8d",
@@ -189,10 +249,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-28T00:02:38.000Z",
       "summary": "Why \"contains LSE\" flags almost every healthy aarch64 wheel, what a static check can and cannot tell you, and what we measured on 34 real PyPI wheels and 11 builds run under QEMU,…",
+      "excerpt": "Why \"contains LSE\" flags almost every healthy aarch64 wheel, what a static check can and cannot tell you, and what we measured on 34 real PyPI wheels and 11 builds run under QEMU, including the two crashes our checker misses.",
       "score": 2,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "a86d9d316c0f",
@@ -201,10 +265,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T23:39:20.000Z",
       "summary": "Claude Agent SDK, MCP SDK, servidores de referencia, cookbooks, cursos y Claude Code: qué es cada repositorio, versión, licencia y estado al 27 de diciembre de 2026, y qué cambió…",
+      "excerpt": "Claude Agent SDK, MCP SDK, servidores de referencia, cookbooks, cursos y Claude Code: qué es cada repositorio, versión, licencia y estado al 27 de diciembre de 2026, y qué cambió con MCP v2.",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "3100133a60d4",
@@ -213,10 +281,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T23:24:10.000Z",
       "summary": "I gave this as a lightning talk at Cloud Native Manchester. The short version: platform engineers ask...",
+      "excerpt": "I gave this as a lightning talk at Cloud Native Manchester. The short version: platform engineers ask...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "21fc5f501eeb",
@@ -225,10 +297,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T21:32:07.000Z",
       "summary": "One tidy crontab line that deletes old backups, three ways it takes the wrong ones, and why it never reports an error.",
+      "excerpt": "One tidy crontab line that deletes old backups, three ways it takes the wrong ones, and why it never reports an error.",
       "score": 3,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "23678599090b",
@@ -237,10 +313,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T20:08:40.000Z",
       "summary": "I maintain an unofficial Minecraft (Paper) template on Railway. It worked in every test I ran. Then...",
+      "excerpt": "I maintain an unofficial Minecraft (Paper) template on Railway. It worked in every test I ran. Then...",
       "score": 4,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "84c14df4ecd4",
@@ -249,10 +329,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T19:26:16.000Z",
       "summary": "Somewhere right now, a GitHub Actions runner with 4 cores is zipping a Docker image. One core is...",
+      "excerpt": "Somewhere right now, a GitHub Actions runner with 4 cores is zipping a Docker image. One core is...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "779d91ef10c3",
@@ -261,10 +345,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:57:56.000Z",
       "summary": "How I built the_sorter—a local-first Windows photo and video organizer in FastAPI and SQLite WAL with verified cross-drive moves, startup crash recovery, one-click undo, and zero…",
+      "excerpt": "How I built the_sorter—a local-first Windows photo and video organizer in FastAPI and SQLite WAL with verified cross-drive moves, startup crash recovery, one-click undo, and zero mandatory external binaries.",
       "score": 1,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ae7f8f9eeabc",
@@ -273,10 +361,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:43:36.000Z",
       "summary": "I can make this assertion pass before rollback has restored a single file. assert...",
+      "excerpt": "I can make this assertion pass before rollback has restored a single file. assert...",
       "score": 2,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c94a1a402e99",
@@ -285,10 +377,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:42:51.000Z",
       "summary": "Imagine asking Claude Code to list your open GitHub issues. It finds them and proposes closing one....",
+      "excerpt": "Imagine asking Claude Code to list your open GitHub issues. It finds them and proposes closing one....",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7d92ae062911",
@@ -297,10 +393,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:22:16.000Z",
       "summary": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and…",
+      "excerpt": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and partition maintenance fail the reader when it goes back to the extent map, a reader can return every old row of a table that is already empty, an index survives REBUILD ONLINE only until its space is reused, and SHRINK SPACE raises ORA-10632, which WHEN OTHERS doesn't catch. Nothing is corrupt. With a lab that proves each step.",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "27a56621b014",
@@ -309,10 +409,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T18:16:14.000Z",
       "summary": "Kestra 2.x accepted the migrated flow and every run ended SUCCESS. A replay of two months showed 19 runs that should not have happened. Four things to check before you upgrade.",
+      "excerpt": "Kestra 2.x accepted the migrated flow and every run ended SUCCESS. A replay of two months showed 19 runs that should not have happened. Four things to check before you upgrade.",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "31d97e007fd8",
@@ -321,10 +425,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T17:12:10.000Z",
       "summary": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one…",
+      "excerpt": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one setting that would have saved us.",
       "score": 10,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "2c52f6e03160",
@@ -333,10 +441,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T17:10:18.000Z",
       "summary": "RDAP replaced WHOIS with clean JSON. But the convenient aggregator rate-limits you at eight requests, some registrar servers are broken, and four popular TLDs have no RDAP at all.",
+      "excerpt": "RDAP replaced WHOIS with clean JSON. But the convenient aggregator rate-limits you at eight requests, some registrar servers are broken, and four popular TLDs have no RDAP at all.",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d6f3fd63dead",
@@ -345,10 +457,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:52:45.000Z",
       "summary": "Maker disclosure: I built the three open-source tools in this post. They are free and MIT-licensed,...",
+      "excerpt": "Maker disclosure: I built the three open-source tools in this post. They are free and MIT-licensed,...",
       "score": 0,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "6d8ad0552a01",
@@ -357,10 +473,14 @@
       "source": "Dev.to",
       "publishedAt": "2026-12-27T16:07:25.000Z",
       "summary": "I patched 14 vulnerabilities with an 8.46 MB layer and the image grew 12.13 MB. With the containerd image store, docker image inspect counts compressed and uncompressed layers: a…",
+      "excerpt": "I patched 14 vulnerabilities with an 8.46 MB layer and the image grew 12.13 MB. With the containerd image store, docker image inspect counts compressed and uncompressed layers: a size cap depends on how you measure it.",
       "score": 6,
       "fields": [
         "devops-cloud"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

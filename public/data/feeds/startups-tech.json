@@ -1,7 +1,57 @@
 {
   "fieldId": "startups-tech",
-  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "updatedAt": "2026-12-28T12:05:06.759Z",
   "items": [
+    {
+      "id": "38ecb67bb9d1",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-28T12:00:05.000Z",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "excerpt": "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again . We'll give you a heads-up when we get there.\n\nStreaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026. Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu. In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding.\n\nIt was frankly a challenge to keep this year's selection down to a manageable number, which meant a few gems—such as Netflix's How to Get to Heaven from Belfast, Peacock's The 'Burbs , and BritBox's A Woman of Substance —ended up getting edged out, albeit still worthy of honorable mention. Also missing from this year's list is perennial favorite Only Murders in the Building —not because the latest London-based season isn't as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion. The abundance of high-quality programming this year certainly attests to a creatively rich TV environment, however uncertain the future might be.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b7a640fb26e6",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source": "The Verge",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over…",
+      "excerpt": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub , until April 2024 - three years after Apple released the AirTag , and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag .\n\nWas it worth the wait? The Pixel Tag doesn't do anything we've never seen before, so it's not like Google used that time to reinvent the tracker. But it combines the latest tech - Bluetooth 6.0 Channel Sounding - with a smart design and competitive features across the board. It's enough to make this a good smart tag option for Android owners who just …\n\nRead the full story at The Verge.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "24aa254149a0",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for…",
+      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\n\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent.\n\nBut a race to what , exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po …\n\nRead the full story at The Verge.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "d8e8d9067c21",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -9,9 +59,15 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T22:15:00.000Z",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "score": 0,
       "fields": [
         "startups-tech"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
       ]
     },
     {
@@ -21,10 +77,14 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T22:00:00.000Z",
       "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "excerpt": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
       "score": 0,
       "fields": [
         "startups-tech"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "db561d06039e",
@@ -33,10 +93,14 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T20:46:37.000Z",
       "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "excerpt": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
       "score": 0,
       "fields": [
         "startups-tech"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "ee7dbe586347",
@@ -45,9 +109,15 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T19:32:22.000Z",
       "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "score": 0,
       "fields": [
         "startups-tech"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
       ]
     },
     {
@@ -57,9 +127,15 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T17:18:49.000Z",
       "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
       "score": 0,
       "fields": [
         "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
       ]
     },
     {
@@ -69,9 +145,15 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T17:00:00.000Z",
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at…",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
       "score": 0,
       "fields": [
         "startups-tech"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
       ]
     },
     {
@@ -81,10 +163,14 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T16:00:00.000Z",
       "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200…",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
       "score": 0,
       "fields": [
         "startups-tech"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0047e2b1f909",
@@ -93,10 +179,14 @@
       "source": "TechCrunch",
       "publishedAt": "2026-12-27T15:00:00.000Z",
       "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees,…",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
       "score": 0,
       "fields": [
         "startups-tech"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "7c3859b2ebca",
@@ -105,22 +195,14 @@
       "source": "The Verge",
       "publishedAt": "2026-12-27T14:00:00.000Z",
       "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My…",
+      "excerpt": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it launched in late September for $109.99. While he's too young to write a formal review, based on his near-daily use, he clearly adores it.\n\nOne of the things he loves most is what I really hoped would click with him: inserting and removing the cards. I know calling the Yoto player a \"physical media\" player isn't totally accurate. It's a speaker with Bluetooth and Wi-Fi conn …\n\nRead the full story at The Verge.",
       "score": 0,
       "fields": [
         "startups-tech"
-      ]
-    },
-    {
-      "id": "13d97235e446",
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in…",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ]
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }
