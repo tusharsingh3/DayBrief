@@ -1,5 +1,5 @@
-import { useEffect } from 'react';
-import { Check, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Check, Plus, Trash2, X } from 'lucide-react';
 import type { FieldMeta } from '../types';
 
 interface FieldPickerModalProps {
@@ -7,7 +7,10 @@ interface FieldPickerModalProps {
   onClose: () => void;
   fields: FieldMeta[];
   selected: string[];
+  customFeeds: string[];
   onChange: (next: string[]) => void;
+  onAddCustomFeed: (url: string) => void;
+  onRemoveCustomFeed: (url: string) => void;
 }
 
 export function FieldPickerModal({
@@ -15,8 +18,14 @@ export function FieldPickerModal({
   onClose,
   fields,
   selected,
+  customFeeds,
   onChange,
+  onAddCustomFeed,
+  onRemoveCustomFeed,
 }: FieldPickerModalProps) {
+  const [feedInput, setFeedInput] = useState('');
+  const [feedError, setFeedError] = useState<string | null>(null);
+
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -35,10 +44,31 @@ export function FieldPickerModal({
 
   const toggle = (id: string) => {
     if (selected.includes(id)) {
-      if (selected.length === 1) return;
+      if (selected.length === 1 && customFeeds.length === 0) return;
       onChange(selected.filter((s) => s !== id));
     } else {
       onChange([...selected, id]);
+    }
+  };
+
+  const handleAdd = (e: React.FormEvent) => {
+    e.preventDefault();
+    const raw = feedInput.trim();
+    if (!raw) return;
+    try {
+      const parsed = new URL(raw);
+      if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') {
+        throw new Error('Use an https:// or http:// feed URL.');
+      }
+      if (customFeeds.includes(parsed.toString())) {
+        setFeedError('Feed already added.');
+        return;
+      }
+      setFeedError(null);
+      onAddCustomFeed(parsed.toString());
+      setFeedInput('');
+    } catch {
+      setFeedError('Enter a valid RSS or Atom feed URL.');
     }
   };
 
@@ -112,11 +142,56 @@ export function FieldPickerModal({
               </div>
             </div>
           ))}
+
+          <div className="border-t border-stone-200 pt-4 dark:border-stone-800">
+            <div className="mb-2 text-[11px] font-semibold tracking-wider text-stone-400 uppercase dark:text-stone-500">
+              Custom RSS feeds
+            </div>
+            <form onSubmit={handleAdd} className="flex gap-2">
+              <input
+                type="url"
+                value={feedInput}
+                onChange={(e) => setFeedInput(e.target.value)}
+                placeholder="https://example.com/feed.xml"
+                className="flex-1 rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs outline-none focus:border-stone-400 dark:border-stone-800 dark:bg-stone-950 dark:focus:border-stone-600"
+              />
+              <button
+                type="submit"
+                className="inline-flex items-center gap-1 rounded-lg bg-stone-900 px-3 py-1.5 text-xs font-medium text-white transition hover:bg-stone-800 dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-stone-200"
+              >
+                <Plus className="h-3.5 w-3.5" />
+                Add
+              </button>
+            </form>
+            {feedError && (
+              <p className="mt-1.5 text-xs text-rose-600 dark:text-rose-400">{feedError}</p>
+            )}
+            {customFeeds.length > 0 && (
+              <ul className="mt-2.5 space-y-1.5">
+                {customFeeds.map((url) => (
+                  <li
+                    key={url}
+                    className="flex items-center justify-between gap-2 rounded-lg bg-stone-50 px-3 py-1.5 text-xs text-stone-600 dark:bg-stone-950/60 dark:text-stone-300"
+                  >
+                    <span className="truncate">{url}</span>
+                    <button
+                      type="button"
+                      onClick={() => onRemoveCustomFeed(url)}
+                      className="shrink-0 text-stone-400 transition hover:text-rose-500"
+                      aria-label={`Remove ${url}`}
+                    >
+                      <Trash2 className="h-3.5 w-3.5" />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
 
         <div className="flex items-center justify-between border-t border-stone-200 bg-stone-50 px-5 py-3 dark:border-stone-800 dark:bg-stone-950/40">
           <span className="text-xs text-stone-500 dark:text-stone-400">
-            {selected.length} selected
+            {selected.length} selected{customFeeds.length > 0 ? ` · ${customFeeds.length} custom RSS` : ''}
           </span>
           <button
             type="button"

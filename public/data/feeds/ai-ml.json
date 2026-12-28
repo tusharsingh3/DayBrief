@@ -1,6 +1,6 @@
 {
   "fieldId": "ai-ml",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
     {
       "id": "84755df2520d",
@@ -338,11 +338,9 @@
       "fields": [
         "ai-ml"
       ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources"
-      ]
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "cca3019ed7d4",
@@ -404,11 +402,9 @@
       "fields": [
         "ai-ml"
       ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources"
-      ]
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "cc134a0c6358",
@@ -486,11 +482,9 @@
       "fields": [
         "ai-ml"
       ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources"
-      ]
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "b27becc4f4d5",
@@ -555,24 +549,6 @@
       "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": []
-    },
-    {
-      "id": "3e19da2714e8",
-      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
-      "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T12:20:18.000Z",
-      "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
-      "excerpt": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
-      "score": 254,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 5,
-      "priorityReasons": [
-        "trending"
-      ]
     }
   ]
 }

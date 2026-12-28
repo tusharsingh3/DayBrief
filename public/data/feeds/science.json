@@ -1,6 +1,6 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
     {
       "id": "4acd31f39aff",
@@ -110,9 +110,18 @@
       "fields": [
         "science"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "7fa5650a940a",

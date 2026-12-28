@@ -1,24 +1,22 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
     {
-      "id": "b6e70e4c4b75",
-      "title": "7 PostgreSQL Migration Lock Traps That Cause Silent Downtime (With Safe Before/After SQL)",
-      "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p",
+      "id": "f753fc89c3cc",
+      "title": "🗳️ Help Name CrowdWide's Virtual Currency!",
+      "url": "https://dev.to/startupcafe/help-name-crowdwides-virtual-currency-29ee",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:51:28.000Z",
-      "summary": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
-      "excerpt": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
-      "score": 0,
+      "publishedAt": "2026-12-28T12:02:39.000Z",
+      "summary": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
+      "excerpt": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
+      "score": 17,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
+      "priorityScore": 1,
+      "priorityReasons": []
     },
     {
       "id": "f929ed9e0195",
@@ -55,6 +53,22 @@
       ]
     },
     {
+      "id": "26e1ddde7e55",
+      "title": "setInterval does not wait for your async callback",
+      "url": "https://dev.to/yehiaalzayet/setinterval-does-not-wait-for-your-async-callback-2h34",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:22:18.000Z",
+      "summary": "setInterval fires on the clock. It has no idea whether your callback finished, and an async callback...",
+      "excerpt": "setInterval fires on the clock. It has no idea whether your callback finished, and an async callback...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "84755df2520d",
       "title": "Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations",
       "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907",
@@ -71,13 +85,13 @@
       "priorityReasons": []
     },
     {
-      "id": "06e06adb91ce",
-      "title": "How to animate your GitHub profile README without JavaScript",
-      "url": "https://dev.to/rakshit_sharma/how-to-animate-your-github-profile-readme-without-javascript-4462",
+      "id": "b985ce3ce3ac",
+      "title": "1 in 10 made-up VAT numbers pass the check digit, and Austria's can't catch one swap",
+      "url": "https://dev.to/dealerstealer/1-in-10-made-up-vat-numbers-pass-the-check-digit-and-austrias-cant-catch-one-swap-3lml",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:41:02.000Z",
-      "summary": "First published on my site. My GitHub profile has a banner that draws itself, a badge swinging on a...",
-      "excerpt": "First published on my site. My GitHub profile has a banner that draws itself, a badge swinging on a...",
+      "publishedAt": "2026-12-28T10:03:59.000Z",
+      "summary": "If you sell to businesses in the EU, at some point a checkout form asks for a VAT number, and someone...",
+      "excerpt": "If you sell to businesses in the EU, at some point a checkout form asks for a VAT number, and someone...",
       "score": 0,
       "fields": [
         "web-frontend"
@@ -87,14 +101,14 @@
       "priorityReasons": []
     },
     {
-      "id": "82e7ef48ea3b",
-      "title": "Just wrapped up my 2026 GitHub contributions graph — currently on a 63 day ongoing streak! 🔥",
-      "url": "https://dev.to/sharma07/just-wrapped-up-my-2026-github-contributions-graph-currently-on-a-63-day-ongoing-streak-2ec1",
+      "id": "a9b97b6cffcb",
+      "title": "I shook 37 websites to see which Playwright locators break",
+      "url": "https://dev.to/shuja990/i-shook-37-websites-to-see-which-playwright-locators-break-4nd2",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:27:26.000Z",
-      "summary": "A few things I actually learned from keeping the graph green every day: Small daily progress beats...",
-      "excerpt": "A few things I actually learned from keeping the graph green every day: Small daily progress beats...",
-      "score": 5,
+      "publishedAt": "2026-12-28T09:59:06.000Z",
+      "summary": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
+      "excerpt": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
+      "score": 0,
       "fields": [
         "web-frontend"
       ],
@@ -119,6 +133,22 @@
       "priorityReasons": []
     },
     {
+      "id": "b37c39d0ca0c",
+      "title": "Building One App in Six Languages: Lessons from a Super App Made in Nepal",
+      "url": "https://dev.to/dkropteam/building-one-app-in-six-languages-lessons-from-a-super-app-made-in-nepal-31h9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:20:43.000Z",
+      "summary": "We are the Dkrop Team. Dkrop is a super app made in Nepal, for the world, and Dkrop Community is its...",
+      "excerpt": "We are the Dkrop Team. Dkrop is a super app made in Nepal, for the world, and Dkrop Community is its...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "497e97bb5b2f",
       "title": "My List of Structs Kept Handing Me Copies",
       "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
@@ -126,38 +156,6 @@
       "publishedAt": "2026-12-28T08:14:13.000Z",
       "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
       "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "d89d303356fa",
-      "title": "How I built a 1080p browser video maker with WebCodecs, a 3KB WebGL shader, and zero video servers",
-      "url": "https://dev.to/limber/how-i-built-a-1080p-browser-video-maker-with-webcodecs-a-3kb-webgl-shader-and-zero-video-servers-2ibi",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:07:11.000Z",
-      "summary": "Most online slideshow and montage tools work the same way: you upload a folder of personal photos to...",
-      "excerpt": "Most online slideshow and montage tools work the same way: you upload a folder of personal photos to...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "464e8e47ca44",
-      "title": "Our website was lying to Google in three languages, and every page looked fine",
-      "url": "https://dev.to/phamphutai/our-website-was-lying-to-google-in-three-languages-and-every-page-looked-fine-1055",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:06:35.000Z",
-      "summary": "Our site had three languages, a working language switcher and no errors in the console. As far as we...",
-      "excerpt": "Our site had three languages, a working language switcher and no errors in the console. As far as we...",
       "score": 0,
       "fields": [
         "web-frontend"
@@ -448,7 +446,7 @@
       "publishedAt": "2026-12-27T14:09:43.000Z",
       "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
       "excerpt": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "score": 165,
+      "score": 169,
       "fields": [
         "web-frontend"
       ],

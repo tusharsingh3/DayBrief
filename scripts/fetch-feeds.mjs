@@ -344,7 +344,12 @@ async function main() {
     console.log(`  fetched [${field.id}] (${items.length} items)`);
     fieldItemsMap.set(field.id, items);
     for (const item of items) {
-      allForClustering.push({ source: item.source, tokens: titleTokens(item.title) });
+      allForClustering.push({
+        source: item.source,
+        title: item.title,
+        url: item.url,
+        tokens: titleTokens(item.title),
+      });
     }
 
     metaFields.push({
@@ -364,23 +369,35 @@ async function main() {
     const rawItems = fieldItemsMap.get(field.id) ?? [];
     const items = rawItems.map((item) => {
       const tok = titleTokens(item.title);
-      const matchedSources = new Set([item.source]);
+      const relatedMap = new Map();
       if (tok.size >= 3) {
         for (const other of allForClustering) {
           if (other.source === item.source || other.tokens.size < 3) continue;
+          if (other.url === item.url) continue;
           let overlap = 0;
           for (const w of tok) {
             if (other.tokens.has(w)) overlap++;
           }
           if (overlap >= 3 && overlap / Math.min(tok.size, other.tokens.size) >= 0.5) {
-            matchedSources.add(other.source);
+            if (!relatedMap.has(other.source)) {
+              relatedMap.set(other.source, {
+                source: other.source,
+                title: other.title,
+                url: other.url,
+              });
+            }
           }
         }
       }
-      const p = computePriority(item, matchedSources.size);
+      const relatedSources = [...relatedMap.values()].slice(0, 5);
+      const p = computePriority(item, 1 + relatedSources.length);
       if (p.priority === 'critical') criticalCount++;
       else if (p.priority === 'high') highCount++;
-      return { ...item, ...p };
+      return {
+        ...item,
+        ...p,
+        ...(relatedSources.length > 0 ? { relatedSources } : {}),
+      };
     });
 
     totalItems += items.length;

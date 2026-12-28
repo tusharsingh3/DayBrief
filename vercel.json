@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/((?!data/).*)", "destination": "/index.html" }
+    { "source": "/((?!data/|api/|icon\\.svg|manifest\\.webmanifest).*)", "destination": "/index.html" }
   ],
   "headers": [
     {

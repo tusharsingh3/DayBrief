@@ -1,7 +1,41 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
+    {
+      "id": "ee850fb75934",
+      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T12:16:00.000Z",
+      "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+      "excerpt": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2ff42141341d",
+      "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T12:14:32.000Z",
+      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
     {
       "id": "a0e11766ee6f",
       "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
@@ -14,10 +48,23 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
-      "priorityScore": 3,
+      "priority": "critical",
+      "priorityScore": 7,
       "priorityReasons": [
-        "high-impact keyword"
+        "high-impact keyword",
+        "3 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US launches strike against Cuba, Trump says",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        }
       ]
     },
     {
@@ -35,24 +82,6 @@
       "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": []
-    },
-    {
-      "id": "2ff42141341d",
-      "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T11:36:52.000Z",
-      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
     },
     {
       "id": "5e30fd6b8f0e",
@@ -178,9 +207,18 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+        }
+      ]
     },
     {
       "id": "8695fe737934",
@@ -386,10 +424,18 @@
       "fields": [
         "finance"
       ],
-      "priority": "normal",
-      "priorityScore": 3,
+      "priority": "critical",
+      "priorityScore": 7,
       "priorityReasons": [
-        "high-impact keyword"
+        "high-impact keyword",
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+        }
       ]
     },
     {
@@ -400,22 +446,6 @@
       "publishedAt": "2026-12-27T19:16:26.000Z",
       "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
       "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "8017b1d6586c",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-27T18:29:00.000Z",
-      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-      "excerpt": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
       "score": 0,
       "fields": [
         "finance"

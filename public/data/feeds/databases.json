@@ -1,6 +1,6 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
     {
       "id": "463708e8f633",
@@ -475,38 +475,6 @@
       "summary": "A seq scan with a perfectly good index nearby is usually a clue, not a bug. A clinic for selectivity, stale stats, mismatched predicates, composite order, and Heap Fetches.",
       "excerpt": "A seq scan with a perfectly good index nearby is usually a clue, not a bug. A clinic for selectivity, stale stats, mismatched predicates, composite order, and Heap Fetches.",
       "score": 8,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "9a9abac01594",
-      "title": "I built the same SUM query in hardware. Pipelining did not make it faster.",
-      "url": "https://dev.to/abiralpokhrellearns/i-built-the-same-sum-query-in-hardware-pipelining-did-not-make-it-faster-413g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T12:20:37.000Z",
-      "summary": "My query engine spends most of its time on one shape of query. Filter rows, then sum what survives....",
-      "excerpt": "My query engine spends most of its time on one shape of query. Filter rows, then sum what survives....",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "5bdfddedc3b7",
-      "title": "Postgres Migrations That Freeze Production: Lock Hazards, Safe Rewrites, and an Offline Linter",
-      "url": "https://dev.to/maurizio_dimeglio/postgres-migrations-that-freeze-production-lock-hazards-safe-rewrites-and-an-offline-linter-5i9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T12:18:32.000Z",
-      "summary": "Most migration incidents are not caused by broken SQL. The statement is valid and runs fine on a...",
-      "excerpt": "Most migration incidents are not caused by broken SQL. The statement is valid and runs fine on a...",
-      "score": 2,
       "fields": [
         "databases"
       ],

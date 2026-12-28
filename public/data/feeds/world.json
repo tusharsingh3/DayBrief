@@ -1,0 +1,821 @@
+{
+  "fieldId": "world",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "items": [
+    {
+      "id": "c107fe9fb041",
+      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+      "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T12:07:00.000Z",
+      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "excerpt": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c9a771a1d374",
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T11:53:44.000Z",
+      "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+      "excerpt": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d9174d62160d",
+      "title": "World reacts to US military attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T11:43:04.000Z",
+      "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+      "excerpt": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4a29f4e016f5",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T11:41:32.000Z",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "7bcc4ba38064",
+      "title": "Who is Radomir Saicic, Serbia’s new president?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T11:40:55.000Z",
+      "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+      "excerpt": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a0eabf88adb8",
+      "title": "Bernie Sanders calls for urgent guardrails on AI",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T11:24:12.000Z",
+      "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+      "excerpt": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ad7814d03081",
+      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T11:00:17.000Z",
+      "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "excerpt": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3c442ee91374",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T10:58:53.000Z",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "excerpt": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2f1dec5093b5",
+      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T10:44:34.000Z",
+      "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
+      "excerpt": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "237317d881d9",
+      "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T10:29:51.000Z",
+      "summary": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+      "excerpt": "For the first time in NFL history, the league has games on five consecutive days over the Christmas period.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "704da69c51b0",
+      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T10:29:32.000Z",
+      "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+      "excerpt": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "025c25e50b6a",
+      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T10:15:52.000Z",
+      "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "excerpt": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3154cda9c355",
+      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T09:50:18.000Z",
+      "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+      "excerpt": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ffe140594f41",
+      "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T09:41:47.000Z",
+      "summary": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+      "excerpt": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4c68a6ea79b6",
+      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T09:35:35.000Z",
+      "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "excerpt": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "574d1101d31c",
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T09:06:26.000Z",
+      "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+      "excerpt": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3eeaa4614f69",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T08:55:21.000Z",
+      "summary": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+      "excerpt": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "56ce11e9a82c",
+      "title": "Smoke rises and explosions heard above Cuba after US strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T08:35:44.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5fb0a309ed8f",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T08:29:23.000Z",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "61a4b96793c8",
+      "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+      "source": "NPR World",
+      "publishedAt": "2026-12-28T08:20:42.000Z",
+      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but…",
+      "excerpt": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's President says it seeks to avoid military escalation, but vowed to defend it.\n\n(Image credit: YAMIL LAGE)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "3 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "US launches strike against Cuba, Trump says",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "7e54c5f25370",
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:51:47.000Z",
+      "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+      "excerpt": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "20aa23e6268c",
+      "title": "Why Netanyahu needs chaos",
+      "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:21:08.000Z",
+      "summary": "The goal is to bring down the new government but not hold new elections.",
+      "excerpt": "The goal is to bring down the new government but not hold new elections.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d4df80c19e06",
+      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:20:59.000Z",
+      "summary": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+      "excerpt": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "336a1314a23f",
+      "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:15:58.000Z",
+      "summary": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
+      "excerpt": "US fighter jets pound Havana port and military site with 32 strikes as condemnation pours in from around the world.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9383efc3b846",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T07:15:27.000Z",
+      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "excerpt": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c668deaba0e0",
+      "title": "US launches strike against Cuba, Trump says",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:14:26.000Z",
+      "summary": "Cuban President Miguel Diaz-Canel says assault wounded one person as gov't says 'aggression violates international law'.",
+      "excerpt": "Cuban President Miguel Diaz-Canel says assault wounded one person as gov't says 'aggression violates international law'.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "3 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "source": "NPR World",
+          "title": "Trump says U.S. launched 'precision strike' against Cuba, Cuba calls the attack 'unjustified'",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        }
+      ]
+    },
+    {
+      "id": "a4a3d392a409",
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:12:14.000Z",
+      "summary": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+      "excerpt": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0184bf29ff93",
+      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:11:29.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "740ddc616f2e",
+      "title": "Glimmer of hope for Manchester United amid fan protests",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T07:10:07.000Z",
+      "summary": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+      "excerpt": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "469cdf00105f",
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T06:52:20.000Z",
+      "summary": "Governments can and must go beyond taxing the rich and investing in social services.",
+      "excerpt": "Governments can and must go beyond taxing the rich and investing in social services.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1e5e5fc74eb2",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "source": "NPR World",
+      "publishedAt": "2026-12-28T06:31:56.000Z",
+      "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of…",
+      "excerpt": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.\n\n(Image credit: Danial Hakim)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        }
+      ]
+    },
+    {
+      "id": "b9e276ce1405",
+      "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T06:31:39.000Z",
+      "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
+      "excerpt": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "17afab96b08f",
+      "title": "Red rebellion: Fans protest as United climb off bottom of table",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T05:19:36.000Z",
+      "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "excerpt": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "176ea3f75694",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T03:37:58.000Z",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1829b34c4596",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T03:10:33.000Z",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "excerpt": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0acab085b340",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T01:13:42.000Z",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "excerpt": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4228a7be445e",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T23:05:52.000Z",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "excerpt": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f904532cbb48",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T22:37:54.000Z",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "excerpt": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "44cccc89f131",
+      "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
+      "source": "NPR World",
+      "publishedAt": "2026-12-27T22:01:16.000Z",
+      "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
+      "excerpt": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "f3660c7f3d11",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "source": "NPR World",
+      "publishedAt": "2026-12-27T21:12:10.000Z",
+      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have…",
+      "excerpt": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.\n\n(Image credit: Ramon Espinosa)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5a3b93d83b4f",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "source": "NPR World",
+      "publishedAt": "2026-12-27T19:07:38.000Z",
+      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.\n\n(Image credit: Dieudonne Dirole)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "823179e7a71b",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T19:07:14.000Z",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC Science",
+          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+          "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "9f92ca6717ab",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T17:51:10.000Z",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9027f02aff57",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T16:40:24.000Z",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "excerpt": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "42f8f8bd74be",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T16:09:39.000Z",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8e38cba3fd59",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "source": "NPR World",
+      "publishedAt": "2026-12-27T14:56:47.000Z",
+      "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in…",
+      "excerpt": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.\n\n(Image credit: Hussein Malla)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html"
+        }
+      ]
+    },
+    {
+      "id": "592a876d217e",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-27T13:34:38.000Z",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    }
+  ]
+}

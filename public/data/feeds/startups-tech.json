@@ -1,6 +1,6 @@
 {
   "fieldId": "startups-tech",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
     {
       "id": "38ecb67bb9d1",
@@ -9,7 +9,7 @@
       "source": "Ars Technica",
       "publishedAt": "2026-12-28T12:00:05.000Z",
       "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "excerpt": "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again . We'll give you a heads-up when we get there.\n\nStreaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026. Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu. In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding.\n\nIt was frankly a challenge to keep this year's selection down to a manageable number, which meant a few gems—such as Netflix's How to Get to Heaven from Belfast, Peacock's The 'Burbs , and BritBox's A Woman of Substance —ended up getting edged out, albeit still worthy of honorable mention. Also missing from this year's list is perennial favorite Only Murders in the Building —not because the latest London-based season isn't as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion. The abundance of high-quality programming this year certainly attests to a creatively rich TV environment, however uncertain the future might be.",
+      "excerpt": "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again . We'll give you a heads-up when we get there.\n\nStreaming television still reigns supreme over traditional broadcast TV on our annual year-end list of our favorite shows of 2026. Prime Video and Netflix dominated, with seven and five entries, respectively, followed by HBO, Apple TV, Disney+, and FX/Hulu. In fact, the streaming landscape seems to be consolidating among those key players, a few scattered shows on other platforms notwithstanding.\n\nIt was frankly a challenge to keep this year's selection down to a manageable number, which meant a few gems—such as Netflix's How to Get to Heaven from Belfast, Peacock's The 'Burbs , and BritBox's A Woman of Substance —ended up getting edged out, albeit still worthy of honorable mention. Also missing from this year's list is perennial favorite Only Murders in the Building —not because the latest London-based season isn't as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion. Ditto for S2 of Bad Monkey . The abundance of high-quality programming this year certainly attests to a creatively rich TV environment, however uncertain the future might be.",
       "score": 0,
       "fields": [
         "startups-tech"
@@ -64,11 +64,9 @@
       "fields": [
         "startups-tech"
       ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources"
-      ]
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0104056583cb",
@@ -114,11 +112,9 @@
       "fields": [
         "startups-tech"
       ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources"
-      ]
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "fd570beb6c83",
@@ -150,11 +146,9 @@
       "fields": [
         "startups-tech"
       ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources"
-      ]
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "0e3736fdd86d",

@@ -1,7 +1,10 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowUpRight,
+  Bookmark,
   Check,
+  Download,
+  Layers,
   Link2,
   MessageSquare,
   Moon,
@@ -13,6 +16,7 @@ import {
 import { ArticleModal } from './components/ArticleModal';
 import { FieldPickerModal } from './components/FieldPickerModal';
 import { PriorityBadge } from './components/PriorityBadge';
+import { SourceHealthModal } from './components/SourceHealthModal';
 import type { Article, FieldFeed, MetaData, SortMode } from './types';
 import {
   formatRelativeTime,
@@ -23,6 +27,8 @@ import {
 
 const STORAGE_FIELDS = 'daybrief:fields';
 const STORAGE_READ = 'daybrief:read';
+const STORAGE_SAVED = 'daybrief:saved';
+const STORAGE_CUSTOM_FEEDS = 'daybrief:customFeeds';
 const STORAGE_THEME = 'daybrief:theme';
 
 function getInitialFields(meta: MetaData): string[] {
@@ -40,16 +46,26 @@ function getInitialFields(meta: MetaData): string[] {
 export function App() {
   const [meta, setMeta] = useState<MetaData | null>(null);
   const [feeds, setFeeds] = useState<Record<string, Article[]>>({});
+  const [customFeeds, setCustomFeeds] = useState<string[]>(() =>
+    loadJsonStorage<string[]>(STORAGE_CUSTOM_FEEDS, [])
+  );
+  const [customArticles, setCustomArticles] = useState<Article[]>([]);
   const [selectedFields, setSelectedFields] = useState<string[]>([]);
   const [activeFilterField, setActiveFilterField] = useState<string>('all');
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState<SortMode>('latest');
   const [highOnly, setHighOnly] = useState(false);
-  const [openArticle, setOpenArticle] = useState<Article | null>(null);
+  const [savedOnly, setSavedOnly] = useState(false);
+  const [focusedIndex, setFocusedIndex] = useState<number>(-1);
+  const [openArticleId, setOpenArticleId] = useState<string | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
+  const [healthOpen, setHealthOpen] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [readIds, setReadIds] = useState<string[]>(() => loadJsonStorage<string[]>(STORAGE_READ, []));
+  const [savedArticles, setSavedArticles] = useState<Article[]>(() =>
+    loadJsonStorage<Article[]>(STORAGE_SAVED, [])
+  );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [copiedShare, setCopiedShare] = useState(false);
   const [dark, setDark] = useState<boolean>(() => {
@@ -59,10 +75,34 @@ export function App() {
     return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
   });
 
+  const itemRefs = useRef<Array<HTMLLIElement | null>>([]);
+
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
     saveJsonStorage(STORAGE_THEME, dark ? 'dark' : 'light');
   }, [dark]);
+
+  useEffect(() => {
+    saveJsonStorage(STORAGE_CUSTOM_FEEDS, customFeeds);
+    if (customFeeds.length === 0) {
+      setCustomArticles([]);
+      return;
+    }
+    Promise.allSettled(
+      customFeeds.map(async (url) => {
+        const res = await fetch(`/api/rss?url=${encodeURIComponent(url)}`);
+        if (!res.ok) return [] as Article[];
+        const json = (await res.json()) as { items?: Article[] };
+        return json.items ?? [];
+      })
+    ).then((results) => {
+      const merged: Article[] = [];
+      for (const r of results) {
+        if (r.status === 'fulfilled') merged.push(...r.value);
+      }
+      setCustomArticles(merged);
+    });
+  }, [customFeeds]);
 
   useEffect(() => {
     fetch('/data/meta.json')
@@ -89,7 +129,11 @@ export function App() {
     const nextUrl = `${window.location.pathname}?${params.toString()}`;
     window.history.replaceState({}, '', nextUrl);
 
-    if (activeFilterField !== 'all' && !selectedFields.includes(activeFilterField)) {
+    if (
+      activeFilterField !== 'all' &&
+      activeFilterField !== 'custom' &&
+      !selectedFields.includes(activeFilterField)
+    ) {
       setActiveFilterField('all');
     }
 
@@ -124,16 +168,49 @@ export function App() {
   const fieldMap = useMemo(() => {
     const map = new Map<string, string>();
     for (const f of meta?.fields ?? []) map.set(f.id, f.label);
+    map.set('custom', 'Custom');
     return map;
   }, [meta]);
 
   const readSet = useMemo(() => new Set(readIds), [readIds]);
+  const savedSet = useMemo(() => new Set(savedArticles.map((a) => a.id)), [savedArticles]);
+
+  const sourceHealth = useMemo(() => {
+    const all = meta?.fields.flatMap((f) => f.sources) ?? [];
+    return {
+      ok: all.filter((s) => s.ok).length,
+      total: all.length,
+    };
+  }, [meta]);
 
   const articles = useMemo(() => {
+    if (savedOnly) {
+      let savedList = [...savedArticles];
+      const q = search.trim().toLowerCase();
+      if (q) {
+        savedList = savedList.filter(
+          (a) =>
+            a.title.toLowerCase().includes(q) ||
+            a.source.toLowerCase().includes(q) ||
+            a.summary.toLowerCase().includes(q)
+        );
+      }
+      return savedList;
+    }
+
     const cutoff = Date.now() - (meta?.windowHours ?? 24) * 3600 * 1000;
     const deduped = new Map<string, Article>();
+
+    const includeCustom =
+      customArticles.length > 0 &&
+      (activeFilterField === 'all' || activeFilterField === 'custom');
+
     const targets =
-      activeFilterField === 'all' ? selectedFields : [activeFilterField];
+      activeFilterField === 'custom'
+        ? []
+        : activeFilterField === 'all'
+          ? selectedFields
+          : [activeFilterField];
 
     for (const fieldId of targets) {
       for (const item of feeds[fieldId] ?? []) {
@@ -150,7 +227,17 @@ export function App() {
             fields: mergedFields,
             score: Math.max(existing.score, item.score),
             commentsUrl: existing.commentsUrl || item.commentsUrl,
+            relatedSources: existing.relatedSources ?? item.relatedSources,
           });
+        }
+      }
+    }
+
+    if (includeCustom) {
+      for (const item of customArticles) {
+        if (Date.parse(item.publishedAt) < cutoff) continue;
+        if (!deduped.has(item.url)) {
+          deduped.set(item.url, { ...item, fields: ['custom'] });
         }
       }
     }
@@ -185,14 +272,98 @@ export function App() {
     }
 
     return list;
-  }, [feeds, selectedFields, activeFilterField, search, sort, highOnly, meta?.windowHours]);
+  }, [
+    savedOnly,
+    savedArticles,
+    feeds,
+    customArticles,
+    selectedFields,
+    activeFilterField,
+    search,
+    sort,
+    highOnly,
+    meta?.windowHours,
+  ]);
 
-  const markRead = (id: string) => {
-    if (readSet.has(id)) return;
-    const next = [...readIds.slice(-499), id];
-    setReadIds(next);
-    saveJsonStorage(STORAGE_READ, next);
+  const openIndex = useMemo(
+    () => (openArticleId ? articles.findIndex((a) => a.id === openArticleId) : -1),
+    [openArticleId, articles]
+  );
+  const openArticle = openIndex >= 0 ? articles[openIndex] : null;
+
+  const markRead = useCallback(
+    (id: string) => {
+      setReadIds((prev) => {
+        if (prev.includes(id)) return prev;
+        const next = [...prev.slice(-499), id];
+        saveJsonStorage(STORAGE_READ, next);
+        return next;
+      });
+    },
+    []
+  );
+
+  const toggleSave = useCallback((article: Article) => {
+    setSavedArticles((prev) => {
+      const exists = prev.some((a) => a.id === article.id);
+      const next = exists ? prev.filter((a) => a.id !== article.id) : [article, ...prev];
+      saveJsonStorage(STORAGE_SAVED, next);
+      return next;
+    });
+  }, []);
+
+  const exportSavedMarkdown = () => {
+    const lines = [
+      `# DayBrief Saved Stories (${new Date().toLocaleDateString()})`,
+      '',
+      ...savedArticles.map(
+        (a) => `- [${a.title}](${a.url}) — *${a.source}* (${(a.priority ?? 'normal').toUpperCase()})`
+      ),
+    ];
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'daybrief-saved.md';
+    link.click();
+    URL.revokeObjectURL(url);
   };
+
+  useEffect(() => {
+    if (openArticle || pickerOpen || healthOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (articles.length === 0) return;
+
+      if (e.key === 'j') {
+        e.preventDefault();
+        setFocusedIndex((prev) => {
+          const next = Math.min(articles.length - 1, prev + 1);
+          itemRefs.current[next]?.scrollIntoView({ block: 'nearest' });
+          return next;
+        });
+      } else if (e.key === 'k') {
+        e.preventDefault();
+        setFocusedIndex((prev) => {
+          const next = Math.max(0, prev - 1);
+          itemRefs.current[next]?.scrollIntoView({ block: 'nearest' });
+          return next;
+        });
+      } else if (e.key === 'Enter' && focusedIndex >= 0 && articles[focusedIndex]) {
+        e.preventDefault();
+        const item = articles[focusedIndex];
+        markRead(item.id);
+        setOpenArticleId(item.id);
+      } else if (e.key.toLowerCase() === 'm' && focusedIndex >= 0 && articles[focusedIndex]) {
+        markRead(articles[focusedIndex].id);
+      } else if (e.key.toLowerCase() === 's' && focusedIndex >= 0 && articles[focusedIndex]) {
+        toggleSave(articles[focusedIndex]);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [articles, focusedIndex, openArticle, pickerOpen, healthOpen, markRead, toggleSave]);
 
   const copyLink = async (id: string, url: string) => {
     try {
@@ -215,7 +386,7 @@ export function App() {
   };
 
   const removeSelectedField = (id: string) => {
-    if (selectedFields.length <= 1) return;
+    if (selectedFields.length <= 1 && customFeeds.length === 0) return;
     setSelectedFields((prev) => prev.filter((f) => f !== id));
   };
 
@@ -245,9 +416,26 @@ export function App() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Filter…"
-                className="w-40 rounded-lg border border-stone-200 bg-white py-1.5 pr-2.5 pl-8 text-xs transition outline-none focus:w-52 focus:border-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:focus:border-stone-600"
+                className="w-36 rounded-lg border border-stone-200 bg-white py-1.5 pr-2.5 pl-8 text-xs transition outline-none focus:w-48 focus:border-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:focus:border-stone-600"
               />
             </div>
+
+            <button
+              type="button"
+              onClick={() => setSavedOnly((v) => !v)}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+                savedOnly
+                  ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                  : 'border-stone-200 bg-white text-stone-700 hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800'
+              }`}
+              title="Saved stories"
+            >
+              <Bookmark className={`h-3.5 w-3.5 ${savedOnly ? 'fill-current' : ''}`} />
+              <span className="hidden sm:inline">Saved</span>
+              {savedArticles.length > 0 && (
+                <span className="tabular-nums opacity-70">{savedArticles.length}</span>
+              )}
+            </button>
 
             <button
               type="button"
@@ -272,112 +460,127 @@ export function App() {
 
         <div className="mx-auto flex max-w-4xl items-center justify-between gap-3 border-t border-stone-200/60 px-4 py-2 sm:px-6 dark:border-stone-800/60">
           <div className="no-scrollbar flex flex-1 items-center gap-1.5 overflow-x-auto">
-            <button
-              type="button"
-              onClick={() => setActiveFilterField('all')}
-              className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition ${
-                activeFilterField === 'all'
-                  ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                  : 'text-stone-600 hover:bg-stone-200/70 dark:text-stone-400 dark:hover:bg-stone-800'
-              }`}
-            >
-              All
-            </button>
-
-            {selectedFields.map((id) => {
-              const active = activeFilterField === id;
-              return (
-                <div
-                  key={id}
-                  className={`group flex shrink-0 items-center rounded-full text-xs font-medium transition ${
-                    active
-                      ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                      : 'bg-stone-200/60 text-stone-700 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-300 dark:hover:bg-stone-800'
-                  }`}
-                >
+            {savedOnly ? (
+              <div className="flex items-center gap-2 text-xs text-stone-600 dark:text-stone-300">
+                <span className="font-semibold">Saved stories</span>
+                {savedArticles.length > 0 && (
                   <button
                     type="button"
-                    onClick={() => setActiveFilterField(active ? 'all' : id)}
-                    className="py-1 pr-2 pl-3"
+                    onClick={exportSavedMarkdown}
+                    className="inline-flex items-center gap-1 rounded-md border border-stone-200 bg-white px-2 py-0.5 text-xs font-medium text-stone-600 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300"
                   >
-                    {fieldMap.get(id) ?? id}
+                    <Download className="h-3 w-3" />
+                    Export .md
                   </button>
-                  {selectedFields.length > 1 && (
-                    <button
-                      type="button"
-                      onClick={() => removeSelectedField(id)}
-                      className={`pr-2 opacity-50 transition hover:opacity-100 ${
-                        active ? 'text-white dark:text-stone-900' : ''
+                )}
+              </div>
+            ) : (
+              <>
+                <button
+                  type="button"
+                  onClick={() => setActiveFilterField('all')}
+                  className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition ${
+                    activeFilterField === 'all'
+                      ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                      : 'text-stone-600 hover:bg-stone-200/70 dark:text-stone-400 dark:hover:bg-stone-800'
+                  }`}
+                >
+                  All
+                </button>
+
+                {selectedFields.map((id) => {
+                  const active = activeFilterField === id;
+                  return (
+                    <div
+                      key={id}
+                      className={`group flex shrink-0 items-center rounded-full text-xs font-medium transition ${
+                        active
+                          ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                          : 'bg-stone-200/60 text-stone-700 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-300 dark:hover:bg-stone-800'
                       }`}
-                      aria-label={`Remove ${fieldMap.get(id) ?? id}`}
                     >
-                      <X className="h-3 w-3" />
-                    </button>
-                  )}
-                </div>
-              );
-            })}
+                      <button
+                        type="button"
+                        onClick={() => setActiveFilterField(active ? 'all' : id)}
+                        className="py-1 pr-2 pl-3"
+                      >
+                        {fieldMap.get(id) ?? id}
+                      </button>
+                      {(selectedFields.length > 1 || customFeeds.length > 0) && (
+                        <button
+                          type="button"
+                          onClick={() => removeSelectedField(id)}
+                          className={`pr-2 opacity-50 transition hover:opacity-100 ${
+                            active ? 'text-white dark:text-stone-900' : ''
+                          }`}
+                          aria-label={`Remove ${fieldMap.get(id) ?? id}`}
+                        >
+                          <X className="h-3 w-3" />
+                        </button>
+                      )}
+                    </div>
+                  );
+                })}
 
-            <button
-              type="button"
-              onClick={() => setPickerOpen(true)}
-              className="inline-flex shrink-0 items-center gap-1 rounded-full border border-dashed border-stone-300 px-2.5 py-1 text-xs font-medium text-stone-600 transition hover:border-stone-500 hover:text-stone-900 dark:border-stone-700 dark:text-stone-400 dark:hover:border-stone-500 dark:hover:text-stone-100"
-            >
-              <Plus className="h-3 w-3" />
-              Fields
-            </button>
+                {customFeeds.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setActiveFilterField(activeFilterField === 'custom' ? 'all' : 'custom')}
+                    className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition ${
+                      activeFilterField === 'custom'
+                        ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                        : 'bg-stone-200/60 text-stone-700 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-300 dark:hover:bg-stone-800'
+                    }`}
+                  >
+                    Custom
+                  </button>
+                )}
+
+                <button
+                  type="button"
+                  onClick={() => setPickerOpen(true)}
+                  className="inline-flex shrink-0 items-center gap-1 rounded-full border border-dashed border-stone-300 px-2.5 py-1 text-xs font-medium text-stone-600 transition hover:border-stone-500 hover:text-stone-900 dark:border-stone-700 dark:text-stone-400 dark:hover:border-stone-500 dark:hover:text-stone-100"
+                >
+                  <Plus className="h-3 w-3" />
+                  Fields
+                </button>
+              </>
+            )}
           </div>
 
-          <div className="flex shrink-0 items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => setHighOnly((v) => !v)}
-              className={`rounded-lg border px-2 py-1 text-xs font-medium transition ${
-                highOnly
-                  ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
-                  : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
-              }`}
-              title="Show only Critical and High priority stories"
-            >
-              High+
-            </button>
+          {!savedOnly && (
+            <div className="flex shrink-0 items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setHighOnly((v) => !v)}
+                className={`rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                  highOnly
+                    ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                    : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                }`}
+                title="Show only Critical and High priority stories"
+              >
+                High+
+              </button>
 
-            <div className="flex items-center rounded-lg border border-stone-200 bg-white p-0.5 text-xs dark:border-stone-800 dark:bg-stone-900">
-              <button
-                type="button"
-                onClick={() => setSort('latest')}
-                className={`rounded-md px-2 py-1 font-medium transition ${
-                  sort === 'latest'
-                    ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                    : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
-                }`}
-              >
-                Latest
-              </button>
-              <button
-                type="button"
-                onClick={() => setSort('top')}
-                className={`rounded-md px-2 py-1 font-medium transition ${
-                  sort === 'top'
-                    ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                    : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
-                }`}
-              >
-                Top
-              </button>
-              <button
-                type="button"
-                onClick={() => setSort('priority')}
-                className={`rounded-md px-2 py-1 font-medium transition ${
-                  sort === 'priority'
-                    ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                    : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
-                }`}
-              >
-                Priority
-              </button>
+              <div className="flex items-center rounded-lg border border-stone-200 bg-white p-0.5 text-xs dark:border-stone-800 dark:bg-stone-900">
+                {(['latest', 'top', 'priority'] as SortMode[]).map((mode) => (
+                  <button
+                    key={mode}
+                    type="button"
+                    onClick={() => setSort(mode)}
+                    className={`rounded-md px-2 py-1 font-medium capitalize transition ${
+                      sort === mode
+                        ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
+                        : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                    }`}
+                  >
+                    {mode}
+                  </button>
+                ))}
+              </div>
             </div>
-          </div>
+          )}
         </div>
       </header>
 
@@ -399,7 +602,7 @@ export function App() {
           </div>
         )}
 
-        {loading ? (
+        {loading && !savedOnly ? (
           <div className="divide-y divide-stone-200/70 dark:divide-stone-800/70">
             {Array.from({ length: 8 }).map((_, i) => (
               <div key={i} className="animate-pulse py-4">
@@ -412,28 +615,48 @@ export function App() {
         ) : articles.length === 0 ? (
           <div className="py-16 text-center">
             <p className="text-sm text-stone-500 dark:text-stone-400">
-              No stories found in the last {meta?.windowHours ?? 24} hours.
+              {savedOnly
+                ? 'No saved stories yet.'
+                : `No stories found in the last ${meta?.windowHours ?? 24} hours.`}
             </p>
-            <button
-              type="button"
-              onClick={() => {
-                setSearch('');
-                setPickerOpen(true);
-              }}
-              className="mt-3 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
-            >
-              Adjust fields
-            </button>
+            {savedOnly ? (
+              <button
+                type="button"
+                onClick={() => setSavedOnly(false)}
+                className="mt-3 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
+              >
+                Back to feed
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  setSearch('');
+                  setHighOnly(false);
+                  setPickerOpen(true);
+                }}
+                className="mt-3 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
+              >
+                Adjust fields
+              </button>
+            )}
           </div>
         ) : (
           <ol className="divide-y divide-stone-200/80 dark:divide-stone-800/80">
-            {articles.map((item) => {
+            {articles.map((item, idx) => {
               const isRead = readSet.has(item.id);
+              const isSaved = savedSet.has(item.id);
+              const isFocused = idx === focusedIndex;
               const host = getHostname(item.url);
               return (
                 <li
                   key={item.id}
-                  className={`group py-4 transition-opacity ${isRead ? 'opacity-55' : ''}`}
+                  ref={(el) => {
+                    itemRefs.current[idx] = el;
+                  }}
+                  className={`group -mx-2 rounded-lg px-2 py-4 transition ${
+                    isFocused ? 'bg-stone-200/45 dark:bg-stone-800/40' : ''
+                  } ${isRead ? 'opacity-55' : ''}`}
                 >
                   <div className="mb-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-stone-500 dark:text-stone-400">
                     <span className="font-medium text-stone-700 dark:text-stone-300">
@@ -452,8 +675,9 @@ export function App() {
                     <button
                       type="button"
                       onClick={() => {
+                        setFocusedIndex(idx);
                         markRead(item.id);
-                        setOpenArticle(item);
+                        setOpenArticleId(item.id);
                       }}
                       className="text-left text-[16px] leading-snug font-semibold tracking-[-0.01em] text-stone-900 decoration-stone-300 underline-offset-4 transition hover:underline dark:text-stone-100 dark:decoration-stone-600"
                     >
@@ -480,6 +704,7 @@ export function App() {
 
                   <div className="mt-2 flex flex-wrap items-center gap-2 text-[11.5px]">
                     <PriorityBadge priority={item.priority} />
+
                     {item.fields.map((fid) => (
                       <span
                         key={fid}
@@ -488,6 +713,20 @@ export function App() {
                         {fieldMap.get(fid) ?? fid}
                       </span>
                     ))}
+
+                    {item.relatedSources && item.relatedSources.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          markRead(item.id);
+                          setOpenArticleId(item.id);
+                        }}
+                        className="inline-flex items-center gap-1 rounded-md bg-indigo-50 px-1.5 py-0.5 font-medium text-indigo-700 transition hover:bg-indigo-100 dark:bg-indigo-950/60 dark:text-indigo-300"
+                      >
+                        <Layers className="h-3 w-3" />
+                        +{item.relatedSources.length} source{item.relatedSources.length > 1 ? 's' : ''}
+                      </button>
+                    )}
 
                     {item.score > 0 && (
                       <span className="text-stone-400 tabular-nums dark:text-stone-500">
@@ -507,21 +746,34 @@ export function App() {
                       </a>
                     )}
 
-                    <button
-                      type="button"
-                      onClick={() => copyLink(item.id, item.url)}
-                      className="ml-auto inline-flex items-center gap-1 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300"
-                      aria-label="Copy link"
-                    >
-                      {copiedId === item.id ? (
-                        <>
-                          <Check className="h-3 w-3 text-emerald-600" />
-                          Copied
-                        </>
-                      ) : (
-                        <Link2 className="h-3 w-3" />
-                      )}
-                    </button>
+                    <div className="ml-auto flex items-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => toggleSave(item)}
+                        className={`inline-flex items-center gap-1 transition ${
+                          isSaved
+                            ? 'text-amber-600 dark:text-amber-400'
+                            : 'text-stone-400 opacity-0 group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300'
+                        }`}
+                        aria-label={isSaved ? 'Remove bookmark' : 'Save story'}
+                        title="Save (s)"
+                      >
+                        <Bookmark className={`h-3.5 w-3.5 ${isSaved ? 'fill-current' : ''}`} />
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => copyLink(item.id, item.url)}
+                        className="inline-flex items-center gap-1 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300"
+                        aria-label="Copy link"
+                      >
+                        {copiedId === item.id ? (
+                          <Check className="h-3.5 w-3.5 text-emerald-600" />
+                        ) : (
+                          <Link2 className="h-3.5 w-3.5" />
+                        )}
+                      </button>
+                    </div>
                   </div>
                 </li>
               );
@@ -529,8 +781,22 @@ export function App() {
           </ol>
         )}
 
-        <footer className="mt-8 border-t border-stone-200/70 py-6 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-600">
-          {articles.length} stories · {selectedFields.length} fields · Rolling {meta?.windowHours ?? 24}h window
+        <footer className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 py-6 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-600">
+          <span>
+            {articles.length} stories · {selectedFields.length} fields · Rolling {meta?.windowHours ?? 24}h
+          </span>
+          <div className="flex items-center gap-3">
+            <span className="hidden sm:inline">j/k move · Enter read · s save · m read</span>
+            {sourceHealth.total > 0 && (
+              <button
+                type="button"
+                onClick={() => setHealthOpen(true)}
+                className="underline decoration-stone-300 underline-offset-2 transition hover:text-stone-700 dark:decoration-stone-700 dark:hover:text-stone-300"
+              >
+                {sourceHealth.ok}/{sourceHealth.total} live
+              </button>
+            )}
+          </div>
         </footer>
       </main>
 
@@ -539,15 +805,42 @@ export function App() {
         onClose={() => setPickerOpen(false)}
         fields={meta?.fields ?? []}
         selected={selectedFields}
+        customFeeds={customFeeds}
         onChange={setSelectedFields}
+        onAddCustomFeed={(url) => setCustomFeeds((prev) => [...prev, url])}
+        onRemoveCustomFeed={(url) => setCustomFeeds((prev) => prev.filter((u) => u !== url))}
+      />
+
+      <SourceHealthModal
+        open={healthOpen}
+        meta={meta}
+        onClose={() => setHealthOpen(false)}
       />
 
       <ArticleModal
         article={openArticle}
         fieldMap={fieldMap}
         copied={openArticle !== null && copiedId === openArticle.id}
+        saved={openArticle !== null && savedSet.has(openArticle.id)}
+        hasPrev={openIndex > 0}
+        hasNext={openIndex >= 0 && openIndex < articles.length - 1}
+        onPrev={() => {
+          const next = articles[openIndex - 1];
+          if (next) {
+            markRead(next.id);
+            setOpenArticleId(next.id);
+          }
+        }}
+        onNext={() => {
+          const next = articles[openIndex + 1];
+          if (next) {
+            markRead(next.id);
+            setOpenArticleId(next.id);
+          }
+        }}
+        onToggleSave={() => openArticle && toggleSave(openArticle)}
         onCopy={() => openArticle && copyLink(openArticle.id, openArticle.url)}
-        onClose={() => setOpenArticle(null)}
+        onClose={() => setOpenArticleId(null)}
       />
     </div>
   );

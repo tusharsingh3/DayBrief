@@ -1,15 +1,15 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T12:05:06.759Z",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
   "items": [
     {
-      "id": "a9826d738f0c",
-      "title": "A $599/Month EOR Quote Adds $5,360 to $24,422 a Year Once FX and Statutory Accruals Compound",
-      "url": "https://dev.to/wagedeckhq/a-599month-eor-quote-adds-5360-to-24422-a-year-once-fx-and-statutory-accruals-compound-527i",
+      "id": "55d47b12591e",
+      "title": "4 Subtle Bugs When Converting JSON to Go Structs (omitempty, Zero Values, and time.Time)",
+      "url": "https://dev.to/shay1989/4-subtle-bugs-when-converting-json-to-go-structs-omitempty-zero-values-and-timetime-4m5c",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:20:54.000Z",
-      "summary": "Finance spreadsheets routinely model an Employer of Record (EOR) quote with a single additive...",
-      "excerpt": "Finance spreadsheets routinely model an Employer of Record (EOR) quote with a single additive...",
+      "publishedAt": "2026-12-28T12:08:37.000Z",
+      "summary": "Generating Go structs from a sample JSON API payload takes two seconds—which is exactly why subtle...",
+      "excerpt": "Generating Go structs from a sample JSON API payload takes two seconds—which is exactly why subtle...",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -115,6 +115,22 @@
       "priorityReasons": []
     },
     {
+      "id": "ab4cddde258c",
+      "title": "The CSV import bugs that only show up with a client's real file",
+      "url": "https://dev.to/automubashir/the-csv-import-bugs-that-only-show-up-with-a-clients-real-file-gk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:45:08.000Z",
+      "summary": "Every CSV import I've built worked fine with my own test file. Then a client uploaded the export from...",
+      "excerpt": "Every CSV import I've built worked fine with my own test file. Then a client uploaded the export from...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "5b665ca629df",
       "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
       "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
@@ -163,6 +179,22 @@
       "priorityReasons": []
     },
     {
+      "id": "a32cc8b66f51",
+      "title": "PostgreSQL أم MySQL أم SQLite أم MongoDB: أي قاعدة بيانات ومتى",
+      "url": "https://dev.to/abdeldjalilchougui/postgresql-m-mysql-m-sqlite-m-mongodb-y-qd-bynt-wmt-5apb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:07:53.000Z",
+      "summary": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
+      "excerpt": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "ed52cc0c2cf4",
       "title": "تكرار قواعد البيانات (Replication): الـ Primary والـ Replicas وتأخر النسخ",
       "url": "https://dev.to/abdeldjalilchougui/tkrr-qwd-lbynt-replication-l-primary-wl-replicas-wtkhr-lnskh-364j",
@@ -202,7 +234,7 @@
       "publishedAt": "2026-12-28T07:01:39.000Z",
       "summary": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
       "excerpt": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
-      "score": 31,
+      "score": 33,
       "fields": [
         "backend-apis"
       ],
@@ -371,22 +403,6 @@
       "priorityReasons": []
     },
     {
-      "id": "4b5af37754a8",
-      "title": "Polling vs. Webhooks for Async AI Media Tasks: HMAC Verification and Safe Recovery",
-      "url": "https://dev.to/spicyapi_ai/polling-vs-webhooks-for-async-ai-media-tasks-hmac-verification-and-safe-recovery-50ml",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:00:18.000Z",
-      "summary": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
-      "excerpt": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "2d50cb670685",
       "title": "Designing a Unified AI API: Async Media Tasks, Compatibility Routes, and Live Schemas",
       "url": "https://dev.to/spicyapi_ai/designing-a-unified-ai-api-async-media-tasks-compatibility-routes-and-live-schemas-4kn7",
@@ -474,22 +490,6 @@
       "publishedAt": "2026-12-28T01:30:22.000Z",
       "summary": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
       "excerpt": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "41011784dddc",
-      "title": "Foreign Trade Compliance Documents: HS Codes, Export Paperwork, Letter of Credit Checks, and Document Packs",
-      "url": "https://dev.to/_64d22c63e58edaafb5671/foreign-trade-compliance-documents-hs-codes-export-paperwork-letter-of-credit-checks-and-2p1g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:20:17.000Z",
-      "summary": "In foreign trade, a shipment can be physically ready and still be delayed because a document is...",
-      "excerpt": "In foreign trade, a shipment can be physically ready and still be delayed because a document is...",
       "score": 0,
       "fields": [
         "backend-apis"

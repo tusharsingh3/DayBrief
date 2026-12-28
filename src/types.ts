@@ -25,6 +25,12 @@ export interface MetaData {
 
 export type PriorityLevel = 'critical' | 'high' | 'normal';
 
+export interface RelatedSource {
+  source: string;
+  title: string;
+  url: string;
+}
+
 export interface Article {
   id: string;
   title: string;
@@ -39,6 +45,7 @@ export interface Article {
   priority?: PriorityLevel;
   priorityScore?: number;
   priorityReasons?: string[];
+  relatedSources?: RelatedSource[];
 }
 
 export interface FieldFeed {

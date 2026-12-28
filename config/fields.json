@@ -115,6 +115,16 @@
       ]
     },
     {
+      "id": "world",
+      "label": "World",
+      "group": "World",
+      "sources": [
+        { "type": "rss", "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+        { "type": "rss", "name": "NPR World", "url": "https://feeds.npr.org/1004/rss.xml" },
+        { "type": "rss", "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" }
+      ]
+    },
+    {
       "id": "science",
       "label": "Science",
       "group": "World",
@@ -122,6 +132,43 @@
         { "type": "rss", "name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
         { "type": "rss", "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/all.xml" },
         { "type": "rss", "name": "Phys.org", "url": "https://phys.org/rss-feed/" }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare",
+      "group": "Life",
+      "sources": [
+        { "type": "rss", "name": "BBC Health", "url": "https://feeds.bbci.co.uk/news/health/rss.xml" },
+        { "type": "rss", "name": "NPR Health", "url": "https://feeds.npr.org/1128/rss.xml" },
+        { "type": "rss", "name": "STAT News", "url": "https://www.statnews.com/feed/" }
+      ]
+    },
+    {
+      "id": "climate",
+      "label": "Climate",
+      "group": "Life",
+      "sources": [
+        { "type": "rss", "name": "Carbon Brief", "url": "https://www.carbonbrief.org/feed/" },
+        { "type": "rss", "name": "The Guardian Environment", "url": "https://www.theguardian.com/uk/environment/rss" }
+      ]
+    },
+    {
+      "id": "space",
+      "label": "Space",
+      "group": "World",
+      "sources": [
+        { "type": "rss", "name": "Space.com", "url": "https://www.space.com/feeds/all" },
+        { "type": "rss", "name": "NASA Breaking", "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss" }
+      ]
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "group": "Life",
+      "sources": [
+        { "type": "rss", "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" },
+        { "type": "rss", "name": "ESPN Top", "url": "https://www.espn.com/espn/rss/news" }
       ]
     }
   ]

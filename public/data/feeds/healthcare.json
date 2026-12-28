@@ -1,0 +1,230 @@
+{
+  "fieldId": "healthcare",
+  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "items": [
+    {
+      "id": "6dc9c30425c9",
+      "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T10:02:37.000Z",
+      "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+      "excerpt": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "27bf6a4094e7",
+      "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients…",
+      "excerpt": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy\n\n(Image credit: Juanita Hurtado Huérfano for Colorado Public Radio)",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1c61197d58df",
+      "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+      "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still…",
+      "excerpt": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.\n\n(Image credit: Clockwise from top left: Ben de la Cruz/NPR; Andy Higgins for NPR; Family photos/LightRocket; Courtesy of Dr. Rupa Narra. Diptych by NPR.)",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f38d7d33d522",
+      "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these…",
+      "excerpt": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "55538a8d3bee",
+      "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+      "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+      "excerpt": "Every week, I find myself staring at a ceiling for an hour. I am not in my bed, but on a treatment table receiving electrolysis on my face. My electrologist inserts a needle into a hair follicle and a two-toned beep plays. At the end of the beep comes a prickly zap, and then, the sensation of a hair sliding out. Over the hour, I am zapped nearly 300 times — 300 follicles gone forever.\n\nI subject myself to this ritual for good reason. I have polyendocrine metabolic ovary syndrome (PMOS). Renamed from polycystic ovary syndrome (PCOS) in May, the change reflects growing recognition that the condition affects the body on a larger scale than previously understood. These effects include, among other things, infertility, insulin resistance, and, as I have experienced, hirsutism — male-pattern excessive hair growth.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "164bdca40b02",
+      "title": "Opinion: HIV prevention is being held back by American health policy",
+      "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+      "excerpt": "We are within two years of reaching an extraordinary milestone in HIV prevention: Soon a person at risk of acquiring HIV may be protected by medication administered just once a year . Yet patients who would benefit the most may never be able to obtain it.\n\nPreexposure prophylaxis (PrEP) was first approved by the Food and Drug Administration in the form of a daily pill in 2012 . The first injectable option followed in 2021, allowing dosing every two months. In 2025 , a twice-yearly injectable was approved. The pipeline promises still more choices: an annual injectable and a once-monthly oral candidate are in phase 3 trials. A once-weekly oral formulation is currently under FDA review .\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "92a14da7d600",
+      "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+      "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+      "excerpt": "Starting in the new year, it will be illegal for companies selling life, long-term care, and non-health disability insurance in California to use DNA data in underwriting decisions. Passed in September, the state’s Safeguarding Genetic Information Act goes into effect on Jan. 1, making it the second state to close major gaps left by federal rules against genetic discrimination.\n\nAs genetic testing becomes a routine part of medical care for everything from cancer care to screening for chronic disease, more states are expected to consider similar legislation next year. But the long history of failed attempts to protect genetic privacy suggests opposition from insurers may be hard to overcome.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c9ae5b93d26d",
+      "title": "STAT+: 3 major trends to watch in telehealth",
+      "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+      "excerpt": "It was a year of whiplash for proponents of virtual care in the United States.\n\nFederal health agencies seemed primed to help the digital health industry springboard into the future with a jumble of programs and priorities. Medicare’s 10-year ACCESS pilot started offering low and no-cost chronic care to beneficiaries — an experiment to see if incorporating more digital health and technology can help lower overall health care costs while maintaining or improving population-level health. The Food and Drug Administration’s paired TEMPO model offered a path to allow certain technologies folded into that care to reach patients before authorization.\n\nIn the same year, the Centers for Medicare and Medicaid Services issued a final payment rule that will prevent third parties from offering remote patient monitoring services — a growing part of many virtual chronic care programs. The FDA has rebuked the direct-to-consumer telehealth sector, issuing dozens of warning letters to websites for their marketing of compounded medications. And the Federal Trade Commission, along with seven states, is suing leading DTC company Hims & Hers for alleged deceptive privacy practices.\n\nContinue to STAT+ to read the full story&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9022a4b8ddeb",
+      "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+      "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026",
+      "source": "STAT News",
+      "publishedAt": "2026-12-28T09:30:00.000Z",
+      "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+      "excerpt": "A vaccine-critical doctor relents, a man named to a “DEI Watchlist” opens up, a sore throat becomes a full-blown medical mystery: These stories and more from other publications captured our attention this year.\n\nBelow is our annual list of stories that STAT staffers loved, and wish that they had written.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "131b2bc60cff",
+      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+      "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T09:09:15.000Z",
+      "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "excerpt": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4cc88245fbc9",
+      "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T07:33:01.000Z",
+      "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+      "excerpt": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "01c621e71ba5",
+      "title": "Calls for more work on long-term island wellbeing",
+      "url": "https://www.bbc.co.uk/news/articles/c6j4r4v8gxzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T07:30:00.000Z",
+      "summary": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
+      "excerpt": "Kate Wright plans to hear from different communities as part of her work with Island of Longevity.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "10f7e8a0f2a0",
+      "title": "Why I have travelled to India for endometriosis treatment",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T06:20:32.000Z",
+      "summary": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
+      "excerpt": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5a3b93d83b4f",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-27T19:07:38.000Z",
+      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.\n\n(Image credit: Dieudonne Dirole)",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    }
+  ]
+}

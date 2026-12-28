@@ -1,7 +1,10 @@
 import { useEffect } from 'react';
 import {
   ArrowUpRight,
+  Bookmark,
   Check,
+  ChevronLeft,
+  ChevronRight,
   Link2,
   MessageSquare,
   X,
@@ -14,6 +17,12 @@ interface ArticleModalProps {
   article: Article | null;
   fieldMap: Map<string, string>;
   copied: boolean;
+  saved: boolean;
+  hasPrev: boolean;
+  hasNext: boolean;
+  onPrev: () => void;
+  onNext: () => void;
+  onToggleSave: () => void;
   onCopy: () => void;
   onClose: () => void;
 }
@@ -22,6 +31,12 @@ export function ArticleModal({
   article,
   fieldMap,
   copied,
+  saved,
+  hasPrev,
+  hasNext,
+  onPrev,
+  onNext,
+  onToggleSave,
   onCopy,
   onClose,
 }: ArticleModalProps) {
@@ -31,13 +46,16 @@ export function ArticleModal({
     document.body.style.overflow = 'hidden';
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
+      else if (e.key === 'ArrowLeft' && hasPrev) onPrev();
+      else if (e.key === 'ArrowRight' && hasNext) onNext();
+      else if (e.key.toLowerCase() === 's') onToggleSave();
     };
     window.addEventListener('keydown', onKey);
     return () => {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', onKey);
     };
-  }, [article, onClose]);
+  }, [article, hasPrev, hasNext, onPrev, onNext, onToggleSave, onClose]);
 
   if (!article) return null;
 
@@ -75,14 +93,36 @@ export function ArticleModal({
               {formatRelativeTime(article.publishedAt)}
             </time>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            className="shrink-0 rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
-            aria-label="Close reader"
-          >
-            <X className="h-4 w-4" />
-          </button>
+          <div className="flex shrink-0 items-center gap-1">
+            <button
+              type="button"
+              disabled={!hasPrev}
+              onClick={onPrev}
+              className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 disabled:opacity-30 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              aria-label="Previous story"
+              title="Previous (←)"
+            >
+              <ChevronLeft className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              disabled={!hasNext}
+              onClick={onNext}
+              className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 disabled:opacity-30 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              aria-label="Next story"
+              title="Next (→)"
+            >
+              <ChevronRight className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              onClick={onClose}
+              className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              aria-label="Close reader"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          </div>
         </div>
 
         <div className="overflow-y-auto px-5 py-5 sm:px-6 sm:py-6">
@@ -93,7 +133,7 @@ export function ArticleModal({
                 key={fid}
                 className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-600 dark:bg-stone-800 dark:text-stone-300"
               >
-                {fieldMap.get(fid) ?? fid}
+                {fieldMap.get(fid) ?? (fid === 'custom' ? 'Custom' : fid)}
               </span>
             ))}
             {article.score > 0 && (
@@ -120,6 +160,29 @@ export function ArticleModal({
             )}
           </div>
 
+          {article.relatedSources && article.relatedSources.length > 0 && (
+            <div className="mt-5 rounded-xl border border-stone-200 bg-stone-50 p-3.5 dark:border-stone-800 dark:bg-stone-950/60">
+              <div className="mb-2 text-[11px] font-semibold tracking-wider text-stone-500 uppercase dark:text-stone-400">
+                Also covered by {article.relatedSources.length} source{article.relatedSources.length > 1 ? 's' : ''}
+              </div>
+              <ul className="space-y-1.5 text-xs">
+                {article.relatedSources.map((rel) => (
+                  <li key={rel.url}>
+                    <a
+                      href={rel.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-baseline gap-1.5 text-stone-700 hover:underline dark:text-stone-300"
+                    >
+                      <span className="font-semibold">{rel.source}:</span>
+                      <span>{rel.title}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {article.priorityReasons && article.priorityReasons.length > 0 && (
             <div className="mt-5 flex flex-wrap items-center gap-1.5 text-[11.5px] text-stone-400 dark:text-stone-500">
               <span>Signals:</span>
@@ -141,6 +204,19 @@ export function ArticleModal({
 
         <div className="flex flex-wrap items-center justify-between gap-2 border-t border-stone-200 bg-stone-50 px-5 py-3 dark:border-stone-800 dark:bg-stone-950/60">
           <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={onToggleSave}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition ${
+                saved
+                  ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                  : 'border-stone-200 bg-white text-stone-700 hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800'
+              }`}
+            >
+              <Bookmark className={`h-3.5 w-3.5 ${saved ? 'fill-current' : ''}`} />
+              {saved ? 'Saved' : 'Save'}
+            </button>
+
             <button
               type="button"
               onClick={onCopy}
