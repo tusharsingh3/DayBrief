@@ -19,7 +19,7 @@ jobs:
       - run: npm run fetch
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
       - name: Commit updated feeds
         run: |
           if [ -n "$(git status --porcelain public/data)" ]; then

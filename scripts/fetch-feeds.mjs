@@ -13,7 +13,7 @@ const FETCH_TIMEOUT_MS = 12_000;
 const MAX_ITEMS_PER_FIELD = 60;
 const USER_AGENT = 'DayBriefBot/1.0 (+https://daybrief.tushar-singh.com)';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const GEMINI_BATCH_SIZE = 25;
 
 const CRITICAL_KEYWORDS =
@@ -356,7 +356,7 @@ async function enrichBatchWithGemini(batch, fieldLabel) {
     });
     if (!res.ok) {
       const body = await res.text().catch(() => '');
-      throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 160)}`);
+      throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 400)}`);
     }
     const json = await res.json();
     const text = json?.candidates?.[0]?.content?.parts?.[0]?.text ?? '[]';
