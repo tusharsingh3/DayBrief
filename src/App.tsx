@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { ArticleModal } from './components/ArticleModal';
 import { FieldPickerModal } from './components/FieldPickerModal';
+import { PriorityBadge } from './components/PriorityBadge';
 import type { Article, FieldFeed, MetaData, SortMode } from './types';
 import {
   formatRelativeTime,
@@ -478,19 +479,7 @@ export function App() {
                   )}
 
                   <div className="mt-2 flex flex-wrap items-center gap-2 text-[11.5px]">
-                    {item.priority === 'critical' ? (
-                      <span className="rounded-md bg-rose-100 px-1.5 py-0.5 font-semibold tracking-wide text-rose-700 uppercase dark:bg-rose-950 dark:text-rose-300">
-                        Critical
-                      </span>
-                    ) : item.priority === 'high' ? (
-                      <span className="rounded-md bg-amber-100 px-1.5 py-0.5 font-semibold tracking-wide text-amber-800 uppercase dark:bg-amber-950 dark:text-amber-300">
-                        High
-                      </span>
-                    ) : (
-                      <span className="rounded-md bg-stone-100 px-1.5 py-0.5 font-medium tracking-wide text-stone-500 uppercase dark:bg-stone-800/70 dark:text-stone-400">
-                        Normal
-                      </span>
-                    )}
+                    <PriorityBadge priority={item.priority} />
                     {item.fields.map((fid) => (
                       <span
                         key={fid}
