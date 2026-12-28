@@ -1,6 +1,6 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "e3e33df0b0a1",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn how to build a back-to-top button that improves navigation without covering content.",
+      "tldr": [
+        "Long menu pages and product lists benefit from a back-to-top button.",
+        "The button should be implemented carefully to avoid covering page content."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "87faaa3e6324",
@@ -32,7 +40,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discover how AI can be leveraged to review UI code before deployment.",
+      "tldr": [
+        "AI is effective at generating UI code for applications.",
+        "It can also serve as a useful tool for reviewing existing code."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "df060b1673a7",
@@ -48,7 +64,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understand interface constraints when Pinterest greys out publish buttons for long titles.",
+      "tldr": [
+        "Pinterest greys out the Publish button when pin titles exceed 100 characters.",
+        "Encountered while building a small browser tool for year-in-review cards."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f2bb1284666c",
@@ -64,7 +88,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reduce user drop-off by cutting sharing friction on personal quizzes.",
+      "tldr": [
+        "Most personal quiz sites lose half their players before the first question.",
+        "Friction was successfully cut to under 60 seconds."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ba3cc5cf5653",
@@ -80,7 +112,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identify hidden UX friction points that silently drop e-commerce conversions.",
+      "tldr": [
+        "Conversion rate dips are often blamed on ad targeting rather than checkout issues.",
+        "Online checkouts can silently drop conversions without obvious errors."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d2b00d12282f",
@@ -96,7 +136,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Balance visual clarity and tactile feedback in casual mobile games.",
+      "tldr": [
+        "Casual ASMR care games rely on predictable, tactile step-by-step interactions.",
+        "Design considerations focus heavily on compact Android devices."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d6a4433a9c88",
@@ -112,7 +160,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Avoid relying solely on single-number health scores and learn to read crawls properly.",
+      "tldr": [
+        "Audit tools often lead developers into a trap with one big colored health score.",
+        "An audit score is a high-level summary rather than a precise diagnostic tool."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "15fb454fd150",
@@ -128,7 +184,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Streamline website evaluations using a standardized one-page UX audit template.",
+      "tldr": [
+        "Includes 20 checks and a card format for each identified problem.",
+        "Features a 0 to 4 scoring system and a completed example to follow."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2bb958cf93a4",
@@ -144,7 +208,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Repurpose old tablets into dedicated family organizer screens using React Native.",
+      "tldr": [
+        "Designed for families wanting to utilize an old iPad sitting in a drawer.",
+        "Built for the 'Haven' family organizer application."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "fd5092606102",
@@ -160,7 +232,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improve lead form completion rates by replacing confusing placeholders with proper labels.",
+      "tldr": [
+        "Many small business forms use grey placeholder text inside boxes instead of labels.",
+        "This practice can confuse users halfway through filling out lead forms."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4160614bc521",
@@ -176,7 +256,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examine precise interaction metrics like tap slop and brightness range for utility apps.",
+      "tldr": [
+        "Features a mirror app built with four specific controls.",
+        "Utilizes a 280 ms double-tap, 12 px tap slop, and 280 px brightness range."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1c05c804688d",
@@ -192,7 +280,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Run a quick triage before committing to a costly dashboard redesign.",
+      "tldr": [
+        "A 15-minute triage process helps evaluate dashboards prior to a redesign.",
+        "Post structure and drafting were assisted by AI."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "46f633eba34a",
@@ -208,7 +304,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Treat meme generation as a legibility and UX challenge rather than pure art.",
+      "tldr": [
+        "Built an AI meme tool to explore underlying product complexities.",
+        "Discovered that almost none of the difficulty lies in the image itself."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0c092c869b02",
@@ -224,7 +328,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Leverage autocomplete attributes to reduce mobile form abandonment.",
+      "tldr": [
+        "Typing on a mobile device is slow and leads to form abandonment.",
+        "Proper autocomplete attributes allow phones to auto-fill lead forms."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "94446a953f86",
@@ -240,7 +352,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Design privacy-focused experiences with frictionless drafting and engaging scroll stories.",
+      "tldr": [
+        "Targeted at users writing down vivid dreams in the middle of the night.",
+        "Features no-signup drafts and a four-act scroll story design."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "944a2bf3eae8",
@@ -256,7 +376,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Simplify game map rendering using a single PNG and custom zoom math instead of tile servers.",
+      "tldr": [
+        "Traditional game maps rely on complex tile servers and zoom pyramids.",
+        "This approach uses one PNG image and 54 points with custom zoom math."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "91794859a9d7",
@@ -272,7 +400,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understand how a single configuration number prevents face-swapping errors in AI editors.",
+      "tldr": [
+        "Users often get unexpected results when uploading photos to AI photo editors.",
+        "A single number determines whether img2img swaps faces incorrectly."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f58cb3d9de67",
@@ -288,7 +424,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Increase service bookings by streamlining customer confirmation flows into single taps.",
+      "tldr": [
+        "Booking forms get drivers into the diary, but reminders drive actual attendance.",
+        "Designed to let drivers confirm service reminders in a single tap."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ac6d3e32b76e",
@@ -304,7 +448,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Prevent state leaking across recipes by choosing between index-keyed and recipe-keyed state.",
+      "tldr": [
+        "Examines an ingredient checklist bug where state leaks across different recipes.",
+        "Simulated and tested across 30 distinct recipes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0b8fd929a781",
@@ -320,7 +472,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recognize user misconceptions about AI writing tools and plagiarism checks.",
+      "tldr": [
+        "Tested an AI writing tool with a roommate to observe real-world assumptions.",
+        "The user mistakenly believed the tool automatically checked for plagiarism."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6067298c206e",
@@ -336,7 +496,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Test product retention by simulating customers with limited patience.",
+      "tldr": [
+        "Functional demos can still feel wrong when tested against real user patience.",
+        "Traditional tests indicate what is broken rather than when users lose interest."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f0ce979b6d1a",
@@ -352,7 +520,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Uncover unexpected edge cases in policy readers through multilingual user inputs.",
+      "tldr": [
+        "A first-time user asked a question in Hindi about cashing out funds.",
+        "The query exposed a hidden bug within the application's policy reader."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c1f56d330197",
@@ -368,7 +544,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explore playful desktop interactions through creative animated software demos.",
+      "tldr": [
+        "Features a desktop tiger named Nala built for a 30-second product demo.",
+        "The character catches mouse pointers and playfully steals words."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6c3fe96712cd",
@@ -384,7 +568,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflect on the evolution of AI tools and user interactions since 2023.",
+      "tldr": [
+        "Compares current AI capabilities with the state of ChatGPT in 2023.",
+        "Examines how users query and interact with conversational AI models."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a072ae3aaad0",
@@ -400,7 +592,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ensure sale banners handle expiration gracefully instead of breaking when the timer hits zero.",
+      "tldr": [
+        "Many sale banners calculate deadlines dynamically using simple timestamp additions.",
+        "Highlights the importance of planning what happens when the countdown expires."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0053d8611d4f",

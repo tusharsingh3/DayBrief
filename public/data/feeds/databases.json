@@ -1,6 +1,6 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "eccccda0e52a",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn the ordered troubleshooting steps when Postgres unexpectedly performs sequential scans instead of using indexes.",
+      "tldr": [
+        "Queries that should use indices sometimes execute sequential scans.",
+        "A step-by-step checklist helps diagnose why Postgres skips your index."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "645f8ed3f36f",
@@ -32,7 +40,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Elysium CMS 0.10 introduces a self-hosted headless CMS workflow allowing non-developer editors to approve extensions.",
+      "tldr": [
+        "Elysium CMS is a self-hosted headless CMS designed for non-developer editors.",
+        "Version 0.10 lets editors view extension descriptions and approve them."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "34f262a8b5c2",
@@ -48,7 +64,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Master SQL joins easily using restaurant table analogies, clear diagrams, and practical query result comparisons.",
+      "tldr": [
+        "VisuaLeaf provides clear diagrams and query results for SQL joins.",
+        "Compares INNER, LEFT, RIGHT, FULL OUTER, and CROSS JOIN using two restaurant tables."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b6e70e4c4b75",
@@ -62,11 +86,18 @@
       "fields": [
         "databases"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Prevent silent production downtime by identifying seven common PostgreSQL migration lock traps with safe SQL examples.",
+      "tldr": [
+        "PostgreSQL migrations can pass staging quickly but freeze production unexpectedly.",
+        "Identifies seven migration lock traps and provides safe before-and-after SQL fixes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4572506c76ee",
@@ -82,7 +113,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understand how SQL JOINs combine rows from multiple tables to determine your final query results.",
+      "tldr": [
+        "A SQL JOIN combines rows from two separate tables into a single result.",
+        "The specific join type determines which exact rows appear in the output."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4469d43a843d",
@@ -98,7 +137,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Implement vector search capabilities in MongoDB using integrated AI embedding providers.",
+      "tldr": [
+        "Covers MongoDB Vector Search implementation alongside AI embedding providers.",
+        "Addresses real-world support and database ticketing scenarios."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "79123928582c",
@@ -114,7 +161,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Choosing UUID v7 over v4 for database primary keys optimizes row locality thanks to timestamp prefixes.",
+      "tldr": [
+        "Recommend UUID v7 for most new database primary keys.",
+        "Timestamp prefixes keep newly inserted rows close to each other in storage."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "880bf8608913",
@@ -130,7 +185,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Navidog simplifies database maintenance by offering portable SQL dumps without DEFINER and a clean stop button.",
+      "tldr": [
+        "Large SQL dumps over slow remote tunnels often lack easy cancellation.",
+        "Navidog introduces portable SQL dumps without DEFINER and a responsive stop control."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2e2e065c0321",
@@ -144,9 +207,17 @@
       "fields": [
         "databases"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Unicode normalization differences between client and database can cause duplicate accounts and empty search results.",
+      "tldr": [
+        "iOS keyboards sent NFD unicode while web forms sent NFC, causing string mismatches in Postgres.",
+        "The silent text comparison bug let customers pass KYC twice and hid user data."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "959f2c515401",
@@ -162,7 +233,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigate why an idle job queue unexpectedly executed millions of updates over a short period.",
+      "tldr": [
+        "A background worker with minimal manual tasks became a heavy database client.",
+        "The idle queue unexpectedly ran 2.3 million UPDATE statements in six days."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "843582faf4b5",
@@ -178,7 +257,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Be cautious with SQL formatters, as automated whitespace adjustments can sometimes alter query behavior.",
+      "tldr": [
+        "SQL formatters are meant to modify whitespace exclusively.",
+        "Analyzing 1,279 queries revealed cases where formatting changed query execution."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "446acc23e633",
@@ -192,9 +279,17 @@
       "fields": [
         "databases"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Secure your Supabase Vault secrets by avoiding overly permissive grants and wrapper functions that expose public keys.",
+      "tldr": [
+        "Supabase Vault encrypts secrets, but bad grants or wrapper functions can leak them.",
+        "Local testing demonstrates how public keys can inadvertently expose secure secrets."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "65fb5e501495",
@@ -210,7 +305,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyze complex concurrency pitfalls where database locks succeed but application-level race conditions still cause duplicate sales.",
+      "tldr": [
+        "A theatre ticket system sold the same seat twice despite an active lock.",
+        "Presents a real-world concurrency puzzle to identify the underlying system culprit."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4351a7992032",
@@ -226,7 +329,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explore architectural patterns for building custom columnar in-memory databases backed by Amazon S3 storage.",
+      "tldr": [
+        "Extends previous work on columnar, in-memory data stores written in Go.",
+        "Details the design of an in-memory database backed directly by S3."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a799b0ad3413",
@@ -242,7 +353,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recognize the operational tipping points when growing businesses must transition away from using spreadsheets.",
+      "tldr": [
+        "Spreadsheets are foundational tools for nearly all early-stage small businesses.",
+        "Explores indicators that show when a business has outgrown spreadsheet workflows."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "77fa91f69a4e",
@@ -258,7 +377,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Pagination bugs involving SQL OFFSET can cause skipped records if concurrent deletions occur.",
+      "tldr": [
+        "Paged reads in Memos could miss records if rows were deleted at the exact wrong time.",
+        "Identifies the root cause and provides a deterministic test to catch OFFSET pagination bugs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "aaee82af6f78",
@@ -274,7 +401,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn which Postgres indexing strategy works best for Laravel JSON columns when dealing with specific query patterns.",
+      "tldr": [
+        "Tested 1M rows comparing GIN indexes and expression indexes on Laravel JSON columns in Postgres.",
+        "Addressed issues with skipped GIN indexes on nested path queries and text-compare bugs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "88cf3fb1b26f",
@@ -290,7 +425,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Data quality analysis of 26,722 recipe ingredient lines reveals that half of all amount fields are empty.",
+      "tldr": [
+        "Analyzed 26,722 actual ingredient lines within a recipe application.",
+        "Discovered that half of the recorded amount fields were completely empty."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "881df94b652d",
@@ -306,7 +449,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discover how Apache TsFile extends beyond Apache IoTDB to serve the broader time-series data ecosystem.",
+      "tldr": [
+        "Apache TsFile serves as the underlying time-series file format for Apache IoTDB.",
+        "The format's utility and ecosystem value extend well beyond its parent project."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "aa565bd54e2e",
@@ -322,7 +473,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identify how ORM lazy loading causes the N+1 query problem and learn how to optimize excessive database roundtrips.",
+      "tldr": [
+        "A single page rendering 100 rows generated 201 individual database queries.",
+        "Explains how lazy loading hides the N+1 problem and when to use eager loading."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "eaaa9e06c957",
@@ -338,7 +497,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Plan realistic timelines and practices for migrating enterprise database infrastructure from Oracle to PostgreSQL on Azure.",
+      "tldr": [
+        "Companies planning to leave Oracle face wide variance in migration duration estimates.",
+        "Explores how to build a structured Oracle-to-PostgreSQL migration practice on Azure."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7bcc222474be",
@@ -354,7 +521,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Determine optimal PostgreSQL connection pool sizes based on empirical hardware measurements rather than generic advice.",
+      "tldr": [
+        "Identifies why identical connection pool tests yield conflicting results across different machines.",
+        "Demonstrates how to choose the correct pool size using direct application measurements."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "71004b99e6ea",
@@ -370,7 +545,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understand the root causes of the PostgreSQL 25006 error when executing write operations inside read-only transactions.",
+      "tldr": [
+        "Tested across PostgreSQL 17 and 18 to isolate the common 'cannot execute INSERT in a read-only transaction' error.",
+        "Explains how to differentiate standbys from read-only settings and why SET commands fail."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d96c380fea7f",
@@ -386,7 +569,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Securely grant AI assistants like Claude Code read-only database visibility without exposing master connection credentials.",
+      "tldr": [
+        "Allows Claude Code to inspect failed database operations without sharing root passwords.",
+        "Originally published on nuclr.dev to improve developer debugging workflows."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "95dbe8d346c2",
@@ -400,9 +591,17 @@
       "fields": [
         "databases"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A high Redis cache hit rate can create a false sense of security while leaving your primary database completely overloaded.",
+      "tldr": [
+        "A checkout dashboard displaying a 99% Redis hit rate can still leave the underlying database at full capacity.",
+        "Highlights the discrepancy between cache metrics and actual database load limits."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7d92ae062911",
@@ -418,7 +617,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the root cause of the ORA-08103 error during concurrent DDL and query operations on Oracle 26ai.",
+      "tldr": [
+        "Investigates the ORA-08103 'object no longer exists' error in Oracle Database Free 26ai.",
+        "Tests mid-scan query behavior while running DDL commands like TRUNCATE and MOVE ONLINE."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "31d97e007fd8",
@@ -432,9 +639,17 @@
       "fields": [
         "databases"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how open transactions can cause fast Postgres schema migrations to lock tables and cause downtime.",
+      "tldr": [
+        "Adding a Postgres column is instant unless an open transaction blocks it.",
+        "Testing 12 common migrations under live traffic revealed unexpected downtime risks."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "184ce3cca9dd",
@@ -450,7 +665,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines the hidden complexity of user data deletion across foreign keys, soft deletes, and backups.",
+      "tldr": [
+        "Analyzes a single deletion request from UI button down to the database backups.",
+        "Covers foreign keys, soft delete leaks, anonymisation, and tombstones."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5637d2c772a5",
@@ -466,7 +689,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses race conditions in net-30 wholesale ordering systems when enforcing credit limits.",
+      "tldr": [
+        "Explores concurrency challenges in 'buy now, pay in 30 days' wholesale models.",
+        "Examines managing credit limits when multiple orders are placed simultaneously."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9c87e3355a4e",
@@ -482,7 +713,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details the replacement of DuckDB-WASM's Parquet extension with hyparquet for offline CSP apps.",
+      "tldr": [
+        "Replaces the Parquet extension in DuckDB-WASM with hyparquet.",
+        "Aims to improve local-first, zero-upload developer tools in the browser."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "215e5255167a",
@@ -498,7 +737,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a comprehensive guide to choosing the right index type among PostgreSQL's six built-in options.",
+      "tldr": [
+        "Maps out the six built-in PostgreSQL index types for developers.",
+        "Helps diagnose slow queries to determine the appropriate index selection."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4cb99f7c5589",
@@ -514,7 +761,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains why PostgreSQL chooses sequential scans over available indexes due to stats, predicates, and heap fetches.",
+      "tldr": [
+        "Examines why Postgres might bypass a valid index in favor of a sequential scan.",
+        "Diagnoses selectivity, stale statistics, mismatched predicates, and heap fetches."
+      ],
+      "aiEnriched": true
     }
   ]
 }

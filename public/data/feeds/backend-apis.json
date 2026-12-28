@@ -1,6 +1,6 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "060114bb1b67",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores privacy considerations when designing targeted messaging for family voice notes.",
+      "tldr": [
+        "Family voice notes carry personal and private content.",
+        "Not every message is intended for the entire household."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "55d47b12591e",
@@ -32,7 +40,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights subtle Go struct conversion bugs involving omitempty, zero values, and time.Time.",
+      "tldr": [
+        "Generating Go structs from JSON payloads takes seconds but hides bugs.",
+        "Issues involve omitempty tags, zero values, and time fields."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4dd17193356a",
@@ -48,7 +64,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares three different approaches to implementing cron jobs in Go with real outputs.",
+      "tldr": [
+        "Compares stdlib time.Ticker, robfig/cron, and persistent River jobs.",
+        "Includes real run outputs for each implementation method."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "57dfde052218",
@@ -62,9 +86,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Uncovers security flaws regarding insecure RSA keys in official passport-issuing certificates.",
+      "tldr": [
+        "Discovers security issues in certificate keys used by passport systems.",
+        "Highlights cryptographic implementation risks in government infrastructure."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2e2e065c0321",
@@ -78,9 +110,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how Unicode normalization mismatches caused KYC bypasses and data validation failures.",
+      "tldr": [
+        "iOS keyboards sent NFD Unicode while web forms sent NFC.",
+        "Postgres byte comparison failed, allowing customers to bypass KYC checks."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c88643450767",
@@ -96,7 +136,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows how package.json imports fields fix runtime path alias failures in Node.js and build tools.",
+      "tldr": [
+        "TypeScript path aliases often fail outside the editor at runtime.",
+        "The imports field in package.json resolves issues for Node, esbuild, and Vitest."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "20b8d2ea5ff1",
@@ -112,7 +160,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tracks changes to the OpenBSD base system and repository ports.",
+      "tldr": [
+        "Game of Trees has been moved into the OpenBSD base system.",
+        "The standalone port has been removed."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2eb995eadeb1",
@@ -128,7 +184,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A community discussion thread welcoming open conversation about weekly activities.",
+      "tldr": [
+        "Community members share what they are working on this week.",
+        "Reminds participants that it is acceptable to do nothing at all."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ab4cddde258c",
@@ -144,7 +208,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines edge cases in CSV file parsing that only appear when handling real client data.",
+      "tldr": [
+        "CSV imports often pass clean developer tests but fail on real files.",
+        "Highlights unexpected formatting issues found in client data exports."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5b665ca629df",
@@ -160,7 +232,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how Node.js AsyncLocalStorage propagates request context cleanly across asynchronous calls.",
+      "tldr": [
+        "Threads request-scoped data through async call chains without parameter drilling.",
+        "Manages request IDs, logged users, and trace spans cleanly."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c9ee0a0b4252",
@@ -176,7 +256,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details a data recovery process using backup schemas and task queues following an archive loss.",
+      "tldr": [
+        "A change resulted in the loss of six months of payload data.",
+        "Restored backups into a separate schema and repopulated via task queues."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a32cc8b66f51",
@@ -192,7 +280,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a comprehensive side-by-side comparison of four popular databases in Arabic.",
+      "tldr": [
+        "Compares PostgreSQL, MySQL, SQLite, and MongoDB.",
+        "Outlines data models, operational methods, strengths, and use cases."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ed52cc0c2cf4",
@@ -208,7 +304,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains database replication mechanics, lag issues, and read strategies in Arabic.",
+      "tldr": [
+        "Covers how primary databases send changes to replica nodes.",
+        "Explains replication lag and safe read practices for users."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1a6816a8f30d",
@@ -224,7 +328,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a visual cheat sheet explaining Kafka's foundational architecture concepts.",
+      "tldr": [
+        "Summarizes Kafka's four core ideas in a single flow diagram.",
+        "Covers topics, partitions, offsets, and consumer groups."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "fc225e357755",
@@ -240,7 +352,15 @@
       ],
       "priority": "normal",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes processing overhead differences between fast database queries and Node.js execution times.",
+      "tldr": [
+        "Compares a fast SQL query execution time against Node.js processing time.",
+        "Explores performance bottlenecks in backend request handling."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "29c8a8ce4ac3",
@@ -254,9 +374,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines the timeline and upgrade planning for the upcoming end of Node.js 22 support.",
+      "tldr": [
+        "Node.js 22 will stop receiving security fixes on April 30, 2027.",
+        "Provides guidance on safe migration plans and target versions."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4f96612e50b0",
@@ -272,7 +400,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares architectural insights and lessons learned from building a Buy Now, Pay Later platform.",
+      "tldr": [
+        "Outlines the initial phases of building a BNPL payment platform.",
+        "Discusses architectural challenges faced during early development."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a6e7b0a138e9",
@@ -286,9 +422,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifies six crucial API design decisions required for delivery app scalability under load.",
+      "tldr": [
+        "Focuses on API choices critical for scaling delivery platforms.",
+        "Designed to help apps survive initial user and driver growth."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "26d5bd53bfde",
@@ -304,7 +448,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses architectural trade-offs between REST APIs, webhooks, and scheduled syncs for CRMs.",
+      "tldr": [
+        "Explores real-time data synchronization between CRM systems and portals.",
+        "Compares REST APIs, webhooks, and scheduled batch jobs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "85b8815ffcc6",
@@ -320,7 +472,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses UI and backend reliability challenges in high-traffic chat applications.",
+      "tldr": [
+        "Examines chat reliability under heavy message volume loads.",
+        "Ensures critical interface actions remain accessible during spikes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "21c4d14e6093",
@@ -336,7 +496,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Features a hardware hacking project adding FM radio capabilities to the Game Boy.",
+      "tldr": [
+        "Introduces a custom FM radio cartridge built for the Game Boy.",
+        "Showcases retro hardware integration."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "85f80ac0256b",
@@ -350,9 +518,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how idempotency keys prevent duplicate financial charges in payment gateway APIs.",
+      "tldr": [
+        "Payment APIs like UPI can receive duplicate requests under poor networks.",
+        "Idempotency keys ensure transactions are processed safely only once."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "044d1a8329de",
@@ -368,7 +544,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates proper relational database schema design for handling school fee ledgers.",
+      "tldr": [
+        "Evolves a school fee module beyond a basic student balance column.",
+        "Improves SQL Server table design for financial tracking."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7ef0fda18596",
@@ -384,7 +568,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on three decades of personal experience working with Linux systems.",
+      "tldr": [
+        "Chronicles 30 years of working within the Linux ecosystem.",
+        "Shares long-term perspectives on operating systems and tools."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4b5af37754a8",
@@ -398,9 +590,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides developers on selecting between polling, bounded loops, and HMAC-secured webhooks for async tasks.",
+      "tldr": [
+        "Compares wait parameters, polling, and webhooks for async AI media tasks.",
+        "Explains HMAC verification and timeout recovery strategies."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2d50cb670685",
@@ -416,7 +616,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "It outlines architectural patterns for combining synchronous and asynchronous AI pipelines under a single API.",
+      "tldr": [
+        "Unifies synchronous LLMs and long-running media generation behind a schema-driven API.",
+        "Handles compatibility routes and prepaid USD billing models."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c44eae84fc87",
@@ -432,7 +640,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides quick troubleshooting steps for a common Nginx gateway error affecting Next.js, PM2, and Docker.",
+      "tldr": [
+        "Explains that a 502 error means Nginx received no usable response from the backend application.",
+        "Offers specific fixes for environments using Next.js, PM2, and Docker."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e3f931ae6bf3",
@@ -448,7 +664,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Simplifies Rust cross-compilation by eliminating heavy system dependencies like Docker or GCC.",
+      "tldr": [
+        "Cross-compiles portable Rust binaries without requiring Docker or GCC.",
+        "Removes the need for a preinstalled cross-compiler sysroot."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e20741bf313f",
@@ -464,7 +688,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how improper sitemap lastmod timestamps can cause search engines to ignore update signals.",
+      "tldr": [
+        "Generators often set lastmod to the exact time the sitemap was built.",
+        "Search engines stop trusting timestamps when every page changes daily."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "95d28ac19828",
@@ -480,7 +712,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifies a tricky ETIMEDOUT bug on Indian 5G networks during Cloudflare R2 uploads and its lightweight fix.",
+      "tldr": [
+        "Direct Cloudflare R2 uploads experienced silent ETIMEDOUT failures on Indian mobile networks.",
+        "Resolved using a 22-line zero-secret Worker deployed on a custom domain."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "931090fa4fb7",
@@ -496,7 +736,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fixes a data integrity bug in ERPNext where stock reposts skipped necessary ledger entries.",
+      "tldr": [
+        "Addresses an issue where a resumed stock repost finished too early.",
+        "Ensures stock valuation reposts no longer skip ledger entries."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d531caf03cf3",
@@ -512,7 +760,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how to build a lightweight, dependency-free background job queue using Node.js 24 and native SQLite.",
+      "tldr": [
+        "Builds a zero-dependency background job queue using node:sqlite.",
+        "Leverages Node.js 24 and native TypeScript for transactional task processing."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "25161bf0ca6f",
@@ -528,7 +784,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses real-world implementations and developments surrounding the CXL memory interconnect standard.",
+      "tldr": [
+        "Focuses on bringing Compute Express Link (CXL) technology into practical reality."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c15c34ef0fca",
@@ -544,7 +807,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the design and concepts behind the Dither programming language.",
+      "tldr": [
+        "Introduces the Dither programming language."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "95dbe8d346c2",
@@ -558,9 +828,17 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Warns backend engineers that high cache hit rates can mask severe underlying database capacity issues.",
+      "tldr": [
+        "A 99% Redis cache hit rate can still leave a database dangerously close to capacity.",
+        "Emphasizes looking beyond cache metrics to monitor true database load."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "51a830e9c2e4",
@@ -576,7 +854,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides advanced observability practices for payment rails using industrial control room design standards.",
+      "tldr": [
+        "Applies ISA-101 control room principles to payment infrastructure monitoring.",
+        "Uses rolling 72-hour baselines and decoupled error records to reduce alert fatigue."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ca258285d4ec",
@@ -592,7 +878,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses the history, patents, and technical standards behind classic MPEG multimedia formats.",
+      "tldr": [
+        "Examines multimedia patents covering MPEG-1, MPEG-2, and MPEG-4 Visual."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ef49ddc4c90a",
@@ -608,7 +901,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the technical intricacies of running Java on specialized or non-standard ARM hardware.",
+      "tldr": [
+        "Investigates the inner workings of an obscure hardware Java Virtual Machine on ARM."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "fa5bb7cd5707",
@@ -624,7 +924,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines subtle concurrent programming bugs related to false sharing across system memory hierarchies.",
+      "tldr": [
+        "Explores complex performance degradation caused by false sharing at a distance."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "53084d857203",
@@ -640,7 +947,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents a novel algorithmic approach to parsing JSON efficiently on GPUs using maps, monoids, and prefix scans.",
+      "tldr": [
+        "Introduces JSON Huang, an algorithm for parsing JSON data on GPUs.",
+        "Utilizes maps, monoids, and prefix scan operations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b27becc4f4d5",
@@ -656,7 +971,15 @@
       ],
       "priority": "normal",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tests whether designating Model Context Protocol (Model Context Protocol / MCP) tools as read-only truly secures backend databases.",
+      "tldr": [
+        "Explores building a read-only MCP server to verify backend security boundaries.",
+        "Investigates if read-only flags successfully prevent unintended database modifications."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "995d396526e7",
@@ -672,7 +995,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Historical leak of early operating system source code of interest to computing historians and developers.",
+      "tldr": [
+        "The source code for Windows 3.1 has been leaked online."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6935f5cc7559",
@@ -688,7 +1018,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores idempotency and system resilience by analyzing the real-world impact of background jobs executing twice.",
+      "tldr": [
+        "Discusses system behavior and financial impact when background tasks run multiple times.",
+        "Highlights the critical need for proper idempotency safeguards in ecommerce apps."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9544241178be",
@@ -702,9 +1040,16 @@
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reports new cryptographic collision attacks against SHA-512, with implications for data security.",
+      "tldr": [
+        "Details newly discovered collision attacks targeting the SHA-512 hash function."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "18ac9562055d",
@@ -720,7 +1065,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on the evolving state of software engineering and the changing nature of writing code.",
+      "tldr": [
+        "An opinion piece discussing the changing landscape and future outlook of coding."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f4605bf85003",
@@ -736,7 +1088,14 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares developer experiences testing the Jujutsu (jj) version control system.",
+      "tldr": [
+        "Details hands-on impressions and workflow adventures trying out the JJ VCS."
+      ],
+      "aiEnriched": true
     }
   ]
 }

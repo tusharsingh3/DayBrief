@@ -1,6 +1,6 @@
 {
   "fieldId": "space",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "e674f1bd60bc",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights ongoing astronomical research surrounding the James Webb Space Telescope's Little Red Dots.",
+      "tldr": [
+        "Research on JWST's Little Red Dots increased significantly over the past year.",
+        "The discoveries continue to shape modern space research and news."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "09f632eeb319",
@@ -30,9 +38,17 @@
       "fields": [
         "space"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Crucial step for the Artemis III mission to test the SLS rocket for hydrogen leaks on the launch pad.",
+      "tldr": [
+        "NASA is rolling out the 'short stack' Artemis III SLS rocket to the launch pad.",
+        "The rollout supports a fueling test to monitor for potential hydrogen leaks."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d884a8a05f27",
@@ -48,7 +64,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Showcases a notable atmospheric optical phenomenon captured over Manitoba for astronomy enthusiasts.",
+      "tldr": [
+        "Features the Astronomy Picture of the Day for December 28, 2026.",
+        "Highlights a Moon Corona, Halo, and Arcs observed over Manitoba."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "908b42877351",
@@ -64,7 +88,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents a geographical satellite image feature resembling a number as part of a countdown.",
+      "tldr": [
+        "Features a satellite view of the Bear River valley merging with tributaries.",
+        "The natural geographic formation resembles the number four along the Utah-Wyoming border."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "88ef60b6de61",
@@ -80,7 +112,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Commemorates the historical discovery of the infamous Allan Hills 84001 Mars meteorite in Antarctica.",
+      "tldr": [
+        "Marks the anniversary of the discovery of Mars meteorite Allan Hills 84001.",
+        "The meteorite was originally found in Antarctica on December 27, 1984."
+      ],
+      "aiEnriched": true
     }
   ]
 }

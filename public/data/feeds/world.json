@@ -1,22 +1,38 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
-      "id": "4f078d6dacb7",
-      "title": "US strikes Cuba: What we know so far",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T12:30:11.000Z",
-      "summary": "",
-      "excerpt": "",
+      "id": "0f37b9472c2f",
+      "title": "Former diplomat at the U.S. embassy in Havana discusses the U.S. strikes on Cuba",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba",
+      "source": "NPR World",
+      "publishedAt": "2026-12-28T12:57:54.000Z",
+      "summary": "NPR's Leila Fadel speaks with Jeffrey DeLaurentis, who served as chief of mission at the U.S. embassy in Havana from 2015 to 2017, about the U.S. strikes on Cuba.",
+      "excerpt": "NPR's Leila Fadel speaks with Jeffrey DeLaurentis, who served as chief of mission at the U.S. embassy in Havana from 2015 to 2017, about the U.S. strikes on Cuba.",
       "score": 0,
       "fields": [
         "world"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "priority": "critical",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+          "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
+        }
+      ],
+      "whyItMatters": "Former U.S. diplomats analyze the geopolitical fallout and motivations behind the sudden U.S. military strikes on Cuba.",
+      "tldr": [
+        "NPR spoke with former U.S. chief of mission Jeffrey DeLaurentis.",
+        "Discussion focused on the recent U.S. military strikes against Cuba."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4a29f4e016f5",
@@ -30,11 +46,18 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A direct U.S. military strike on a Havana naval facility marks a major escalation in regional tensions.",
+      "tldr": [
+        "President Trump confirmed the U.S. struck a naval facility in Havana.",
+        "The action follows days of speculation regarding potential military intervention."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c2ec393aea9e",
@@ -48,11 +71,18 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "U.S. military action against Cuba combined with major tech enforcement actions signals broad geopolitical and economic shifts.",
+      "tldr": [
+        "President Trump stated the strike eliminated Cuba's drone and missile program.",
+        "Megaspeed faces charges over alleged illegal chip transfers."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c107fe9fb041",
@@ -66,9 +96,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Eyewitness accounts confirm direct military impacts in Havana following sudden U.S. precision strikes.",
+      "tldr": [
+        "Residents in Havana reported hearing drones and feeling explosions.",
+        "Donald Trump confirmed the execution of a precision strike on the country."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c9a771a1d374",
@@ -82,9 +120,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Hospital generator failures due to fuel shortages put vulnerable patients at immediate risk amid ongoing Gaza attacks.",
+      "tldr": [
+        "Israeli attacks on Gaza resulted in one death.",
+        "Fuel shortages shut off generators at two main enclave hospitals."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d9174d62160d",
@@ -98,9 +144,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "International condemnation of the U.S. attack on Cuba highlights deepening global diplomatic divides over sovereignty.",
+      "tldr": [
+        "World governments and bodies reacted strongly to the U.S. military attack on Cuba.",
+        "Strikes were condemned as violations of international law and sovereignty."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7bcc4ba38064",
@@ -114,9 +168,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Chemistry professor Radomir Saicic's victory marks a significant political leadership shift in Serbia.",
+      "tldr": [
+        "Radomir Saicic won a decisive first-round victory in Serbia's presidential election.",
+        "The outcome caps a major change of power in the country."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a0eabf88adb8",
@@ -132,7 +194,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Lawmakers continue pushing for legislative guardrails to address the rapid advancement of artificial intelligence.",
+      "tldr": [
+        "Senator Bernie Sanders called for urgent guardrails on AI.",
+        "He urged the US Congress to pass an immediate regulation bill."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ad7814d03081",
@@ -146,9 +216,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The Kremlin's sharp rebuke of the U.S. strike on Cuba escalates diplomatic friction between Washington and Moscow.",
+      "tldr": [
+        "The Kremlin condemned the US strike on Cuba as unprovoked.",
+        "Kremlin aide Yuri Ushakov labeled the military action unprecedented."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "3c442ee91374",
@@ -164,7 +242,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ousted leader Sheikh Hasina's persistence from exile highlights ongoing political instability in Bangladesh.",
+      "tldr": [
+        "Sheikh Hasina vowed to return to Bangladesh despite facing a death sentence.",
+        "The 79-year-old former prime minister remains in exile."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2f1dec5093b5",
@@ -179,8 +265,24 @@
         "world"
       ],
       "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Former diplomat at the U.S. embassy in Havana discusses the U.S. strikes on Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba"
+        }
+      ],
+      "whyItMatters": "Reviewing historical tensions provides crucial context for understanding the recent sudden military escalation between the U.S. and Cuba.",
+      "tldr": [
+        "U.S.-Cuba ties severed after Fidel Castro's 1959 revolution.",
+        "Relations span decades of conflict from the Bay of Pigs to recent air strikes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "237317d881d9",
@@ -196,7 +298,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Patrick Mahomes led the Chiefs to victory during an unprecedented stretch of holiday NFL scheduling.",
+      "tldr": [
+        "Patrick Mahomes inspired the Kansas City Chiefs to win over the San Francisco 49ers.",
+        "The NFL featured games on five consecutive days over Christmas."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "704da69c51b0",
@@ -210,9 +320,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Official condemnation from Cuban diplomats abroad emphasizes the severe international fallout from the U.S. strikes.",
+      "tldr": [
+        "Cuba's ambassador to Qatar strongly condemned the US attack.",
+        "The ambassador labeled the military strikes on Cuba a crime."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "025c25e50b6a",
@@ -226,9 +344,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Escalating conflict in Yemen continues to devastate local purchasing power and business survival.",
+      "tldr": [
+        "Consumers cut spending and businesses suffer as Yemen's war escalates.",
+        "Basic goods and services have been pushed out of reach for many."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "3154cda9c355",
@@ -244,7 +370,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Geographical and economic data breakdowns help contextualize Cuba's position following the U.S. strikes.",
+      "tldr": [
+        "Maps and charts break down Cuba's people, economy, and leadership.",
+        "The analysis highlights the island's long feud with Washington following strikes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ffe140594f41",
@@ -260,7 +394,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Flares thrown onto the court disrupted the Turkish women’s cup final, causing chaotic scenes.",
+      "tldr": [
+        "A basketball court was set on fire by flares during a Turkish cup final.",
+        "The match in Kocaeli province descended into chaos on Sunday."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4c68a6ea79b6",
@@ -276,7 +418,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analysis indicates the Cuba strike was preceded by mounting security rhetoric between Washington and Havana.",
+      "tldr": [
+        "Frank Gardner notes the Cuba strike did not come out of nowhere.",
+        "Cuba had recently accused the US of dangerously framing it as a security threat."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "574d1101d31c",
@@ -290,9 +440,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Taiwan's sharp rejection of Trump's remarks underscores ongoing sensitivities surrounding its sovereignty and separate identity.",
+      "tldr": [
+        "Taiwan rejected erroneous remarks after Trump called it part of China.",
+        "The Foreign Ministry emphasized that its identity is separate from China."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "3eeaa4614f69",
@@ -306,11 +464,18 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Sudan's decision to recall its ambassador and close a border crossing signals mounting diplomatic friction with Ethiopia.",
+      "tldr": [
+        "Sudan recalled its ambassador to Ethiopia amid escalating border tensions.",
+        "Plans were announced to shut the Gallabat-Metema border crossing."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "56ce11e9a82c",
@@ -324,9 +489,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Visual confirmation of smoke and explosions over Cuba highlights the immediate physical impact of the U.S. military strike.",
+      "tldr": [
+        "Smoke and explosions were observed above Cuba following US strikes.",
+        "The incident marks a major military escalation on the island."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5fb0a309ed8f",
@@ -340,9 +513,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "President Trump's stance on AI chip exports reflects ongoing tensions between national security policies and trade relations with China.",
+      "tldr": [
+        "Donald Trump stated he will not sign a bill tightly limiting AI chip exports.",
+        "He argued the bill would damage US-China relations while allowing it to proceed."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "61a4b96793c8",
@@ -360,7 +541,8 @@
       "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
-        "3 sources"
+        "3 sources",
+        "ai"
       ],
       "relatedSources": [
         {
@@ -373,7 +555,13 @@
           "title": "US launches strike against Cuba, Trump says",
           "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
         }
-      ]
+      ],
+      "whyItMatters": "Conflicting justifications between Washington and Havana over the Havana airstrikes raise fears of wider regional escalation.",
+      "tldr": [
+        "Trump stated the US launched a precision strike to eliminate drone and missile programs.",
+        "Cuba condemned the attack as unjustified while seeking to avoid escalation."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7e54c5f25370",
@@ -387,9 +575,17 @@
       "fields": [
         "world"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Radomir Saicic's presidential victory ends a long political era in Serbia following strong student backing.",
+      "tldr": [
+        "Anticorruption candidate Radomir Saicic was elected Serbia's president.",
+        "The victory ends Aleksandar Vucic's long grip on power."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "20aa23e6268c",
@@ -405,7 +601,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Political analysis explores the underlying strategic motives driving Netanyahu's domestic political maneuvers.",
+      "tldr": [
+        "Analysis examines the political motivations behind Netanyahu's approach.",
+        "The goal targets the new government while avoiding new elections."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d4df80c19e06",
@@ -421,7 +625,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigation into the Beirut factory explosions points to an accidental chemical reaction rather than external attack.",
+      "tldr": [
+        "A Hezbollah MP stated a chemical reaction caused explosions in Beirut's Dahiyeh.",
+        "The incident occurred at a local shoe factory."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "336a1314a23f",
@@ -583,6 +795,22 @@
       "publishedAt": "2026-12-28T06:31:39.000Z",
       "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
       "excerpt": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "17afab96b08f",
+      "title": "Red rebellion: Fans protest as United climb off bottom of table",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T05:19:36.000Z",
+      "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
+      "excerpt": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
       "score": 0,
       "fields": [
         "world"

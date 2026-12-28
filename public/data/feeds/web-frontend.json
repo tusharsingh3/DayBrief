@@ -1,6 +1,6 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "f753fc89c3cc",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Community engagement project seeking a virtual currency name for CrowdWide.",
+      "tldr": [
+        "Building CrowdWide as a community platform for earning and spending virtual currency.",
+        "Seeking suggestions to properly name the in-platform currency."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "83fdc39e4ce7",
@@ -33,8 +41,15 @@
       "priority": "high",
       "priorityScore": 6,
       "priorityReasons": [
-        "critical signal"
-      ]
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "Addresses a critical DoS security vulnerability (CVE-2026-142612) missing in Laravel 11.",
+      "tldr": [
+        "Laravel 11 lacked the fix for the TrimStrings DoS vulnerability.",
+        "A backport solution using a small middleware and traffic cap solves the issue."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "78b574aca599",
@@ -50,7 +65,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Creative web toy demonstration utilizing Three.js and Workers KV.",
+      "tldr": [
+        "Built a 3D snow-night web toy called Lantern Alley.",
+        "Features sealed letters that remain locked until midnight."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "959f2c515401",
@@ -66,7 +89,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights unexpected database query overhead from background worker idle states.",
+      "tldr": [
+        "An idle background worker executed 2.3 million UPDATEs in six days.",
+        "The inactive worker turned out to be the busiest database client."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "26e1ddde7e55",
@@ -82,7 +113,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains a common JavaScript timing pitfall involving asynchronous callbacks in setInterval.",
+      "tldr": [
+        "setInterval fires strictly on the clock without waiting for async callbacks.",
+        "This can lead to overlapping executions if the async task takes longer than the interval."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "84755df2520d",
@@ -96,9 +135,17 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Software supply chain attacks via third-party breaches remain a top threat vector.",
+      "tldr": [
+        "Apps can be secure locally yet still get breached through supply chain vulnerabilities.",
+        "Third-party compromises represent one of the biggest threats to organizations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a9b97b6cffcb",
@@ -114,7 +161,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes Playwright locator stability and fragility across 37 test websites.",
+      "tldr": [
+        "Tested how different Playwright locators break when web elements change.",
+        "Demonstrates how certain locator strategies can produce false test results."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "18ab92ee7af2",
@@ -130,7 +185,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores multi-agent AI workflows for automated code refactoring and quality checks.",
+      "tldr": [
+        "An AI agent was tasked with fixing 232 accessibility issues in a Next.js blog.",
+        "A second AI agent reviewed and rejected most of the first agent's code."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "eb1e74065d7e",
@@ -146,7 +209,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates browser-memory processing for multi-gigabyte MBOX files.",
+      "tldr": [
+        "Parsing massive Google Takeout .mbox exports inside a browser tab requires streaming techniques.",
+        "Converts multi-GB mail archives into searchable PDFs directly in browser memory."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "497e97bb5b2f",
@@ -162,7 +233,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Deep dive into C# performance optimization using CollectionsMarshal.AsSpan to avoid struct copying.",
+      "tldr": [
+        "Foreach loops over a List of structs implicitly copy every element.",
+        "CollectionsMarshal.AsSpan avoids these copies and permits safe in-place mutation."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "34cf11f7cdc0",
@@ -178,7 +257,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "JSON parsing optimization technique using early-bail readers for webhook routing.",
+      "tldr": [
+        "Standard parsers index entire JSON bodies just to read a single top-level field.",
+        "Using Utf8JsonReader to bail early significantly optimizes webhook parsing performance."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f295ca3f28a7",
@@ -194,7 +281,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces Array.fromAsync for cleanly collecting streams without manual loops.",
+      "tldr": [
+        "Array.fromAsync converts async iterables or streams into arrays in a single awaited call.",
+        "Eliminates the need for writing manual push loops for paginated APIs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "85f80ac0256b",
@@ -208,9 +303,17 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Idempotency keys are essential to prevent double-charging users on financial APIs like UPI.",
+      "tldr": [
+        "Payment APIs risk duplicate calls and double-charging if retries occur.",
+        "Implementing idempotency keys safely ensures requests are only processed once."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4403566cc47c",
@@ -226,7 +329,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Practical Nginx configuration to mitigate high server load from aggressive AI web crawlers.",
+      "tldr": [
+        "AI crawlers accounted for 80% of traffic, spiking server CPU usage to 100%.",
+        "A custom Nginx setup successfully resolved the traffic bottleneck."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6415d4cf34d3",
@@ -242,7 +353,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Advises founders on validating app ideas with real users before writing code.",
+      "tldr": [
+        "Many applications are built without finding active users or market demand.",
+        "Outlines essential validation steps founders should take prior to development."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7d1ee11d5877",
@@ -256,9 +375,17 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Malicious code disguised as AI agent skills poses active supply chain risks.",
+      "tldr": [
+        "Fake agent skills have been detected climbing rankings on skills registries.",
+        "Developers must audit external agent capabilities carefully before installation."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9851a7104f25",
@@ -274,7 +401,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Handy quick-reference guide for constructing curl commands for API requests.",
+      "tldr": [
+        "Covers methods, headers, JSON bodies, authentication, and necessary curl flags.",
+        "Serves as a fast way to test APIs or share bug reproduction steps."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f13efa3cba8e",
@@ -290,7 +425,15 @@
       ],
       "priority": "normal",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Advanced React engineering tutorial building a real-world EV charging dashboard.",
+      "tldr": [
+        "Applies core React primitives beyond basic introductory tutorials.",
+        "Focuses on architectural patterns for complex dashboard states."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f8296b7851cd",
@@ -304,9 +447,17 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights critical checkout flow vulnerabilities discovered during pre-launch audits.",
+      "tldr": [
+        "A read-only audit of a paid web service checkout uncovered 23 priority-zero issues.",
+        "Identifies four distinct recurring patterns behind the payment vulnerabilities."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c9c891e44580",
@@ -322,7 +473,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "SEO audit reveals widespread absence of return-policy schema on Shopify and SaaS sites.",
+      "tldr": [
+        "Audited 28 Shopify and SaaS sites for ChatGPT and Perplexity readiness.",
+        "Found that 100% of reachable stores missed crucial return-policy schema data."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "bd3b544fdea4",
@@ -338,7 +497,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Retrospective personal essay tracing technological evolution from cassette tapes to AI.",
+      "tldr": [
+        "Reflects on personal and industry milestones from Apple's founding in 1976.",
+        "Traces the generational shift in computing up to modern artificial intelligence."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2b8e427f4474",
@@ -354,7 +521,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses common CSV export bugs caused by unescaped commas breaking row formatting.",
+      "tldr": [
+        "Dashboards exporting limited rows can face formatting breaks when commas appear in data.",
+        "Highlights rules for robust data serialization in slow dashboard exports."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1e3c6275d65a",
@@ -368,9 +543,17 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Comprehensive 2027 comparison of database and backend platforms Supabase, Firebase, and Turso.",
+      "tldr": [
+        "Compares Supabase, Firebase, and Turso across database design and pricing.",
+        "Provides code examples and clear project recommendations for each tool."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "51e020eb15e0",
@@ -386,7 +569,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Technical deep dive into building a transparent GIF89a and LZW encoder from scratch in JS.",
+      "tldr": [
+        "Created a custom LZW encoder and transparent GIF generator in vanilla JavaScript.",
+        "Built to support 2D sprite handling requirements for SpriteForge."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "af00a784babd",
@@ -402,7 +593,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Personal developer project introduction aimed at solving note organization and retrieval.",
+      "tldr": [
+        "Built a custom note-taking application named MarkVault to fix personal search friction.",
+        "Designed to streamline the process of finding previously written notes."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0d3b2db3d5c4",

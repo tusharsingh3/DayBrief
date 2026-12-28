@@ -1,6 +1,6 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "35654073ee8c",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proposes a UK climate service to create green jobs and address youth unemployment.",
+      "tldr": [
+        "Ministers are urged to back a new UK climate and nature service.",
+        "The scheme aims to tackle the climate crisis and provide AI-proof jobs for youth."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1e003f5ca31f",
@@ -32,7 +40,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores how local sporting venues and stadiums can generate clean energy and boost health.",
+      "tldr": [
+        "Sporting stadiums have the capacity to generate clean energy.",
+        "Utilizing these venues can also provide local jobs and improve public health."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "893f210d41dd",
@@ -46,9 +62,17 @@
       "fields": [
         "climate"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights global devastation from unprecedented extreme weather events in 2026.",
+      "tldr": [
+        "Communities worldwide faced fatal extreme weather and fires driven by climate change.",
+        "The events followed what has been recorded as the hottest summer yet."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1785f038f44f",
@@ -62,9 +86,17 @@
       "fields": [
         "climate"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details the severe impacts of extreme weather and drought on UK wildlife in 2026.",
+      "tldr": [
+        "A new report details how heat and storms devastated wildlife across England, Wales, and Northern Ireland.",
+        "Despite the damage, the year also brought thrilling wildlife sightings in parks and gardens."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "56ee6fe1db19",
@@ -78,9 +110,17 @@
       "fields": [
         "climate"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines how a super El Niño event drastically reshaped landscapes and weather on the US west coast.",
+      "tldr": [
+        "A super El Niño fueled extreme weather and unpredictable oceans across the US west.",
+        "Impacts include crumbling mansions, destroyed piers, and the return of an ephemeral lake."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0936cea37f6a",
@@ -97,8 +137,15 @@
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Suggests architectural redesigns for electricity pylons to overcome rural opposition in Australia.",
+      "tldr": [
+        "New transmission lines face growing opposition from rural communities in Australia.",
+        "Architects argue that redesigning the look of the electricity grid could ease public resistance."
+      ],
+      "aiEnriched": true
     }
   ]
 }

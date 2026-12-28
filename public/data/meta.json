@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,10 +7,10 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 431,
-  "criticalCount": 4,
-  "highCount": 10,
-  "aiEnrichedCount": 0,
+  "totalItems": 432,
+  "criticalCount": 14,
+  "highCount": 46,
+  "aiEnrichedCount": 204,
   "fields": [
     {
       "id": "ai-ml",
@@ -99,8 +99,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": false,
-          "error": "This operation was aborted"
+          "ok": true,
+          "count": 0
         },
         {
           "name": "Dev.to",
@@ -122,8 +122,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": false,
-          "error": "This operation was aborted"
+          "ok": true,
+          "count": 0
         },
         {
           "name": "Dev.to",
@@ -145,8 +145,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": false,
-          "error": "This operation was aborted"
+          "ok": true,
+          "count": 0
         },
         {
           "name": "Dev.to",
@@ -168,8 +168,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": false,
-          "error": "This operation was aborted"
+          "ok": true,
+          "count": 0
         },
         {
           "name": "BleepingComputer",
@@ -214,8 +214,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": false,
-          "error": "This operation was aborted"
+          "ok": true,
+          "count": 0
         },
         {
           "name": "Dev.to",
@@ -279,7 +279,7 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 48,
+      "count": 49,
       "sources": [
         {
           "name": "BBC World",
@@ -289,7 +289,7 @@
         {
           "name": "NPR World",
           "ok": true,
-          "count": 7
+          "count": 8
         },
         {
           "name": "Al Jazeera",
@@ -389,7 +389,7 @@
         {
           "name": "BBC Sport",
           "ok": true,
-          "count": 37
+          "count": 36
         },
         {
           "name": "ESPN Top",

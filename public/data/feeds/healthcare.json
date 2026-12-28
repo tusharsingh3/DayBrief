@@ -1,6 +1,6 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "49a2bc67737e",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Local charities continue to secure small funding boosts for community befriending services.",
+      "tldr": [
+        "Omega in Shrewsbury received a £3,000 grant.",
+        "The funding supports the pen pal befriending service."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6dc9c30425c9",
@@ -32,7 +40,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Retrospective audio features highlight human interest stories covered over the past year.",
+      "tldr": [
+        "BBC podcasts reflected on remarkable personal journeys.",
+        "Stories feature tales of triumph and joy heard throughout the year."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "27bf6a4094e7",
@@ -46,9 +62,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Immigration enforcement actions have created secondary psychological distress for healthcare providers.",
+      "tldr": [
+        "ICE raids on immigrant communities have disrupted healthcare access.",
+        "A new study reveals doctor distress over treating fearful patients."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1c61197d58df",
@@ -64,7 +88,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Year-end profiles celebrate inspiring individuals making positive contributions to health and society.",
+      "tldr": [
+        "Profiles include a teenage menstrual educator.",
+        "Features a health worker who persisted despite losing his salary."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f38d7d33d522",
@@ -78,9 +110,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Researchers are exploring whether popular metabolic drugs could double as anti-aging treatments.",
+      "tldr": [
+        "GLP-1s already combat obesity, diabetes, and heart disease.",
+        "Experts debate if they might serve as anti-aging drugs for healthy people."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "55538a8d3bee",
@@ -96,7 +136,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Advocates argue that insurance coverage should recognize specific hormonal conditions as medical necessities.",
+      "tldr": [
+        "PCOS is now referenced as PMOS by some advocates.",
+        "Electrolysis therapy for hirsutism is still classified as cosmetic by insurers."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "164bdca40b02",
@@ -110,9 +158,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outdated American health policies are reportedly hindering the adoption of crucial HIV prevention tools.",
+      "tldr": [
+        "HIV prevention is allegedly held back by US health policy.",
+        "Critics say policy fails to keep pace with biopharmaceutical innovation."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "92a14da7d600",
@@ -126,9 +182,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New state regulations are expanding consumer genetic privacy protections against insurance discrimination.",
+      "tldr": [
+        "California law extends genetic privacy to life and disability insurance.",
+        "The rule takes effect on January 1, closing federal policy gaps."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c9ae5b93d26d",
@@ -142,9 +206,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Industry analysts highlight key digital health trajectories to monitor moving forward.",
+      "tldr": [
+        "Insurance coverage policy remains a major telehealth trend.",
+        "Other focus areas include marketing shifts and the role of AI."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9022a4b8ddeb",
@@ -160,7 +232,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Media retrospectives offer insight into standout journalism produced over the past year.",
+      "tldr": [
+        "STAT staffers share their favorite stories of 2026.",
+        "The feature highlights standout reporting they wish they had written."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "131b2bc60cff",
@@ -174,9 +254,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Rising alcohol-related illness rates among older adults are placing increased strain on hospital resources.",
+      "tldr": [
+        "Alcohol-related liver disease surged in over-60s in England.",
+        "NHS analysis shows treatment is up over a third since pre-pandemic levels."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4cc88245fbc9",
@@ -192,7 +280,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Experts warn that a lack of physical play among children could impact long-term health outcomes.",
+      "tldr": [
+        "Parents are urged to swap screens for balls and bats.",
+        "Children are missing movement skills vital for long-term health."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "01c621e71ba5",
@@ -208,7 +304,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Regional health initiatives are emphasizing the need to study long-term community wellbeing.",
+      "tldr": [
+        "Kate Wright is engaging with different communities.",
+        "The effort is part of the Island of Longevity project."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "10f7e8a0f2a0",
@@ -224,7 +328,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Patients continue to cross borders to access specialized private care for conditions like endometriosis.",
+      "tldr": [
+        "Yoganshi Bhatt traveled to India for medical treatment.",
+        "She is seeking care at a hospital specializing in women's health."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5a3b93d83b4f",
@@ -238,9 +350,17 @@
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The escalating Ebola outbreak in Congo continues to record mounting fatalities.",
+      "tldr": [
+        "Confirmed Ebola cases in Congo have topped 14,000.",
+        "The Health Ministry reported 7,066 deaths since May."
+      ],
+      "aiEnriched": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-28T13:00:20.838Z",
+  "updatedAt": "2026-12-28T13:03:12.775Z",
   "items": [
     {
       "id": "b7617a662f80",
@@ -16,7 +16,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn how to connect a Flutter app on a physical device to localhost services over Wi-Fi.",
+      "tldr": [
+        "Connects Flutter on a real phone to localhost over encrypted Wi-Fi",
+        "Targets local development with FastAPI and Ollama"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "9a70d7ee6fb2",
@@ -32,7 +40,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reclaim iPhone storage locally without paying for recurring subscription cleaner apps.",
+      "tldr": [
+        "Addresses frequent 'iPhone Storage Almost Full' warnings",
+        "Avoids costly weekly subscription cleaner apps"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c210c78fe638",
@@ -48,7 +64,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explore practical field service app workflows for managing newly acquired leads.",
+      "tldr": [
+        "Focuses on a Flutter queue of leads ready for job assignment",
+        "Aids in selecting the right field service app tools"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "7202689b44d2",
@@ -64,7 +88,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Troubleshoot subscription receipt syncing issues in AI membership mobile applications.",
+      "tldr": [
+        "Investigates why AI apps prompt for payment after a successful transaction",
+        "Provides steps to reproduce and fix receipt verification errors"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "141a8823abbd",
@@ -80,7 +112,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understand silent SMS messages and how Type 0 network communications operate invisibly.",
+      "tldr": [
+        "Explains Type 0 messages that never display on your phone screen",
+        "Details background network messaging mechanics"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c43cf6e9680c",
@@ -96,7 +136,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Apply least-privilege principles to mobile audio apps like bedside sound analyzers.",
+      "tldr": [
+        "Discusses privacy concerns for phones left on bedside tables overnight",
+        "Argues why sound analyzers strictly require only microphone access"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b9ce82235a2c",
@@ -112,7 +160,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fix iOS background location tracking interruptions that occur when device screens lock.",
+      "tldr": [
+        "Solves tracking stops when a driver locks their screen",
+        "Ensures continuous route drawing in iOS background states"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "d2b00d12282f",
@@ -128,7 +184,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Balance visual clarity and haptic feedback when designing compact Android ASMR games.",
+      "tldr": [
+        "Focuses on tactile, step-by-step interactions in casual ASMR care games",
+        "Optimizes visual clarity for compact Android screens"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "72b7b3f58654",
@@ -144,7 +208,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Validate mobile app ideas using App Store search demand data and keyword comparisons.",
+      "tldr": [
+        "Analyzes 68 App Store searches to compare niche categories",
+        "Demonstrates search demand metrics using practical examples"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b06fa7fcc55e",
@@ -160,7 +232,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explore offline-first synchronization strategies for multi-user family shared apps.",
+      "tldr": [
+        "Solves small-data multi-user sync problems for family calendars and lists",
+        "Maintains offline-first capabilities across multiple devices"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1b9addb50ecf",
@@ -174,9 +254,17 @@
       "fields": [
         "mobile"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Track upcoming App Store and Google Play policy deadlines over the next 90 days.",
+      "tldr": [
+        "Aggregates store policy deadlines across help docs and news posts",
+        "Covers requirements for the next 30, 60, and 90 days"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e5578242bc92",
@@ -192,7 +280,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Manage component structure and handle near-duplicate UI elements in server-driven architectures.",
+      "tldr": [
+        "Addresses near-duplicate UI rows in server-driven implementations",
+        "Improves API-driven mobile component design"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "94ea7ed521f1",
@@ -208,7 +304,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fix the common Flutter runtime error involving state updates after widget disposal.",
+      "tldr": [
+        "Provides solutions for the 'setState() called after dispose()' error",
+        "Improves state management stability in Flutter applications"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "e248f5af80eb",
@@ -224,7 +328,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyze measurement data from thousands of cooking steps inside a recipe application.",
+      "tldr": [
+        "Examines 14,818 Korean cooking steps from 2,447 recipes",
+        "Measures common cooking durations, temperatures, and techniques"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5e9472adc3f1",
@@ -240,7 +352,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Prevent mobile layout issues like tiny text and sideways scrolling by adding missing meta tags.",
+      "tldr": [
+        "Fixes shrunken desktop views on mobile browsers from social ads",
+        "Highlights essential viewport meta tags for responsive web pages"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4b0eba041996",
@@ -256,7 +376,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ship web apps built with Vite or Next.js to the iOS App Store without needing a Mac.",
+      "tldr": [
+        "Enables Windows and Linux developers to launch web apps on iOS",
+        "Covers privacy info, Xcode CI, and App Store submission workflows"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "5e0899ae049a",
@@ -270,9 +398,17 @@
       "fields": [
         "mobile"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Resolve Google Play Console subscription rejections related to currency display differences.",
+      "tldr": [
+        "Fixes Google Play billing rejections for indie and Capacitor apps",
+        "Targets Billing 9.1.0 and R8 configuration issues"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4160614bc521",
@@ -288,7 +424,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examine precise touch controls and UI metrics implemented in a minimal mobile mirror app.",
+      "tldr": [
+        "Breaks down 280 ms double-tap and 12 px tap slop configurations",
+        "Details brightness range implementation from source code"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "88cf3fb1b26f",
@@ -304,7 +448,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Review data insights from over 26,000 ingredient lines in a mobile recipe database.",
+      "tldr": [
+        "Analyzes data patterns across 26,722 recipe ingredient lines",
+        "Measures completeness and formatting trends in mobile cooking apps"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "6bbaed63cf40",
@@ -320,7 +472,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understand screen geometry and pixel scaling for zoom previews on 1080p mobile displays.",
+      "tldr": [
+        "Analyzes 432 stream pixels stretched across a 1080p screen",
+        "Explains 2x zoom button geometry in mirror preview interfaces"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "286371f4a7c5",
@@ -336,7 +496,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Inspect the underlying database structure and contents of a multi-category recipe app.",
+      "tldr": [
+        "Examines public recipe tables containing 2,447 dishes",
+        "Measures data distribution across 5 application categories"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "50b896db0f28",
@@ -352,7 +520,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Evaluate the possibility of an even lower-cost entry model in Apple's Mac desktop lineup.",
+      "tldr": [
+        "Analyzes the impact of Apple's $499/$599 M4 Mac mini pricing",
+        "Discusses market demand for cheaper desktop hardware options"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "66147e048e99",
@@ -368,7 +544,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Access free exclusive DJ mixes on Apple Music Club during New Year's Eve without a subscription.",
+      "tldr": [
+        "Apple Music Club is airing 12 exclusive DJ mixes",
+        "Available to stream live for free without an active subscription"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "0bb32152db80",
@@ -384,7 +568,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn a quick five-minute evaluation checklist to determine if a website genuinely requires a rebuild.",
+      "tldr": [
+        "Provides a rapid assessment method before quoting site redesigns",
+        "Identifies key indicators for determining when a rebuild is necessary"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "690bc05c7663",
@@ -400,7 +592,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Simulate how using a smartphone screen as a ring light affects facial illumination and color temperature.",
+      "tldr": [
+        "Evaluates a 6.5-inch screen edge acting as an 8 lux ring light",
+        "Measures the impact of 3 color temperature simulation tones"
+      ],
+      "aiEnriched": true
     },
     {
       "id": "245567e17696",
