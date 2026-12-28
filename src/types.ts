@@ -52,9 +52,19 @@ export interface Article {
   aiEnriched?: boolean;
 }
 
+export interface FieldBrief {
+  signature?: string;
+  headline: string;
+  overview: string;
+  keyPoints: string[];
+  sources: { name: string; url: string }[];
+  generatedAt: string;
+}
+
 export interface FieldFeed {
   fieldId: string;
   updatedAt: string;
+  brief?: FieldBrief;
   items: Article[];
 }
 

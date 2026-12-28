@@ -294,11 +294,117 @@ async function fetchSource(source, cutoffMs) {
   throw new Error(`Unknown source type: ${source.type}`);
 }
 
+async function callGeminiJson(prompt) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const maxAttempts = 3;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 35_000);
+    try {
+      const res = await fetch(url, {
+        method: 'POST',
+        signal: controller.signal,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            responseMimeType: 'application/json',
+            temperature: 0.2,
+          },
+        }),
+      });
+      if ((res.status === 429 || res.status === 503) && attempt < maxAttempts) {
+        await new Promise((r) => setTimeout(r, attempt * 2500));
+        continue;
+      }
+      if (!res.ok) {
+        const body = await res.text().catch(() => '');
+        throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 400)}`);
+      }
+      const json = await res.json();
+      const text = json?.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
+      return JSON.parse(text);
+    } catch (err) {
+      if (attempt < maxAttempts && (err?.name === 'AbortError' || /429|503/.test(String(err?.message)))) {
+        await new Promise((r) => setTimeout(r, attempt * 2500));
+        continue;
+      }
+      throw err;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+}
+
+async function generateFieldBrief(fieldLabel, items, existingBrief) {
+  const top = [...items]
+    .sort((a, b) => {
+      const rank = (p) => (p === 'critical' ? 2 : p === 'high' ? 1 : 0);
+      return rank(b.priority) - rank(a.priority) || (b.score ?? 0) - (a.score ?? 0) || Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+    })
+    .slice(0, 12);
+
+  if (top.length < 2) return null;
+
+  const signature = createHash('sha1').update(top.map((t) => t.id).join(',')).digest('hex').slice(0, 12);
+  if (existingBrief?.signature === signature && existingBrief?.overview) {
+    return existingBrief;
+  }
+
+  const payload = top.map((it) => ({
+    title: it.title,
+    source: it.source,
+    summary: (it.whyItMatters || it.summary || '').slice(0, 220),
+    priority: it.priority || 'normal',
+  }));
+
+  const prompt = [
+    `You are the editor writing "Today's Brief" for DayBrief (a concise 24-hour news reader).`,
+    `Field: ${fieldLabel}.`,
+    `Synthesize the top developments below into ONE original, cohesive 60-second briefing in your own crisp editorial voice. Do not invent facts outside the input.`,
+    `Return a single JSON object with these exact keys:`,
+    `- headline (string, sharp editorial headline summarizing today's main theme, under 90 chars)`,
+    `- overview (string, 2-3 tight sentences connecting the biggest stories)`,
+    `- keyPoints (array of 3 or 4 crisp factual bullets, each under 120 chars)`,
+    ``,
+    `Stories:`,
+    JSON.stringify(payload),
+  ].join('\n');
+
+  const parsed = await callGeminiJson(prompt);
+  if (!parsed || typeof parsed.overview !== 'string') return existingBrief ?? null;
+
+  const seenSources = new Map();
+  for (const it of top) {
+    if (!seenSources.has(it.source)) {
+      seenSources.set(it.source, { name: it.source, url: it.url });
+    }
+    if (seenSources.size >= 6) break;
+  }
+
+  return {
+    signature,
+    headline: typeof parsed.headline === 'string' && parsed.headline.trim()
+      ? parsed.headline.trim()
+      : `${fieldLabel} — last 24 hours`,
+    overview: parsed.overview.trim(),
+    keyPoints: Array.isArray(parsed.keyPoints)
+      ? parsed.keyPoints.map((k) => String(k).trim()).filter(Boolean).slice(0, 4)
+      : [],
+    sources: [...seenSources.values()],
+    generatedAt: new Date().toISOString(),
+  };
+}
+
 async function loadExistingEnrichment(fieldId) {
   const cache = new Map();
+  let existingBrief = null;
   try {
     const raw = await readFile(path.join(FEEDS_DIR, `${fieldId}.json`), 'utf8');
     const parsed = JSON.parse(raw);
+    if (parsed.brief && parsed.brief.overview) {
+      existingBrief = parsed.brief;
+    }
     for (const item of parsed.items ?? []) {
       if (item.aiEnriched && item.id) {
         cache.set(item.id, {
@@ -312,7 +418,7 @@ async function loadExistingEnrichment(fieldId) {
   } catch {
     // first run or unreadable cache
   }
-  return cache;
+  return { cache, existingBrief };
 }
 
 async function enrichBatchWithGemini(batch, fieldLabel) {
@@ -338,48 +444,23 @@ async function enrichBatchWithGemini(batch, fieldLabel) {
     JSON.stringify(payload),
   ].join('\n');
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 35_000);
-  try {
-    const res = await fetch(url, {
-      method: 'POST',
-      signal: controller.signal,
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          responseMimeType: 'application/json',
-          temperature: 0.2,
-        },
-      }),
-    });
-    if (!res.ok) {
-      const body = await res.text().catch(() => '');
-      throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 400)}`);
+  const parsed = await callGeminiJson(prompt);
+  const map = new Map();
+  if (Array.isArray(parsed)) {
+    for (const entry of parsed) {
+      if (!entry?.id) continue;
+      const prio =
+        entry.priority === 'critical' || entry.priority === 'high' || entry.priority === 'normal'
+          ? entry.priority
+          : 'normal';
+      const tldr = Array.isArray(entry.tldr)
+        ? entry.tldr.map((b) => String(b).trim()).filter(Boolean).slice(0, 3)
+        : [];
+      const whyItMatters = typeof entry.whyItMatters === 'string' ? entry.whyItMatters.trim() : '';
+      map.set(String(entry.id), { priority: prio, whyItMatters, tldr, aiEnriched: true });
     }
-    const json = await res.json();
-    const text = json?.candidates?.[0]?.content?.parts?.[0]?.text ?? '[]';
-    const parsed = JSON.parse(text);
-    const map = new Map();
-    if (Array.isArray(parsed)) {
-      for (const entry of parsed) {
-        if (!entry?.id) continue;
-        const prio =
-          entry.priority === 'critical' || entry.priority === 'high' || entry.priority === 'normal'
-            ? entry.priority
-            : 'normal';
-        const tldr = Array.isArray(entry.tldr)
-          ? entry.tldr.map((b) => String(b).trim()).filter(Boolean).slice(0, 3)
-          : [];
-        const whyItMatters = typeof entry.whyItMatters === 'string' ? entry.whyItMatters.trim() : '';
-        map.set(String(entry.id), { priority: prio, whyItMatters, tldr, aiEnriched: true });
-      }
-    }
-    return map;
-  } finally {
-    clearTimeout(timer);
   }
+  return map;
 }
 
 async function main() {
@@ -463,7 +544,7 @@ async function main() {
 
   for (const field of config.fields) {
     const rawItems = fieldItemsMap.get(field.id) ?? [];
-    const existingCache = await loadExistingEnrichment(field.id);
+    const { cache: existingCache, existingBrief } = await loadExistingEnrichment(field.id);
 
     const items = rawItems.map((item) => {
       const tok = titleTokens(item.title);
@@ -534,10 +615,28 @@ async function main() {
       if (item.aiEnriched) aiEnrichedTotal++;
     }
 
+    let brief = existingBrief;
+    if (GEMINI_API_KEY) {
+      try {
+        brief = await generateFieldBrief(field.label, items, existingBrief);
+      } catch (err) {
+        console.warn(`  ! Brief [${field.id}]: ${err.message}`);
+      }
+    }
+
     totalItems += items.length;
     await writeFile(
       path.join(FEEDS_DIR, `${field.id}.json`),
-      JSON.stringify({ fieldId: field.id, updatedAt: new Date(nowMs).toISOString(), items }, null, 2)
+      JSON.stringify(
+        {
+          fieldId: field.id,
+          updatedAt: new Date(nowMs).toISOString(),
+          ...(brief ? { brief } : {}),
+          items,
+        },
+        null,
+        2
+      )
     );
 
     const metaField = metaFields.find((m) => m.id === field.id);
@@ -546,7 +645,7 @@ async function main() {
       const hi = items.filter((i) => i.priority !== 'normal').length;
       const aiCount = items.filter((i) => i.aiEnriched).length;
       console.log(
-        `[${field.id}] ${items.length} items (${okCount}/${metaField.sources.length} ok, ${hi} high+, ${aiCount} ai)`
+        `[${field.id}] ${items.length} items (${okCount}/${metaField.sources.length} ok, ${hi} high+, ${aiCount} ai, brief:${brief ? 'yes' : 'no'})`
       );
       for (const s of metaField.sources) {
         if (!s.ok) console.warn(`  ! ${s.name}: ${s.error}`);

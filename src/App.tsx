@@ -13,10 +13,11 @@ import {
   X,
 } from 'lucide-react';
 import { ArticleModal } from './components/ArticleModal';
+import { BriefCard } from './components/BriefCard';
 import { FieldPickerModal } from './components/FieldPickerModal';
 import { PriorityBadge } from './components/PriorityBadge';
 import { SourceHealthModal } from './components/SourceHealthModal';
-import type { Article, FieldFeed, MetaData, SortMode } from './types';
+import type { Article, FieldBrief, FieldFeed, MetaData, SortMode } from './types';
 import {
   formatRelativeTime,
   loadJsonStorage,
@@ -44,6 +45,7 @@ function getInitialFields(meta: MetaData): string[] {
 export function App() {
   const [meta, setMeta] = useState<MetaData | null>(null);
   const [feeds, setFeeds] = useState<Record<string, Article[]>>({});
+  const [briefs, setBriefs] = useState<Record<string, FieldBrief | undefined>>({});
   const [customFeeds, setCustomFeeds] = useState<string[]>(() =>
     loadJsonStorage<string[]>(STORAGE_CUSTOM_FEEDS, [])
   );
@@ -145,15 +147,20 @@ export function App() {
     Promise.all(
       missing.map(async (id) => {
         const res = await fetch(`/data/feeds/${id}.json`);
-        if (!res.ok) return { id, items: [] as Article[] };
+        if (!res.ok) return { id, items: [] as Article[], brief: undefined as FieldBrief | undefined };
         const json = (await res.json()) as FieldFeed;
-        return { id, items: json.items };
+        return { id, items: json.items, brief: json.brief };
       })
     )
       .then((results) => {
         setFeeds((prev) => {
           const next = { ...prev };
           for (const r of results) next[r.id] = r.items;
+          return next;
+        });
+        setBriefs((prev) => {
+          const next = { ...prev };
+          for (const r of results) next[r.id] = r.brief;
           return next;
         });
       })
@@ -388,6 +395,20 @@ export function App() {
     setSelectedFields((prev) => prev.filter((f) => f !== id));
   };
 
+  const activeBrief = useMemo(() => {
+    if (savedOnly) return null;
+    if (activeFilterField !== 'all' && activeFilterField !== 'custom') {
+      const b = briefs[activeFilterField];
+      return b ? { fieldLabel: fieldMap.get(activeFilterField) ?? activeFilterField, brief: b } : null;
+    }
+    for (const id of selectedFields) {
+      if (briefs[id]) {
+        return { fieldLabel: fieldMap.get(id) ?? id, brief: briefs[id]! };
+      }
+    }
+    return null;
+  }, [savedOnly, activeFilterField, selectedFields, briefs, fieldMap]);
+
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
       <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-stone-50/90 backdrop-blur-md dark:border-stone-800/80 dark:bg-stone-950/90">
@@ -598,6 +619,10 @@ export function App() {
           <div className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700 dark:border-red-900/50 dark:bg-red-950/40 dark:text-red-300">
             {error}
           </div>
+        )}
+
+        {activeBrief && !loading && (
+          <BriefCard fieldLabel={activeBrief.fieldLabel} brief={activeBrief.brief} />
         )}
 
         {loading && !savedOnly ? (
