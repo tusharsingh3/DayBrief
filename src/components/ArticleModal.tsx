@@ -74,10 +74,10 @@ export function ArticleModal({
       aria-labelledby="article-modal-title"
     >
       <div
-        className="flex max-h-[88vh] w-full max-w-2xl flex-col overflow-hidden rounded-t-2xl border border-stone-200 bg-white shadow-2xl sm:rounded-2xl dark:border-stone-800 dark:bg-stone-900"
+        className="flex max-h-[55dvh] w-full max-w-2xl flex-col overflow-hidden rounded-t-2xl border border-stone-200 bg-white shadow-2xl sm:max-h-[75vh] sm:rounded-2xl dark:border-stone-800 dark:bg-stone-900"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center justify-between gap-3 border-b border-stone-200 px-5 py-3.5 dark:border-stone-800">
+        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-stone-200 px-5 py-3.5 dark:border-stone-800">
           <div className="flex min-w-0 items-center gap-2 text-xs text-stone-500 dark:text-stone-400">
             <span className="truncate font-semibold text-stone-800 dark:text-stone-200">
               {article.source}
@@ -125,7 +125,7 @@ export function ArticleModal({
           </div>
         </div>
 
-        <div className="overflow-y-auto px-5 py-5 sm:px-6 sm:py-6">
+        <div className="min-h-0 flex-1 overflow-y-auto px-5 py-5 sm:px-6 sm:py-6">
           <div className="mb-3 flex flex-wrap items-center gap-2">
             <PriorityBadge priority={article.priority} />
             {article.fields.map((fid) => (
@@ -224,7 +224,7 @@ export function ArticleModal({
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-stone-200 bg-stone-50 px-5 py-3 dark:border-stone-800 dark:bg-stone-950/60">
+        <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-stone-200 bg-stone-50 px-5 py-3 dark:border-stone-800 dark:bg-stone-950/60">
           <div className="flex items-center gap-2">
             <button
               type="button"
