@@ -150,6 +150,28 @@ export function ArticleModal({
             {article.title}
           </h2>
 
+          {article.whyItMatters && (
+            <div className="mt-4 rounded-xl border border-amber-200/80 bg-amber-50/70 px-3.5 py-2.5 text-[13.5px] leading-snug text-amber-950 dark:border-amber-900/60 dark:bg-amber-950/30 dark:text-amber-200">
+              <span className="mr-1.5 text-[10.5px] font-semibold tracking-wider text-amber-700 uppercase dark:text-amber-400">
+                Why it matters
+              </span>
+              {article.whyItMatters}
+            </div>
+          )}
+
+          {article.tldr && article.tldr.length > 0 && (
+            <div className="mt-4">
+              <div className="mb-1.5 text-[11px] font-semibold tracking-wider text-stone-400 uppercase dark:text-stone-500">
+                TL;DR
+              </div>
+              <ul className="list-disc space-y-1 pl-4 text-[14px] leading-relaxed text-stone-700 dark:text-stone-300">
+                {article.tldr.map((bullet, idx) => (
+                  <li key={idx}>{bullet}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           <div className="mt-4 space-y-3.5 text-[15px] leading-relaxed text-stone-700 dark:text-stone-300">
             {paragraphs.length > 0 ? (
               paragraphs.map((p, idx) => <p key={idx}>{p}</p>)

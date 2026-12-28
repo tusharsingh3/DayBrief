@@ -12,6 +12,9 @@ const FEEDS_DIR = path.join(OUT_DIR, 'feeds');
 const FETCH_TIMEOUT_MS = 12_000;
 const MAX_ITEMS_PER_FIELD = 60;
 const USER_AGENT = 'DayBriefBot/1.0 (+https://daybrief.tushar-singh.com)';
+const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_BATCH_SIZE = 25;
 
 const CRITICAL_KEYWORDS =
   /\b(cve-\d{4}-\d+|zero[- ]day|0[- ]day|rce|remote code execution|ransomware|data breach|major outage|global outage|critical vulnerability|actively exploited|supply[- ]chain attack)\b/i;
@@ -291,6 +294,94 @@ async function fetchSource(source, cutoffMs) {
   throw new Error(`Unknown source type: ${source.type}`);
 }
 
+async function loadExistingEnrichment(fieldId) {
+  const cache = new Map();
+  try {
+    const raw = await readFile(path.join(FEEDS_DIR, `${fieldId}.json`), 'utf8');
+    const parsed = JSON.parse(raw);
+    for (const item of parsed.items ?? []) {
+      if (item.aiEnriched && item.id) {
+        cache.set(item.id, {
+          priority: item.priority,
+          whyItMatters: item.whyItMatters || '',
+          tldr: Array.isArray(item.tldr) ? item.tldr : [],
+          aiEnriched: true,
+        });
+      }
+    }
+  } catch {
+    // first run or unreadable cache
+  }
+  return cache;
+}
+
+async function enrichBatchWithGemini(batch, fieldLabel) {
+  const payload = batch.map((it) => ({
+    id: it.id,
+    title: it.title,
+    source: it.source,
+    summary: (it.summary || it.excerpt || '').slice(0, 320),
+    score: it.score || 0,
+    sourcesCount: 1 + (it.relatedSources?.length ?? 0),
+  }));
+
+  const prompt = [
+    `You are an editor for DayBrief (a concise 24-hour news reader).`,
+    `Field: ${fieldLabel}.`,
+    `Classify each item strictly based on the provided title and summary. Return a JSON array with one object per item using these exact keys:`,
+    `- id (string, exact match from input)`,
+    `- priority ("critical" | "high" | "normal"): critical = active major outage/security flaw/global breaking shock; high = major release/acquisition/policy/market/breakthrough; normal = routine update/tutorial/opinion`,
+    `- whyItMatters (string, single crisp sentence under 160 chars, no fluff)`,
+    `- tldr (array of 2 or 3 short factual bullets, each under 110 chars; do not invent facts not in title/summary)`,
+    ``,
+    `Items:`,
+    JSON.stringify(payload),
+  ].join('\n');
+
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 35_000);
+  try {
+    const res = await fetch(url, {
+      method: 'POST',
+      signal: controller.signal,
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          responseMimeType: 'application/json',
+          temperature: 0.2,
+        },
+      }),
+    });
+    if (!res.ok) {
+      const body = await res.text().catch(() => '');
+      throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 160)}`);
+    }
+    const json = await res.json();
+    const text = json?.candidates?.[0]?.content?.parts?.[0]?.text ?? '[]';
+    const parsed = JSON.parse(text);
+    const map = new Map();
+    if (Array.isArray(parsed)) {
+      for (const entry of parsed) {
+        if (!entry?.id) continue;
+        const prio =
+          entry.priority === 'critical' || entry.priority === 'high' || entry.priority === 'normal'
+            ? entry.priority
+            : 'normal';
+        const tldr = Array.isArray(entry.tldr)
+          ? entry.tldr.map((b) => String(b).trim()).filter(Boolean).slice(0, 3)
+          : [];
+        const whyItMatters = typeof entry.whyItMatters === 'string' ? entry.whyItMatters.trim() : '';
+        map.set(String(entry.id), { priority: prio, whyItMatters, tldr, aiEnriched: true });
+      }
+    }
+    return map;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 async function main() {
   const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
   const nowMs = Date.now();
@@ -364,9 +455,16 @@ async function main() {
   let totalItems = 0;
   let criticalCount = 0;
   let highCount = 0;
+  let aiEnrichedTotal = 0;
+
+  if (!GEMINI_API_KEY) {
+    console.log('GEMINI_API_KEY not set — using heuristic priority scoring.');
+  }
 
   for (const field of config.fields) {
     const rawItems = fieldItemsMap.get(field.id) ?? [];
+    const existingCache = await loadExistingEnrichment(field.id);
+
     const items = rawItems.map((item) => {
       const tok = titleTokens(item.title);
       const relatedMap = new Map();
@@ -391,14 +489,50 @@ async function main() {
       }
       const relatedSources = [...relatedMap.values()].slice(0, 5);
       const p = computePriority(item, 1 + relatedSources.length);
-      if (p.priority === 'critical') criticalCount++;
-      else if (p.priority === 'high') highCount++;
+      const cached = existingCache.get(item.id);
       return {
         ...item,
         ...p,
+        ...(cached
+          ? {
+              priority: cached.priority,
+              whyItMatters: cached.whyItMatters,
+              tldr: cached.tldr,
+              aiEnriched: true,
+              priorityReasons: [...new Set([...p.priorityReasons, 'ai'])],
+            }
+          : {}),
         ...(relatedSources.length > 0 ? { relatedSources } : {}),
       };
     });
+
+    if (GEMINI_API_KEY) {
+      const pending = items.filter((it) => !it.aiEnriched);
+      for (let i = 0; i < pending.length; i += GEMINI_BATCH_SIZE) {
+        const batch = pending.slice(i, i + GEMINI_BATCH_SIZE);
+        try {
+          const enriched = await enrichBatchWithGemini(batch, field.label);
+          for (const it of batch) {
+            const e = enriched.get(it.id);
+            if (!e) continue;
+            it.priority = e.priority;
+            it.whyItMatters = e.whyItMatters;
+            it.tldr = e.tldr;
+            it.aiEnriched = true;
+            it.priorityReasons = [...new Set([...(it.priorityReasons ?? []), 'ai'])];
+          }
+        } catch (err) {
+          console.warn(`  ! Gemini [${field.id}] batch ${i / GEMINI_BATCH_SIZE + 1}: ${err.message}`);
+          break;
+        }
+      }
+    }
+
+    for (const item of items) {
+      if (item.priority === 'critical') criticalCount++;
+      else if (item.priority === 'high') highCount++;
+      if (item.aiEnriched) aiEnrichedTotal++;
+    }
 
     totalItems += items.length;
     await writeFile(
@@ -410,7 +544,10 @@ async function main() {
     if (metaField) {
       const okCount = metaField.sources.filter((s) => s.ok).length;
       const hi = items.filter((i) => i.priority !== 'normal').length;
-      console.log(`[${field.id}] ${items.length} items (${okCount}/${metaField.sources.length} ok, ${hi} high+)`);
+      const aiCount = items.filter((i) => i.aiEnriched).length;
+      console.log(
+        `[${field.id}] ${items.length} items (${okCount}/${metaField.sources.length} ok, ${hi} high+, ${aiCount} ai)`
+      );
       for (const s of metaField.sources) {
         if (!s.ok) console.warn(`  ! ${s.name}: ${s.error}`);
       }
@@ -424,11 +561,14 @@ async function main() {
     totalItems,
     criticalCount,
     highCount,
+    aiEnrichedCount: aiEnrichedTotal,
     fields: metaFields,
   };
 
   await writeFile(path.join(OUT_DIR, 'meta.json'), JSON.stringify(meta, null, 2));
-  console.log(`\nDone. ${totalItems} items (${criticalCount} critical, ${highCount} high) across ${config.fields.length} fields.`);
+  console.log(
+    `\nDone. ${totalItems} items (${criticalCount} critical, ${highCount} high, ${aiEnrichedTotal} ai-enriched) across ${config.fields.length} fields.`
+  );
 }
 
 main().catch((err) => {

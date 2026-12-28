@@ -20,6 +20,7 @@ export interface MetaData {
   totalItems: number;
   criticalCount?: number;
   highCount?: number;
+  aiEnrichedCount?: number;
   fields: FieldMeta[];
 }
 
@@ -46,6 +47,9 @@ export interface Article {
   priorityScore?: number;
   priorityReasons?: string[];
   relatedSources?: RelatedSource[];
+  whyItMatters?: string;
+  tldr?: string[];
+  aiEnriched?: boolean;
 }
 
 export interface FieldFeed {

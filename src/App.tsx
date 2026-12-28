@@ -696,9 +696,9 @@ export function App() {
                     </a>
                   </div>
 
-                  {item.summary && (
+                  {(item.whyItMatters || item.summary) && (
                     <p className="mt-1 line-clamp-2 text-[13.5px] leading-relaxed text-stone-600 dark:text-stone-400">
-                      {item.summary}
+                      {item.whyItMatters || item.summary}
                     </p>
                   )}
 
