@@ -1,7 +1,23 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "7fffa192ce45",
+      "title": "The initial stages of seafloor spreading are not necessarily hot",
+      "url": "https://phys.org/news/2026-12-stages-seafloor-necessarily-hot.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T13:00:01.000Z",
+      "summary": "A multi-institutional team that included researchers at AIST conducted high-precision reflection seismic surveys and measured crustal heat flow in the southern part of the Okinawa…",
+      "excerpt": "A multi-institutional team that included researchers at AIST conducted high-precision reflection seismic surveys and measured crustal heat flow in the southern part of the Okinawa Trough, demonstrating that seafloor spreading can proceed even when magmatic activity is limited. Details of these findings are published in the journal Progress in Earth and Planetary Science.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "4acd31f39aff",
       "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",

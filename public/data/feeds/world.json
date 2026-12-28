@@ -1,7 +1,59 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "4f078d6dacb7",
+      "title": "US strikes Cuba: What we know so far",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T12:30:11.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4a29f4e016f5",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-28T12:28:29.000Z",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "c2ec393aea9e",
+      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+      "source": "NPR World",
+      "publishedAt": "2026-12-28T12:24:34.000Z",
+      "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+      "excerpt": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.\n\n(Image credit: Adalberto Roque)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
     {
       "id": "c107fe9fb041",
       "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
@@ -49,24 +101,6 @@
       "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": []
-    },
-    {
-      "id": "4a29f4e016f5",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T11:41:32.000Z",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
     },
     {
       "id": "7bcc4ba38064",
@@ -427,8 +461,8 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-28T07:14:26.000Z",
-      "summary": "Cuban President Miguel Diaz-Canel says assault wounded one person as gov't says 'aggression violates international law'.",
-      "excerpt": "Cuban President Miguel Diaz-Canel says assault wounded one person as gov't says 'aggression violates international law'.",
+      "summary": "Cuban President Miguel Diaz-Canel says assault wounds one person as gov't says 'aggression violates international law'.",
+      "excerpt": "Cuban President Miguel Diaz-Canel says assault wounds one person as gov't says 'aggression violates international law'.",
       "score": 0,
       "fields": [
         "world"
@@ -549,22 +583,6 @@
       "publishedAt": "2026-12-28T06:31:39.000Z",
       "summary": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
       "excerpt": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "17afab96b08f",
-      "title": "Red rebellion: Fans protest as United climb off bottom of table",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T05:19:36.000Z",
-      "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
-      "excerpt": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
       "score": 0,
       "fields": [
         "world"

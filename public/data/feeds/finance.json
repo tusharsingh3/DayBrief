@@ -1,15 +1,15 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
     {
-      "id": "ee850fb75934",
-      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
-      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-28T12:16:00.000Z",
-      "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
-      "excerpt": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+      "id": "a3c8aaea9a04",
+      "title": "U.S. closes Cuba airspace to commercial flights after attack",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T13:00:02.000Z",
+      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "excerpt": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "score": 0,
       "fields": [
         "finance"
@@ -19,29 +19,11 @@
       "priorityReasons": []
     },
     {
-      "id": "2ff42141341d",
-      "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T12:14:32.000Z",
-      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
-    },
-    {
       "id": "a0e11766ee6f",
       "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
       "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T12:01:42.000Z",
+      "publishedAt": "2026-12-28T12:48:41.000Z",
       "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "excerpt": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
       "score": 0,
@@ -66,6 +48,72 @@
           "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
         }
       ]
+    },
+    {
+      "id": "0e85638bf746",
+      "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+      "url": "https://www.cnbc.com/2026/12/28/a-fintech-software-stock-lagged-in-2026-but-will-bounce-back-bank-of-america-says.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T12:39:50.000Z",
+      "summary": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
+      "excerpt": "SS&C Technologies has shed roughly 6% in 2026, but the stock could soon rebound, according to Bank of America.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "59140a722fde",
+      "title": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
+      "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T12:39:15.000Z",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2ff42141341d",
+      "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T12:37:58.000Z",
+      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "excerpt": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "ee850fb75934",
+      "title": "U.S. strikes Cuba. Why tech stocks were already falling.",
+      "url": "https://www.marketwatch.com/story/u-s-strikes-cuba-why-tech-stocks-were-already-falling-04261818?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T12:16:00.000Z",
+      "summary": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+      "excerpt": "Who will get chips now that U.S. restrictions look like they’re here to stay. Also, U.S. strikes on Cuba come as Wall Street kicks off its final trading week of 2026.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "c8e9350f63f2",

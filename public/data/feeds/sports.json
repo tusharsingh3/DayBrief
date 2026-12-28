@@ -1,7 +1,23 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "49b0c57b52c2",
+      "title": "One-handed grab among best plays from NFL Sunday",
+      "url": "https://www.bbc.co.uk/sport/american-football/videos/cwg55yl38qqvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T12:23:48.000Z",
+      "summary": "Baltimore Raven's Ja'Kobi Lane pulls off a brilliant one-handed catch, among the best plays in the NFL on Sunday.",
+      "excerpt": "Baltimore Raven's Ja'Kobi Lane pulls off a brilliant one-handed catch, among the best plays in the NFL on Sunday.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "08f56f85a170",
       "title": "Murphy pleased as in-form Ulster show 'ruthless' side",
@@ -58,70 +74,6 @@
       "publishedAt": "2026-12-28T10:48:42.000Z",
       "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
       "excerpt": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "7a64dd593354",
-      "title": "Six months into José Mourinho's new reign: Are Real Madrid any better?",
-      "url": "https://www.espn.com/football/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "source": "ESPN Top",
-      "publishedAt": "2026-12-28T10:40:25.000Z",
-      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "excerpt": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "0f1637777b04",
-      "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
-      "url": "https://www.espn.com/football/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-      "source": "ESPN Top",
-      "publishedAt": "2026-12-28T09:30:10.000Z",
-      "summary": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" to Chelsea supporters after the defender came on to loud boos from the away end in the Blues' 3-1 win…",
-      "excerpt": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" to Chelsea supporters after the defender came on to loud boos from the away end in the Blues' 3-1 win over Coventry City on Sunday.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "ebfc115dac83",
-      "title": "The biggest lesson from the Bucks' salary cap scandal",
-      "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
-      "source": "ESPN Top",
-      "publishedAt": "2026-12-28T09:14:45.000Z",
-      "summary": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
-      "excerpt": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "9a997a7827b9",
-      "title": "Two lost picks, a $15M fine and the GM suspended: Why NBA was hard on Bucks",
-      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-      "source": "ESPN Top",
-      "publishedAt": "2026-12-28T09:14:45.000Z",
-      "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
-      "excerpt": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
       "score": 0,
       "fields": [
         "sports"
@@ -195,22 +147,6 @@
       "priorityReasons": []
     },
     {
-      "id": "c47c5ab387fb",
-      "title": "NBA Christmas games: Reasons for hope, concern for 10 contenders",
-      "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
-      "source": "ESPN Top",
-      "publishedAt": "2026-12-28T06:01:02.000Z",
-      "summary": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
-      "excerpt": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "ff8e0aef8216",
       "title": "How bowling pins are helping Jenkins' Olympic dream",
       "url": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss",
@@ -234,22 +170,6 @@
       "publishedAt": "2026-12-28T04:28:56.000Z",
       "summary": "If Welsh rugby taught us anything in 2026, it's that pessimism isn't always rewarded, writes Gareth Rhys Owen.",
       "excerpt": "If Welsh rugby taught us anything in 2026, it's that pessimism isn't always rewarded, writes Gareth Rhys Owen.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "2c6c9bb186b6",
-      "title": "India survive scare but seal whitewash in Pune run-fest",
-      "url": "https://www.espn.com/cricket/series/24286/game/1529240/india-vs-sri-lanka-3rd-t20i-24286",
-      "source": "ESPN Top",
-      "publishedAt": "2026-12-28T03:31:40.000Z",
-      "summary": "null",
-      "excerpt": "null",
       "score": 0,
       "fields": [
         "sports"

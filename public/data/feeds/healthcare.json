@@ -1,7 +1,23 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "49a2bc67737e",
+      "title": "Grant for charity's pen pal befriending service",
+      "url": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T12:45:17.000Z",
+      "summary": "Omega, which is based in Shrewsbury, has been awarded £3,000.",
+      "excerpt": "Omega, which is based in Shrewsbury, has been awarded £3,000.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "6dc9c30425c9",
       "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",

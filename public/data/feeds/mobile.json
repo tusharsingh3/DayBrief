@@ -1,7 +1,55 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "b7617a662f80",
+      "title": "[Boost]",
+      "url": "https://dev.to/varshan/-o82",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:33:11.000Z",
+      "summary": "How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi ...",
+      "excerpt": "How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi ...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9a70d7ee6fb2",
+      "title": "How to Reclaim 8 GB of iPhone Photo Storage Locally Without $7/Week Subscription Cleaners",
+      "url": "https://dev.to/tabtested/how-to-reclaim-8-gb-of-iphone-photo-storage-locally-without-7week-subscription-cleaners-2og6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:19:39.000Z",
+      "summary": "Every few months, an iPhone hits the same wall: \"iPhone Storage Almost Full.\" For most people, the...",
+      "excerpt": "Every few months, an iPhone hits the same wall: \"iPhone Storage Almost Full.\" For most people, the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c210c78fe638",
+      "title": "Give the office a Flutter queue of leads that said yes but have no job yet, whichever field service app you picked",
+      "url": "https://dev.to/hasnan_khan_dev_0/give-the-office-a-flutter-queue-of-leads-that-said-yes-but-have-no-job-yet-whichever-field-service-4b6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:00:05.000Z",
+      "summary": "This article was drafted with AI help and reviewed by the author. Picking a field service tool, and...",
+      "excerpt": "This article was drafted with AI help and reviewed by the author. Picking a field service tool, and...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "7202689b44d2",
       "title": "Why Does My AI Membership App Still Say ‘Renew’ After I’ve Paid?",
@@ -163,13 +211,13 @@
       "priorityReasons": []
     },
     {
-      "id": "c569a7dde1c8",
-      "title": "Four camera attempts before the mirror appears: 170 lines that tell a denied permission from a busy camera (read from source)",
-      "url": "https://dev.to/chobonggi3/four-camera-attempts-before-the-mirror-appears-170-lines-that-tell-a-denied-permission-from-a-busy-cfg",
+      "id": "e248f5af80eb",
+      "title": "10 minutes, 180 C, 중불: what 14,818 Korean cooking steps in a 2,447-recipe app actually specify (measured)",
+      "url": "https://dev.to/chobonggi3/10-minutes-180degc-jungbul-what-14818-korean-cooking-steps-in-a-2447-recipe-app-actually-specify-5f14",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:52:21.000Z",
-      "summary": "Four camera attempts before the mirror appears: 170 lines that tell a denied permission from...",
-      "excerpt": "Four camera attempts before the mirror appears: 170 lines that tell a denied permission from...",
+      "publishedAt": "2026-12-28T05:47:50.000Z",
+      "summary": "10 minutes, 180°C, 중불: what 14,818 Korean cooking steps in a 2,447-recipe app actually...",
+      "excerpt": "10 minutes, 180°C, 중불: what 14,818 Korean cooking steps in a 2,447-recipe app actually...",
       "score": 0,
       "fields": [
         "mobile"
@@ -186,6 +234,22 @@
       "publishedAt": "2026-12-28T05:41:51.000Z",
       "summary": "A customer opens your page from an Instagram ad and sees a shrunken desktop site. They pinch, zoom,...",
       "excerpt": "A customer opens your page from an Instagram ad and sees a shrunken desktop site. They pinch, zoom,...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4b0eba041996",
+      "title": "How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo & Cloud Xcode CI)",
+      "url": "https://dev.to/davidlau123/how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-store-without-a-mac-42-privacyinfo--62a",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:51:37.000Z",
+      "summary": "Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable,...",
+      "excerpt": "Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable,...",
       "score": 0,
       "fields": [
         "mobile"
@@ -234,22 +298,6 @@
       "publishedAt": "2026-12-28T04:19:16.000Z",
       "summary": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
       "excerpt": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "ab0e88b6f5ab",
-      "title": "Pretty on screen, dead on paper: how we verify a picture QR actually scans",
-      "url": "https://dev.to/ariaqr/pretty-on-screen-dead-on-paper-how-we-verify-a-picture-qr-actually-scans-5756",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:13:27.000Z",
-      "summary": "A picture QR code has two jobs that fight each other. It has to look like a logo, a photo, or a piece...",
-      "excerpt": "A picture QR code has two jobs that fight each other. It has to look like a logo, a photo, or a piece...",
       "score": 0,
       "fields": [
         "mobile"
@@ -339,22 +387,6 @@
       "priorityReasons": []
     },
     {
-      "id": "79e5022196fa",
-      "title": "Timing vs shape: separating beat error from joint-angle error in a dance comparison",
-      "url": "https://dev.to/mirrostep/timing-vs-shape-separating-beat-error-from-joint-angle-error-in-a-dance-comparison-2ja9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T23:33:20.000Z",
-      "summary": "When a dance clip looks \"off\" next to the original, there are usually two different causes: the shape...",
-      "excerpt": "When a dance clip looks \"off\" next to the original, there are usually two different causes: the shape...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "690bc05c7663",
       "title": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to colour temperature (simulated)",
       "url": "https://dev.to/chobonggi3/a-65-inch-screen-edge-as-a-ring-light-8-lux-on-the-face-at-30-cm-and-what-3-tones-do-to-colour-487",
@@ -387,13 +419,13 @@
       "priorityReasons": []
     },
     {
-      "id": "7f78c62d406c",
-      "title": "The App Store 2027 Calendar: Dates Every iOS Developer Should Mark Now",
-      "url": "https://dev.to/nom_code/the-app-store-2027-calendar-dates-every-ios-developer-should-mark-now-22hc",
+      "id": "1935f8e24fe5",
+      "title": "Apple Just Let One Person Pay for a Whole Team's App Subscription: What Changed on the App Store in December 2026",
+      "url": "https://dev.to/nom_code/apple-just-let-one-person-pay-for-a-whole-teams-app-subscription-what-changed-on-the-app-store-in-5ph",
       "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:36:01.000Z",
-      "summary": "Six changes are already on the App Store calendar for 2027, and none of them is a rumor. Each comes...",
-      "excerpt": "Six changes are already on the App Store calendar for 2027, and none of them is a rumor. Each comes...",
+      "publishedAt": "2026-12-27T21:37:37.000Z",
+      "summary": "On December 14, Apple shipped two changes on the same day that quietly rewrite how apps make money:...",
+      "excerpt": "On December 14, Apple shipped two changes on the same day that quietly rewrite how apps make money:...",
       "score": 0,
       "fields": [
         "mobile"
@@ -426,22 +458,6 @@
       "publishedAt": "2026-12-27T21:11:54.000Z",
       "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the…",
       "excerpt": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too.\n\nHere are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "dc505bf6dd88",
-      "title": "Replacing Satori with Takumi, then adding an HTML panel path for store screenshots",
-      "url": "https://dev.to/mbentaher_1/replacing-satori-with-takumi-then-adding-an-html-panel-path-for-store-screenshots-337c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T19:54:24.000Z",
-      "summary": "Earlier this month I was getting billy, my React Native bill-splitting app, ready for the App...",
-      "excerpt": "Earlier this month I was getting billy, my React Native bill-splitting app, ready for the App...",
       "score": 0,
       "fields": [
         "mobile"

@@ -1,16 +1,82 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
     {
-      "id": "463708e8f633",
-      "title": "pgx 5.14 adds a host name check to verify-ca and changes LoadTypes",
-      "url": "https://dev.to/importstatic/pgx-514-adds-a-host-name-check-to-verify-ca-and-changes-loadtypes-2pgb",
+      "id": "eccccda0e52a",
+      "title": "Postgres skipped your index? Check these four things in order",
+      "url": "https://dev.to/mehmetakar/postgres-skipped-your-index-check-these-four-things-in-order-1hd5",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:35:39.000Z",
-      "summary": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
-      "excerpt": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
+      "publishedAt": "2026-12-28T12:47:49.000Z",
+      "summary": "A query that should use an index and does a sequential scan is the most common Postgres question we...",
+      "excerpt": "A query that should use an index and does a sequential scan is the most common Postgres question we...",
       "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "645f8ed3f36f",
+      "title": "Elysium CMS 0.10: describe an extension, read what it can do, then approve it",
+      "url": "https://dev.to/schneewittchelchen/elysium-cms-010-describe-an-extension-read-what-it-can-do-then-approve-it-11pg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:16:13.000Z",
+      "summary": "Elysium CMS is a self-hosted headless CMS for teams whose editors aren't developers: they click a...",
+      "excerpt": "Elysium CMS is a self-hosted headless CMS for teams whose editors aren't developers: they click a...",
+      "score": 1,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "34f262a8b5c2",
+      "title": "Learn SQL joins with two restaurant tables, clear diagrams, and query results. Compare INNER, LEFT, RIGHT, FULL OUTER, and CROSS JOIN in VisuaLeaf.",
+      "url": "https://dev.to/roxana_haidiner/learn-sql-joins-with-two-restaurant-tables-clear-diagrams-and-query-results-compare-inner-left-3gn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:02:24.000Z",
+      "summary": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS ...",
+      "excerpt": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS ...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b6e70e4c4b75",
+      "title": "7 PostgreSQL Migration Lock Traps That Cause Silent Downtime (With Safe Before/After SQL)",
+      "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:51:28.000Z",
+      "summary": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
+      "excerpt": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "4572506c76ee",
+      "title": "SQL JOINs Explained Visually: INNER, LEFT, RIGHT, FULL & CROSS",
+      "url": "https://dev.to/visualeaf/sql-joins-explained-visually-inner-left-right-full-cross-22cj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:48:22.000Z",
+      "summary": "A SQL JOIN combines rows from two tables into one result. The type of JOIN decides which rows you get...",
+      "excerpt": "A SQL JOIN combines rows from two tables into one result. The type of JOIN decides which rows you get...",
+      "score": 6,
       "fields": [
         "databases"
       ],
@@ -27,6 +93,38 @@
       "summary": "A customer writes, “I paid twice.” Your support database has tickets titled “Extra card payment with...",
       "excerpt": "A customer writes, “I paid twice.” Your support database has tickets titled “Extra card payment with...",
       "score": 3,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "79123928582c",
+      "title": "UUID v4 vs UUID v7 for Database Primary Keys",
+      "url": "https://dev.to/toolpeko/uuid-v4-vs-uuid-v7-for-database-primary-keys-13o1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:08:16.000Z",
+      "summary": "Use UUID v7 for most new database primary keys. Its timestamp prefix keeps new rows near each other...",
+      "excerpt": "Use UUID v7 for most new database primary keys. Its timestamp prefix keeps new rows near each other...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "880bf8608913",
+      "title": "Portable SQL dumps without DEFINER and a clean Stop button in Navidog",
+      "url": "https://dev.to/antocl/portable-sql-dumps-without-definer-and-a-clean-stop-button-in-navidog-1c09",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:57:05.000Z",
+      "summary": "Starting an SQL dump on a large table or over a slow remote tunnel only to realize you picked...",
+      "excerpt": "Starting an SQL dump on a large table or over a slow remote tunnel only to realize you picked...",
+      "score": 0,
       "fields": [
         "databases"
       ],
@@ -83,6 +181,22 @@
       "priorityReasons": []
     },
     {
+      "id": "446acc23e633",
+      "title": "Supabase Vault: how secrets leak to the public key",
+      "url": "https://dev.to/zaichenko/supabase-vault-how-secrets-leak-to-the-public-key-5487",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:10:49.000Z",
+      "summary": "Supabase Vault keeps secrets encrypted, but a grant or a wrapper function can hand them to the public key. What my local test showed, and how to avoid it.",
+      "excerpt": "Supabase Vault keeps secrets encrypted, but a grant or a wrapper function can hand them to the public key. What my local test showed, and how to avoid it.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "65fb5e501495",
       "title": "The Lock Worked. Seat F12 Was Still Sold Twice. Can You Name the Culprit?",
       "url": "https://dev.to/yaja_digital_71dd47ac7a58/the-lock-worked-seat-f12-was-still-sold-twice-can-you-name-the-culprit-23a6",
@@ -115,22 +229,6 @@
       "priorityReasons": []
     },
     {
-      "id": "c9ee0a0b4252",
-      "title": "Half A Year Back From The Archive",
-      "url": "https://dev.to/anton_brilliantov/half-a-year-back-from-the-archive-3109",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:29:02.000Z",
-      "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
-      "excerpt": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with statuses, a copy into the receiver in one transaction, an insert that does not duplicate. The first attempt through the application collected twenty-one review points; the second was a one-off branch from a tag that must never be merged.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "a799b0ad3413",
       "title": "How to Know When a Business Has Outgrown Spreadsheets",
       "url": "https://dev.to/mindsols/how-to-know-when-a-business-has-outgrown-spreadsheets-e7k",
@@ -138,54 +236,6 @@
       "publishedAt": "2026-12-28T08:02:12.000Z",
       "summary": "Spreadsheets are one of the best pieces of software ever built. Almost every small business starts on...",
       "excerpt": "Spreadsheets are one of the best pieces of software ever built. Almost every small business starts on...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "a32cc8b66f51",
-      "title": "PostgreSQL أم MySQL أم SQLite أم MongoDB: أي قاعدة بيانات ومتى",
-      "url": "https://dev.to/abdeldjalilchougui/postgresql-m-mysql-m-sqlite-m-mongodb-y-qd-bynt-wmt-5apb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:07:53.000Z",
-      "summary": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
-      "excerpt": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "13a30c90e284",
-      "title": "Best Elasticsearch alternatives for open-source logs and traces",
-      "url": "https://dev.to/observability-guide/best-elasticsearch-alternatives-for-open-source-logs-and-traces-4gen",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:53:01.000Z",
-      "summary": "Your customers say their nightly report exports arrive on some nights and go missing on others. The...",
-      "excerpt": "Your customers say their nightly report exports arrive on some nights and go missing on others. The...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "ac6a115caffd",
-      "title": "How to Test a Migration With Two App Versions Running",
-      "url": "https://dev.to/umeramindurrani/how-to-test-a-migration-with-two-app-versions-running-52g7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:59:10.000Z",
-      "summary": "The new app can read the new schema. The old worker still has three jobs open. For a few minutes...",
-      "excerpt": "The new app can read the new schema. The old worker still has three jobs open. For a few minutes...",
       "score": 0,
       "fields": [
         "databases"
@@ -234,22 +284,6 @@
       "publishedAt": "2026-12-28T04:19:16.000Z",
       "summary": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
       "excerpt": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "9731ae6c3c03",
-      "title": "Tracking Restaurant Menu Prices as Data: Normalization, Timestamps, and Change Detection",
-      "url": "https://dev.to/chillis_menu/tracking-restaurant-menu-prices-as-data-normalization-timestamps-and-change-detection-2a5i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:17:17.000Z",
-      "summary": "Restaurant menus look simple until you try to treat them as a dataset. The same item can appear with...",
-      "excerpt": "Restaurant menus look simple until you try to treat them as a dataset. The same item can appear with...",
       "score": 0,
       "fields": [
         "databases"
@@ -362,7 +396,7 @@
       "publishedAt": "2026-12-27T20:01:38.000Z",
       "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
       "excerpt": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
-      "score": 4,
+      "score": 8,
       "fields": [
         "databases"
       ],

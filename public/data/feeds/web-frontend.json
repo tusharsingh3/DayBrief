@@ -1,6 +1,6 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
     {
       "id": "f753fc89c3cc",
@@ -10,28 +10,12 @@
       "publishedAt": "2026-12-28T12:02:39.000Z",
       "summary": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
       "excerpt": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
-      "score": 17,
+      "score": 48,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 1,
-      "priorityReasons": []
-    },
-    {
-      "id": "f929ed9e0195",
-      "title": "I built a CLI that turns any web page into a smooth scrolling video",
-      "url": "https://dev.to/sardor_aloyev/i-built-a-cli-that-turns-any-web-page-into-a-smooth-scrolling-video-3oi7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:48:29.000Z",
-      "summary": "I like showing websites as short scrolling videos. They work well in a portfolio, in a README or in a...",
-      "excerpt": "I like showing websites as short scrolling videos. They work well in a portfolio, in a README or in a...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
       "priorityReasons": []
     },
     {
@@ -51,6 +35,38 @@
       "priorityReasons": [
         "critical signal"
       ]
+    },
+    {
+      "id": "78b574aca599",
+      "title": "How I Built a Snowy 3D Lantern Alley Where Secret Letters Stay Sealed Until Midnight (Three.js + Workers KV)",
+      "url": "https://dev.to/andylantern/how-i-built-a-snowy-3d-lantern-alley-where-secret-letters-stay-sealed-until-midnight-threejs--56p4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:36:37.000Z",
+      "summary": "Yesterday I shared Lantern Alley, a tiny 3D snow-night web toy where you hang a lantern with a sealed...",
+      "excerpt": "Yesterday I shared Lantern Alley, a tiny 3D snow-night web toy where you hang a lantern with a sealed...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "959f2c515401",
+      "title": "Our idle job queue ran 2.3 million UPDATEs in six days",
+      "url": "https://dev.to/regenioushq/our-idle-job-queue-ran-23-million-updates-in-six-days-2p7f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:29:07.000Z",
+      "summary": "Our background worker had almost nothing to do, and it was still the busiest client of our...",
+      "excerpt": "Our background worker had almost nothing to do, and it was still the busiest client of our...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "26e1ddde7e55",
@@ -85,22 +101,6 @@
       "priorityReasons": []
     },
     {
-      "id": "b985ce3ce3ac",
-      "title": "1 in 10 made-up VAT numbers pass the check digit, and Austria's can't catch one swap",
-      "url": "https://dev.to/dealerstealer/1-in-10-made-up-vat-numbers-pass-the-check-digit-and-austrias-cant-catch-one-swap-3lml",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:03:59.000Z",
-      "summary": "If you sell to businesses in the EU, at some point a checkout form asks for a VAT number, and someone...",
-      "excerpt": "If you sell to businesses in the EU, at some point a checkout form asks for a VAT number, and someone...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "a9b97b6cffcb",
       "title": "I shook 37 websites to see which Playwright locators break",
       "url": "https://dev.to/shuja990/i-shook-37-websites-to-see-which-playwright-locators-break-4nd2",
@@ -108,7 +108,7 @@
       "publishedAt": "2026-12-28T09:59:06.000Z",
       "summary": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
       "excerpt": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "web-frontend"
       ],
@@ -124,7 +124,7 @@
       "publishedAt": "2026-12-28T09:12:54.000Z",
       "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
       "excerpt": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
-      "score": 12,
+      "score": 14,
       "fields": [
         "web-frontend"
       ],
@@ -133,13 +133,13 @@
       "priorityReasons": []
     },
     {
-      "id": "b37c39d0ca0c",
-      "title": "Building One App in Six Languages: Lessons from a Super App Made in Nepal",
-      "url": "https://dev.to/dkropteam/building-one-app-in-six-languages-lessons-from-a-super-app-made-in-nepal-31h9",
+      "id": "eb1e74065d7e",
+      "title": "Streaming Multi-GB MBOX Files to Searchable PDFs in Browser Memory",
+      "url": "https://dev.to/beyenai/streaming-multi-gb-mbox-files-to-searchable-pdfs-in-browser-memory-2h42",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:20:43.000Z",
-      "summary": "We are the Dkrop Team. Dkrop is a super app made in Nepal, for the world, and Dkrop Community is its...",
-      "excerpt": "We are the Dkrop Team. Dkrop is a super app made in Nepal, for the world, and Dkrop Community is its...",
+      "publishedAt": "2026-12-28T09:01:15.000Z",
+      "summary": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
+      "excerpt": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
       "score": 0,
       "fields": [
         "web-frontend"
@@ -364,7 +364,7 @@
       "publishedAt": "2026-12-27T18:47:31.000Z",
       "summary": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
       "excerpt": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
-      "score": 16,
+      "score": 18,
       "fields": [
         "web-frontend"
       ],
@@ -446,7 +446,7 @@
       "publishedAt": "2026-12-27T14:09:43.000Z",
       "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
       "excerpt": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "score": 169,
+      "score": 174,
       "fields": [
         "web-frontend"
       ],

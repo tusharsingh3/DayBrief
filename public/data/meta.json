@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,15 +7,16 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 425,
+  "totalItems": 431,
   "criticalCount": 4,
   "highCount": 10,
+  "aiEnrichedCount": 0,
   "fields": [
     {
       "id": "ai-ml",
       "label": "AI & ML",
       "group": "Engineering",
-      "count": 34,
+      "count": 35,
       "sources": [
         {
           "name": "Hacker News",
@@ -25,7 +26,7 @@
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 29
+          "count": 30
         },
         {
           "name": "TechCrunch AI",
@@ -71,7 +72,7 @@
       "id": "backend-apis",
       "label": "Backend & APIs",
       "group": "Engineering",
-      "count": 47,
+      "count": 46,
       "sources": [
         {
           "name": "Hacker News",
@@ -86,7 +87,7 @@
         {
           "name": "Lobsters",
           "ok": true,
-          "count": 17
+          "count": 16
         }
       ]
     },
@@ -94,17 +95,17 @@
       "id": "databases",
       "label": "Databases & SQL",
       "group": "Engineering",
-      "count": 30,
+      "count": 32,
       "sources": [
         {
           "name": "Hacker News",
-          "ok": true,
-          "count": 0
+          "ok": false,
+          "error": "This operation was aborted"
         },
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 28
+          "count": 30
         },
         {
           "name": "Planet PostgreSQL",
@@ -121,8 +122,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": true,
-          "count": 0
+          "ok": false,
+          "error": "This operation was aborted"
         },
         {
           "name": "Dev.to",
@@ -144,8 +145,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": true,
-          "count": 0
+          "ok": false,
+          "error": "This operation was aborted"
         },
         {
           "name": "Dev.to",
@@ -163,17 +164,17 @@
       "id": "security",
       "label": "Security",
       "group": "Engineering",
-      "count": 7,
+      "count": 8,
       "sources": [
         {
           "name": "Hacker News",
-          "ok": true,
-          "count": 0
+          "ok": false,
+          "error": "This operation was aborted"
         },
         {
           "name": "BleepingComputer",
           "ok": true,
-          "count": 2
+          "count": 3
         },
         {
           "name": "The Hacker News",
@@ -186,7 +187,7 @@
       "id": "mobile",
       "label": "Mobile",
       "group": "Engineering",
-      "count": 34,
+      "count": 35,
       "sources": [
         {
           "name": "Hacker News",
@@ -196,7 +197,7 @@
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 29
+          "count": 30
         },
         {
           "name": "9to5Mac",
@@ -213,8 +214,8 @@
       "sources": [
         {
           "name": "Hacker News",
-          "ok": true,
-          "count": 0
+          "ok": false,
+          "error": "This operation was aborted"
         },
         {
           "name": "Dev.to",
@@ -232,7 +233,7 @@
       "id": "startups-tech",
       "label": "Startups & Tech",
       "group": "Business",
-      "count": 12,
+      "count": 14,
       "sources": [
         {
           "name": "TechCrunch",
@@ -242,7 +243,7 @@
         {
           "name": "The Verge",
           "ok": true,
-          "count": 3
+          "count": 5
         },
         {
           "name": "Ars Technica",
@@ -255,7 +256,7 @@
       "id": "finance",
       "label": "Finance & Markets",
       "group": "Business",
-      "count": 28,
+      "count": 31,
       "sources": [
         {
           "name": "BBC Business",
@@ -265,7 +266,7 @@
         {
           "name": "CNBC Top News",
           "ok": true,
-          "count": 13
+          "count": 16
         },
         {
           "name": "MarketWatch",
@@ -278,7 +279,7 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 47,
+      "count": 48,
       "sources": [
         {
           "name": "BBC World",
@@ -288,7 +289,7 @@
         {
           "name": "NPR World",
           "ok": true,
-          "count": 6
+          "count": 7
         },
         {
           "name": "Al Jazeera",
@@ -301,7 +302,7 @@
       "id": "science",
       "label": "Science",
       "group": "World",
-      "count": 13,
+      "count": 14,
       "sources": [
         {
           "name": "BBC Science",
@@ -316,7 +317,7 @@
         {
           "name": "Phys.org",
           "ok": true,
-          "count": 7
+          "count": 8
         }
       ]
     },
@@ -324,12 +325,12 @@
       "id": "healthcare",
       "label": "Healthcare",
       "group": "Life",
-      "count": 14,
+      "count": 15,
       "sources": [
         {
           "name": "BBC Health",
           "ok": true,
-          "count": 5
+          "count": 6
         },
         {
           "name": "NPR Health",
@@ -365,12 +366,12 @@
       "id": "space",
       "label": "Space",
       "group": "World",
-      "count": 6,
+      "count": 5,
       "sources": [
         {
           "name": "Space.com",
           "ok": true,
-          "count": 4
+          "count": 3
         },
         {
           "name": "NASA Breaking",
@@ -383,17 +384,17 @@
       "id": "sports",
       "label": "Sports",
       "group": "Life",
-      "count": 40,
+      "count": 35,
       "sources": [
         {
           "name": "BBC Sport",
           "ok": true,
-          "count": 36
+          "count": 37
         },
         {
           "name": "ESPN Top",
           "ok": true,
-          "count": 6
+          "count": 0
         }
       ]
     }

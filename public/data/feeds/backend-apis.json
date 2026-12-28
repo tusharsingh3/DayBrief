@@ -1,7 +1,23 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "060114bb1b67",
+      "title": "Designing privacy into a family radio station",
+      "url": "https://dev.to/abdul_rehman_3fe7afbbdab5/designing-privacy-into-a-family-radio-station-1enj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:43:45.000Z",
+      "summary": "Family voice notes are personal. Not every message is meant for the entire household. That's why I...",
+      "excerpt": "Family voice notes are personal. Not every message is meant for the entire household. That's why I...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "55d47b12591e",
       "title": "4 Subtle Bugs When Converting JSON to Go Structs (omitempty, Zero Values, and time.Time)",
@@ -163,22 +179,6 @@
       "priorityReasons": []
     },
     {
-      "id": "22de8ee3ae25",
-      "title": "Designing Resilient Webhooks for Client Portals Without Duplicate Charges or Lost Leads",
-      "url": "https://dev.to/mindsols/designing-resilient-webhooks-for-client-portals-without-duplicate-charges-or-lost-leads-1cj4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:06:20.000Z",
-      "summary": "Connecting a marketing site, payment gateway, booking widget, and internal CRM sounds simple on a...",
-      "excerpt": "Connecting a marketing site, payment gateway, booking widget, and internal CRM sounds simple on a...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "a32cc8b66f51",
       "title": "PostgreSQL أم MySQL أم SQLite أم MongoDB: أي قاعدة بيانات ومتى",
       "url": "https://dev.to/abdeldjalilchougui/postgresql-m-mysql-m-sqlite-m-mongodb-y-qd-bynt-wmt-5apb",
@@ -234,7 +234,7 @@
       "publishedAt": "2026-12-28T07:01:39.000Z",
       "summary": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
       "excerpt": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
-      "score": 33,
+      "score": 36,
       "fields": [
         "backend-apis"
       ],
@@ -371,13 +371,13 @@
       "priorityReasons": []
     },
     {
-      "id": "3bb8f3e58515",
-      "title": "How to Write API Error Messages Developers Can Use",
-      "url": "https://dev.to/chirag191094/how-to-write-api-error-messages-developers-can-use-2004",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:30:00.000Z",
-      "summary": "{\"error\": \"Something went wrong\"} Somebody is looking at that line right now, at half past six, with...",
-      "excerpt": "{\"error\": \"Something went wrong\"} Somebody is looking at that line right now, at half past six, with...",
+      "id": "7ef0fda18596",
+      "title": "30 years on Linux, and where I'm going from there",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T05:02:39.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -387,13 +387,13 @@
       "priorityReasons": []
     },
     {
-      "id": "7ef0fda18596",
-      "title": "30 years on Linux, and where I'm going from there",
-      "url": "https://chronicles.mad-scientist.club/tales/xxx",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-28T05:02:39.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
+      "id": "4b5af37754a8",
+      "title": "Polling vs. Webhooks for Async AI Media Tasks: HMAC Verification and Safe Recovery",
+      "url": "https://dev.to/spicyapi_ai/polling-vs-webhooks-for-async-ai-media-tasks-hmac-verification-and-safe-recovery-50ml",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:00:18.000Z",
+      "summary": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
+      "excerpt": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -411,6 +411,22 @@
       "summary": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
       "excerpt": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
       "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c44eae84fc87",
+      "title": "502 Bad Gateway in Nginx: fixes for Next.js, PM2 and Docker",
+      "url": "https://dev.to/devang100/502-bad-gateway-in-nginx-fixes-for-nextjs-pm2-and-docker-38mn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:28:29.000Z",
+      "summary": "TL;DR: A 502 from Nginx means Nginx is running but got no usable answer from the app behind it. Run...",
+      "excerpt": "TL;DR: A 502 from Nginx means Nginx is running but got no usable answer from the app behind it. Run...",
+      "score": 4,
       "fields": [
         "backend-apis"
       ],
@@ -483,22 +499,6 @@
       "priorityReasons": []
     },
     {
-      "id": "5e34c5faf5bd",
-      "title": "Make Timestamps Boring: A Practical UTC Contract for Data Pipelines",
-      "url": "https://dev.to/pawandeore/make-timestamps-boring-a-practical-utc-contract-for-data-pipelines-4cen",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:30:22.000Z",
-      "summary": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
-      "excerpt": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
       "id": "d531caf03cf3",
       "title": "Building a Crash-Safe, Zero-Dependency Background Job Queue in Node.js 24 with node:sqlite and Native TypeScript",
       "url": "https://dev.to/weselfux/building-a-crash-safe-zero-dependency-background-job-queue-in-nodejs-24-with-nodesqlite-and-omb",
@@ -554,7 +554,7 @@
       "publishedAt": "2026-12-27T20:01:38.000Z",
       "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
       "excerpt": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
-      "score": 4,
+      "score": 8,
       "fields": [
         "backend-apis"
       ],
@@ -728,22 +728,6 @@
       "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ",
       "source": "Lobsters",
       "publishedAt": "2026-12-27T13:48:43.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "7fc22c94836f",
-      "title": "40C3: Model Citizens Streaming",
-      "url": "https://streaming.media.ccc.de/40c3",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T12:36:57.000Z",
       "summary": "Comments",
       "excerpt": "Comments",
       "score": 0,

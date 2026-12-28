@@ -1,7 +1,23 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-28T12:23:35.672Z",
+  "updatedAt": "2026-12-28T13:00:20.838Z",
   "items": [
+    {
+      "id": "278901074cb0",
+      "title": "Two agents share one machine. The gate said no three times.",
+      "url": "https://dev.to/javadzareei/two-agents-share-one-machine-the-gate-said-no-three-times-22pj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:07:08.000Z",
+      "summary": "Running two AI agents on one machine is easy. Stopping them from stepping on each other is the part...",
+      "excerpt": "Running two AI agents on one machine is easy. Stopping them from stepping on each other is the part...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "af0b05d797ce",
       "title": "Software Supply Chain Security for Node.js: Generate an SBOM, Gate CI on npm Audit, Block Tampered Code",
@@ -138,7 +154,7 @@
       "publishedAt": "2026-12-28T08:37:06.000Z",
       "summary": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
       "excerpt": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
-      "score": 8,
+      "score": 10,
       "fields": [
         "devops-cloud"
       ],
@@ -459,22 +475,6 @@
       "summary": "Maker disclosure: I built the three open-source tools in this post. They are free and MIT-licensed,...",
       "excerpt": "Maker disclosure: I built the three open-source tools in this post. They are free and MIT-licensed,...",
       "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "6d8ad0552a01",
-      "title": "The same Docker command doesn't measure the same thing everywhere",
-      "url": "https://dev.to/rubenerangel/the-same-docker-command-doesnt-measure-the-same-thing-everywhere-5c75",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:07:25.000Z",
-      "summary": "I patched 14 vulnerabilities with an 8.46 MB layer and the image grew 12.13 MB. With the containerd image store, docker image inspect counts compressed and uncompressed layers: a…",
-      "excerpt": "I patched 14 vulnerabilities with an 8.46 MB layer and the image grew 12.13 MB. With the containerd image store, docker image inspect counts compressed and uncompressed layers: a size cap depends on how you measure it.",
-      "score": 6,
       "fields": [
         "devops-cloud"
       ],
