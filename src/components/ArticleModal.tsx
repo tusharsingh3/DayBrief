@@ -86,14 +86,17 @@ export function ArticleModal({
 
         <div className="overflow-y-auto px-5 py-5 sm:px-6 sm:py-6">
           <div className="mb-3 flex flex-wrap items-center gap-2">
-            {article.priority === 'critical' && (
+            {article.priority === 'critical' ? (
               <span className="rounded-md bg-rose-100 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-rose-700 uppercase dark:bg-rose-950 dark:text-rose-300">
                 Critical
               </span>
-            )}
-            {article.priority === 'high' && (
+            ) : article.priority === 'high' ? (
               <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-amber-800 uppercase dark:bg-amber-950 dark:text-amber-300">
                 High
+              </span>
+            ) : (
+              <span className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium tracking-wide text-stone-500 uppercase dark:bg-stone-800/70 dark:text-stone-400">
+                Normal
               </span>
             )}
             {article.fields.map((fid) => (
