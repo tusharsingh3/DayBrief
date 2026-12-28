@@ -1,0 +1,222 @@
+{
+  "fieldId": "dotnet",
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "items": [
+    {
+      "id": "2fdfcc14032e",
+      "title": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
+      "url": "https://dev.to/kausarraza/can-you-host-aspnet-core-on-hostinger-yes-on-a-vps-tested-5bd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:11:56.000Z",
+      "summary": "Short answer: you can run ASP.NET Core on Hostinger, but only on a VPS. Hostinger's shared web...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "eedad9ec5cc2",
+      "title": "Expression-Bodied Local Functions with Spans in C# 14 / .NET 10",
+      "url": "https://dev.to/maayurdahake/expression-bodied-local-functions-with-spans-in-c-14-net-10-1159",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:52:37.000Z",
+      "summary": "Production Context When writing high-performance parsers or string manipulation routines...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "497e97bb5b2f",
+      "title": "My List of Structs Kept Handing Me Copies",
+      "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:14:13.000Z",
+      "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "34cf11f7cdc0",
+      "title": "I Parsed 218 KB of JSON to Read One Field",
+      "url": "https://dev.to/ssukhpinder/i-parsed-218-kb-of-json-to-read-one-field-5b1e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:15:40.000Z",
+      "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "bdb6e3176cd5",
+      "title": "Find Who Is Speaking in a Video with C# and an RTX GPU",
+      "url": "https://dev.to/roman_miniailovvisiofor/find-who-is-speaking-in-a-video-with-c-and-an-rtx-gpu-3gic",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:03:58.000Z",
+      "summary": "NVIDIA Active Speaker Detection in a .NET app: find the faces, see which one is talking in each frame and match every microphone track to its face.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "ddd13be04622",
+      "title": "Sending a Bill on WhatsApp from a VB.NET Billing App: Free Link or Cloud API",
+      "url": "https://dev.to/solverteam_2bfcd15809a73c/sending-a-bill-on-whatsapp-from-a-vbnet-billing-app-free-link-or-cloud-api-374n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:25:56.000Z",
+      "summary": "Shopkeepers want to send the bill to the customer on WhatsApp right after saving it. There are two...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "ff19a993bd43",
+      "title": "Day 19: Deploy MCP Servers Using Docker and Azure",
+      "url": "https://dev.to/dev_skillstutorials/deploy-mcp-servers-using-docker-and-azure-17ab",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T02:30:00.000Z",
+      "summary": "🔔 Day 19 of our 20-Day MCP Series for .NET Developers is here! How do you take an MCP server from...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "09f0c00ee5f7",
+      "title": "Where the UI stops in a camping POS",
+      "url": "https://dev.to/waximestudio/where-the-ui-stops-in-a-camping-pos-401g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:38:37.000Z",
+      "summary": "A firewood order is a good test for a campground POS. The guest orders on the booking site, the store...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "f0d589e483e4",
+      "title": "Shrinking a Recur-Enabled Devcontainer: From 15.6 GB to 4.04 GB",
+      "url": "https://dev.to/marc_noon/shrinking-a-recur-enabled-devcontainer-from-156-gb-to-404-gb-177",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T00:12:14.000Z",
+      "summary": "Universal devcontainer images are convenient, but a general-purpose image can carry far more than a...",
+      "score": 6,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "2a419068cada",
+      "title": "A reader found a data-loss bug in my library. My test had missed it.",
+      "url": "https://dev.to/rahib_khan/a-reader-found-a-data-loss-bug-in-my-library-my-test-had-missed-it-4emh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T22:47:49.000Z",
+      "summary": "In August I wrote about DbSignal, my open-source .NET library that tells your app when another...",
+      "score": 2,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "26b6da309cba",
+      "title": "Why I Stopped Obfuscating My Entire .NET App (And What I Do Instead)",
+      "url": "https://dev.to/rustemsoft/why-i-stopped-obfuscating-my-entire-net-app-and-what-i-do-instead-382a",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T22:43:10.000Z",
+      "summary": "Most of us learn about code protection the hard way: we build a .NET application, realize anyone can...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "dfbebc82a72d",
+      "title": "Building 7 Production SaaS & ERP Platforms with .NET 10, Next.js & Flutter",
+      "url": "https://dev.to/momin_patel/building-7-production-saas-erp-platforms-with-net-10-nextjs-flutter-44n0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:30:33.000Z",
+      "summary": "At Ayat Technologies, we recently built and deployed 7 live enterprise SaaS & ERP...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "85650d363063",
+      "title": "Why We Built Zero-Upload Browser MKV Watch Parties (SignalR + WASM)",
+      "url": "https://dev.to/ali_shirazi/why-we-built-zero-upload-browser-mkv-watch-parties-signalr-wasm-20c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T17:01:24.000Z",
+      "summary": "Why Zero-Upload Synced Cinema? Most watch-party tools force users to either upload...",
+      "score": 2,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "a6834ab0b613",
+      "title": "NGB Platform v3.6.0: Observability & Diagnostics",
+      "url": "https://dev.to/ngbplatform/ngb-platform-v360-observability-diagnostics-4o4o",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:19:03.000Z",
+      "summary": "I've just released NGB Platform v3.6.0 — Observability & Diagnostics. This is a technical...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "5637d2c772a5",
+      "title": "Two orders, one credit limit: the race in \"buy now, pay in 30 days\"",
+      "url": "https://dev.to/storeflux/two-orders-one-credit-limit-the-race-in-buy-now-pay-in-30-days-4h65",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T15:58:46.000Z",
+      "summary": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "8e63604921a4",
+      "title": "From Fragile Retry Loops to Durable Workflows: Building Reliable \\.NET Pipelines with Temporal",
+      "url": "https://dev.to/gunjankumardev/from-fragile-retry-loops-to-durable-workflows-building-reliable-net-pipelines-with-temporal-dbh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T15:50:00.000Z",
+      "summary": "From Fragile Retry Loops to Durable Workflows: Building Reliable .NET Pipelines with Temporal Tags:...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "28c283a20a6f",
+      "title": "Let Users Draw on an Image in Blazor: Server, WebAssembly, and the 32 KB Trap",
+      "url": "https://dev.to/snapapp/let-users-draw-on-an-image-in-blazor-server-webassembly-and-the-32-kb-trap-12g2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T15:31:59.000Z",
+      "summary": "How to get a marked-up picture from a canvas back to C# without breaking the SignalR connection, and a component that does it for you.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "961270009f34",
+      "title": "Garbage Collector Regional Memory Allocation in .NET 11",
+      "url": "https://dev.to/maayurdahake/garbage-collector-regional-memory-allocation-in-net-11-165e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T11:57:42.000Z",
+      "summary": "Production Context High-throughput .NET backend services running on many-core hardware...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ]
+    }
+  ]
+}

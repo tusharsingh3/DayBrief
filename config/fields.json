@@ -1,0 +1,128 @@
+{
+  "windowHours": 24,
+  "defaultFields": ["ai-ml", "web-frontend", "startups-tech", "science"],
+  "fields": [
+    {
+      "id": "ai-ml",
+      "label": "AI & ML",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "AI OR LLM OR OpenAI OR Anthropic OR Gemini OR model" },
+        { "type": "devto", "name": "Dev.to", "tag": "ai" },
+        { "type": "rss", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" },
+        { "type": "rss", "name": "MIT Tech Review", "url": "https://www.technologyreview.com/feed/" }
+      ]
+    },
+    {
+      "id": "web-frontend",
+      "label": "Web & Frontend",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "React OR TypeScript OR CSS OR Vite OR Next.js OR browser" },
+        { "type": "devto", "name": "Dev.to", "tag": "webdev" },
+        { "type": "rss", "name": "Smashing Magazine", "url": "https://www.smashingmagazine.com/feed/" },
+        { "type": "rss", "name": "CSS-Tricks", "url": "https://css-tricks.com/feed/" }
+      ]
+    },
+    {
+      "id": "backend-apis",
+      "label": "Backend & APIs",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "API OR Node.js OR Go OR Rust OR microservice OR GraphQL" },
+        { "type": "devto", "name": "Dev.to", "tag": "backend" },
+        { "type": "rss", "name": "Lobsters", "url": "https://lobste.rs/rss" }
+      ]
+    },
+    {
+      "id": "databases",
+      "label": "Databases & SQL",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "Postgres OR PostgreSQL OR SQLite OR SQL OR database OR DuckDB" },
+        { "type": "devto", "name": "Dev.to", "tag": "database" },
+        { "type": "rss", "name": "Planet PostgreSQL", "url": "https://planet.postgresql.org/rss20.xml" }
+      ]
+    },
+    {
+      "id": "dotnet",
+      "label": ".NET & C#",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "dotnet OR .NET OR C# OR ASP.NET OR Blazor" },
+        { "type": "devto", "name": "Dev.to", "tag": "dotnet" },
+        { "type": "rss", "name": ".NET Blog", "url": "https://devblogs.microsoft.com/dotnet/feed/" }
+      ]
+    },
+    {
+      "id": "devops-cloud",
+      "label": "DevOps & Cloud",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "Kubernetes OR Docker OR AWS OR Terraform OR Vercel OR Cloudflare" },
+        { "type": "devto", "name": "Dev.to", "tag": "devops" },
+        { "type": "rss", "name": "Cloudflare Blog", "url": "https://blog.cloudflare.com/rss/" }
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "vulnerability OR CVE OR breach OR security OR exploit" },
+        { "type": "rss", "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
+        { "type": "rss", "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews" }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile",
+      "group": "Engineering",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "iOS OR Android OR Swift OR Flutter OR \"React Native\"" },
+        { "type": "devto", "name": "Dev.to", "tag": "mobile" },
+        { "type": "rss", "name": "9to5Mac", "url": "https://9to5mac.com/feed/" }
+      ]
+    },
+    {
+      "id": "design-product",
+      "label": "Design & Product",
+      "group": "Product",
+      "sources": [
+        { "type": "hn", "name": "Hacker News", "query": "UX OR UI OR Figma OR design OR typography" },
+        { "type": "devto", "name": "Dev.to", "tag": "ux" },
+        { "type": "rss", "name": "Sidebar", "url": "https://sidebar.io/feed.xml" }
+      ]
+    },
+    {
+      "id": "startups-tech",
+      "label": "Startups & Tech",
+      "group": "Business",
+      "sources": [
+        { "type": "rss", "name": "TechCrunch", "url": "https://techcrunch.com/feed/" },
+        { "type": "rss", "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml" },
+        { "type": "rss", "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Finance & Markets",
+      "group": "Business",
+      "sources": [
+        { "type": "rss", "name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
+        { "type": "rss", "name": "CNBC Top News", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114" },
+        { "type": "rss", "name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories" }
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "group": "World",
+      "sources": [
+        { "type": "rss", "name": "BBC Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
+        { "type": "rss", "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/all.xml" },
+        { "type": "rss", "name": "Phys.org", "url": "https://phys.org/rss-feed/" }
+      ]
+    }
+  ]
+}

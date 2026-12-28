@@ -1,0 +1,299 @@
+{
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "windowHours": 24,
+  "defaultFields": [
+    "ai-ml",
+    "web-frontend",
+    "startups-tech",
+    "science"
+  ],
+  "totalItems": 314,
+  "fields": [
+    {
+      "id": "ai-ml",
+      "label": "AI & ML",
+      "group": "Engineering",
+      "count": 35,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "TechCrunch AI",
+          "ok": true,
+          "count": 3
+        },
+        {
+          "name": "MIT Tech Review",
+          "ok": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "web-frontend",
+      "label": "Web & Frontend",
+      "group": "Engineering",
+      "count": 30,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "Smashing Magazine",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "CSS-Tricks",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "backend-apis",
+      "label": "Backend & APIs",
+      "group": "Engineering",
+      "count": 47,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "Lobsters",
+          "ok": true,
+          "count": 17
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "label": "Databases & SQL",
+      "group": "Engineering",
+      "count": 32,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "Planet PostgreSQL",
+          "ok": true,
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "dotnet",
+      "label": ".NET & C#",
+      "group": "Engineering",
+      "count": 18,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 18
+        },
+        {
+          "name": ".NET Blog",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "devops-cloud",
+      "label": "DevOps & Cloud",
+      "group": "Engineering",
+      "count": 30,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "Cloudflare Blog",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "label": "Security",
+      "group": "Engineering",
+      "count": 7,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "BleepingComputer",
+          "ok": true,
+          "count": 2
+        },
+        {
+          "name": "The Hacker News",
+          "ok": true,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "Mobile",
+      "group": "Engineering",
+      "count": 35,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "9to5Mac",
+          "ok": true,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "design-product",
+      "label": "Design & Product",
+      "group": "Product",
+      "count": 30,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "name": "Dev.to",
+          "ok": true,
+          "count": 30
+        },
+        {
+          "name": "Sidebar",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "startups-tech",
+      "label": "Startups & Tech",
+      "group": "Business",
+      "count": 10,
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "name": "The Verge",
+          "ok": true,
+          "count": 2
+        },
+        {
+          "name": "Ars Technica",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Finance & Markets",
+      "group": "Business",
+      "count": 28,
+      "sources": [
+        {
+          "name": "BBC Business",
+          "ok": true,
+          "count": 7
+        },
+        {
+          "name": "CNBC Top News",
+          "ok": true,
+          "count": 13
+        },
+        {
+          "name": "MarketWatch",
+          "ok": true,
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "group": "World",
+      "count": 12,
+      "sources": [
+        {
+          "name": "BBC Science",
+          "ok": true,
+          "count": 4
+        },
+        {
+          "name": "ScienceDaily",
+          "ok": true,
+          "count": 2
+        },
+        {
+          "name": "Phys.org",
+          "ok": true,
+          "count": 6
+        }
+      ]
+    }
+  ]
+}

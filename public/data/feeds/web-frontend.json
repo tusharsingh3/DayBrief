@@ -1,0 +1,366 @@
+{
+  "fieldId": "web-frontend",
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "items": [
+    {
+      "id": "836674f1721d",
+      "title": "My Lottie looked perfect in preview. The bug was at frame 8.5",
+      "url": "https://dev.to/romanherenow/my-lottie-looked-perfect-in-preview-the-bug-was-at-frame-85-2ni6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "summary": "I'm a motion designer. I make small Lottie animations for interfaces in After Effects, and I have a...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "83fdc39e4ce7",
+      "title": "Backporting the Laravel TrimStrings DoS Fix to Laravel 11",
+      "url": "https://dev.to/tegos/backporting-the-laravel-trimstrings-dos-fix-to-laravel-11-4hm2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:40:53.000Z",
+      "summary": "Laravel 11 never got the fix for the TrimStrings DoS (CVE-2026-142612). Here is the backport: one small middleware, a cap checked on real traffic, and tests.",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "84755df2520d",
+      "title": "Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations",
+      "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:17:44.000Z",
+      "summary": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "82e7ef48ea3b",
+      "title": "Just wrapped up my 2026 GitHub contributions graph — currently on a 63 day ongoing streak! 🔥",
+      "url": "https://dev.to/sharma07/just-wrapped-up-my-2026-github-contributions-graph-currently-on-a-63-day-ongoing-streak-2ec1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:27:26.000Z",
+      "summary": "A few things I actually learned from keeping the graph green every day: Small daily progress beats...",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "18ab92ee7af2",
+      "title": "I gave my AI agent $1 to fix 232 accessibility issues. A second agent rejected most of its work.",
+      "url": "https://dev.to/mossab_arektout/i-gave-my-ai-agent-1-to-fix-232-accessibility-issues-a-second-agent-rejected-most-of-its-work-42l3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:12:54.000Z",
+      "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
+      "score": 12,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "eb1e74065d7e",
+      "title": "Streaming Multi-GB MBOX Files to Searchable PDFs in Browser Memory",
+      "url": "https://dev.to/beyenai/streaming-multi-gb-mbox-files-to-searchable-pdfs-in-browser-memory-2h42",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:01:15.000Z",
+      "summary": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "845a6b46934d",
+      "title": "Streaming Multi-GB MBOX Files to Searchable PDFs in Browser Memory",
+      "url": "https://dev.to/beyenai/streaming-multi-gb-mbox-files-to-searchable-pdfs-in-browser-memory-2o0m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:01:15.000Z",
+      "summary": "If you try to parse a multi-gigabyte Google Takeout .mbox export inside a browser tab with...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "5b665ca629df",
+      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
+      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:59:12.000Z",
+      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "497e97bb5b2f",
+      "title": "My List of Structs Kept Handing Me Copies",
+      "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:14:13.000Z",
+      "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "eb39d68deb15",
+      "title": "How We Built 17 Zero-Signup Astronomy, BaZi & Tarot Calculators in 145 KiB on Cloudflare Workers (4ms Cold Start)",
+      "url": "https://dev.to/jommas_xu/how-we-built-17-zero-signup-astronomy-bazi-tarot-calculators-in-145-kib-on-cloudflare-workers-55cp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:53:23.000Z",
+      "summary": "When we split our public tools and editorial pages out of a monolithic Next.js Docker container onto...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "34cf11f7cdc0",
+      "title": "I Parsed 218 KB of JSON to Read One Field",
+      "url": "https://dev.to/ssukhpinder/i-parsed-218-kb-of-json-to-read-one-field-5b1e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:15:40.000Z",
+      "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "f295ca3f28a7",
+      "title": "JavaScript `Array.fromAsync`: Collecting Paginated Streams Without a Manual Loop",
+      "url": "https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:03:25.000Z",
+      "summary": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "85f80ac0256b",
+      "title": "Your UPI Payment API Will Be Called Twice. Idempotency Keys Stop the Double Charge.",
+      "url": "https://dev.to/karanray444/your-upi-payment-api-will-be-called-twice-idempotency-keys-stop-the-double-charge-5c08",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:00:54.000Z",
+      "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "4403566cc47c",
+      "title": "AI Crawlers Were 80% of My Server's Traffic. Here's the Nginx Setup That Fixed It",
+      "url": "https://dev.to/digiapex_83e73b1ca343c8ff/ai-crawlers-were-80-of-my-servers-traffic-heres-the-nginx-setup-that-fixed-it-38pf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:46:48.000Z",
+      "summary": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "6415d4cf34d3",
+      "title": "Everyone is building an app and nobody is using it. Here's what I'd do before writing code.",
+      "url": "https://dev.to/manthanbhatt/everyone-is-building-an-app-and-nobody-is-using-it-heres-what-id-do-before-writing-code-1jci",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:30:39.000Z",
+      "summary": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "7d1ee11d5877",
+      "title": "Your AI Agent's New Skill Could Be Malware",
+      "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:50:36.000Z",
+      "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
+      "score": 9,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "9851a7104f25",
+      "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+      "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:30:00.000Z",
+      "summary": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "f13efa3cba8e",
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T02:56:27.000Z",
+      "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+      "score": 23,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "f8296b7851cd",
+      "title": "Before we turned on ads, a read-only audit of our checkout returned 23 P0s: the 4 patterns behind them",
+      "url": "https://dev.to/bujasaju/before-we-turned-on-ads-a-read-only-audit-of-our-checkout-returned-23-p0s-the-4-patterns-behind-54mg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:30:34.000Z",
+      "summary": "We run a small paid web service (Four Pillars / saju readings in five languages) with three checkout...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "c9c891e44580",
+      "title": "I Audited 28 Shopify & SaaS Sites for ChatGPT/Perplexity Readiness: 100% of Reachable Stores Missed Return-Policy Schema",
+      "url": "https://dev.to/xingmxteam/i-audited-28-shopify-saas-sites-for-chatgptperplexity-readiness-100-of-reachable-stores-missed-526d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:23:01.000Z",
+      "summary": "Most \"Generative Engine Optimization (GEO)\" advice online falls into two traps: Overpromising:...",
+      "score": 4,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "bd3b544fdea4",
+      "title": "From Cassette Tapes to AI",
+      "url": "https://dev.to/headzoo/from-cassette-tapes-to-ai-b3g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T00:46:38.000Z",
+      "summary": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
+      "score": 7,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "2b8e427f4474",
+      "title": "My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.",
+      "url": "https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T21:34:44.000Z",
+      "summary": "I published a guide to slow dashboards this month. It has a section on exports, and one of its rules...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "1e3c6275d65a",
+      "title": "Supabase vs Firebase vs Turso: Which Should You Pick in 2027?",
+      "url": "https://dev.to/thebitforge/supabase-vs-firebase-vs-turso-which-should-you-pick-in-2027-2e6j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:47:31.000Z",
+      "summary": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
+      "score": 16,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "51e020eb15e0",
+      "title": "Writing a transparent GIF89a and LZW encoder in vanilla JavaScript",
+      "url": "https://dev.to/eyadarshad/writing-a-transparent-gif89a-and-lzw-encoder-in-vanilla-javascript-3ia7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:45:44.000Z",
+      "summary": "By Eyad Arshad · GitHub · SpriteForge When I built SpriteForge, I wanted the entire 2D sprite...",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "af00a784babd",
+      "title": "I Got Tired of Losing Things in My Own Notes. So I Built MarkVault.",
+      "url": "https://dev.to/soham0047/i-got-tired-of-losing-things-in-my-own-notes-so-i-built-markvault-3f80",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:44:53.000Z",
+      "summary": "I write things down all the time, but finding them later is another story. That's what inspired me...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "0d3b2db3d5c4",
+      "title": "Auditing 50 real domains in 12s with Node.js: UDP SPF truncation, fake CSR shells, and Content-Signal",
+      "url": "https://dev.to/seusunhao/auditing-50-real-domains-in-12s-with-nodejs-udp-spf-truncation-fake-csr-shells-and-2l45",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T15:13:52.000Z",
+      "summary": "Real benchmark auditing 50 domains with pure Node.js HTTP/DNS/TLS (no browser): why resolveTxt missed Shopify SPF records, 220KB HTML truncation bugs, llms.txt & Content-Signal…",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "9e051fcadc99",
+      "title": "Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective",
+      "url": "https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:22:00.000Z",
+      "summary": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
+      "score": 55,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "9031be69d1e4",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:09:43.000Z",
+      "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "score": 157,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "2e82b6e27183",
+      "title": "llms.txt missing on 70/100 local sites. Google ignores it. Robots, sitemaps and schema do different jobs",
+      "url": "https://dev.to/juanauriti/llmstxt-missing-on-70100-local-sites-google-ignores-it-robots-sitemaps-and-schema-do-different-2hpf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:07:14.000Z",
+      "summary": "Seventy local sites out of 100 scored zero for llms.txt in an audit collected on 21 December 2026....",
+      "score": 7,
+      "fields": [
+        "web-frontend"
+      ]
+    },
+    {
+      "id": "bf5ec1e6b861",
+      "title": "Cubic-Bezier Easing Curves Explained: ease, ease-in-out, Custom Curves and Overshoot",
+      "url": "https://dev.to/pulkitgovrani/cubic-bezier-easing-curves-explained-ease-ease-in-out-custom-curves-and-overshoot-f65",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:00:00.000Z",
+      "summary": "Two animations with the same duration can feel completely different: one snappy and natural, the...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ]
+    }
+  ]
+}

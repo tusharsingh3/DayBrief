@@ -1,0 +1,366 @@
+{
+  "fieldId": "devops-cloud",
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "items": [
+    {
+      "id": "af0b05d797ce",
+      "title": "Software Supply Chain Security for Node.js: Generate an SBOM, Gate CI on npm Audit, Block Tampered Code",
+      "url": "https://dev.to/audrey_xu/software-supply-chain-security-for-nodejs-generate-an-sbom-gate-ci-on-npm-audit-block-tampered-1f4h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:40:58.000Z",
+      "summary": "In September 2025, two npm incidents landed a week apart. On 8 September, a phished maintainer...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "47378243effc",
+      "title": "The heartbeat was 15.010 seconds old. My app moved to the wrong server.",
+      "url": "https://dev.to/samuelmbabhazi/the-heartbeat-was-15010-seconds-old-my-app-moved-to-the-wrong-server-126j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:19:25.000Z",
+      "summary": "The deploy read the last heartbeat from my server. It was 15.010 seconds old. The server was up. It...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "8d0ff27e839d",
+      "title": "What happens when you resize a running DigitalOcean Droplet",
+      "url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:51:22.000Z",
+      "summary": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown…",
+      "score": 6,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "97d56f2ce59b",
+      "title": "I built infradiagram to see my infrastructure without opening 40 Terraform files",
+      "url": "https://dev.to/moriisaac/i-built-infradiagram-to-see-my-infrastructure-without-opening-40-terraform-files-4o0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:38:36.000Z",
+      "summary": "The architecture diagram on the wiki is usually correct on the day someone draws it. After that,...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "ec5732f37603",
+      "title": "Log4j \"metadata is null\" NullPointerException: cause, affected versions, fix",
+      "url": "https://dev.to/ramanathan/log4j-metadata-is-null-and-arrayindexoutofboundsexception-in-throwablestacktracerenderer-cause-oje",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:38:31.000Z",
+      "summary": "An exception class that overrides equals() or hashCode() can make Log4j drop the stack trace, or the...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "2ff2868d782c",
+      "title": "Your TLS private key is in a container image, and the CA will revoke it within 24 hours of someone noticing",
+      "url": "https://dev.to/xdsai/your-tls-private-key-is-in-a-container-image-and-the-ca-will-revoke-it-within-24-hours-of-someone-3h0p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:20:02.000Z",
+      "summary": "TLS private keys end up in Docker images, git history, CI logs, and Terraform state far more often than teams admit. Once anyone reports one, the Baseline Requirements give the CA…",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "1fe56e476df8",
+      "title": "My microVM answered every packet, and the host threw the answers away",
+      "url": "https://dev.to/c1982/my-microvm-answered-every-packet-and-the-host-threw-the-answers-away-2mea",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:01:58.000Z",
+      "summary": "One of 280 wakes took 23 seconds instead of half a second. The app was fine, the firewall was fine, and udev had changed a MAC address.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "d52e42516bb4",
+      "title": "A list of batch jobs works until someone installs Ninja",
+      "url": "https://dev.to/muneeb_asif/a-list-of-batch-jobs-works-until-someone-installs-ninja-2i08",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:47:30.000Z",
+      "summary": "Put a build and a web server on the same Linux machine and the web server gets slower. On my 8-CPU...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "d79968d1d480",
+      "title": "I fixed my coding agent's done-check. Then I found a second one",
+      "url": "https://dev.to/dot_phil/i-fixed-my-coding-agents-done-check-then-i-found-a-second-one-5dgg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:37:06.000Z",
+      "summary": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
+      "score": 8,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "b53a7c90dcdd",
+      "title": "How I gave an AI agent a shell and Telegram and made it safe (a personal Jarvis in my pocket)",
+      "url": "https://dev.to/stebas/how-i-gave-an-ai-agent-a-shell-and-telegram-and-made-it-safe-a-personal-jarvis-in-my-pocket-54oj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:21:09.000Z",
+      "summary": "A personal AI agent with real access, a cloud front and a home VM, visas for the whole family, and the layers that keep it safe - allowlist, explicit yes, separate Unix users,…",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "ae63c851e58a",
+      "title": "Your Feature Flag Has Been 'Temporary' for 847 Days 🚩",
+      "url": "https://dev.to/aheadkit/your-feature-flag-has-been-temporary-for-847-days-5b64",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:30:00.000Z",
+      "summary": "A stale feature flag is not harmless config. It doubles your code paths, hides dead branches, and leaves an untested switch in production. Here is how to audit flags by type, age,…",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "4403566cc47c",
+      "title": "AI Crawlers Were 80% of My Server's Traffic. Here's the Nginx Setup That Fixed It",
+      "url": "https://dev.to/digiapex_83e73b1ca343c8ff/ai-crawlers-were-80-of-my-servers-traffic-heres-the-nginx-setup-that-fixed-it-38pf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:46:48.000Z",
+      "summary": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "9851a7104f25",
+      "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
+      "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:30:00.000Z",
+      "summary": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "ea7bfd348429",
+      "title": "Why PostgreSQL Backups Fail Silently — Automating Zero-Upload pg_restore Drills with Ed25519 Proof in CI",
+      "url": "https://dev.to/frankhuang/why-postgresql-backups-fail-silently-automating-zero-upload-pgrestore-drills-with-ed25519-proof-53g9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T02:00:53.000Z",
+      "summary": "Most PostgreSQL backup pipelines look healthy right up until the day you actually need them. Your...",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "7ef902754a47",
+      "title": "Detecting Silent LLM API Downgrades and Quantization with a 4-Layer Fingerprinting Engine",
+      "url": "https://dev.to/yingwei_le/detecting-silent-llm-api-downgrades-and-quantization-with-a-4-layer-fingerprinting-engine-121e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T00:04:35.000Z",
+      "summary": "If you route production traffic through third-party LLM gateways, aggregators, or multi-provider...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "0b85544b8c8d",
+      "title": "\"Illegal instruction (core dumped)\" on AWS Graviton or a Raspberry Pi 4: checking aarch64 Python wheels for LSE and SVE before you ship",
+      "url": "https://dev.to/clearlinetools/illegal-instruction-core-dumped-on-aws-graviton-or-a-raspberry-pi-4-checking-aarch64-python-18j7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T00:02:38.000Z",
+      "summary": "Why \"contains LSE\" flags almost every healthy aarch64 wheel, what a static check can and cannot tell you, and what we measured on 34 real PyPI wheels and 11 builds run under QEMU,…",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "a86d9d316c0f",
+      "title": "8 repositorios para construir agentes con Claude y MCP: lo que la lista no dice",
+      "url": "https://dev.to/julian_cardozo_dev/8-repositorios-para-construir-agentes-con-claude-y-mcp-lo-que-la-lista-no-dice-1n1f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T23:39:20.000Z",
+      "summary": "Claude Agent SDK, MCP SDK, servidores de referencia, cookbooks, cursos y Claude Code: qué es cada repositorio, versión, licencia y estado al 27 de diciembre de 2026, y qué cambió…",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "3100133a60d4",
+      "title": "What Data Engineers Wish Platform Engineers Knew",
+      "url": "https://dev.to/stanlee86/what-data-engineers-wish-platform-engineers-knew-9ic",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T23:24:10.000Z",
+      "summary": "I gave this as a lightning talk at Cloud Native Manchester. The short version: platform engineers ask...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "21fc5f501eeb",
+      "title": "The cleanup ran, the monitor is green, and the backups are gone",
+      "url": "https://dev.to/cronlark/the-cleanup-ran-the-monitor-is-green-and-the-backups-are-gone-h6o",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T21:32:07.000Z",
+      "summary": "One tidy crontab line that deletes old backups, three ways it takes the wrong ones, and why it never reports an error.",
+      "score": 3,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "23678599090b",
+      "title": "My Minecraft server template had 0% health: the Java heap was bigger than the container",
+      "url": "https://dev.to/talha_ramzan_3878156fea8c/my-minecraft-server-template-had-0-health-the-java-heap-was-bigger-than-the-container-1hl2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T20:08:40.000Z",
+      "summary": "I maintain an unofficial Minecraft (Paper) template on Railway. It worked in every test I ran. Then...",
+      "score": 4,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "84c14df4ecd4",
+      "title": "GitHub Is Making You Pay for Its Unoptimized Code (So We Rewrote It in Rust)",
+      "url": "https://dev.to/shmuelhizmi/github-is-making-you-pay-for-its-unoptimized-code-so-we-rewrote-it-in-rust-1ek2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T19:26:16.000Z",
+      "summary": "Somewhere right now, a GitHub Actions runner with 4 cores is zipping a Docker image. One core is...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "779d91ef10c3",
+      "title": "Building a Crash-Safe Local Photo Organizer: fsync, SHA-256 Verification, and Pure-Python QuickTime Atom Parsing",
+      "url": "https://dev.to/santoshn26/building-a-crash-safe-local-photo-organizer-fsync-sha-256-verification-and-pure-python-quicktime-4f0e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:57:56.000Z",
+      "summary": "How I built the_sorter—a local-first Windows photo and video organizer in FastAPI and SQLite WAL with verified cross-drive moves, startup crash recovery, one-click undo, and zero…",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "ae7f8f9eeabc",
+      "title": "My Rollback Assertion Passed With Both JavaScript Files Missing",
+      "url": "https://dev.to/ardavan_shamroshan/my-rollback-assertion-passed-with-both-javascript-files-missing-1d42",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:43:36.000Z",
+      "summary": "I can make this assertion pass before rollback has restored a single file. assert...",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "c94a1a402e99",
+      "title": "Let Claude Code read GitHub issues, but require Touch ID for writes",
+      "url": "https://dev.to/ynishimura/let-claude-code-read-github-issues-but-require-touch-id-for-writes-5gpd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:42:51.000Z",
+      "summary": "Imagine asking Claude Code to list your open GitHub issues. It finds them and proposes closing one....",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "7d92ae062911",
+      "title": "ORA-08103: The Report Died Halfway Through. Nothing Was Dropped.",
+      "url": "https://dev.to/uptimearchitect/ora-08103-the-report-died-halfway-through-nothing-was-dropped-1nie",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:22:16.000Z",
+      "summary": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and…",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "27a56621b014",
+      "title": "My migrated Kestra flow passed every check. It also ran on Christmas Day.",
+      "url": "https://dev.to/sujit_51cd1d4b21ef585eaac/my-migrated-kestra-flow-passed-every-check-it-also-ran-on-christmas-day-2dbo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:16:14.000Z",
+      "summary": "Kestra 2.x accepted the migrated flow and every run ended SUCCESS. A replay of two months showed 19 runs that should not have happened. Four things to check before you upgrade.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "31d97e007fd8",
+      "title": "This migration takes 3 ms. It took the app down for 9 seconds",
+      "url": "https://dev.to/thenorthlinestudio/this-migration-takes-3-ms-it-took-the-app-down-for-9-seconds-2151",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T17:12:10.000Z",
+      "summary": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one…",
+      "score": 10,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "2c52f6e03160",
+      "title": "Stop Using rdap.org: How to Query Domain Registration Data at Scale",
+      "url": "https://dev.to/maverick_19/stop-using-rdaporg-how-to-query-domain-registration-data-at-scale-3kl8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T17:10:18.000Z",
+      "summary": "RDAP replaced WHOIS with clean JSON. But the convenient aggregator rate-limits you at eight requests, some registrar servers are broken, and four popular TLDs have no RDAP at all.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "d6f3fd63dead",
+      "title": "Three failure modes you can simulate before production does: retry storms, cron DST traps, and un-restorable backups",
+      "url": "https://dev.to/jenam977dot/three-failure-modes-you-can-simulate-before-production-does-retry-storms-cron-dst-traps-and-2k5b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:52:45.000Z",
+      "summary": "Maker disclosure: I built the three open-source tools in this post. They are free and MIT-licensed,...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ]
+    },
+    {
+      "id": "6d8ad0552a01",
+      "title": "The same Docker command doesn't measure the same thing everywhere",
+      "url": "https://dev.to/rubenerangel/the-same-docker-command-doesnt-measure-the-same-thing-everywhere-5c75",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:07:25.000Z",
+      "summary": "I patched 14 vulnerabilities with an 8.46 MB layer and the image grew 12.13 MB. With the containerd image store, docker image inspect counts compressed and uncompressed layers: a…",
+      "score": 6,
+      "fields": [
+        "devops-cloud"
+      ]
+    }
+  ]
+}

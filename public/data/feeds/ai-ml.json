@@ -1,0 +1,426 @@
+{
+  "fieldId": "ai-ml",
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "items": [
+    {
+      "id": "3185dc92e6af",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:07:35.000Z",
+      "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "c1750fc43a2d",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture…",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "dae6babe4a64",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-28T10:00:00.000Z",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had…",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "035c92e0043e",
+      "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+      "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:43:40.000Z",
+      "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
+      "score": 10,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "b753aaf9646a",
+      "title": "I Built 18 Mac Widgets in One Day With Claude Code",
+      "url": "https://dev.to/attacomsian/i-built-18-mac-widgets-in-one-day-with-claude-code-a7c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:33:09.000Z",
+      "summary": "The first time the Agents widget ran on my Mac, it counted 16 open chats in tools like Claude Code...",
+      "score": 1,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "38f6e0fa511a",
+      "title": "Codex vs Claude Code vs Antigravity for Flutter: A Practical Handbook",
+      "url": "https://dev.to/techwithsam/codex-vs-claude-code-vs-antigravity-for-flutter-a-practical-handbook-4ij2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:10:00.000Z",
+      "summary": "You ask your AI coding assistant for one new screen. Two minutes later, the screen is there. It...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "ee7daaac4e61",
+      "title": "GraphHopper: an open source routing engine for OpenStreetMap",
+      "url": "https://dev.to/alexr/graphhopper-an-open-source-routing-engine-for-openstreetmap-4o2c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:55:54.000Z",
+      "summary": "GraphHopper Routing looks simple until you need it at planet scale. GraphHopper compiles...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "62df507433a0",
+      "title": "Every gap in your spec is a decision your coding agent makes for you",
+      "url": "https://dev.to/simplymanas/every-gap-in-your-spec-is-a-decision-your-coding-agent-makes-for-you-59gp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:20:18.000Z",
+      "summary": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
+      "score": 13,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "bead2a904495",
+      "title": "One search result was re-sent to my agent on every turn. Sentry showed it in one glance.",
+      "url": "https://dev.to/tunde_jonaholabanjo_f863/one-search-result-was-re-sent-to-my-agent-on-every-turn-sentry-showed-it-in-one-glance-30en",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:34:51.000Z",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge. My notes agent answered \"which client...",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "bb13d1e01997",
+      "title": "Nobody Writes Epitaphs Anymore",
+      "url": "https://dev.to/debashish_ghosal/nobody-writes-epitaphs-anymore-52d9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:00:00.000Z",
+      "summary": "Every commit message used to be an epitaph. A small stone over a change that mattered to somebody....",
+      "score": 27,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "8350ded69284",
+      "title": "I self-hosted a 95B coding model on a $2.69/hr GPU and ran 24 parallel agents against it",
+      "url": "https://dev.to/sivarampg/i-self-hosted-a-95b-coding-model-on-a-269hr-gpu-and-ran-24-parallel-agents-against-it-5faa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:01:57.000Z",
+      "summary": "Earlier this month, I priced out self-hosting DeepSeek V4.1 Flash on 2× B300 GPUs ($18.58/hr) and...",
+      "score": 8,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "6415d4cf34d3",
+      "title": "Everyone is building an app and nobody is using it. Here's what I'd do before writing code.",
+      "url": "https://dev.to/manthanbhatt/everyone-is-building-an-app-and-nobody-is-using-it-heres-what-id-do-before-writing-code-1jci",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:30:39.000Z",
+      "summary": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "7d1ee11d5877",
+      "title": "Your AI Agent's New Skill Could Be Malware",
+      "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:50:36.000Z",
+      "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
+      "score": 9,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "5c6ad94e10b0",
+      "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
+      "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:42:10.000Z",
+      "summary": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
+      "score": 47,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "ad405ef43060",
+      "title": "My refund agent timed out twice. Would you show a “Try again” button?",
+      "url": "https://dev.to/raju_dandigam/my-refund-agent-timed-out-twice-would-you-show-a-try-again-button-554b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T02:32:50.000Z",
+      "summary": "I started my career building front ends. I’ve been testing an AI refund agent, and the part I’d like...",
+      "score": 12,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "bc68adef6730",
+      "title": "Does a $120 approval cover $119.99? Testing a HazelJS refund agent",
+      "url": "https://dev.to/gde/does-a-120-approval-cover-11999-testing-a-hazeljs-refund-agent-odb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T02:19:33.000Z",
+      "summary": "If I approve a full refund of $120 and the customer gets $119.99, did the agent follow my...",
+      "score": 29,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "ce14e735ab7c",
+      "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
+      "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:59:43.000Z",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
+      "score": 33,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "bd3b544fdea4",
+      "title": "From Cassette Tapes to AI",
+      "url": "https://dev.to/headzoo/from-cassette-tapes-to-ai-b3g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T00:46:38.000Z",
+      "summary": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
+      "score": 7,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "81b3fde8e8e8",
+      "title": "Over 400 comments fixed my AI audit record",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T22:23:34.000Z",
+      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
+      "score": 108,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "d8e8d9067c21",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "a07f61e7243f",
+      "title": "My AI scored 9 out of 12. Then I printed the reasons.",
+      "url": "https://dev.to/diya730/my-ai-scored-9-out-of-12-then-i-printed-the-reasons-103m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T21:21:25.000Z",
+      "summary": "I'm building Butterfly, a tool that makes real-size sewing patterns. I wanted it to look at a skirt...",
+      "score": 35,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "cca3019ed7d4",
+      "title": "My AI agent said it watched the page for ten minutes. It looked twice.",
+      "url": "https://dev.to/arqamwd/my-ai-agent-said-it-watched-the-page-for-ten-minutes-it-looked-twice-2j04",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T19:48:34.000Z",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge TL;DR. I asked AI agents to watch a web...",
+      "score": 35,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "bd6f525c2a7f",
+      "title": "My fine-tuned model scored 36/36. Then ChatGPT wrote the test.",
+      "url": "https://dev.to/diya730/my-fine-tuned-model-scored-3636-then-chatgpt-wrote-the-test-4kej",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T19:46:03.000Z",
+      "summary": "I'm building a tool that turns a sentence into a sewing pattern. You write \"A-line skirt, waist 70,...",
+      "score": 24,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "1a8b7ef7a986",
+      "title": "AI does my work, so why am I so tired?",
+      "url": "https://dev.to/web_dev-usman/ai-does-my-work-so-why-am-i-so-tired-4m4i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T19:44:22.000Z",
+      "summary": "I asked myself that at the end of a day where Claude did most of the tasks. I didn’t rename a single...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "ee7dbe586347",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "cc134a0c6358",
+      "title": "Gemini Carbon cryptanalysis safeguards and the 38-step SHA-512 attack",
+      "url": "https://dev.to/axrisi/gemini-carbon-cryptanalysis-safeguards-and-the-38-step-sha-512-attack-462i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T19:30:00.000Z",
+      "summary": "Google DeepMind rolled out cryptanalysis blocks on Gemini Carbon and Neon after U.S. government talks, the same day SHA-512 hit 38-step practical collisions.",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "f4ba25019750",
+      "title": "How to price prompt caching in a Claude batch job",
+      "url": "https://dev.to/deanlee/how-to-price-prompt-caching-in-a-claude-batch-job-2caj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:28:28.000Z",
+      "summary": "Before setting a cache lifetime for a Claude batch job, measure the prefix tokens written and read. A...",
+      "score": 4,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "7353dcea9c4f",
+      "title": "10 Months of Local AI in Java: What Actually Works on a JVM CPU (and What Doesn't)",
+      "url": "https://dev.to/viniciusccarvalho/10-months-of-local-ai-in-java-what-actually-works-on-a-jvm-cpu-and-what-doesnt-108o",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T18:15:55.000Z",
+      "summary": "Back in March, about three weeks after I started inference4j, I wrote a short post about getting the...",
+      "score": 8,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "177f4a3ddb34",
+      "title": "Fender Returns AI Shopping-Agent Files to Shopify Defaults After Prompt-Injection Accusation",
+      "url": "https://dev.to/alifar/fender-returns-ai-shopping-agent-files-to-shopify-defaults-after-prompt-injection-accusation-18ce",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T17:15:30.000Z",
+      "summary": "Fender returned its public AI shopping-agent files to Shopify’s default text after earlier...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "1048b4170192",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at…",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "b27becc4f4d5",
+      "title": "Day 49/90: Building a Read-Only MCP Server and Verifying Backend Security",
+      "url": "https://dev.to/rimsha_kanwal/day-4990-building-a-read-only-mcp-server-and-verifying-backend-security-311n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:29:18.000Z",
+      "summary": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
+      "score": 15,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "ad91228cc12b",
+      "title": "Keeping your MCP server's Agent Skill current",
+      "url": "https://dev.to/gunnargrosch/keeping-your-mcp-servers-agent-skill-current-2ec5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:45:57.000Z",
+      "summary": "If your MCP server publishes an Agent Skill, some agents will save a copy, and that copy goes out of...",
+      "score": 11,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "7cbff0d0d140",
+      "title": "Use Exact Error Codes to Route RAG Queries",
+      "url": "https://dev.to/pavelespitia/use-exact-error-codes-to-route-rag-queries-p6d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:03:00.000Z",
+      "summary": "Route known application error codes through SQL equality and use SQLite FTS5 for queries without codes.",
+      "score": 8,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "5501d0fd45ca",
+      "title": "Nothing went wrong in 50 runs. My Sentry traces predicted how it would",
+      "url": "https://dev.to/hassan_shah_733ea1eb37c88/nothing-went-wrong-in-50-runs-my-sentry-traces-predicted-how-it-would-2d5c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T13:21:09.000Z",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge Fifty nights in a row, my four agents...",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ]
+    },
+    {
+      "id": "3e19da2714e8",
+      "title": "My AI Wrote a Tutorial. I Trashed It and Started Over.",
+      "url": "https://dev.to/embedded/my-ai-wrote-a-tutorial-i-trashed-it-and-started-over-4i48",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T12:20:18.000Z",
+      "summary": "A while back, I made an embedded C tutorial with AI. It came together fast, and on a first skim it...",
+      "score": 250,
+      "fields": [
+        "ai-ml"
+      ]
+    }
+  ]
+}

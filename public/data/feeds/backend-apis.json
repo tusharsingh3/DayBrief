@@ -1,0 +1,570 @@
+{
+  "fieldId": "backend-apis",
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "items": [
+    {
+      "id": "a9826d738f0c",
+      "title": "A $599/Month EOR Quote Adds $5,360 to $24,422 a Year Once FX and Statutory Accruals Compound",
+      "url": "https://dev.to/wagedeckhq/a-599month-eor-quote-adds-5360-to-24422-a-year-once-fx-and-statutory-accruals-compound-527i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:20:54.000Z",
+      "summary": "Finance spreadsheets routinely model an Employer of Record (EOR) quote with a single additive...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "4dd17193356a",
+      "title": "Golang cron jobs: time.Ticker vs robfig/cron vs River on Postgres",
+      "url": "https://dev.to/mac_roonglit/golang-cron-jobs-timeticker-vs-robfigcron-vs-river-on-postgres-2ja0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:20:04.000Z",
+      "summary": "Build one Go cron job three ways — stdlib time.Ticker, robfig/cron, and persistent River periodic jobs in Postgres — with real run outputs.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "57dfde052218",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T11:08:43.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "2e2e065c0321",
+      "title": "Two Byte Sequences for One e-acute Let 212 Customers Pass KYC Twice and Made Support Search Come Up Empty",
+      "url": "https://dev.to/darshan_turakhia/two-byte-sequences-for-one-21m2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:51:18.000Z",
+      "summary": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it,…",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "c88643450767",
+      "title": "Your tsconfig Path Aliases Break at Runtime. Use # Imports Instead",
+      "url": "https://dev.to/sascha-ms/your-tsconfig-path-aliases-break-at-runtime-use-imports-instead-4fn0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:51:02.000Z",
+      "summary": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "20b8d2ea5ff1",
+      "title": "Game of Trees moves into OpenBSD base, port removed",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T10:19:54.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "2eb995eadeb1",
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T10:19:09.000Z",
+      "summary": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "5b665ca629df",
+      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
+      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:59:12.000Z",
+      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "c9ee0a0b4252",
+      "title": "Half A Year Back From The Archive",
+      "url": "https://dev.to/anton_brilliantov/half-a-year-back-from-the-archive-3109",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:29:02.000Z",
+      "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "22de8ee3ae25",
+      "title": "Designing Resilient Webhooks for Client Portals Without Duplicate Charges or Lost Leads",
+      "url": "https://dev.to/mindsols/designing-resilient-webhooks-for-client-portals-without-duplicate-charges-or-lost-leads-1cj4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:06:20.000Z",
+      "summary": "Connecting a marketing site, payment gateway, booking widget, and internal CRM sounds simple on a...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "ed52cc0c2cf4",
+      "title": "تكرار قواعد البيانات (Replication): الـ Primary والـ Replicas وتأخر النسخ",
+      "url": "https://dev.to/abdeldjalilchougui/tkrr-qwd-lbynt-replication-l-primary-wl-replicas-wtkhr-lnskh-364j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:05:52.000Z",
+      "summary": "كيف ترسل قاعدة البيانات الرئيسية تغييراتها إلى النسخ التابعة، ولماذا تتأخر هذه النسخ، وكيف تقرأ منها دون أن تفاجئ المستخدمين.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "1a6816a8f30d",
+      "title": "Kafka in one picture: topics, partitions, offsets, consumer groups",
+      "url": "https://dev.to/abdeldjalilchougui/kafka-in-one-picture-topics-partitions-offsets-consumer-groups-4apd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:03:52.000Z",
+      "summary": "A cheat sheet of Kafka's four core ideas, topics, partitions, offsets and consumer groups, and how they fit together in one flow.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "fc225e357755",
+      "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
+      "url": "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:01:39.000Z",
+      "summary": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
+      "score": 29,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "29c8a8ce4ac3",
+      "title": "Node.js 22 support ends soon: how to plan your app's upgrade",
+      "url": "https://dev.to/talha31aug/nodejs-22-support-ends-soon-how-to-plan-your-apps-upgrade-1e9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:48:42.000Z",
+      "summary": "Node.js 22 stops getting security fixes on 30 April 2027. What that means for your web app or API, which version to move to, and a safe upgrade plan.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "4f96612e50b0",
+      "title": "What I Learned Building a BNPL Payment Platform",
+      "url": "https://dev.to/weichen31490/what-i-learned-building-a-bnpl-payment-platform-3op5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:37:27.000Z",
+      "summary": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "a6e7b0a138e9",
+      "title": "Six API decisions that decide whether your delivery app survives its first 100 captains",
+      "url": "https://dev.to/m_alnazer/six-api-decisions-that-decide-whether-your-delivery-app-survives-its-first-100-captains-e28",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:36:19.000Z",
+      "summary": "Six API decisions that decide whether your delivery app survives its first 100 captains Most...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "26d5bd53bfde",
+      "title": "How do you handle real-time data synchronization between a CRM system and a customer portal? \r\n\r\nWhat do you prefer REST APIs, webhooks, or scheduled syncs?",
+      "url": "https://dev.to/rachelwt/how-do-you-handle-real-time-data-synchronization-between-a-crm-system-and-a-customer-portal-a6l",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:33:13.000Z",
+      "summary": "A post by Rachel Washington",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "85b8815ffcc6",
+      "title": "IM Reliability 26: A busy group chat should still let you reach the Report button",
+      "url": "https://dev.to/astroim/im-reliability-26-a-busy-group-chat-should-still-let-you-reach-the-report-button-4j7o",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:22:55.000Z",
+      "summary": "A public chat with 5,000 members receives 50 messages in one second. If each message is delivered...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "21c4d14e6093",
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T06:20:18.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "85f80ac0256b",
+      "title": "Your UPI Payment API Will Be Called Twice. Idempotency Keys Stop the Double Charge.",
+      "url": "https://dev.to/karanray444/your-upi-payment-api-will-be-called-twice-idempotency-keys-stop-the-double-charge-5c08",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:00:54.000Z",
+      "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "044d1a8329de",
+      "title": "Designing a Fee Ledger Table in SQL Server for a School",
+      "url": "https://dev.to/solverteam_2bfcd15809a73c/designing-a-fee-ledger-table-in-sql-server-for-a-school-4ogf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:46:14.000Z",
+      "summary": "A school fee module usually starts as one Payments table and a Balance column on the student. Six...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "3bb8f3e58515",
+      "title": "How to Write API Error Messages Developers Can Use",
+      "url": "https://dev.to/chirag191094/how-to-write-api-error-messages-developers-can-use-2004",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:30:00.000Z",
+      "summary": "{\"error\": \"Something went wrong\"} Somebody is looking at that line right now, at half past six, with...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "7ef0fda18596",
+      "title": "30 years on Linux, and where I'm going from there",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T05:02:39.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "4b5af37754a8",
+      "title": "Polling vs. Webhooks for Async AI Media Tasks: HMAC Verification and Safe Recovery",
+      "url": "https://dev.to/spicyapi_ai/polling-vs-webhooks-for-async-ai-media-tasks-hmac-verification-and-safe-recovery-50ml",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:00:18.000Z",
+      "summary": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "2d50cb670685",
+      "title": "Designing a Unified AI API: Async Media Tasks, Compatibility Routes, and Live Schemas",
+      "url": "https://dev.to/spicyapi_ai/designing-a-unified-ai-api-async-media-tasks-compatibility-routes-and-live-schemas-4kn7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:58:50.000Z",
+      "summary": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "e3f931ae6bf3",
+      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+      "url": "https://cargo-portable.netlify.app",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T03:42:03.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "e20741bf313f",
+      "title": "Your Sitemap Says Every Page Changed Today. Search Engines Stop Believing It",
+      "url": "https://dev.to/hiba_e/your-sitemap-says-every-page-changed-today-search-engines-stop-believing-it-476n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:31:18.000Z",
+      "summary": "Many sitemap generators fill in lastmod with the time the sitemap was built. So every page, on every...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "95d28ac19828",
+      "title": "If you use Cloudflare R2 presigned uploads with users on Indian mobile networks, check for silent ETIMEDOUT failures. Here is how I traced it and fixed it with a tiny zero-secret Worker on my own domain. Anyone else seeing this on 5G?",
+      "url": "https://dev.to/anzerayoob/if-you-use-cloudflare-r2-presigned-uploads-with-users-on-indian-mobile-networks-check-for-silent-4ah9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:01:49.000Z",
+      "summary": "Direct Cloudflare R2 uploads kept timing out on Indian 5G (os=ETIMEDOUT) and how a 22-line...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "931090fa4fb7",
+      "title": "ERPNext v16.64: Resumed Stock Reposts No Longer Skip Ledger Entries",
+      "url": "https://dev.to/ao_plus_ff7363ccc30b88e8c/erpnext-v1664-resumed-stock-reposts-no-longer-skip-ledger-entries-1i84",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "summary": "A resume that finished too early Picture a Repost Item Valuation running overnight on a...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "5e34c5faf5bd",
+      "title": "Make Timestamps Boring: A Practical UTC Contract for Data Pipelines",
+      "url": "https://dev.to/pawandeore/make-timestamps-boring-a-practical-utc-contract-for-data-pipelines-4cen",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:30:22.000Z",
+      "summary": "Define, validate, and use timestamps consistently across ingestion, storage, and analytics—without silently guessing timezones or losing event-time meaning.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "41011784dddc",
+      "title": "Foreign Trade Compliance Documents: HS Codes, Export Paperwork, Letter of Credit Checks, and Document Packs",
+      "url": "https://dev.to/_64d22c63e58edaafb5671/foreign-trade-compliance-documents-hs-codes-export-paperwork-letter-of-credit-checks-and-2p1g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:20:17.000Z",
+      "summary": "In foreign trade, a shipment can be physically ready and still be delayed because a document is...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "d531caf03cf3",
+      "title": "Building a Crash-Safe, Zero-Dependency Background Job Queue in Node.js 24 with node:sqlite and Native TypeScript",
+      "url": "https://dev.to/weselfux/building-a-crash-safe-zero-dependency-background-job-queue-in-nodejs-24-with-nodesqlite-and-omb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T21:23:26.000Z",
+      "summary": "Most Node.js applications do not process 50,000 background jobs per second. They send transactional...",
+      "score": 2,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "25161bf0ca6f",
+      "title": "Vistara: Making CXL Real",
+      "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T21:23:09.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "c15c34ef0fca",
+      "title": "Dither Programming Language",
+      "url": "https://dither-lang.netlify.app",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T21:14:02.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "95dbe8d346c2",
+      "title": "Why a 99% Redis Cache Hit Rate Can Hide an Overloaded Database",
+      "url": "https://dev.to/najeebullah/why-a-99-redis-cache-hit-rate-can-hide-an-overloaded-database-3gbn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T20:01:38.000Z",
+      "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
+      "score": 4,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "51a830e9c2e4",
+      "title": "Monitoring Payment Rails Like a Control Room: Baselines, Decoupled Errors, and ISA-101",
+      "url": "https://dev.to/evgenii_zinner/monitoring-payment-rails-like-a-control-room-baselines-decoupled-errors-and-isa-101-115",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T20:01:30.000Z",
+      "summary": "Most payment dashboards scream bright green when healthy and lump operator workflow straight onto the gate's status badge. Rolling 72h baselines, separate error records, and muted…",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "ca258285d4ec",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T18:10:59.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "ef49ddc4c90a",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T18:09:04.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "fa5bb7cd5707",
+      "title": "Spooky False Sharing at a Distance",
+      "url": "https://orlp.net/blog/spooky-false-sharing",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T17:05:54.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "53084d857203",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "url": "https://chunkofcoal.com/posts/gpu-json",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T16:49:14.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "b27becc4f4d5",
+      "title": "Day 49/90: Building a Read-Only MCP Server and Verifying Backend Security",
+      "url": "https://dev.to/rimsha_kanwal/day-4990-building-a-read-only-mcp-server-and-verifying-backend-security-311n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:29:18.000Z",
+      "summary": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
+      "score": 15,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "995d396526e7",
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T16:16:47.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "6935f5cc7559",
+      "title": "What if… every background job runs twice?",
+      "url": "https://dev.to/tada_dev/what-if-every-background-job-runs-twice-3kd1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T14:37:25.000Z",
+      "summary": "Midnight, December 12. An online shop drops 50,000 VND (about $2) into every customer's wallet, just...",
+      "score": 2,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "9544241178be",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T13:50:58.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "18ac9562055d",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T13:49:48.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "f4605bf85003",
+      "title": "Adventures in hipsterland: trying out JJ",
+      "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T13:48:43.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    },
+    {
+      "id": "7fc22c94836f",
+      "title": "40C3: Model Citizens Streaming",
+      "url": "https://streaming.media.ccc.de/40c3",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-27T12:36:57.000Z",
+      "summary": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ]
+    }
+  ]
+}

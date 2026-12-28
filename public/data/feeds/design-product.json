@@ -1,0 +1,366 @@
+{
+  "fieldId": "design-product",
+  "updatedAt": "2026-12-28T11:41:45.724Z",
+  "items": [
+    {
+      "id": "e3e33df0b0a1",
+      "title": "A Back-to-Top Button Using IntersectionObserver",
+      "url": "https://dev.to/hiba_e/a-back-to-top-button-using-intersectionobserver-273d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:21:29.000Z",
+      "summary": "Long menu pages and product lists benefit from a back-to-top button, but it should not cover content...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "87faaa3e6324",
+      "title": "How to Use AI to Review Your UI Code Before You Ship",
+      "url": "https://dev.to/dapinderveer_singh/how-to-use-ai-to-review-your-ui-code-before-you-ship-166n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:07:42.000Z",
+      "summary": "AI is good at generating UI code. It can be just as useful for reviewing the code you already...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "df060b1673a7",
+      "title": "Pinterest greys out Publish when your pin title passes 100 characters",
+      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/pinterest-greys-out-publish-when-your-pin-title-passes-100-characters-3aff",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:10:26.000Z",
+      "summary": "I've been posting pins for a side project of mine (a small browser tool for year-in-review cards,...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "f2bb1284666c",
+      "title": "How I cut sharing friction on a \"how well do you know me?\" quiz to under 60 seconds",
+      "url": "https://dev.to/fuzhenbuilds/how-i-cut-sharing-friction-on-a-how-well-do-you-know-me-quiz-to-under-60-seconds-4khe",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:07:31.000Z",
+      "summary": "Most personal quiz sites lose half their players before question one. They either force the quiz...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "ba3cc5cf5653",
+      "title": "Why E-Commerce Checkouts Silently Drop Conversions",
+      "url": "https://dev.to/mindsols/why-e-commerce-checkouts-silently-drop-conversions-7im",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:00:07.000Z",
+      "summary": "When an online store's conversion rate dips, the conversation almost always turns to ad targeting,...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "d2b00d12282f",
+      "title": "Balancing Visual Clarity and Gentle Feedback in Casual ASMR Care Games",
+      "url": "https://dev.to/aniq_52/balancing-visual-clarity-and-gentle-feedback-in-casual-asmr-care-games-23f7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:29:26.000Z",
+      "summary": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "d6a4433a9c88",
+      "title": "Your Audit Score Is a Summary, Not a Diagnosis: Reading a Crawl Like a Map",
+      "url": "https://dev.to/arscodes/your-audit-score-is-a-summary-not-a-diagnosis-reading-a-crawl-like-a-map-1nnm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:56:49.000Z",
+      "summary": "Every audit tool leads with the same trap: one big coloured health score. Developers fall for it too....",
+      "score": 2,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "15fb454fd150",
+      "title": "UX audit template: one sheet to copy for your own site",
+      "url": "https://dev.to/zaerai/ux-audit-template-one-sheet-to-copy-for-your-own-site-4d6j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:29:15.000Z",
+      "summary": "Copy this one-page UX audit template: 20 checks, a card for each problem, a score from 0 to 4 and a finished example to follow on your own site.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "2bb958cf93a4",
+      "title": "Building a kids' screen for a shared family tablet in React Native",
+      "url": "https://dev.to/gohaven/building-a-kids-screen-for-a-shared-family-tablet-in-react-native-2ja2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:28:47.000Z",
+      "summary": "Plenty of families have an old iPad in a drawer. We wanted Haven, our family organizer, to turn that...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "fd5092606102",
+      "title": "Placeholder Is Not a Label: Why Your Lead Form Confuses People Halfway Through",
+      "url": "https://dev.to/hiba_e/placeholder-is-not-a-label-why-your-lead-form-confuses-people-halfway-through-4h5g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T05:26:48.000Z",
+      "summary": "Many small business forms look clean because the field names sit inside the boxes as grey placeholder...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "4160614bc521",
+      "title": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full brightness range (read from source)",
+      "url": "https://dev.to/chobonggi3/a-mirror-app-with-four-controls-280-ms-double-tap-12-px-tap-slop-and-280-px-for-the-full-2l7j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:22:49.000Z",
+      "summary": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "1c05c804688d",
+      "title": "Before You Redesign a Dashboard, Run This 15-Minute Triage",
+      "url": "https://dev.to/sohansarkar/before-you-redesign-a-dashboard-run-this-15-minute-triage-2jkk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:16:09.000Z",
+      "summary": "A quick disclosure before we start: I'm with Orbix, and AI helped draft and structure this post. The...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "46f633eba34a",
+      "title": "A meme generator is a legibility problem, not an art problem",
+      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/a-meme-generator-is-a-legibility-problem-not-an-art-problem-3mk9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T04:07:40.000Z",
+      "summary": "I built an AI meme tool and learned that almost none of the difficulty is in the image. The image is...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "0c092c869b02",
+      "title": "autocomplete Attributes: Let the Phone Fill Your Lead Form for the Customer",
+      "url": "https://dev.to/hiba_e/autocomplete-attributes-let-the-phone-fill-your-lead-form-for-the-customer-3io1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:31:27.000Z",
+      "summary": "Typing on a phone is slow. Every field in a lead form is a chance for someone to give up. Yet the...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "94446a953f86",
+      "title": "Designing a Privacy-First Dream App: No-Signup Drafts and Four-Act Scroll Stories",
+      "url": "https://dev.to/gallantxk/designing-a-privacy-first-dream-app-no-signup-drafts-and-four-act-scroll-stories-287i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:24:41.000Z",
+      "summary": "When someone wakes up at 3:14 a.m. and types a vivid dream into a website, the last thing they want...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "944a2bf3eae8",
+      "title": "A game map with no tile server: one PNG, 54 points, and the zoom math",
+      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/a-game-map-with-no-tile-server-one-png-54-points-and-the-zoom-math-29b6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:18:08.000Z",
+      "summary": "A game map usually means tiles: a folder of 256px images, a zoom pyramid, a library to stitch them. I...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "91794859a9d7",
+      "title": "img2img keeps swapping your face — it is one number that decides",
+      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/img2img-keeps-swapping-your-face-it-is-one-number-that-decides-3878",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:16:25.000Z",
+      "summary": "People upload a photo into an \"AI photo editor\", press generate, and get back a stranger wearing the...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "f58cb3d9de67",
+      "title": "Service reminders drivers can confirm in one tap",
+      "url": "https://dev.to/localwebnotes/service-reminders-drivers-can-confirm-in-one-tap-3a0b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T01:00:00.000Z",
+      "summary": "A booking form gets a driver into the diary. A reminder is what gets the car into the bay. The weak...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "ac6d3e32b76e",
+      "title": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state, simulated on 30 recipes",
+      "url": "https://dev.to/chobonggi3/an-ingredient-checklist-that-leaks-across-recipes-index-keyed-vs-recipe-keyed-state-simulated-on-1n8j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T22:17:15.000Z",
+      "summary": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state,...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "0b8fd929a781",
+      "title": "My friend thought my AI writing tool checked for plagiarism",
+      "url": "https://dev.to/lechakrawarthy/my-friend-thought-my-ai-writing-tool-checked-for-plagiarism-5144",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T21:30:00.000Z",
+      "summary": "I gave my roommate [ship]ping and let him figure it out. He recorded an introduction, played it back...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "6067298c206e",
+      "title": "Your product works. Would anybody stay? Invented customers with limited patience",
+      "url": "https://dev.to/ivan_goranov/your-product-works-would-anybody-stay-invented-customers-with-limited-patience-1d7b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T21:26:35.000Z",
+      "summary": "I kept shipping demos that worked and still felt wrong. Tests told me what was broken, not the moment...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "f0ce979b6d1a",
+      "title": "A Hindi question exposed a bug in our policy reader",
+      "url": "https://dev.to/arnav_angarkar/a-hindi-question-exposed-a-bug-in-our-policy-reader-3pd0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T20:20:18.000Z",
+      "summary": "Someone trying our app for the first time asked, in Hindi, when he could cash out his...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "c1f56d330197",
+      "title": "We built a desktop tiger who can steal the word “work”",
+      "url": "https://dev.to/farmannestudio/we-built-a-desktop-tiger-who-can-steal-the-word-work-267e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T20:04:33.000Z",
+      "summary": "In our 30-second demo, Nala catches the mouse pointer. Then she steals the word “work” and sneezes it...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "6c3fe96712cd",
+      "title": "6 rooms, same question",
+      "url": "https://dev.to/majidzeno/6-rooms-same-question-4kb1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T19:24:14.000Z",
+      "summary": "Back in 2023, ChatGPT was already brilliant, a tool where you can throw any question and find an...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "a072ae3aaad0",
+      "title": "What does your sale countdown do when it reaches zero?",
+      "url": "https://dev.to/bedirhandev/what-does-your-sale-countdown-do-when-it-reaches-zero-1ppn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T17:17:30.000Z",
+      "summary": "This is how a lot of sale banners get their deadline: const end = new Date(Date.now() + 24 * 60 *...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "0053d8611d4f",
+      "title": "I asked an AI Dieter Rams to review my settings screen. He called it an advertisement",
+      "url": "https://dev.to/romene/i-asked-an-ai-dieter-rams-to-review-my-settings-screen-he-called-it-an-advertisement-3ble",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T17:16:25.000Z",
+      "summary": "Ask an AI to build you a settings screen and the first pass usually works. Every toggle is there....",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "fa677a245fcf",
+      "title": "Why the shop floor doesn't use new software: 5 reasons",
+      "url": "https://dev.to/arturas_tichonovas/why-the-shop-floor-doesnt-use-new-software-5-reasons-4lgh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:51:57.000Z",
+      "summary": "Before I started building software, I worked in manufacturing as a machine operator, a foreman and a...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "e80930367f41",
+      "title": "What three months of real live-poll rooms showed: 89% phones, QR beat links 5 to 1",
+      "url": "https://dev.to/aastha_agnihotri/what-three-months-of-real-live-poll-rooms-showed-89-phones-qr-beat-links-5-to-1-4ahg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "summary": "Observed ratios from production live polls and quizzes: mobile share, QR vs typed links, completion, and what response counts really mean.",
+      "score": 2,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "8a74850f21e4",
+      "title": "A stranger tested my app and found the bug I missed",
+      "url": "https://dev.to/abdul_rehman_3fe7afbbdab5/a-stranger-tested-my-app-and-found-the-bug-i-missed-3l36",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T15:34:18.000Z",
+      "summary": "Automated tests are important, but they can't replace watching someone use your app for the first...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    },
+    {
+      "id": "eedecb7937d6",
+      "title": "Smriti (স্ মৃত ি) — Speak once. Hear them forever.",
+      "url": "https://dev.to/egoisticcoder/smriti-smrti-speak-once-hear-them-forever-3ebe",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-27T13:45:06.000Z",
+      "summary": "Inspiration Families take thousands of photos every year, yet the laughter, recipes, and context ...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ]
+    }
+  ]
+}
