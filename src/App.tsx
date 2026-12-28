@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ArrowUpRight,
   Bookmark,
   Check,
   Download,
@@ -20,7 +19,6 @@ import { SourceHealthModal } from './components/SourceHealthModal';
 import type { Article, FieldFeed, MetaData, SortMode } from './types';
 import {
   formatRelativeTime,
-  getHostname,
   loadJsonStorage,
   saveJsonStorage,
 } from './utils';
@@ -647,7 +645,6 @@ export function App() {
               const isRead = readSet.has(item.id);
               const isSaved = savedSet.has(item.id);
               const isFocused = idx === focusedIndex;
-              const host = getHostname(item.url);
               return (
                 <li
                   key={item.id}
@@ -662,39 +659,23 @@ export function App() {
                     <span className="font-medium text-stone-700 dark:text-stone-300">
                       {item.source}
                     </span>
-                    {host && (
-                      <span className="text-stone-400 dark:text-stone-600">{host}</span>
-                    )}
                     <span className="text-stone-300 dark:text-stone-700">·</span>
                     <time dateTime={item.publishedAt} title={new Date(item.publishedAt).toLocaleString()}>
                       {formatRelativeTime(item.publishedAt)}
                     </time>
                   </div>
 
-                  <div className="flex items-start gap-1.5">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setFocusedIndex(idx);
-                        markRead(item.id);
-                        setOpenArticleId(item.id);
-                      }}
-                      className="text-left text-[16px] leading-snug font-semibold tracking-[-0.01em] text-stone-900 decoration-stone-300 underline-offset-4 transition hover:underline dark:text-stone-100 dark:decoration-stone-600"
-                    >
-                      {item.title}
-                    </button>
-                    <a
-                      href={item.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      onClick={() => markRead(item.id)}
-                      className="mt-1 shrink-0 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:hover:text-stone-200"
-                      title="Open original"
-                      aria-label="Open original article"
-                    >
-                      <ArrowUpRight className="h-3.5 w-3.5" />
-                    </a>
-                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setFocusedIndex(idx);
+                      markRead(item.id);
+                      setOpenArticleId(item.id);
+                    }}
+                    className="text-left text-[16px] leading-snug font-semibold tracking-[-0.01em] text-stone-900 decoration-stone-300 underline-offset-4 transition hover:underline dark:text-stone-100 dark:decoration-stone-600"
+                  >
+                    {item.title}
+                  </button>
 
                   {(item.whyItMatters || item.summary) && (
                     <p className="mt-1 line-clamp-2 text-[13.5px] leading-relaxed text-stone-600 dark:text-stone-400">

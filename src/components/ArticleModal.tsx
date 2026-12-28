@@ -79,15 +79,7 @@ export function ArticleModal({
       >
         <div className="flex shrink-0 items-center justify-between gap-3 border-b border-stone-200 px-5 py-3.5 dark:border-stone-800">
           <div className="flex min-w-0 items-center gap-2 text-xs text-stone-500 dark:text-stone-400">
-            <span className="truncate font-semibold text-stone-800 dark:text-stone-200">
-              {article.source}
-            </span>
-            {host && (
-              <>
-                <span className="text-stone-300 dark:text-stone-700">·</span>
-                <span className="truncate text-stone-400 dark:text-stone-500">{host}</span>
-              </>
-            )}
+            <span className="font-medium text-stone-700 dark:text-stone-300">DayBrief</span>
             <span className="text-stone-300 dark:text-stone-700">·</span>
             <time dateTime={article.publishedAt} className="shrink-0">
               {formatRelativeTime(article.publishedAt)}
@@ -219,8 +211,12 @@ export function ArticleModal({
             </div>
           )}
 
-          <div className="mt-5 border-t border-stone-200/70 pt-3 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-500">
-            Published {new Date(article.publishedAt).toLocaleString()}
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 pt-3 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-500">
+            <span>
+              Credit: <span className="font-medium text-stone-600 dark:text-stone-300">{article.source}</span>
+              {host ? ` (${host})` : ''}
+            </span>
+            <span>{new Date(article.publishedAt).toLocaleString()}</span>
           </div>
         </div>
 
