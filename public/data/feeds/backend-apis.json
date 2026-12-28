@@ -1,15 +1,33 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "brief": {
+    "signature": "af878f28bf86",
+    "headline": "OpenSSH 10.7 Drops as Critical RSA Flaws Hit Passport Infrastructure",
+    "overview": "Backend security takes center stage today with the release of OpenSSH 10.7 alongside alarming discoveries of insecure RSA keys in official passport-issuing certificates. Meanwhile, database and systems engineers are optimizing workflows with deep dives into SQLite data integrity configurations and parallel algorithmic processing.",
+    "keyPoints": [
+      "OpenSSH 10.7 arrives, bringing vital updates and features for secure remote infrastructure administration.",
+      "Security researchers uncover vulnerable RSA keys within official Chinese passport-issuing certificates.",
+      "New technical guides examine how to safely configure SQLite with synchronous=NORMAL without risking data loss.",
+      "Developers explore performance gains by shifting from sequential to parallel maximum subarray sum computations."
+    ],
+    "sources": [
+      {
+        "name": "Lobsters",
+        "url": "https://www.openssh.org/releasenotes.html"
+      }
+    ],
+    "generatedAt": "2026-12-28T21:48:08.527Z"
+  },
   "items": [
     {
-      "id": "060114bb1b67",
-      "title": "Designing privacy into a family radio station",
-      "url": "https://dev.to/abdul_rehman_3fe7afbbdab5/designing-privacy-into-a-family-radio-station-1enj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:43:45.000Z",
-      "summary": "Family voice notes are personal. Not every message is meant for the entire household. That's why I...",
-      "excerpt": "Family voice notes are personal. Not every message is meant for the entire household. That's why I...",
+      "id": "4cec0e4182fd",
+      "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+      "url": "https://liljedue.dk/blog/maximum-subarray-sum-2",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T20:23:17.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -19,21 +37,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explores privacy considerations when designing targeted messaging for family voice notes.",
+      "whyItMatters": "Explores algorithmic optimization by moving from sequential to parallel maximum subarray sum computations.",
       "tldr": [
-        "Family voice notes carry personal and private content.",
-        "Not every message is intended for the entire household."
+        "Discusses parallelizing the maximum subarray sum algorithm.",
+        "Explores performance improvements for parallel data processing."
       ],
       "aiEnriched": true
     },
     {
-      "id": "55d47b12591e",
-      "title": "4 Subtle Bugs When Converting JSON to Go Structs (omitempty, Zero Values, and time.Time)",
-      "url": "https://dev.to/shay1989/4-subtle-bugs-when-converting-json-to-go-structs-omitempty-zero-values-and-timetime-4m5c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:08:37.000Z",
-      "summary": "Generating Go structs from a sample JSON API payload takes two seconds—which is exactly why subtle...",
-      "excerpt": "Generating Go structs from a sample JSON API payload takes two seconds—which is exactly why subtle...",
+      "id": "724a1b6f347e",
+      "title": "SQLite with synchronous=NORMAL, without losing data",
+      "url": "https://obeli.sk/blog/group-fsync",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T19:31:29.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -43,21 +61,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights subtle Go struct conversion bugs involving omitempty, zero values, and time.Time.",
+      "whyItMatters": "Examines how to safely configure SQLite with synchronous=NORMAL without sacrificing data integrity.",
       "tldr": [
-        "Generating Go structs from JSON payloads takes seconds but hides bugs.",
-        "Issues involve omitempty tags, zero values, and time fields."
+        "Focuses on SQLite database configuration settings.",
+        "Analyzes data safety risks under synchronous=NORMAL."
       ],
       "aiEnriched": true
     },
     {
-      "id": "4dd17193356a",
-      "title": "Golang cron jobs: time.Ticker vs robfig/cron vs River on Postgres",
-      "url": "https://dev.to/mac_roonglit/golang-cron-jobs-timeticker-vs-robfigcron-vs-river-on-postgres-2ja0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:20:04.000Z",
-      "summary": "Build one Go cron job three ways — stdlib time.Ticker, robfig/cron, and persistent River periodic jobs in Postgres — with real run outputs.",
-      "excerpt": "Build one Go cron job three ways — stdlib time.Ticker, robfig/cron, and persistent River periodic jobs in Postgres — with real run outputs.",
+      "id": "ee48afa40b26",
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T17:51:01.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -67,10 +85,130 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Compares three different approaches to implementing cron jobs in Go with real outputs.",
+      "whyItMatters": "Highlights the engineering hurdles and constraints of device trees preventing easy mobile OS upgrades.",
       "tldr": [
-        "Compares stdlib time.Ticker, robfig/cron, and persistent River jobs.",
-        "Includes real run outputs for each implementation method."
+        "Explains why newer operating systems cannot easily run on older phones.",
+        "Critiques the role of device trees in hardware compatibility."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1f714b4e0082",
+      "title": "40c3 lobste.rs meetup",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T15:55:34.000Z",
+      "summary": "Since it seems a few community members are present on 40C3, we've created a self-organized session for a meetup on day 3 between 13:30 and 15:00 at the Milliways Dome…",
+      "excerpt": "Since it seems a few community members are present on 40C3, we've created a self-organized session for a meetup on day 3 between 13:30 and 15:00 at the Milliways Dome (registration in the schedule ongoing). I will be hanging around there, probably with some self-made lobste.rs sign.\n\nSee you there &amp; I hope it doesn't produce too many conflicts!",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Organizes a community meetup for Lobsters members attending the 40C3 conference.",
+      "tldr": [
+        "Announces a self-organized community session at 40C3.",
+        "Scheduled for day 3 between 13:30 and 15:00 at the Milliways Dome."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b2456b093bb2",
+      "title": "Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T15:29:19.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a video-based look into the everyday software and tools used by North Korean IT workers.",
+      "tldr": [
+        "Examines software used by North Korean IT workers.",
+        "Featured as a community video discussion topic."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b3a5f02cf741",
+      "title": "OpenSSH: 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T15:28:12.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Delivers new features and updates for OpenSSH, a critical tool for secure remote system administration.",
+      "tldr": [
+        "OpenSSH version 10.7 has been released.",
+        "Brings standard updates and maintenance fixes to the utility."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "941e3c49c67b",
+      "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch",
+      "url": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T14:42:14.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Announces the creation of a new pkgsrc branch for package management updates.",
+      "tldr": [
+        "Introduces the new 2026Q4 pkgsrc branch.",
+        "Serves as a routine update for the package collection ecosystem."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "99ba3674da2d",
+      "title": "youre telling me a QR coded this?",
+      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-28T13:42:12.000Z",
+      "summary": "By @rebane2001 Comments",
+      "excerpt": "By @rebane2001 Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a creative QR code project created by developer @rebane2001.",
+      "tldr": [
+        "Showcases a novel QR code creation.",
+        "Shared and discussed within the developer community."
       ],
       "aiEnriched": true
     },
@@ -95,54 +233,6 @@
       "tldr": [
         "Discovers security issues in certificate keys used by passport systems.",
         "Highlights cryptographic implementation risks in government infrastructure."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2e2e065c0321",
-      "title": "Two Byte Sequences for One e-acute Let 212 Customers Pass KYC Twice and Made Support Search Come Up Empty",
-      "url": "https://dev.to/darshan_turakhia/two-byte-sequences-for-one-21m2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:51:18.000Z",
-      "summary": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it,…",
-      "excerpt": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it, normalized at the edge, and cleaned up 212 duplicate accounts.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how Unicode normalization mismatches caused KYC bypasses and data validation failures.",
-      "tldr": [
-        "iOS keyboards sent NFD Unicode while web forms sent NFC.",
-        "Postgres byte comparison failed, allowing customers to bypass KYC checks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c88643450767",
-      "title": "Your tsconfig Path Aliases Break at Runtime. Use # Imports Instead",
-      "url": "https://dev.to/sascha-ms/your-tsconfig-path-aliases-break-at-runtime-use-imports-instead-4fn0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:51:02.000Z",
-      "summary": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
-      "excerpt": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows how package.json imports fields fix runtime path alias failures in Node.js and build tools.",
-      "tldr": [
-        "TypeScript path aliases often fail outside the editor at runtime.",
-        "The imports field in package.json resolves issues for Node, esbuild, and Vitest."
       ],
       "aiEnriched": true
     },
@@ -195,294 +285,6 @@
       "aiEnriched": true
     },
     {
-      "id": "ab4cddde258c",
-      "title": "The CSV import bugs that only show up with a client's real file",
-      "url": "https://dev.to/automubashir/the-csv-import-bugs-that-only-show-up-with-a-clients-real-file-gk",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:45:08.000Z",
-      "summary": "Every CSV import I've built worked fine with my own test file. Then a client uploaded the export from...",
-      "excerpt": "Every CSV import I've built worked fine with my own test file. Then a client uploaded the export from...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines edge cases in CSV file parsing that only appear when handling real client data.",
-      "tldr": [
-        "CSV imports often pass clean developer tests but fail on real files.",
-        "Highlights unexpected formatting issues found in client data exports."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5b665ca629df",
-      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
-      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:59:12.000Z",
-      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
-      "excerpt": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without a module-level variable that corrupts under concurrent requests.",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how Node.js AsyncLocalStorage propagates request context cleanly across asynchronous calls.",
-      "tldr": [
-        "Threads request-scoped data through async call chains without parameter drilling.",
-        "Manages request IDs, logged users, and trace spans cleanly."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c9ee0a0b4252",
-      "title": "Half A Year Back From The Archive",
-      "url": "https://dev.to/anton_brilliantov/half-a-year-back-from-the-archive-3109",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:29:02.000Z",
-      "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
-      "excerpt": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with statuses, a copy into the receiver in one transaction, an insert that does not duplicate. The first attempt through the application collected twenty-one review points; the second was a one-off branch from a tag that must never be merged.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details a data recovery process using backup schemas and task queues following an archive loss.",
-      "tldr": [
-        "A change resulted in the loss of six months of payload data.",
-        "Restored backups into a separate schema and repopulated via task queues."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a32cc8b66f51",
-      "title": "PostgreSQL أم MySQL أم SQLite أم MongoDB: أي قاعدة بيانات ومتى",
-      "url": "https://dev.to/abdeldjalilchougui/postgresql-m-mysql-m-sqlite-m-mongodb-y-qd-bynt-wmt-5apb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:07:53.000Z",
-      "summary": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
-      "excerpt": "مقارنة جنبًا إلى جنب بين أربع قواعد بيانات شائعة: نموذج البيانات، طريقة التشغيل، نقاط القوة والحدود، ومتى تختار كل واحدة.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a comprehensive side-by-side comparison of four popular databases in Arabic.",
-      "tldr": [
-        "Compares PostgreSQL, MySQL, SQLite, and MongoDB.",
-        "Outlines data models, operational methods, strengths, and use cases."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ed52cc0c2cf4",
-      "title": "تكرار قواعد البيانات (Replication): الـ Primary والـ Replicas وتأخر النسخ",
-      "url": "https://dev.to/abdeldjalilchougui/tkrr-qwd-lbynt-replication-l-primary-wl-replicas-wtkhr-lnskh-364j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:05:52.000Z",
-      "summary": "كيف ترسل قاعدة البيانات الرئيسية تغييراتها إلى النسخ التابعة، ولماذا تتأخر هذه النسخ، وكيف تقرأ منها دون أن تفاجئ المستخدمين.",
-      "excerpt": "كيف ترسل قاعدة البيانات الرئيسية تغييراتها إلى النسخ التابعة، ولماذا تتأخر هذه النسخ، وكيف تقرأ منها دون أن تفاجئ المستخدمين.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains database replication mechanics, lag issues, and read strategies in Arabic.",
-      "tldr": [
-        "Covers how primary databases send changes to replica nodes.",
-        "Explains replication lag and safe read practices for users."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1a6816a8f30d",
-      "title": "Kafka in one picture: topics, partitions, offsets, consumer groups",
-      "url": "https://dev.to/abdeldjalilchougui/kafka-in-one-picture-topics-partitions-offsets-consumer-groups-4apd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:03:52.000Z",
-      "summary": "A cheat sheet of Kafka's four core ideas, topics, partitions, offsets and consumer groups, and how they fit together in one flow.",
-      "excerpt": "A cheat sheet of Kafka's four core ideas, topics, partitions, offsets and consumer groups, and how they fit together in one flow.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a visual cheat sheet explaining Kafka's foundational architecture concepts.",
-      "tldr": [
-        "Summarizes Kafka's four core ideas in a single flow diagram.",
-        "Covers topics, partitions, offsets, and consumer groups."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fc225e357755",
-      "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
-      "url": "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:01:39.000Z",
-      "summary": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
-      "excerpt": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
-      "score": 36,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzes processing overhead differences between fast database queries and Node.js execution times.",
-      "tldr": [
-        "Compares a fast SQL query execution time against Node.js processing time.",
-        "Explores performance bottlenecks in backend request handling."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "29c8a8ce4ac3",
-      "title": "Node.js 22 support ends soon: how to plan your app's upgrade",
-      "url": "https://dev.to/talha31aug/nodejs-22-support-ends-soon-how-to-plan-your-apps-upgrade-1e9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:48:42.000Z",
-      "summary": "Node.js 22 stops getting security fixes on 30 April 2027. What that means for your web app or API, which version to move to, and a safe upgrade plan.",
-      "excerpt": "Node.js 22 stops getting security fixes on 30 April 2027. What that means for your web app or API, which version to move to, and a safe upgrade plan.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines the timeline and upgrade planning for the upcoming end of Node.js 22 support.",
-      "tldr": [
-        "Node.js 22 will stop receiving security fixes on April 30, 2027.",
-        "Provides guidance on safe migration plans and target versions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4f96612e50b0",
-      "title": "What I Learned Building a BNPL Payment Platform",
-      "url": "https://dev.to/weichen31490/what-i-learned-building-a-bnpl-payment-platform-3op5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:37:27.000Z",
-      "summary": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
-      "excerpt": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares architectural insights and lessons learned from building a Buy Now, Pay Later platform.",
-      "tldr": [
-        "Outlines the initial phases of building a BNPL payment platform.",
-        "Discusses architectural challenges faced during early development."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a6e7b0a138e9",
-      "title": "Six API decisions that decide whether your delivery app survives its first 100 captains",
-      "url": "https://dev.to/m_alnazer/six-api-decisions-that-decide-whether-your-delivery-app-survives-its-first-100-captains-e28",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:36:19.000Z",
-      "summary": "Six API decisions that decide whether your delivery app survives its first 100 captains Most...",
-      "excerpt": "Six API decisions that decide whether your delivery app survives its first 100 captains Most...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies six crucial API design decisions required for delivery app scalability under load.",
-      "tldr": [
-        "Focuses on API choices critical for scaling delivery platforms.",
-        "Designed to help apps survive initial user and driver growth."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "26d5bd53bfde",
-      "title": "How do you handle real-time data synchronization between a CRM system and a customer portal? \r\n\r\nWhat do you prefer REST APIs, webhooks, or scheduled syncs?",
-      "url": "https://dev.to/rachelwt/how-do-you-handle-real-time-data-synchronization-between-a-crm-system-and-a-customer-portal-a6l",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:33:13.000Z",
-      "summary": "A post by Rachel Washington",
-      "excerpt": "A post by Rachel Washington",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses architectural trade-offs between REST APIs, webhooks, and scheduled syncs for CRMs.",
-      "tldr": [
-        "Explores real-time data synchronization between CRM systems and portals.",
-        "Compares REST APIs, webhooks, and scheduled batch jobs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "85b8815ffcc6",
-      "title": "IM Reliability 26: A busy group chat should still let you reach the Report button",
-      "url": "https://dev.to/astroim/im-reliability-26-a-busy-group-chat-should-still-let-you-reach-the-report-button-4j7o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:22:55.000Z",
-      "summary": "A public chat with 5,000 members receives 50 messages in one second. If each message is delivered...",
-      "excerpt": "A public chat with 5,000 members receives 50 messages in one second. If each message is delivered...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses UI and backend reliability challenges in high-traffic chat applications.",
-      "tldr": [
-        "Examines chat reliability under heavy message volume loads.",
-        "Ensures critical interface actions remain accessible during spikes."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "21c4d14e6093",
       "title": "FM Radio Cartridge for Game Boy",
       "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
@@ -503,54 +305,6 @@
       "tldr": [
         "Introduces a custom FM radio cartridge built for the Game Boy.",
         "Showcases retro hardware integration."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "85f80ac0256b",
-      "title": "Your UPI Payment API Will Be Called Twice. Idempotency Keys Stop the Double Charge.",
-      "url": "https://dev.to/karanray444/your-upi-payment-api-will-be-called-twice-idempotency-keys-stop-the-double-charge-5c08",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:00:54.000Z",
-      "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
-      "excerpt": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how idempotency keys prevent duplicate financial charges in payment gateway APIs.",
-      "tldr": [
-        "Payment APIs like UPI can receive duplicate requests under poor networks.",
-        "Idempotency keys ensure transactions are processed safely only once."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "044d1a8329de",
-      "title": "Designing a Fee Ledger Table in SQL Server for a School",
-      "url": "https://dev.to/solverteam_2bfcd15809a73c/designing-a-fee-ledger-table-in-sql-server-for-a-school-4ogf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:46:14.000Z",
-      "summary": "A school fee module usually starts as one Payments table and a Balance column on the student. Six...",
-      "excerpt": "A school fee module usually starts as one Payments table and a Balance column on the student. Six...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates proper relational database schema design for handling school fee ledgers.",
-      "tldr": [
-        "Evolves a school fee module beyond a basic student balance column.",
-        "Improves SQL Server table design for financial tracking."
       ],
       "aiEnriched": true
     },
@@ -579,78 +333,6 @@
       "aiEnriched": true
     },
     {
-      "id": "4b5af37754a8",
-      "title": "Polling vs. Webhooks for Async AI Media Tasks: HMAC Verification and Safe Recovery",
-      "url": "https://dev.to/spicyapi_ai/polling-vs-webhooks-for-async-ai-media-tasks-hmac-verification-and-safe-recovery-50ml",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:00:18.000Z",
-      "summary": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
-      "excerpt": "Learn when to use ?wait, bounded polling, or HMAC-verified webhooks for asynchronous image and video generation tasks, and how to recover cleanly from timeouts",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guides developers on selecting between polling, bounded loops, and HMAC-secured webhooks for async tasks.",
-      "tldr": [
-        "Compares wait parameters, polling, and webhooks for async AI media tasks.",
-        "Explains HMAC verification and timeout recovery strategies."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2d50cb670685",
-      "title": "Designing a Unified AI API: Async Media Tasks, Compatibility Routes, and Live Schemas",
-      "url": "https://dev.to/spicyapi_ai/designing-a-unified-ai-api-async-media-tasks-compatibility-routes-and-live-schemas-4kn7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:58:50.000Z",
-      "summary": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
-      "excerpt": "An architectural look at unifying synchronous LLM endpoints and long-running image/video generation pipelines behind a single schema-driven API and prepaid USD",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "It outlines architectural patterns for combining synchronous and asynchronous AI pipelines under a single API.",
-      "tldr": [
-        "Unifies synchronous LLMs and long-running media generation behind a schema-driven API.",
-        "Handles compatibility routes and prepaid USD billing models."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c44eae84fc87",
-      "title": "502 Bad Gateway in Nginx: fixes for Next.js, PM2 and Docker",
-      "url": "https://dev.to/devang100/502-bad-gateway-in-nginx-fixes-for-nextjs-pm2-and-docker-38mn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:28:29.000Z",
-      "summary": "TL;DR: A 502 from Nginx means Nginx is running but got no usable answer from the app behind it. Run...",
-      "excerpt": "TL;DR: A 502 from Nginx means Nginx is running but got no usable answer from the app behind it. Run...",
-      "score": 4,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides quick troubleshooting steps for a common Nginx gateway error affecting Next.js, PM2, and Docker.",
-      "tldr": [
-        "Explains that a 502 error means Nginx received no usable response from the backend application.",
-        "Offers specific fixes for environments using Next.js, PM2, and Docker."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "e3f931ae6bf3",
       "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
       "url": "https://cargo-portable.netlify.app",
@@ -671,406 +353,6 @@
       "tldr": [
         "Cross-compiles portable Rust binaries without requiring Docker or GCC.",
         "Removes the need for a preinstalled cross-compiler sysroot."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e20741bf313f",
-      "title": "Your Sitemap Says Every Page Changed Today. Search Engines Stop Believing It",
-      "url": "https://dev.to/hiba_e/your-sitemap-says-every-page-changed-today-search-engines-stop-believing-it-476n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:31:18.000Z",
-      "summary": "Many sitemap generators fill in lastmod with the time the sitemap was built. So every page, on every...",
-      "excerpt": "Many sitemap generators fill in lastmod with the time the sitemap was built. So every page, on every...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights how improper sitemap lastmod timestamps can cause search engines to ignore update signals.",
-      "tldr": [
-        "Generators often set lastmod to the exact time the sitemap was built.",
-        "Search engines stop trusting timestamps when every page changes daily."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "95d28ac19828",
-      "title": "If you use Cloudflare R2 presigned uploads with users on Indian mobile networks, check for silent ETIMEDOUT failures. Here is how I traced it and fixed it with a tiny zero-secret Worker on my own domain. Anyone else seeing this on 5G?",
-      "url": "https://dev.to/anzerayoob/if-you-use-cloudflare-r2-presigned-uploads-with-users-on-indian-mobile-networks-check-for-silent-4ah9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:01:49.000Z",
-      "summary": "Direct Cloudflare R2 uploads kept timing out on Indian 5G (os=ETIMEDOUT) and how a 22-line...",
-      "excerpt": "Direct Cloudflare R2 uploads kept timing out on Indian 5G (os=ETIMEDOUT) and how a 22-line...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies a tricky ETIMEDOUT bug on Indian 5G networks during Cloudflare R2 uploads and its lightweight fix.",
-      "tldr": [
-        "Direct Cloudflare R2 uploads experienced silent ETIMEDOUT failures on Indian mobile networks.",
-        "Resolved using a 22-line zero-secret Worker deployed on a custom domain."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "931090fa4fb7",
-      "title": "ERPNext v16.64: Resumed Stock Reposts No Longer Skip Ledger Entries",
-      "url": "https://dev.to/ao_plus_ff7363ccc30b88e8c/erpnext-v1664-resumed-stock-reposts-no-longer-skip-ledger-entries-1i84",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "summary": "A resume that finished too early Picture a Repost Item Valuation running overnight on a...",
-      "excerpt": "A resume that finished too early Picture a Repost Item Valuation running overnight on a...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fixes a data integrity bug in ERPNext where stock reposts skipped necessary ledger entries.",
-      "tldr": [
-        "Addresses an issue where a resumed stock repost finished too early.",
-        "Ensures stock valuation reposts no longer skip ledger entries."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d531caf03cf3",
-      "title": "Building a Crash-Safe, Zero-Dependency Background Job Queue in Node.js 24 with node:sqlite and Native TypeScript",
-      "url": "https://dev.to/weselfux/building-a-crash-safe-zero-dependency-background-job-queue-in-nodejs-24-with-nodesqlite-and-omb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:23:26.000Z",
-      "summary": "Most Node.js applications do not process 50,000 background jobs per second. They send transactional...",
-      "excerpt": "Most Node.js applications do not process 50,000 background jobs per second. They send transactional...",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how to build a lightweight, dependency-free background job queue using Node.js 24 and native SQLite.",
-      "tldr": [
-        "Builds a zero-dependency background job queue using node:sqlite.",
-        "Leverages Node.js 24 and native TypeScript for transactional task processing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c15c34ef0fca",
-      "title": "Dither Programming Language",
-      "url": "https://dither-lang.netlify.app",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T21:14:02.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the design and concepts behind the Dither programming language.",
-      "tldr": [
-        "Introduces the Dither programming language."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "95dbe8d346c2",
-      "title": "Why a 99% Redis Cache Hit Rate Can Hide an Overloaded Database",
-      "url": "https://dev.to/najeebullah/why-a-99-redis-cache-hit-rate-can-hide-an-overloaded-database-3gbn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T20:01:38.000Z",
-      "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
-      "excerpt": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
-      "score": 8,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Warns backend engineers that high cache hit rates can mask severe underlying database capacity issues.",
-      "tldr": [
-        "A 99% Redis cache hit rate can still leave a database dangerously close to capacity.",
-        "Emphasizes looking beyond cache metrics to monitor true database load."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "51a830e9c2e4",
-      "title": "Monitoring Payment Rails Like a Control Room: Baselines, Decoupled Errors, and ISA-101",
-      "url": "https://dev.to/evgenii_zinner/monitoring-payment-rails-like-a-control-room-baselines-decoupled-errors-and-isa-101-115",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T20:01:30.000Z",
-      "summary": "Most payment dashboards scream bright green when healthy and lump operator workflow straight onto the gate's status badge. Rolling 72h baselines, separate error records, and muted…",
-      "excerpt": "Most payment dashboards scream bright green when healthy and lump operator workflow straight onto the gate's status badge. Rolling 72h baselines, separate error records, and muted ISA-101 colors make ops actually readable.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides advanced observability practices for payment rails using industrial control room design standards.",
-      "tldr": [
-        "Applies ISA-101 control room principles to payment infrastructure monitoring.",
-        "Uses rolling 72-hour baselines and decoupled error records to reduce alert fatigue."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ca258285d4ec",
-      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
-      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T18:10:59.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses the history, patents, and technical standards behind classic MPEG multimedia formats.",
-      "tldr": [
-        "Examines multimedia patents covering MPEG-1, MPEG-2, and MPEG-4 Visual."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ef49ddc4c90a",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T18:09:04.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the technical intricacies of running Java on specialized or non-standard ARM hardware.",
-      "tldr": [
-        "Investigates the inner workings of an obscure hardware Java Virtual Machine on ARM."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fa5bb7cd5707",
-      "title": "Spooky False Sharing at a Distance",
-      "url": "https://orlp.net/blog/spooky-false-sharing",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T17:05:54.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines subtle concurrent programming bugs related to false sharing across system memory hierarchies.",
-      "tldr": [
-        "Explores complex performance degradation caused by false sharing at a distance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "53084d857203",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-      "url": "https://chunkofcoal.com/posts/gpu-json",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T16:49:14.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Presents a novel algorithmic approach to parsing JSON efficiently on GPUs using maps, monoids, and prefix scans.",
-      "tldr": [
-        "Introduces JSON Huang, an algorithm for parsing JSON data on GPUs.",
-        "Utilizes maps, monoids, and prefix scan operations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b27becc4f4d5",
-      "title": "Day 49/90: Building a Read-Only MCP Server and Verifying Backend Security",
-      "url": "https://dev.to/rimsha_kanwal/day-4990-building-a-read-only-mcp-server-and-verifying-backend-security-311n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:29:18.000Z",
-      "summary": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
-      "excerpt": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
-      "score": 15,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tests whether designating Model Context Protocol (Model Context Protocol / MCP) tools as read-only truly secures backend databases.",
-      "tldr": [
-        "Explores building a read-only MCP server to verify backend security boundaries.",
-        "Investigates if read-only flags successfully prevent unintended database modifications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "995d396526e7",
-      "title": "Windows 3.1 source code leaked",
-      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T16:16:47.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Historical leak of early operating system source code of interest to computing historians and developers.",
-      "tldr": [
-        "The source code for Windows 3.1 has been leaked online."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6935f5cc7559",
-      "title": "What if… every background job runs twice?",
-      "url": "https://dev.to/tada_dev/what-if-every-background-job-runs-twice-3kd1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:37:25.000Z",
-      "summary": "Midnight, December 12. An online shop drops 50,000 VND (about $2) into every customer's wallet, just...",
-      "excerpt": "Midnight, December 12. An online shop drops 50,000 VND (about $2) into every customer's wallet, just...",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores idempotency and system resilience by analyzing the real-world impact of background jobs executing twice.",
-      "tldr": [
-        "Discusses system behavior and financial impact when background tasks run multiple times.",
-        "Highlights the critical need for proper idempotency safeguards in ecommerce apps."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9544241178be",
-      "title": "New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T13:50:58.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reports new cryptographic collision attacks against SHA-512, with implications for data security.",
-      "tldr": [
-        "Details newly discovered collision attacks targeting the SHA-512 hash function."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "18ac9562055d",
-      "title": "\"Goodbye, World!\" A funeral for coding",
-      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T13:49:48.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflects on the evolving state of software engineering and the changing nature of writing code.",
-      "tldr": [
-        "An opinion piece discussing the changing landscape and future outlook of coding."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f4605bf85003",
-      "title": "Adventures in hipsterland: trying out JJ",
-      "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-27T13:48:43.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares developer experiences testing the Jujutsu (jj) version control system.",
-      "tldr": [
-        "Details hands-on impressions and workflow adventures trying out the JJ VCS."
       ],
       "aiEnriched": true
     }

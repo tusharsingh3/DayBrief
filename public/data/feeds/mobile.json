@@ -1,25 +1,775 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "64add56aa796",
-    "headline": "Mobile Briefing: Store Compliance, Billing Pitfalls, and Cloud Architecture Shifts",
-    "overview": "Mobile developers face a crunch period with upcoming App Store and Google Play policy deadlines, alongside tricky billing rejections related to currency display and team subscriptions. Meanwhile, teams are rethinking backend architecture after moving off frameworks like Spring Boot, while tackling day-to-day mobile hurdles in Flutter and cloud storage management.",
+    "signature": "153d890ad33c",
+    "headline": "Apple Scores Legal Wins, ChatGPT Launches On-Device Prototyping, and WhatsApp Upgrades Security",
+    "overview": "Apple secured legal developments in both its OpenAI document battle and the ongoing Epic Games antitrust litigation. Meanwhile, OpenAI pushed mobile capabilities forward with direct iPhone app prototyping in ChatGPT, and WhatsApp bolstered security for iPhone users with new post-quantum encryption.",
     "keyPoints": [
-      "Track critical App Store and Google Play policy deadlines coming up over the next 30, 60, and 90 days.",
-      "New billing updates address Google Play subscription rejections and Apple's team app subscription changes.",
-      "A production case study highlights architecture lessons and breakage points from leaving Spring Boot.",
-      "Practical developer guides tackle common Flutter fixes, local iPhone storage cleanup, and localhost Wi-Fi setup."
+      "Apple secured a partial document order against OpenAI and Tang Tan, though searches must be narrowed.",
+      "OpenAI now enables live, direct iPhone app prototyping right from the ChatGPT mobile app.",
+      "WhatsApp is upgrading user chat privacy on iPhones by implementing post-quantum encryption protection.",
+      "A federal judge will independently review 50 disputed Apple documents concerning App Store commissions."
     ],
     "sources": [
       {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches"
+      },
+      {
         "name": "Dev.to",
-        "url": "https://dev.to/codenameone/we-moved-our-production-cloud-off-spring-boot-heres-what-broke-4m01"
+        "url": "https://dev.to/member_4f5723a6/the-file-picker-is-where-small-android-apps-go-to-die-2946"
       }
     ],
-    "generatedAt": "2026-12-28T13:23:58.165Z"
+    "generatedAt": "2026-12-28T21:49:00.578Z"
   },
   "items": [
+    {
+      "id": "1b9794188798",
+      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T20:50:38.000Z",
+      "summary": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up.…",
+      "excerpt": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Enhance your Mac text-copying workflow by mapping TextSniper to a dedicated mouse button.",
+      "tldr": [
+        "Pairing TextSniper with an MX Master 4 button speeds up copying.",
+        "A quick setup guide for easier text capture on macOS."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "29fc38524ae6",
+      "title": "Apple wins document order against OpenAI, but must narrow its searches",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T19:29:00.000Z",
+      "summary": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing…",
+      "excerpt": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search terms. Here are the details.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Apple secured a partial document order against OpenAI and Tang Tan, though searches must be narrowed.",
+      "tldr": [
+        "Judge Edward J. Davila partially granted Apple's request.",
+        "OpenAI and Tang Tan must hand over specified documents."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "87b131454a36",
+      "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
+      "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T19:13:00.000Z",
+      "summary": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because…",
+      "excerpt": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the boxes I want with up to 8 bills of cash and up to 9 cards.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Find out what makes the HiWe MagSafe wallet a strong everyday carry option.",
+      "tldr": [
+        "Holds cash, nine cards, and supports Find My tracking.",
+        "Combines high storage capacity with long battery life."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ffc9fc8425a3",
+      "title": "Google Play's 12 testers for 14 days rule: what it asks for and how to get through it",
+      "url": "https://dev.to/van_santana_persie/google-plays-12-testers-for-14-days-rule-what-it-asks-for-and-how-to-get-through-it-4ooa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T19:09:55.000Z",
+      "summary": "If you opened a personal Google Play developer account after November 13, 2023, you cannot publish...",
+      "excerpt": "If you opened a personal Google Play developer account after November 13, 2023, you cannot publish...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Navigate Google Play's 12 testers for 14 days rule for new developer accounts.",
+      "tldr": [
+        "Applies to personal developer accounts opened after November 13, 2023.",
+        "Explains requirements and how to successfully clear the publishing hurdle."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "08682fe14f54",
+      "title": "Using my Mac to research family history",
+      "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T18:55:51.000Z",
+      "summary": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about…",
+      "excerpt": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just a name and a hometown. Try it with ChatGPT, Claude, or whichever AI tool you prefer.\n\nI’d only gotten as far back as my great-grandparents in MacFamilyTree when I asked Codex to pick up where I’d left off.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Use holiday downtime to explore family history research on your Mac.",
+      "tldr": [
+        "A recommended Mac project for looking up ancestors.",
+        "Great way to spend downtime learning family background."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "eb92f4eb7f0c",
+      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T18:52:22.000Z",
+      "summary": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.…",
+      "excerpt": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "OpenAI now enables live iPhone app prototyping directly from ChatGPT on mobile.",
+      "tldr": [
+        "Codex Cloud adds live iPhone and iPad app previews.",
+        "Describe, test, and tweak apps directly on your iPhone without a Mac."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2528053d16b5",
+      "title": "I Replaced Gym Spreadsheets With a Voice-First AI Gym Bro in 11 Languages (NextSet v1.1.0)",
+      "url": "https://dev.to/sranswal/i-replaced-gym-spreadsheets-with-a-voice-first-ai-gym-bro-in-11-languages-nextset-v110-2f1d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:33:28.000Z",
+      "summary": "Your brain is wired for code reviews and PRs - not remembering your gym PRs. We just shipped NextSet...",
+      "excerpt": "Your brain is wired for code reviews and PRs - not remembering your gym PRs. We just shipped NextSet...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "NextSet v1.1.0 introduces a voice-first AI gym assistant supporting 11 languages.",
+      "tldr": [
+        "Replaces gym spreadsheets with voice-controlled workout tracking.",
+        "Built to help users easily log and remember their gym personal records."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f4c3b0ff6a88",
+      "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+      "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T18:29:12.000Z",
+      "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details.…",
+      "excerpt": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "WhatsApp is upgrading user privacy with post-quantum encryption for chats.",
+      "tldr": [
+        "Post-quantum protection is rolling out for individual and group chats.",
+        "Spotted in testing via WABetaInfo for iPhone users."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "687f88e4c734",
+      "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+      "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T18:02:00.000Z",
+      "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and…",
+      "excerpt": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explore recommended MagSafe accessories for new iPhone owners this holiday season.",
+      "tldr": [
+        "Highlights top picks from the robust MagSafe ecosystem.",
+        "Aimed at users who recently unwrapped a new iPhone."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9f2e7cd257f3",
+      "title": "Primero presiona 1: el consentimiento va antes de la transcripción en una llamada",
+      "url": "https://dev.to/verbonde/primero-presiona-1-el-consentimiento-va-antes-de-la-transcripcion-en-una-llamada-4e3n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:40:26.000Z",
+      "summary": "Las llamadas entrantes y salientes necesitaron dos controles de consentimiento distintos. Dónde va cada uno, y un detalle de tiempo en el que es fácil equivocarse.",
+      "excerpt": "Las llamadas entrantes y salientes necesitaron dos controles de consentimiento distintos. Dónde va cada uno, y un detalle de tiempo en el que es fácil equivocarse.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ensure call transcription complies with regulations by placing consent before recording.",
+      "tldr": [
+        "Incoming and outgoing calls require distinct consent controls.",
+        "Highlights timing details to avoid compliance mistakes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bb1eb119aef8",
+      "title": "D'abord, appuyez sur 1 : placer le consentement avant la transcription d'un appel",
+      "url": "https://dev.to/verbonde/dabord-appuyez-sur-1-placer-le-consentement-avant-la-transcription-dun-appel-4eld",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:40:26.000Z",
+      "summary": "Les appels entrants et sortants ont demandé deux contrôles de consentement différents. Où se place chacun, et un détail de minutage facile à rater.",
+      "excerpt": "Les appels entrants et sortants ont demandé deux contrôles de consentement différents. Où se place chacun, et un détail de minutage facile à rater.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Properly sequence user consent before transcribing phone calls to stay compliant.",
+      "tldr": [
+        "Les appels nécessitent deux contrôles de consentement distincts.",
+        "Détaille le minutage précis à respecter pour éviter les erreurs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6eadadee196f",
+      "title": "Press 1 first: putting consent before speech-to-text on a phone call",
+      "url": "https://dev.to/verbonde/press-1-first-putting-consent-before-speech-to-text-on-a-phone-call-2gde",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:40:13.000Z",
+      "summary": "Incoming and outgoing calls needed two different consent gates. Here is where each one sits, and a timing detail that is easy to get wrong.",
+      "excerpt": "Incoming and outgoing calls needed two different consent gates. Here is where each one sits, and a timing detail that is easy to get wrong.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Properly sequence user consent before transcribing phone calls to stay compliant.",
+      "tldr": [
+        "Incoming and outgoing calls need two different consent gates.",
+        "Breaks down crucial timing details that are easy to get wrong."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "92c3f03c87eb",
+      "title": "Got a new Mac? Here are five apps I can’t live without",
+      "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T17:30:10.000Z",
+      "summary": "Whether you just got your first Mac or upgraded to a brand-new machine, it’s always helpful to get started on the right set of tools. Here are the very first apps I usually…",
+      "excerpt": "Whether you just got your first Mac or upgraded to a brand-new machine, it’s always helpful to get started on the right set of tools. Here are the very first apps I usually install as soon as I get a new Mac.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discover essential Mac apps to install when setting up a new machine.",
+      "tldr": [
+        "Curated list of foundational tools for new Mac owners.",
+        "Helps users get started with the right set of utilities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bff7f1ea3ae2",
+      "title": "The file picker is where small Android apps go to die",
+      "url": "https://dev.to/member_4f5723a6/the-file-picker-is-where-small-android-apps-go-to-die-2946",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:24:54.000Z",
+      "summary": "The file picker is where small Android apps go to die Every \"just add an attachment button\" ticket...",
+      "excerpt": "The file picker is where small Android apps go to die Every \"just add an attachment button\" ticket...",
+      "score": 2,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines the common UI pitfalls and friction points of file pickers in Android apps.",
+      "tldr": [
+        "Discusses challenges developers face implementing attachment buttons.",
+        "Highlights how poor file picker UX impacts small Android apps."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0e56fd330ecc",
+      "title": "HomeView is still hard to find, but you might not have to wait until February",
+      "url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T16:55:14.000Z",
+      "summary": "More than six weeks after HomeView went on sale, Apple is still quoting February delivery for all four colors of its $299 smart display. You may have better luck with Amazon for…",
+      "excerpt": "More than six weeks after HomeView went on sale, Apple is still quoting February delivery for all four colors of its $299 smart display. You may have better luck with Amazon for now.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Apple's HomeView smart display remains backordered, but alternative retailers may have stock.",
+      "tldr": [
+        "Apple quotes February delivery for the $299 smart display.",
+        "Amazon may offer better availability for buyers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "255adb68d91b",
+      "title": "Reading one folder from another app on Android, without the storage permission",
+      "url": "https://dev.to/pxdraftstudio/reading-one-folder-from-another-app-on-android-without-the-storage-permission-6en",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:45:38.000Z",
+      "summary": "Disclosure: I make Savlo, the app this code comes from. An AI assistant wrote this post from the...",
+      "excerpt": "Disclosure: I make Savlo, the app this code comes from. An AI assistant wrote this post from the...",
+      "score": 2,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn how an Android app reads folders from other apps without storage permissions.",
+      "tldr": [
+        "Shares code-level insights from the Savlo app development.",
+        "Explores alternative folder-reading methods on Android."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fd29f10ad44c",
+      "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T16:39:26.000Z",
+      "summary": "Judge Thomas Hixson has decided to review 50 documents that Epic says Apple improperly withheld as part of the ongoing proceedings over its proposed App Store commissions. Here…",
+      "excerpt": "Judge Thomas Hixson has decided to review 50 documents that Epic says Apple improperly withheld as part of the ongoing proceedings over its proposed App Store commissions. Here are the details.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A judge will review disputed Apple documents regarding App Store commissions in the Epic Games case.",
+      "tldr": [
+        "Judge Thomas Hixson is reviewing 50 withheld documents.",
+        "Stemming from ongoing Epic v. Apple legal proceedings."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8b7efd15d8dc",
+      "title": "Testers say your app is not available? 8 reasons in a Google Play closed test, and the fixes",
+      "url": "https://dev.to/asifkhanfrompakistan/testers-say-your-app-is-not-available-8-reasons-in-a-google-play-closed-test-and-the-fixes-i7m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:32:32.000Z",
+      "summary": "You found your testers and sent them the link. Then the messages start: \"it says the app is not...",
+      "excerpt": "You found your testers and sent them the link. Then the messages start: \"it says the app is not...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Troubleshoot common availability issues when setting up Google Play closed tests for apps.",
+      "tldr": [
+        "Lists eight reasons testers see 'app not available' errors.",
+        "Provides actionable fixes for closed test distribution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a8f1c244e655",
+      "title": "Offline GPS route tracking on iOS that survives a crash",
+      "url": "https://dev.to/asjadanwar/offline-gps-route-tracking-on-ios-that-survives-a-crash-539j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:42:01.000Z",
+      "summary": "AdvenShare is an app for off-road racing and overland teams. People press Record at the edge of a...",
+      "excerpt": "AdvenShare is an app for off-road racing and overland teams. People press Record at the edge of a...",
+      "score": 1,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AdvenShare offers crash-resistant offline GPS route tracking for off-road and overland teams.",
+      "tldr": [
+        "Designed for off-road racing and overland expeditions.",
+        "Ensures tracking data survives unexpected app crashes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1e549b8841ae",
+      "title": "Your $39.99/Year Paywall Is Not $39.99",
+      "url": "https://dev.to/idansalman/your-3999year-paywall-is-not-3999-4f7h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:36:39.000Z",
+      "summary": "When I priced my subscription app, I did what most of us do: looked at competitors, picked...",
+      "excerpt": "When I priced my subscription app, I did what most of us do: looked at competitors, picked...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Re-evaluates subscription pricing strategies beyond standard competitor copying.",
+      "tldr": [
+        "Challenges conventional app subscription price points.",
+        "Offers perspective on optimizing app monetization models."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "709316d979a0",
+      "title": "How to add Query in some codes",
+      "url": "https://dev.to/code_fixing/how-to-add-query-in-some-codes-334b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:32:51.000Z",
+      "summary": "/* * query.java * Database query and search activity. * Allows users to run Query 1, 2, 3 or...",
+      "excerpt": "/* * query.java * Database query and search activity. * Allows users to run Query 1, 2, 3 or...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A quick code reference for implementing database search queries in Java activities.",
+      "tldr": [
+        "Demonstrates database query and search activity setup.",
+        "Guides developers on executing multiple query types."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a92ed5e6d98d",
+      "title": "My favorite tips and tricks for new AirPods users",
+      "url": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T15:08:03.000Z",
+      "summary": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people…",
+      "excerpt": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks.\n\nHere are a few of my top tips and tricks for new AirPods Pro and AirPods 5 users.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Get the most out of your new AirPods with these handy tips and tricks.",
+      "tldr": [
+        "AirPods Pro 3 and AirPods 5 were top holiday gifts.",
+        "Tips help new owners make the most of their devices."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f86aa84d8618",
+      "title": "Build a Five-Task Mobile Agent Test You Can Run on Any Phone",
+      "url": "https://dev.to/agentobserver/build-a-five-task-mobile-agent-test-you-can-run-on-any-phone-2ne4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:03:22.000Z",
+      "summary": "This is a test plan. All trip details, prompts and illustrative outcomes are simulated. No phone or...",
+      "excerpt": "This is a test plan. All trip details, prompts and illustrative outcomes are simulated. No phone or...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn how to construct a five-task test plan to evaluate mobile agents on any phone.",
+      "tldr": [
+        "Provides a simulated test framework for mobile agents.",
+        "Includes trip details, prompts, and expected outcomes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3a7a078cc732",
+      "title": "Hand Out a Link, Approve Your Beta Testers Later",
+      "url": "https://dev.to/codenameone/hand-out-a-link-approve-your-beta-testers-later-2m88",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:01:39.000Z",
+      "summary": "Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link.…",
+      "excerpt": "Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link. Testers fill in a short form, you approve them when you have a minute,",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Codename One simplifies beta tester recruitment by providing a single universal signup link.",
+      "tldr": [
+        "Eliminates manually collecting emails for TestFlight and Google Play.",
+        "Streamlines beta approvals via automated app signup links."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2dbba62a7b69",
+      "title": "How to Analyze App Store Reviews (Yours and Your Competitors') for Free",
+      "url": "https://dev.to/appsupa/how-to-analyze-app-store-reviews-yours-and-your-competitors-for-free-5573",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "To analyze App Store reviews, pick 3-5 apps that do the job you care about, read their 1-3 star...",
+      "excerpt": "To analyze App Store reviews, pick 3-5 apps that do the job you care about, read their 1-3 star...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn how to extract product insights by analyzing competitor App Store reviews for free.",
+      "tldr": [
+        "Focuses on reviewing 1 to 3 star ratings of 3-5 apps.",
+        "A budget-friendly way to conduct market research."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a0a453f03025",
+      "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+      "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T13:58:41.000Z",
+      "summary": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger…",
+      "excerpt": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Early hardware leaks offer a preview of potential design shifts for future iPhone Pro models.",
+      "tldr": [
+        "A new leak shares details about upcoming iPhone 20 Pro models.",
+        "Rumors indicate the devices will feature larger displays or components."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "91d4db2b8862",
+      "title": "2-4 Week Mobile MVP Playbook: Scope, Build, and Ship Fast",
+      "url": "https://dev.to/puneetpalarneja/2-4-week-mobile-mvp-playbook-scope-build-and-ship-fast-3kbf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:32:19.000Z",
+      "summary": "Scope, build, and launch a mobile MVP in 2-4 weeks: ruthless feature scoping, architecture for speed, and getting to TestFlight fast.",
+      "excerpt": "Scope, build, and launch a mobile MVP in 2-4 weeks: ruthless feature scoping, architecture for speed, and getting to TestFlight fast.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A structured guide helps developers scope, build, and ship a mobile MVP in just weeks.",
+      "tldr": [
+        "Focuses on ruthless feature scoping and rapid architecture.",
+        "Aims to get mobile MVPs onto TestFlight quickly."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "03d848059df5",
+      "title": "Two Mistakes I Shipped, Two I Caught Just in Time: 4 Things to Check Before You Release an iOS App",
+      "url": "https://dev.to/mork_studio/two-mistakes-i-shipped-two-i-caught-just-in-time-4-things-to-check-before-you-release-an-ios-app-43gf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:08:19.000Z",
+      "summary": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
+      "excerpt": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Highlights key pre-release checks for iOS app development through AI-assisted workflows.",
+      "tldr": [
+        "Shares lessons from shipping and catching mistakes before release.",
+        "Built using AI agents and tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "54b56e6b01e1",
+      "title": "Shipping 0-Warning HTML5 Playable Ads Across 6 Ad Networks (AppLovin, Meta, Google UAC, Unity, Mintegral & TikTok)",
+      "url": "https://dev.to/clip2playable/shipping-0-warning-html5-playable-ads-across-6-ad-networks-applovin-meta-google-uac-unity-igk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:06:40.000Z",
+      "summary": "If you have ever built an HTML5 playable ad and uploaded the exact same bundle to AppLovin, Meta,...",
+      "excerpt": "If you have ever built an HTML5 playable ad and uploaded the exact same bundle to AppLovin, Meta,...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides technical insights for deploying HTML5 playable ads across major networks with zero warnings.",
+      "tldr": [
+        "Covers deployment across AppLovin, Meta, Google UAC, Unity, Mintegral, and TikTok.",
+        "Details challenges of using the exact same bundle across networks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "95b2cbeeb67f",
+      "title": "Dear Browser Makers, Developers Have Smartphones Too.",
+      "url": "https://dev.to/uni_uni/dear-browser-makers-developers-have-smartphones-too-15nf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:06:23.000Z",
+      "summary": "Something remarkable happened to me today. I left a grocery store, took out my smartphone, and...",
+      "excerpt": "Something remarkable happened to me today. I left a grocery store, took out my smartphone, and...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers a developer perspective on the importance of mobile-friendly browser capabilities.",
+      "tldr": [
+        "Reflects on everyday mobile usage by software developers.",
+        "Appeals directly to browser makers for better mobile tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3576fdf884fc",
+      "title": "Getting logcat logs for an Android bug report: adb, filters, Android Studio and Take bug report",
+      "url": "https://dev.to/midgedev/getting-logcat-logs-for-an-android-bug-report-adb-filters-android-studio-and-take-bug-report-30p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "summary": "\"The app crashed\" isn't much to go on. The stack trace is sitting in the phone's log, though, and...",
+      "excerpt": "\"The app crashed\" isn't much to go on. The stack trace is sitting in the phone's log, though, and...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Helps Android developers efficiently debug app crashes using logcat, adb, filters, and Android Studio.",
+      "tldr": [
+        "Explains how to retrieve stack traces from phone logs.",
+        "Covers tools like adb, filters, and Android Studio bug reports."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b7617a662f80",
       "title": "[Boost]",
@@ -117,6 +867,30 @@
       "aiEnriched": true
     },
     {
+      "id": "205b8a30d503",
+      "title": "AI Photo Editor App Cost in 2026: A Real Build Breakdown",
+      "url": "https://dev.to/neemiidev/ai-photo-editor-app-cost-in-2026-a-real-build-breakdown-26f0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:12:57.000Z",
+      "summary": "An AI photo editor app costs about $15,000–$40,000 to build with Flutter, plus $0.03–$0.13 per AI image to run. Real numbers from the Evoke AI build.",
+      "excerpt": "An AI photo editor app costs about $15,000–$40,000 to build with Flutter, plus $0.03–$0.13 per AI image to run. Real numbers from the Evoke AI build.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Breaks down the realistic financial investment required to build and operate an AI photo editor app.",
+      "tldr": [
+        "Building an AI photo editor with Flutter costs between $15,000 and $40,000.",
+        "AI generation costs range from $0.03 to $0.13 per image."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "141a8823abbd",
       "title": "Silent SMS Explained: The Type 0 Message Your Phone Never Shows You",
       "url": "https://dev.to/ghostsmsorg/silent-sms-explained-the-type-0-message-your-phone-never-shows-you-1lig",
@@ -137,54 +911,6 @@
       "tldr": [
         "Explains Type 0 messages that never display on your phone screen",
         "Details background network messaging mechanics"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c43cf6e9680c",
-      "title": "Least-Privilege Mobile Audio: Why a Nighttime Sound Analyzer Only Needs Microphone Access",
-      "url": "https://dev.to/airynight/least-privilege-mobile-audio-why-a-nighttime-sound-analyzer-only-needs-microphone-access-1eco",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:49:47.000Z",
-      "summary": "A phone left on a bedside table overnight is in one of the most private places in a home. If an app...",
-      "excerpt": "A phone left on a bedside table overnight is in one of the most private places in a home. If an app...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Apply least-privilege principles to mobile audio apps like bedside sound analyzers.",
-      "tldr": [
-        "Discusses privacy concerns for phones left on bedside tables overnight",
-        "Argues why sound analyzers strictly require only microphone access"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b9ce82235a2c",
-      "title": "Why Your iOS Background Location Stops When the Screen Locks (and How to Fix It)",
-      "url": "https://dev.to/dhaval_prajapti/why-your-ios-background-location-stops-when-the-screen-locks-and-how-to-fix-it-3f74",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:34:11.000Z",
-      "summary": "Introduction Your tracker draws a clean route while the app is open. Then the driver locks...",
-      "excerpt": "Introduction Your tracker draws a clean route while the app is open. Then the driver locks...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fix iOS background location tracking interruptions that occur when device screens lock.",
-      "tldr": [
-        "Solves tracking stops when a driver locks their screen",
-        "Ensures continuous route drawing in iOS background states"
       ],
       "aiEnriched": true
     },
@@ -213,30 +939,6 @@
       "aiEnriched": true
     },
     {
-      "id": "72b7b3f58654",
-      "title": "How to Validate an App Idea: 68 App Store Searches, Checked",
-      "url": "https://dev.to/appsupa/how-to-validate-an-app-idea-68-app-store-searches-checked-2p2l",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:50:19.000Z",
-      "summary": "\"Ruler\" and \"car maintenance\" get the same search demand in the US App Store: 42 out of 100. The...",
-      "excerpt": "\"Ruler\" and \"car maintenance\" get the same search demand in the US App Store: 42 out of 100. The...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Validate mobile app ideas using App Store search demand data and keyword comparisons.",
-      "tldr": [
-        "Analyzes 68 App Store searches to compare niche categories",
-        "Demonstrates search demand metrics using practical examples"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "b06fa7fcc55e",
       "title": "Offline-first for a whole family: how we sync calendars, lists and chores in Haven",
       "url": "https://dev.to/gohaven/offline-first-for-a-whole-family-how-we-sync-calendars-lists-and-chores-in-haven-4ndh",
@@ -261,54 +963,6 @@
       "aiEnriched": true
     },
     {
-      "id": "1b9addb50ecf",
-      "title": "App Store & Google Play Deadlines — Next 30, 60, and 90 Days (27 Dec 2026)",
-      "url": "https://dev.to/storedeadlinewatch/app-store-google-play-deadlines-next-30-60-and-90-days-27-dec-2026-7no",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:21:28.000Z",
-      "summary": "App Store and Google Play policy deadlines are spread across policy pages, help docs, news posts, and...",
-      "excerpt": "App Store and Google Play policy deadlines are spread across policy pages, help docs, news posts, and...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Track upcoming App Store and Google Play policy deadlines over the next 90 days.",
-      "tldr": [
-        "Aggregates store policy deadlines across help docs and news posts",
-        "Covers requirements for the next 30, 60, and 90 days"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e5578242bc92",
-      "title": "Small rows, big components",
-      "url": "https://dev.to/panoscodes/small-rows-big-components-coa",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:13:03.000Z",
-      "summary": "Near-duplicates everywhere So you decided to go with server-driven UI. Your API no longer...",
-      "excerpt": "Near-duplicates everywhere So you decided to go with server-driven UI. Your API no longer...",
-      "score": 2,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Manage component structure and handle near-duplicate UI elements in server-driven architectures.",
-      "tldr": [
-        "Addresses near-duplicate UI rows in server-driven implementations",
-        "Improves API-driven mobile component design"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "94ea7ed521f1",
       "title": "How to Fix “setState() called after dispose()” in Flutter",
       "url": "https://dev.to/ramya_jaganathan/how-to-fix-setstate-called-after-dispose-in-flutter-1778",
@@ -329,102 +983,6 @@
       "tldr": [
         "Provides solutions for the 'setState() called after dispose()' error",
         "Improves state management stability in Flutter applications"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e248f5af80eb",
-      "title": "10 minutes, 180 C, 중불: what 14,818 Korean cooking steps in a 2,447-recipe app actually specify (measured)",
-      "url": "https://dev.to/chobonggi3/10-minutes-180degc-jungbul-what-14818-korean-cooking-steps-in-a-2447-recipe-app-actually-specify-5f14",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:47:50.000Z",
-      "summary": "10 minutes, 180°C, 중불: what 14,818 Korean cooking steps in a 2,447-recipe app actually...",
-      "excerpt": "10 minutes, 180°C, 중불: what 14,818 Korean cooking steps in a 2,447-recipe app actually...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyze measurement data from thousands of cooking steps inside a recipe application.",
-      "tldr": [
-        "Examines 14,818 Korean cooking steps from 2,447 recipes",
-        "Measures common cooking durations, temperatures, and techniques"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5e9472adc3f1",
-      "title": "Tiny Text and Sideways Scrolling on Phones: The One Meta Tag Your Page Is Missing",
-      "url": "https://dev.to/hiba_e/tiny-text-and-sideways-scrolling-on-phones-the-one-meta-tag-your-page-is-missing-219e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:41:51.000Z",
-      "summary": "A customer opens your page from an Instagram ad and sees a shrunken desktop site. They pinch, zoom,...",
-      "excerpt": "A customer opens your page from an Instagram ad and sees a shrunken desktop site. They pinch, zoom,...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Prevent mobile layout issues like tiny text and sideways scrolling by adding missing meta tags.",
-      "tldr": [
-        "Fixes shrunken desktop views on mobile browsers from social ads",
-        "Highlights essential viewport meta tags for responsive web pages"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4b0eba041996",
-      "title": "How to Ship a Vite, Next.js, or Bolt Web App to the iOS App Store Without a Mac (4.2, PrivacyInfo & Cloud Xcode CI)",
-      "url": "https://dev.to/davidlau123/how-to-ship-a-vite-nextjs-or-bolt-web-app-to-the-ios-app-store-without-a-mac-42-privacyinfo--62a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:51:37.000Z",
-      "summary": "Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable,...",
-      "excerpt": "Windows and Linux web developers run into the same wall when trying to launch a React, Vite, Lovable,...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ship web apps built with Vite or Next.js to the iOS App Store without needing a Mac.",
-      "tldr": [
-        "Enables Windows and Linux developers to launch web apps on iOS",
-        "Covers privacy info, Xcode CI, and App Store submission workflows"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5e0899ae049a",
-      "title": "Fixing Google Play's 'Currency Differences with Prominent Display Price' Subscription Rejection (Billing 9.1.0 + R8)",
-      "url": "https://dev.to/davidlau123/fixing-google-plays-currency-differences-with-prominent-display-price-subscription-rejection-59nf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:50:01.000Z",
-      "summary": "One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks...",
-      "excerpt": "One of the trickiest Google Play Console rejections hitting indie and Capacitor apps in 2026 looks...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Resolve Google Play Console subscription rejections related to currency display differences.",
-      "tldr": [
-        "Fixes Google Play billing rejections for indie and Capacitor apps",
-        "Targets Billing 9.1.0 and R8 configuration issues"
       ],
       "aiEnriched": true
     },
@@ -477,54 +1035,6 @@
       "aiEnriched": true
     },
     {
-      "id": "6bbaed63cf40",
-      "title": "A 2 zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel screen (geometry)",
-      "url": "https://dev.to/chobonggi3/a-2x-zoom-button-on-a-1080p-mirror-preview-432-stream-pixels-stretched-across-a-1080-pixel-screen-4369",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T02:48:28.000Z",
-      "summary": "A 2× zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel...",
-      "excerpt": "A 2× zoom button on a 1080p mirror preview: 432 stream pixels stretched across a 1080-pixel...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understand screen geometry and pixel scaling for zoom previews on 1080p mobile displays.",
-      "tldr": [
-        "Analyzes 432 stream pixels stretched across a 1080p screen",
-        "Explains 2x zoom button geometry in mirror preview interfaces"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "286371f4a7c5",
-      "title": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds (measured)",
-      "url": "https://dev.to/chobonggi3/2447-dishes-in-a-5-category-recipe-app-what-the-public-recipe-table-actually-holds-measured-2lb7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T02:45:10.000Z",
-      "summary": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds...",
-      "excerpt": "2,447 dishes in a 5-category recipe app: what the public recipe table actually holds...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Inspect the underlying database structure and contents of a multi-category recipe app.",
-      "tldr": [
-        "Examines public recipe tables containing 2,447 dishes",
-        "Measures data distribution across 5 application categories"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "50b896db0f28",
       "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
       "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo",
@@ -573,54 +1083,6 @@
       "aiEnriched": true
     },
     {
-      "id": "0bb32152db80",
-      "title": "The five-minute check I run before quoting a website rebuild",
-      "url": "https://dev.to/aerobyte/the-five-minute-check-i-run-before-quoting-a-website-rebuild-3542",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T00:27:43.000Z",
-      "summary": "Before quoting a rebuild, I spend five minutes on a site to find out whether it needs a rebuild at...",
-      "excerpt": "Before quoting a rebuild, I spend five minutes on a site to find out whether it needs a rebuild at...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn a quick five-minute evaluation checklist to determine if a website genuinely requires a rebuild.",
-      "tldr": [
-        "Provides a rapid assessment method before quoting site redesigns",
-        "Identifies key indicators for determining when a rebuild is necessary"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "690bc05c7663",
-      "title": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to colour temperature (simulated)",
-      "url": "https://dev.to/chobonggi3/a-65-inch-screen-edge-as-a-ring-light-8-lux-on-the-face-at-30-cm-and-what-3-tones-do-to-colour-487",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T22:53:14.000Z",
-      "summary": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to...",
-      "excerpt": "A 6.5-inch screen edge as a ring light: 8 lux on the face at 30 cm, and what 3 tones do to...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Simulate how using a smartphone screen as a ring light affects facial illumination and color temperature.",
-      "tldr": [
-        "Evaluates a 6.5-inch screen edge acting as an 8 lux ring light",
-        "Measures the impact of 3 color temperature simulation tones"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "245567e17696",
       "title": "These are the first things I do when setting up a new Mac",
       "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac",
@@ -641,222 +1103,6 @@
       "tldr": [
         "Highlights preferred settings for a new Mac.",
         "Focuses on macOS customization options."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1935f8e24fe5",
-      "title": "Apple Just Let One Person Pay for a Whole Team's App Subscription: What Changed on the App Store in December 2026",
-      "url": "https://dev.to/nom_code/apple-just-let-one-person-pay-for-a-whole-teams-app-subscription-what-changed-on-the-app-store-in-5ph",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:37:37.000Z",
-      "summary": "On December 14, Apple shipped two changes on the same day that quietly rewrite how apps make money:...",
-      "excerpt": "On December 14, Apple shipped two changes on the same day that quietly rewrite how apps make money:...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Apple's App Store changes alter how subscription apps handle team billing.",
-      "tldr": [
-        "Apple shipped two monetization updates on December 14.",
-        "Allows one person to pay for a team app subscription."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0c4cbf19920",
-      "title": "The 12 Store Blockers That Get Subscription Apps Rejected",
-      "url": "https://dev.to/idansalman/the-12-store-blockers-that-get-subscription-apps-rejected-11c2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:32:12.000Z",
-      "summary": "Most subscription app rejections are not about your idea or your design. They are about a short list...",
-      "excerpt": "Most subscription app rejections are not about your idea or your design. They are about a short list...",
-      "score": 4,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies common pitfalls that cause app store subscription rejections.",
-      "tldr": [
-        "Lists 12 recurring blockers for subscription apps.",
-        "Aims to help developers avoid App Store rejections."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a6fe31c5b18e",
-      "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-      "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-27T21:11:54.000Z",
-      "summary": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the…",
-      "excerpt": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too.\n\nHere are some of my favorite accessories I’ve been using with my iPhone Duo for the past couple of months.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides accessory recommendations to improve the iPhone Duo user experience.",
-      "tldr": [
-        "Recommends five essential accessories for iPhone Duo.",
-        "Highlights the importance of kickstands for large devices."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a438b91551d4",
-      "title": "Turkish suffixes broke my date parser, so I collected 410 test sentences",
-      "url": "https://dev.to/yarasa/turkish-suffixes-broke-my-date-parser-so-i-collected-410-test-sentences-210j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T19:48:15.000Z",
-      "summary": "I'm building a planner for Android. You type \"dentist tomorrow at 3pm\" and it lands on your calendar....",
-      "excerpt": "I'm building a planner for Android. You type \"dentist tomorrow at 3pm\" and it lands on your calendar....",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates solving edge cases in natural language date parsing for Android apps.",
-      "tldr": [
-        "Turkish suffixes broke a developer's date parser.",
-        "Collected 410 test sentences to fix an Android planner app."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9a1eb2591a88",
-      "title": "Why I Gave My Workout App an Animated AI Gym Bro (Plus Plate Math, PR Charts & Document AI)",
-      "url": "https://dev.to/sranswal/why-i-gave-my-workout-app-an-animated-ai-gym-bro-plus-plate-math-pr-charts-document-ai-1fga",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:30:58.000Z",
-      "summary": "Tracking sets is easy. Staying consistent when you are tired, sore, or unsure what weight to load...",
-      "excerpt": "Tracking sets is easy. Staying consistent when you are tired, sore, or unsure what weight to load...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores gamification and AI features to improve fitness app engagement.",
-      "tldr": [
-        "Added an animated AI gym bro to a workout app.",
-        "Includes plate math, PR charts, and document AI features."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7e4b933a369d",
-      "title": "Scanning iCloud Drive Without XPC Hangs & Why iOS Settings Lies About Free Space (Swift + POSIX)",
-      "url": "https://dev.to/maurizio_pizzolante_54c8b/scanning-icloud-drive-without-xpc-hangs-why-ios-settings-lies-about-free-space-swift-posix-1e30",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:05:42.000Z",
-      "summary": "Over the past week, while shipping versions 1.2 through 1.2.3 of Pulizia (a 2.2 MB native SwiftUI...",
-      "excerpt": "Over the past week, while shipping versions 1.2 through 1.2.3 of Pulizia (a 2.2 MB native SwiftUI...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers technical insights into optimizing storage scanning and POSIX usage in iOS.",
-      "tldr": [
-        "Discusses scanning iCloud Drive without XPC hangs.",
-        "Explores why iOS settings misreport free storage space."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "44e30c57dd44",
-      "title": "We Moved Our Production Cloud Off Spring Boot. Here's What Broke.",
-      "url": "https://dev.to/codenameone/we-moved-our-production-cloud-off-spring-boot-heres-what-broke-4m01",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:02:42.000Z",
-      "summary": "The Codename One build cloud ran on Spring Boot and GraalVM. It now runs on our own backend, the one we ship to you. The cutover took the site down once, rolled back once and…",
-      "excerpt": "The Codename One build cloud ran on Spring Boot and GraalVM. It now runs on our own backend, the one we ship to you. The cutover took the site down once, rolled back once and broke a handful of endpoints. Every failure became a fix in the runtime, a",
-      "score": 11,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares migration challenges and architecture lessons from leaving Spring Boot.",
-      "tldr": [
-        "Codename One moved its production cloud off Spring Boot.",
-        "The cutover caused downtime and required a rollback."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "645efdd6186b",
-      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-27T15:30:32.000Z",
-      "summary": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in.…",
-      "excerpt": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides free seasonal wallpapers released ahead of Apple's Japan New Year sale.",
-      "tldr": [
-        "Apple released five free Daruma wallpapers for 2027.",
-        "Available for iPhone, iPad, Mac, and Apple Watch."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a78150083444",
-      "title": "Is Making an App Worth It in 2026? What 8,343 Apps Earning $10K+ a Month Tell Us",
-      "url": "https://dev.to/appsupa/is-making-an-app-worth-it-in-2026-what-8343-apps-earning-10k-a-month-tell-us-2po1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "summary": "Is making an app worth it? Yes, if you build for a job people already pay for and treat choosing that...",
-      "excerpt": "Is making an app worth it? Yes, if you build for a job people already pay for and treat choosing that...",
-      "score": 1,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzes market data from thousands of successful apps to evaluate profitability.",
-      "tldr": [
-        "Examines data from 8,343 apps earning over $10K monthly.",
-        "Assesses whether building an app remains profitable."
       ],
       "aiEnriched": true
     }

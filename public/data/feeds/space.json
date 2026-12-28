@@ -1,29 +1,150 @@
 {
   "fieldId": "space",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "825efa812e34",
-    "headline": "AI Conquers Cosmology as NASA Prepares Artemis III for Pad Tests",
-    "overview": "Artificial intelligence is making massive waves in space science after helping researchers win a top deep-space image analysis contest. Meanwhile, NASA is rolling out the Artemis III SLS rocket to the launch pad today for crucial hydrogen leak testing.",
+    "signature": "f753512efa8a",
+    "headline": "Artemis III Rocket Rolls Out as Global Lunar Partnerships Expand",
+    "overview": "NASA is advancing its Artemis lunar ambitions with the rollout of the SLS rocket 'short stack' for critical launch pad testing, even as international participation in the Artemis Accords continues to grow. Meanwhile, cutting-edge astronomy highlights new discoveries from the James Webb Space Telescope and groundbreaking AI breakthroughs in deep-space image analysis.",
     "keyPoints": [
-      "AI-driven agents partnered with scientists to win a competitive deep-space image analysis contest.",
-      "NASA is rolling out the 'short stack' Artemis III SLS rocket to the launch pad to test for hydrogen leaks.",
-      "Astronomical research continues to focus on the James Webb Space Telescope's mysterious Little Red Dots.",
-      "Stunning atmospheric optics created a moon corona, halo, and arcs over Manitoba in recent imagery."
+      "NASA has rolled out the Artemis III SLS rocket 'short stack' to the launch pad to test for hydrogen leaks.",
+      "Global participation in NASA's Artemis Accords is expanding, bolstering international lunar cooperation.",
+      "AI-driven agents successfully partnered with researchers to win a competitive deep-space image analysis contest.",
+      "The James Webb Space Telescope continues to unveil hidden star formation details in the Small Magellanic Cloud."
     ],
     "sources": [
       {
-        "name": "Space.com",
-        "url": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
+        "name": "NASA Breaking",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration"
       },
       {
-        "name": "NASA Breaking",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba"
+        "name": "Space.com",
+        "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
       }
     ],
-    "generatedAt": "2026-12-28T13:25:10.521Z"
+    "generatedAt": "2026-12-28T21:50:19.048Z"
   },
   "items": [
+    {
+      "id": "2cc2989901b9",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-28T20:58:44.000Z",
+      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space…",
+      "excerpt": "More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.\n\nCredit: UAE Space Agency\n\nNASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.\n\nA record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December . In 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon.&nbsp;\n\n“The Artemis Accords are moving from principles into practice at exactly the moment we need them most,” said NASA Deputy Administrator Matt Anderson. “We are moving with urgency to return Americans to the lunar surface, build the Base, and never give up the Moon again. That means turning shared commitments into real capability through interoperability, scientific data sharing, debris mitigation, and the technical standards that will allow us to operate together safely and effectively.”&nbsp;\n\nIn March, NASA announced its Moon Base plans at its Ignition event and invited all…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Global participation in NASA's Artemis Accords expands, bolstering international cooperation for lunar exploration.",
+      "tldr": [
+        "Artemis Accords now involve 40% of the world's nations.",
+        "Partnership aims to advance transparent and peaceful space exploration."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cef15e19a685",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-28T15:25:51.000Z",
+      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "excerpt": "NASA’s fleet of Earth-observing satellites deliver global, first-of-its-kind observations with open, validated data that form the backbone of the agency’s Earth system science and applications missions. At the same time, NASA recognizes that data from commercial satellites can augment its capacity to monitor, predict, and respond to Earth’s dynamic systems by offering complementary data and imagery with higher spatial resolution and unique arrays of spectral bands. Commercial data also provide enhanced capabilities, such as more frequent observations, taskable observations, and flexible, near real-time data access.\n\nThis nine-panel image shows different types of commercial satellite data available to augment NASA’s capacity to monitor, predict, and respond to Earth’s dynamic systems\n\nTo further explore commercial satellite data’s potential in advancing the agency’s research and application objectives, NASA established the Commercial Satellite Data Acquisition ( CSDA ) Program. The CSDA program provides licensed access to rigorously assessed commercial Earth observation data, strengthens data quality through calibration and validation (cal/val) partnerships and transparent evaluations, and supports the development of science and application use cases that turn commercial data into actionable research and applied solutions.\n\nTo date, the CSDA Program has awarded contracts to 23 commercial satellite data providers to acquire a range of data types, including multispectral, hyperspectral, digital elevation model (DEM), greenhouse gas emissions, thermal infrared,…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "NASA's CSDA program ensures commercial satellite data meets rigorous standards for accuracy and utility.",
+      "tldr": [
+        "Subject Matter Experts lead the commercial data evaluation process.",
+        "Assessment ensures high accuracy and utility for satellite data."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8d750b266973",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-28T15:13:01.000Z",
+      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation…",
+      "excerpt": "ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota\n\nNGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million years ago, with another burst of new stars 2 million years ago.\n\nLearn more about NGC 602.\n\nImage credit: ESA/Webb, NASA & CSA, P. Zeidler, E. Sabbi, A. Nota",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "James Webb Space Telescope captures detailed new imagery of star formation in the Small Magellanic Cloud.",
+      "tldr": [
+        "New image features star cluster NGC 602 in the Small Magellanic Cloud.",
+        "Data highlights active star-formation processes in the distant region."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a5cd2ba48fb3",
+      "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
+      "url": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026",
+      "source": "Space.com",
+      "publishedAt": "2026-12-28T14:22:49.000Z",
+      "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
+      "excerpt": "The Artemis III Space Launch System \"short stack,\" seen being rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026, includes the SLS core stage, its four RS-25 engines and the two side-mounted solid rocket boosters. Omitted are the upper stage and Orion spacecraft. (Image credit: NASA) For the second time this year, an Artemis mission's Space Launch System (SLS) rocket has left the (Vehicle Assembly) Building.\n\nSeen about a two hours after it began moving, NASA's Artemis III SLS \"short stack\" continues on its rollout to Launch Pad 39B at Kennedy Space Center in Florida on Monday, Dec. 28, 2026.\n\nThe rocket, without its upper stage and Orion spacecraft, is being moved at the top speed of 1 mph atop an upgraded Apollo-era crawler transporter and a massive mobile launch platform. The 4.2 mile (6.8 km) trek is expected to take up to 12 hours to complete.\n\nWhy is it incredible?\n\nBefore NASA can launch its crewed Artemis III mission, newly redesigned and manufactured fuel connections need to be tested. The first step towards conducting the \"tanking test\" is to rollout the Space Launch System (SLS) rocket to its launch pad, as seen in this video still.\n\nYou can watch the rollout as it proceeds here on Space.com .\n\nThe vehicle may look a bit funny because it is lacking its upper stage and Orion spacecraft. As Artemis III is an Earth orbit mission, it will fly without an active upper stage but will be outfitted with a spacer and launch vehicle stage adapter, which are being prepared at Marshall Space Flight Center in Huntsville, Alabama.\n\nNASA is targeting the A…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "NASA advances Artemis III preparations by rolling out the SLS rocket 'short stack' for testing.",
+      "tldr": [
+        "Artemis III SLS 'short stack' moved to Launch Pad 39B.",
+        "Rocket scheduled for a tanking test at Kennedy Space Center."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "32a03509b3a0",
+      "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
+      "url": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary",
+      "source": "Space.com",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
+      "excerpt": "Who'd have predicted that our list of the best sci-fi movies of 2026 would be missing both the latest \"Star Wars\" offering and the new \"Avengers\" assemblage?\n\nBut with \"The Mandalorian and Grogu\" failing to become the big-screen comeback George Lucas's galaxy deserved, and \"Doomsday\" a multiversal mess, the more satisfying genre releases have been discovered elsewhere. There's also no room for DC's very average \"Supergirl\", despite Milly Alcock's engaging performance in the title role.\n\nBelow we count down our favorite science fiction films of the last 12 months, an eclectic odyssey that takes in dinosaurs, alien conspiracies and 2026's most celebrated bromance. In the words of cinema's most famous Eridian, the results are amaze, amaze, amaze…\n\nHere are the — in our humble opinion — 10 best sci-fi movies of 2026.\n\n10. Masters of the Universe\n\nCast: Nicholas Galitzine, Camila Mendes, Jared Leto, Alison Brie, James Purefoy, Morena Baccarin | Director: Travis Knight | Watch on: Amazon Prime Video\n\nIt's not even Travis Knight's best film of 2026 (that prize has to go to his stunning stop-motion fantasy, \"Wildwood\"), but the \"Bumblebee\" director's big-screen reboot of the '80s cartoon/toy phenomenon is undeniably a whole lot of outlandish fun.\n\nWhile much more faithful to the source material than the so-so 1987 movie , \"Masters of the Universe\" also embraces (and pokes fun at) the inherent silliness of a franchise in which a bodybuilder riding a big cat gets caught up in an eternal squabble with a monologuing skeleton.\n\nUltimately, all that was needed to bring the power of Grayskull to the…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights top sci-fi cinematic releases from the past year, reflecting popular space and futuristic themes.",
+      "tldr": [
+        "Features top-rated sci-fi movies released in 2026.",
+        "Includes notable films ranging from Dune to Project Hail Mary."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "10cf783bb29f",
       "title": "AI agents helped researchers beat human competitors in top cosmology contest",
@@ -141,30 +262,6 @@
       "tldr": [
         "Features a satellite view of the Bear River valley merging with tributaries.",
         "The natural geographic formation resembles the number four along the Utah-Wyoming border."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "88ef60b6de61",
-      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "source": "Space.com",
-      "publishedAt": "2026-12-27T16:30:24.000Z",
-      "summary": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-      "excerpt": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica.\n\nThe meteorite, known as Allan Hills 84001 , was found in Allan Hills, which is a group of hills in Antarctica. It was found by an American team of meteorite hunters from a National Science Foundation program called ANSMET, which stands for the Antarctic Search for Meteorites .\n\nWeighing in at just over 4 lbs., this space rock is considered to be one of the oldest Martian meteorites ever found on Earth . Scientists estimate that it crystallized from molten rock more than 4 billion years ago, when Mars still had liquid water on its surface.\n\nThe Allan Hills 84001 Mars meteorite was discovered in (Image credit: NASA/JSC/Stanford University) Why it mattered\n\nIt also has been the source of controversy about the search for life on Mars that continues to this day.\n\nTwenty years ago in 1996, NASA researchers announced that they had found what might be microbial fossils in the Allan Hills 84001 meteorite. But skeptics quickly surfaced , arguing that the \"carbonate globules and organic molecules seen in ALH 84001 might have formed without the need for Martian microbes.\"\n\nScientists determined that the meteorite probably came from an area called Valles Marineris . To figure that out, they compared spacecraft data on the chemical composition of Mars with the chemical composition of the meteorite.\n\nScientists think that the meteorite was ejected into space when Mars got hit by a meteor about 17 million years ago, and that it hit the Earth about 13,000 years ago.",
-      "score": 0,
-      "fields": [
-        "space"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Commemorates the historical discovery of the infamous Allan Hills 84001 Mars meteorite in Antarctica.",
-      "tldr": [
-        "Marks the anniversary of the discovery of Mars meteorite Allan Hills 84001.",
-        "The meteorite was originally found in Antarctica on December 27, 1984."
       ],
       "aiEnriched": true
     }

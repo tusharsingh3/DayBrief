@@ -1,25 +1,409 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "b6b46f133af5",
-    "headline": "History Made at PDC Worlds as NFL Heats Up",
-    "overview": "Beau Greaves made history by reaching the PDC World Championship last 16, while NFL Week 16 delivered standout athletic feats and crucial bounce-back wins for the Chiefs. Elsewhere, South Africa issued a formal apology after a thrown bat accidentally struck a fan during action against England.",
+    "signature": "e47ba515411a",
+    "headline": "Transfer Battles Heat Up and Formula 1 Shocks Emerge",
+    "overview": "Major moves loom across sports today as elite clubs circle defensive targets and Manchester United weighs a January sale. Meanwhile, Formula 1 sees a stunning twist with Ferrari targeting Christian Horner, and historic milestones unfold in both darts and boxing.",
     "keyPoints": [
-      "Beau Greaves makes history by reaching the PDC World Championship last 16.",
-      "South Africa apologizes after Aiden Markram's thrown bat accidentally strikes an England fan.",
-      "NFL Week 16 features standout one-handed grabs and key wins for the Chiefs and Jaguars.",
-      "England bolsters its squad with a last-minute spinner recall of Leach for the third Test."
+      "Liverpool and Chelsea are tracking top defensive talent, while Manchester United weighs selling Amad Diallo in January.",
+      "Ferrari has approached former Red Bull boss Christian Horner regarding its vacant team principal role.",
+      "Jake Paul contemplates retirement following a heavy knockout defeat against Doumbe.",
+      "Beau Greaves and Luke Humphries both advance to the last 16 of the PDC World Championship."
     ],
     "sources": [
       {
         "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-28T13:25:33.993Z"
+    "generatedAt": "2026-12-28T21:50:31.788Z"
   },
   "items": [
+    {
+      "id": "85f20ac5bea7",
+      "title": "Humphries shakes off slow start but Self, 17, bows out",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T21:43:39.000Z",
+      "summary": "Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.",
+      "excerpt": "Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Luke Humphries advanced to the last 16 of the PDC World Championship with a 4-0 win.",
+      "tldr": [
+        "Luke Humphries beat Ritchie Edhouse 4-0",
+        "He secured his spot in the PDC World Championship last 16"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f097fd37ca41",
+      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T20:08:37.000Z",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "excerpt": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Top European clubs are targeting prominent defenders and wingers ahead of the transfer window.",
+      "tldr": [
+        "Liverpool and Chelsea are eyeing Real Madrid's Alvaro Carreras",
+        "Amad Diallo attracts attention from AC Milan and Atletico Madrid"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8ba44e1b839a",
+      "title": "McParland hat-trick helps Northampton past Quins",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T19:47:10.000Z",
+      "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+      "excerpt": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Northampton Saints won an 11-try thriller against Harlequins at Allianz Stadium.",
+      "tldr": [
+        "McParland scored a hat-trick for Northampton",
+        "The champions outlasted Harlequins in an 11-try match"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c56f5a0545b0",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T19:25:37.000Z",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "excerpt": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Everton faces a club crisis tied to absent owners and manager David Moyes.",
+      "tldr": [
+        "Everton's absent owners are central to the club crisis",
+        "Manager David Moyes must also shoulder the responsibility"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9001cdc464d4",
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T19:06:37.000Z",
+      "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "excerpt": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Sonny Baker impressed for England on day three of the second Test against South Africa.",
+      "tldr": [
+        "Sonny Baker performed well as England toiled on day three",
+        "The match is the second Test against South Africa"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7a0f439a5db9",
+      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T17:40:29.000Z",
+      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "excerpt": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Cristiano Ronaldo values reaching 1,000 goals above winning the Ballon d'Or.",
+      "tldr": [
+        "Ronaldo aims for 1,000 competitive goals",
+        "He claims this milestone tops winning the Ballon d'Or"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "96bc9e0c22d2",
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T17:25:57.000Z",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "excerpt": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Manchester United may sell Amad Diallo in January to raise funds for squad improvements.",
+      "tldr": [
+        "United are open to selling Amad Diallo next month",
+        "Sales could generate funds for Mauricio Pochettino's squad"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1a7e6e4f7a3b",
+      "title": "Horner in the running to be Ferrari team boss",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T16:25:32.000Z",
+      "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "excerpt": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ferrari has approached former Red Bull boss Christian Horner for their vacant team principal role.",
+      "tldr": [
+        "Ferrari approached Christian Horner regarding a vacant role",
+        "Horner is the former Red Bull Racing team principal"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2ea1c2934a70",
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T16:21:26.000Z",
+      "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "excerpt": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Chris Sutton makes midweek Premier League predictions against DJ Paul Oakenfold and AI.",
+      "tldr": [
+        "Pundit Chris Sutton faces Paul Oakenfold in predictions",
+        "The contest covers upcoming midweek Premier League matches"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8d3721c87d50",
+      "title": "Brilliant Bedingham leaves England needing history",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T16:06:35.000Z",
+      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "excerpt": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "England needs a historic comeback after David Bedingham scored 182 for South Africa.",
+      "tldr": [
+        "David Bedingham hit an inspired 182 at Centurion Park",
+        "England requires history to win the second Test"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f1f9f7d5c0e8",
+      "title": "Paul considering retirement after defeat by Doumbe",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T16:05:27.000Z",
+      "summary": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+      "excerpt": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Jake Paul is considering boxing retirement after suffering a heavy knockout loss.",
+      "tldr": [
+        "Jake Paul lost by knockout to Cedric Doumbe",
+        "The defeat occurred on Christmas Eve"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4305bf5f7137",
+      "title": "Scotland's Brown and McBeth poised to exit Glasgow in summer",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq4ggx1rxpzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T15:42:36.000Z",
+      "summary": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
+      "excerpt": "Gregor Brown and Nathan McBeth are likely to become the latest Scotland internationals to leave Glasgow Warriors at the end of the season.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Gregor Brown and Nathan McBeth are expected to leave Glasgow Warriors this summer.",
+      "tldr": [
+        "Brown and McBeth are poised to exit Glasgow Warriors",
+        "The departures are expected at the end of the season"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "18ce7df07618",
+      "title": "Sunderland great Kerr dies aged 79",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T15:41:22.000Z",
+      "summary": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "excerpt": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Former Sunderland captain Bobby Kerr has passed away at age 79.",
+      "tldr": [
+        "Bobby Kerr died at the age of 79",
+        "He was a former Sunderland club captain"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9aca6f94b5a8",
+      "title": "Final Demand tears up the script in Savills Chase",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T15:37:18.000Z",
+      "summary": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
+      "excerpt": "Final Demand tears up the script on day three of the Leopardstown Christmas Festival to claim the Savills Chase.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Final Demand won the Savills Chase at the Leopardstown Christmas Festival.",
+      "tldr": [
+        "Final Demand won the Savills Chase",
+        "Victory came on day three of the Leopardstown Festival"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1911792311f2",
+      "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T15:31:23.000Z",
+      "summary": "Outsider Fishery Lane wins the Welsh Grand National over the fences at Chepstow.",
+      "excerpt": "Outsider Fishery Lane wins the Welsh Grand National over the fences at Chepstow.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outsider Fishery Lane secured a shock 33-1 victory in the Welsh Grand National.",
+      "tldr": [
+        "Fishery Lane won the Welsh Grand National at Chepstow",
+        "The outsider triumphed at odds of 33-1"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5197ca788288",
+      "title": "Hibs hit with double stand closure over pyro displays",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-28T15:30:19.000Z",
+      "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+      "excerpt": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Hibernian received a partial North Stand closure due to supporter pyrotechnics.",
+      "tldr": [
+        "Hibernian face partial stand closures for upcoming matches",
+        "The penalty follows supporter pyrotechnic displays"
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "49b0c57b52c2",
       "title": "One-handed grab among best plays from NFL Sunday",
@@ -41,30 +425,6 @@
       "tldr": [
         "Baltimore Raven's Ja'Kobi Lane made a brilliant one-handed catch.",
         "The play was highlighted as one of the best from NFL Sunday."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "08f56f85a170",
-      "title": "Murphy pleased as in-form Ulster show 'ruthless' side",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmy00pjykg82o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-28T12:10:24.000Z",
-      "summary": "Ulster head coach Richie Murphy says his side's bonus-point win over Connacht shows they are \"moving in the right direction\".",
-      "excerpt": "Ulster head coach Richie Murphy says his side's bonus-point win over Connacht shows they are \"moving in the right direction\".",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ulster's head coach praises his team's momentum following a decisive win.",
-      "tldr": [
-        "Ulster secured a bonus-point win over Connacht.",
-        "Head coach Richie Murphy praised the team's ruthless performance."
       ],
       "aiEnriched": true
     },
@@ -213,30 +573,6 @@
       "aiEnriched": true
     },
     {
-      "id": "a5e7135afb51",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-28T06:38:24.000Z",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides daily sports trivia for fans to test their knowledge.",
-      "tldr": [
-        "Features 'Who Am I?', 'Five in Five', and brainteaser quizzes.",
-        "Designed for readers to test their ball knowledge."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "ff8e0aef8216",
       "title": "How bowling pins are helping Jenkins' Olympic dream",
       "url": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss",
@@ -381,30 +717,6 @@
       "aiEnriched": true
     },
     {
-      "id": "0d2407d7159e",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T23:01:46.000Z",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "excerpt": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Crystal Palace manager questions officiating standards after drawing with Arsenal.",
-      "tldr": [
-        "Thomas Frank praised his side's performance against league leaders Arsenal.",
-        "Argued that Arsenal's goal should have been disallowed for handball."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "54dcef0350f1",
       "title": "Should Arsenal's goal have been ruled out for handball?",
       "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
@@ -425,30 +737,6 @@
       "tldr": [
         "Dion Dublin and Martin Keown dissect Kai Havertz's goal against Crystal Palace.",
         "Evaluated whether the build-up involved a handball."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3f51a098b546",
-      "title": "Woods wants to play majors in 2027 after 'long journey'",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T22:11:59.000Z",
-      "summary": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
-      "excerpt": "Tiger Woods targets a return to golf's major championships next year as he reflects on embarking on his \"long journey\" back to the sport's elite level.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tiger Woods outlines his competitive goals for the upcoming golf season.",
-      "tldr": [
-        "Tiger Woods aims to play in golf's major championships in 2027.",
-        "Reflected on his long journey back to the sport's elite level."
       ],
       "aiEnriched": true
     },
@@ -497,366 +785,6 @@
       "tldr": [
         "Arsenal drew 1-1 away at Selhurst Park against Crystal Palace.",
         "Manager Mikel Arteta criticized his side's messy performance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ca2d205127a7",
-      "title": "Munster defeat Leinster in gruelling affair",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmp33we756kpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:45:36.000Z",
-      "summary": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
-      "excerpt": "Munster get the better of Leinster in an intense and sometimes bad-tempered United Rugby Championship match at Thomond Park.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Munster edges Leinster in a tense United Rugby Championship clash.",
-      "tldr": [
-        "Munster defeated Leinster in a grueling match at Thomond Park.",
-        "The encounter was marked by intense and sometimes bad-tempered play."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dd48d63c1a96",
-      "title": "Disasi header earns Palace deserved draw against Arsenal",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:32:28.000Z",
-      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "excerpt": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Arsenal's lead at the top of the Premier League narrows after a draw.",
-      "tldr": [
-        "Disasi scored a header to earn Crystal Palace a draw against Arsenal.",
-        "Arsenal's advantage at the top of the Premier League is reduced to four points."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "edd5335de771",
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:32:23.000Z",
-      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "excerpt": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Manchester United climbs out of the relegation zone with a crucial win.",
-      "tldr": [
-        "Marcus Rashford scored a stunning goal in a win over Nottingham Forest.",
-        "Manchester United secured just their third win of the season at Old Trafford."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0d7e109f8377",
-      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:32:14.000Z",
-      "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "excerpt": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Joao Pedro's hat-trick boosts Chelsea's push for the top four.",
-      "tldr": [
-        "Joao Pedro scored a hat-trick in Chelsea's win at Coventry.",
-        "The victory helps Chelsea close the gap on the Premier League's top four."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0ec1bfc8e0c1",
-      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:32:06.000Z",
-      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-      "excerpt": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Joao Pedro makes an immediate scoring return for Chelsea.",
-      "tldr": [
-        "Joao Pedro returned from a two-month absence with a goal.",
-        "Sparked discussions over a prior Fantasy Premier League reveal by Morgan Rogers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "afbd0b5f51a9",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:30:29.000Z",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-      "excerpt": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Manager Oliver Glasner took full blame for Nottingham Forest's 2-0 defeat against Manchester United.",
-      "tldr": [
-        "Nottingham Forest lost 2-0 to Manchester United at Old Trafford.",
-        "Boss Oliver Glasner admitted he was to blame for the conceded goals."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8814f0921736",
-      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T21:11:37.000Z",
-      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-      "excerpt": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Marcus Rashford finally scored his first Manchester United goal after a 756-day wait.",
-      "tldr": [
-        "Marcus Rashford ended a 756-day drought for Manchester United.",
-        "Analysts note that despite the goal, wider team turning points are yet to be seen."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ce3ca0f23af3",
-      "title": "Inter weigh up Donnarumma move - Monday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T20:48:13.000Z",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back…",
-      "excerpt": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Transfer rumors circulate regarding Gianluigi Donnarumma and Kenan Yildiz.",
-      "tldr": [
-        "Inter Milan is reportedly considering a move for Manchester City goalkeeper Gianluigi Donnarumma.",
-        "Arsenal has revived interest in Juventus winger Kenan Yildiz."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "56b911ae7695",
-      "title": "Tigers ransack Bath to storm back to top of Prem",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T20:27:08.000Z",
-      "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-      "excerpt": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Leicester reclaimed the top spot in the Premiership after a dominant win over Bath.",
-      "tldr": [
-        "Leicester scored four tries before halftime against Bath.",
-        "The victory propelled Leicester back to the top of the Premiership table."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0ef63893cdbc",
-      "title": "Ulster beat Connacht in festive derby to extend run",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T19:35:56.000Z",
-      "summary": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea…",
-      "excerpt": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ulster secured a bonus-point comeback win over Connacht in the URC derby.",
-      "tldr": [
-        "Ulster came from behind to defeat Connacht in an entertaining festive derby.",
-        "The bonus-point win extends Ulster's ongoing winning run."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dd4b32e4b2d0",
-      "title": "Pochettino 'so happy' with win over Forest",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T19:14:52.000Z",
-      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
-      "excerpt": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Mauricio Pochettino praised his squad after a solid 2-0 victory against Nottingham Forest.",
-      "tldr": [
-        "Manchester United head coach Mauricio Pochettino expressed joy following the win.",
-        "He described the 2-0 result at Old Trafford as taking 'one step forward'."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0cfd596690e3",
-      "title": "Exeter seal dramatic win over Saracens in Prem",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T17:58:20.000Z",
-      "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-      "excerpt": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exeter edged Saracens 20-19 with a dramatic late penalty in the Premiership.",
-      "tldr": [
-        "Exeter secured a narrow 20-19 victory over Saracens.",
-        "A late penalty kick ensured Exeter held on for the dramatic win."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9eea0a5aad50",
-      "title": "South Africa apology after Markram's bat hits fan",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T17:50:43.000Z",
-      "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "excerpt": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "South Africa issued an apology after a thrown bat accidentally struck an England fan.",
-      "tldr": [
-        "Aiden Markram's thrown bat rebounded and struck an England supporter.",
-        "The incident occurred on the second day of the second Test."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b46d5af9a62b",
-      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T16:40:12.000Z",
-      "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
-      "excerpt": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Gus Atkinson cemented his status as a true all-rounder for England's future.",
-      "tldr": [
-        "Gus Atkinson rescued England with a standout performance against South Africa.",
-        "His display removed any doubts about his selection for the upcoming Ashes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1fd91aea6bde",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-27T16:20:12.000Z",
-      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "excerpt": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Hearts triumphed in the Edinburgh derby while highlighting Hibernian's ongoing struggles.",
-      "tldr": [
-        "Hearts found a way to win amidst chaotic derby conditions.",
-        "An X-factor moment from Jordi Altena exposed the gulf between the two sides."
       ],
       "aiEnriched": true
     }

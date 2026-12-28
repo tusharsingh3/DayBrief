@@ -1,29 +1,297 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "b61c8eab7996",
-    "headline": "Critical RCE Flaws and High-Profile Breaches Shake Enterprise Security",
-    "overview": "A wave of critical vulnerabilities—including unauthenticated RCE risks in Apache ActiveMQ and HaloPSA—has forced emergency platform shutdowns. Meanwhile, major enterprise and telecom giants like Springer Nature, Mistral AI, Vodafone UK, and Rogers are grappling with damaging cyberattacks and data breaches.",
+    "signature": "c3b0c99b5410",
+    "headline": "Critical Software Flaws, Supply Chain Attacks, and Major Breaches Hit Global Security",
+    "overview": "Today's security landscape is dominated by critical zero-day exploits and infrastructure breaches. From Blackboard and HaloPSA rushing to take systems offline, to supply chain poisoning on PyPI and npm, organizations face intense pressure to patch and rotate credentials.",
     "keyPoints": [
-      "Critical flaws in Apache ActiveMQ and Cacti allow unauthenticated RCE and admin creation on vulnerable setups.",
-      "Halo took its hosted PSA platform offline following a public no-login remote code execution exploit.",
-      "Academic publisher Springer Nature and AI firm Mistral AI both suffered system breaches and potential data exposure.",
-      "Vodafone UK and Rogers Communications reported significant data breaches impacting customer banking and personal info."
+      "HaloPSA and Blackboard took platforms offline following critical zero-day attacks and security breaches.",
+      "Critical unauthenticated RCE and admin creation flaws target Apache ActiveMQ and Cacti setups.",
+      "Attackers poisoned 9 PyPI AdalFlow releases and hid a RAT inside an npm package's SVG logo.",
+      "Mistral AI disclosed a security breach, while Google joined OpenAI and Anthropic in banning encryption-cracking."
     ],
     "sources": [
       {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage"
       },
       {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
       }
     ],
-    "generatedAt": "2026-12-28T13:23:53.020Z"
+    "generatedAt": "2026-12-28T21:48:47.654Z"
   },
   "items": [
+    {
+      "id": "60fce2bf138a",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T21:37:41.000Z",
+      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "excerpt": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A confirmed security breach forced Blackboard to take its LMS offline, impacting global customer environments.",
+      "tldr": [
+        "Blackboard confirmed a security breach caused a global LMS outage.",
+        "The service was taken offline to address impacts on customer environments."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a41e1a68bebf",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T19:59:35.000Z",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "Active zero-day attacks on self-hosted HaloPSA platforms have prompted urgent advice for users to go offline.",
+      "tldr": [
+        "Hackers are actively exploiting a critical zero-day vulnerability in HaloPSA.",
+        "Exploit code has become publicly available, targeting unpatched self-hosted instances."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7eaa7eb58abd",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T17:00:39.000Z",
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have…",
+      "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds?\n\nIt works the other way around, too.",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "This weekly recap highlights major security events including zero-days, breaches, and ongoing hacker campaigns.",
+      "tldr": [
+        "Recaps recent security incidents like iPhone 0-Day and W3C Breach.",
+        "Covers attacks involving bank details and AI model vulnerabilities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9a1e48027e23",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T16:27:40.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI)…",
+      "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\n\nThe activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An attacker stole a LiteLLM master key and generated a virtual key with a $1 million budget in an AI targeting campaign.",
+      "tldr": [
+        "React2Shell attacker stole a LiteLLM master key.",
+        "A virtual key with a $1 million budget was subsequently created."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9b7b9b9f1b1d",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T16:09:24.000Z",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from…",
+      "excerpt": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Malicious versions of the AdalFlow Python library were pushed to PyPI to distribute persistent credential stealers.",
+      "tldr": [
+        "Nine adaflow releases on PyPI were backdoored with a credential stealer.",
+        "The malware can survive uninstallation, according to researchers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "79314947bbb5",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T16:04:50.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows…",
+      "excerpt": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The CryRaster campaign uses harmless npm packages and SVG logos to hide and distribute the CryBound RAT.",
+      "tldr": [
+        "CryRaster campaign hides a 64 MB Windows installer in an npm package SVG logo.",
+        "The packages distribute the CryBound RAT via sophisticated malware techniques."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ef7a1a5b4d10",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-28T15:47:05.000Z",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used…",
+      "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google has joined OpenAI and Anthropic in implementing safeguards to prevent Gemini from cracking encryption.",
+      "tldr": [
+        "Google is rolling out safeguards into Gemini AI models.",
+        "The new measures prevent the AI from being used to crack widely-used encryption."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "56bbb72aef67",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T15:45:22.000Z",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "excerpt": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Mistral AI notified customers of a security breach after attackers accessed Vibe sandboxes in early November.",
+      "tldr": [
+        "Mistral AI disclosed a security breach impacting customer environments.",
+        "Users have been advised to rotate their credentials following the incident."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "910e7be0eff1",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T15:23:54.000Z",
+      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber…",
+      "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Anthropic removed its Claude app system scanner and device-fingerprinting module following significant privacy backlash.",
+      "tldr": [
+        "Anthropic disabled a device-fingerprinting mechanism in Claude Desktop.",
+        "The removal follows a researcher uncovering the extensive data-collection module Umber."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "72532303c9b9",
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T14:39:18.000Z",
+      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Microsoft announced plans to disable SMTP basic authentication by default for Exchange Online in January 2027.",
+      "tldr": [
+        "Microsoft is turning off SMTP basic auth for Exchange Online by default.",
+        "The change is scheduled to take effect in late January 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bc9a940b67d7",
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T13:28:56.000Z",
+      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Microsoft Teams now allows administrators to customize and block file extensions associated with security threats.",
+      "tldr": [
+        "Admins can now modify blocked file extensions in Microsoft Teams.",
+        "The feature helps companies meet specific internal security requirements."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "70c82b26d1d0",
       "title": "Academic publishing giant Springer Nature hit by cyberattack",
@@ -37,8 +305,9 @@
         "security"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Springer Nature took systems offline following a cyberattack detected on Christmas Eve.",
@@ -46,7 +315,14 @@
         "Springer Nature detected a cyberattack on Christmas Eve.",
         "Some systems and digital platforms were taken offline for investigation."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "The Verge",
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+        }
+      ]
     },
     {
       "id": "ebbd21dbb85f",
@@ -167,56 +443,6 @@
       "tldr": [
         "Opening crafted text files in vulnerable Vim versions can execute OS commands.",
         "The exploit works despite strict modeline security checks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "16a70c9f32a9",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-27T16:40:59.000Z",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card…",
-      "excerpt": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "A Vodafone UK data breach exposed personal information and banking details for thousands of customers.",
-      "tldr": [
-        "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers.",
-        "Exposed data includes personal details, bank accounts, and partial payment cards."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6f46d6998f04",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-27T15:37:46.000Z",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.…",
-      "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "Rogers Communications warned internet and TV customers of a data breach compromising internal systems.",
-      "tldr": [
-        "Rogers Communications warned customers about a recent data breach.",
-        "Attackers accessed an internal system containing customer information."
       ],
       "aiEnriched": true
     }

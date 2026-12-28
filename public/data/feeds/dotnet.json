@@ -1,25 +1,506 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "059bce50190f",
-    "headline": "Performance Optimization, Modern C# Features, and Practical .NET Architecture",
-    "overview": "Today's .NET and C# developments focus heavily on cutting-edge performance, from upcoming C# 14 features and Span optimizations to ultra-efficient JSON parsing. Developers are also sharing practical solutions for modernizing containerized workflows, deploying MCP servers, and building synchronized web apps with SignalR.",
+    "signature": "2c717a974434",
+    "headline": "Security Risks, EF Core Fixes, and Performance Tweaks in .NET",
+    "overview": "Today's briefing explores critical security vulnerabilities like AI prompt injection and BOLA bypasses, alongside practical performance optimizations. Developers can also leverage new tools like Codex for Visual Studio 0.8.0 and techniques to avoid costly struct copying using C# collections.",
     "keyPoints": [
-      "C# 14 and .NET 10 introduce performance optimizations like expression-bodied local functions with Spans.",
-      "Using Utf8JsonReader and CollectionsMarshal.AsSpan helps avoid costly memory copies and parsing overhead.",
-      "New guides cover deploying MCP servers with Docker and Azure, plus optimizing devcontainer sizes.",
-      "Real-world .NET projects demonstrate building SignalR-based watch parties and RTX-powered video speaker detection."
+      "Prompt injection in .NET AI tools can create dangerous BOLA bypass vulnerabilities.",
+      "Avoid costly struct copying in C# collections by utilizing CollectionsMarshal.AsSpan.",
+      "Codex for Visual Studio 0.8.0 is now available, featuring local Codex support.",
+      "Fix concurrency race conditions in EF Core applications to prevent coupon logic bugs."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/marc_noon/shrinking-a-recur-enabled-devcontainer-from-156-gb-to-404-gb-177"
+        "url": "https://dev.to/adrianbailador/prompt-injection-in-net-ai-agents-how-a-chatbots-tool-call-can-become-a-bola-bypass-j7m"
       }
     ],
-    "generatedAt": "2026-12-28T13:23:21.900Z"
+    "generatedAt": "2026-12-28T21:48:20.885Z"
   },
   "items": [
+    {
+      "id": "a90568859b5d",
+      "title": "Codex for Visual Studio 0.8.0 Released",
+      "url": "https://dev.to/kkamegawa/codex-for-visual-studio-080-released-5c15",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T21:24:18.000Z",
+      "summary": "I've released a new version of my Codex extension for Visual Studio. It lets you use your local Codex...",
+      "excerpt": "I've released a new version of my Codex extension for Visual Studio. It lets you use your local Codex...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Codex for Visual Studio 0.8.0 is now available with local Codex support.",
+      "tldr": [
+        "Version 0.8.0 of the Codex extension for Visual Studio has been released.",
+        "Allows developers to utilize local Codex within the IDE."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9eed36bbc9af",
+      "title": "My sanctions screener found \"Medstandart LLC\" but missed \"Limited Liability Company Medstandart\"",
+      "url": "https://dev.to/krunal_solanki_f19a805b67/my-sanctions-screener-found-medstandart-llc-but-missed-limited-liability-company-medstandart-4ej0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:56:53.000Z",
+      "summary": "LLC means \"limited liability company\". You know that, and I know that. My sanctions screener did...",
+      "excerpt": "LLC means \"limited liability company\". You know that, and I know that. My sanctions screener did...",
+      "score": 4,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights common matching pitfalls in compliance and sanctions screening software.",
+      "tldr": [
+        "A sanctions screener successfully flagged 'Medstandart LLC'.",
+        "The exact same tool missed 'Limited Liability Company Medstandart'."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6fa9b04c4522",
+      "title": "Treating an ES-DE launch target as a POS interface",
+      "url": "https://dev.to/waximestudio/treating-an-es-de-launch-target-as-a-pos-interface-58bm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:47:22.000Z",
+      "summary": "The retro bar prototype starts in ES-DE. From the table, a guest picks the menu cartridge the same...",
+      "excerpt": "The retro bar prototype starts in ES-DE. From the table, a guest picks the menu cartridge the same...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores a unique retro bar prototype utilizing ES-DE as a POS interface.",
+      "tldr": [
+        "The retro bar prototype initiates execution in ES-DE.",
+        "Guests select menu cartridges from the table to act as a POS interface."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "540f6c438ced",
+      "title": "Your one-time coupon works ten times: fixing race conditions in EF Core",
+      "url": "https://dev.to/matt_the_coder/your-one-time-coupon-works-ten-times-fixing-race-conditions-in-ef-core-4n97",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T19:35:02.000Z",
+      "summary": "Check, then insert looks correct and fails under concurrency. Reproduce the race in one C# file, then fix it with a unique index.",
+      "excerpt": "Check, then insert looks correct and fails under concurrency. Reproduce the race in one C# file, then fix it with a unique index.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Teaches developers how to prevent concurrency race conditions in EF Core applications.",
+      "tldr": [
+        "Check-then-insert patterns can fail under concurrent request execution.",
+        "A unique index can fix the race condition in C# EF Core projects."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "957ac9f085be",
+      "title": "Your webhook will arrive twice. What we send so you can cope",
+      "url": "https://dev.to/storeflux/your-webhook-will-arrive-twice-what-we-send-so-you-can-cope-2hl4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T19:21:14.000Z",
+      "summary": "A webhook is a promise with a catch. We can keep trying until your server says yes, but we can't know...",
+      "excerpt": "A webhook is a promise with a catch. We can keep trying until your server says yes, but we can't know...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses webhook delivery challenges and retry mechanics for backend systems.",
+      "tldr": [
+        "Webhooks operate as a promise with delivery uncertainties.",
+        "Senders keep trying until the receiving server acknowledges receipt."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ef55313eb05e",
+      "title": "Convert Word and Excel files to PDF in .NET without Office on the server",
+      "url": "https://dev.to/winnovative/convert-word-and-excel-files-to-pdf-in-net-without-office-on-the-server-2jom",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:40:05.000Z",
+      "summary": "Sooner or later a business application is asked to turn a contract, an offer or a monthly report into...",
+      "excerpt": "Sooner or later a business application is asked to turn a contract, an offer or a monthly report into...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a server-side solution for converting Office documents to PDF without Word or Excel.",
+      "tldr": [
+        "Business applications often need to convert reports or contracts to PDF.",
+        "Enables conversion in .NET without requiring Office installed on the server."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ae292fff1b1f",
+      "title": "Accessible PDF (PDF/UA) and PDF/A from HTML in .NET",
+      "url": "https://dev.to/evopdf/accessible-pdf-pdfua-and-pdfa-from-html-in-net-5bd3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:25:03.000Z",
+      "summary": "More and more PDF documents have to be accessible by law. In the EU the European Accessibility Act...",
+      "excerpt": "More and more PDF documents have to be accessible by law. In the EU the European Accessibility Act...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses new EU accessibility mandates by generating PDF/UA and PDF/A from HTML in .NET.",
+      "tldr": [
+        "PDF documents must increasingly comply with legal accessibility standards.",
+        "The European Accessibility Act drives requirements for accessible PDFs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a47bd1f6fd3e",
+      "title": "I Built Small Versions of Backend Infrastructure to Learn Where It Breaks",
+      "url": "https://dev.to/eslamashraf/i-built-small-versions-of-backend-infrastructure-to-learn-where-it-breaks-1kc1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:02:15.000Z",
+      "summary": "A durable execution platform, a Redis-compatible server, and an LSM-tree storage engine taught me more about failure modes than diagrams ever did.",
+      "excerpt": "A durable execution platform, a Redis-compatible server, and an LSM-tree storage engine taught me more about failure modes than diagrams ever did.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates practical backend failure modes by building miniature infrastructure components.",
+      "tldr": [
+        "Built a durable execution platform, Redis-compatible server, and LSM-tree.",
+        "Practical implementation reveals failure modes better than diagrams."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ba0cb0eb766a",
+      "title": "Test What Your Legacy Code Does, Not What It Should Do",
+      "url": "https://dev.to/aranadedoros/test-what-your-legacy-code-does-not-what-it-should-do-2df5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:25:47.000Z",
+      "summary": "Characterization tests are the safety net you build before touching legacy .NET code that has no tests.",
+      "excerpt": "Characterization tests are the safety net you build before touching legacy .NET code that has no tests.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Advocates for characterization tests to secure legacy .NET code bases safely.",
+      "tldr": [
+        "Characterization tests act as a safety net for legacy .NET code.",
+        "Test what legacy code actually does instead of what it should do."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "46bd90195919",
+      "title": "Building a Kafka Lab in .NET: Idempotent Consumers, Retries and Dead-Letter Topics",
+      "url": "https://dev.to/manoharij/building-a-kafka-lab-in-net-idempotent-consumers-retries-and-dead-letter-topics-2oc3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:24:16.000Z",
+      "summary": "Why this post exists In my last post I compared Kafka, Azure Service Bus and Event Hubs on...",
+      "excerpt": "Why this post exists In my last post I compared Kafka, Azure Service Bus and Event Hubs on...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows how to implement robust messaging patterns with Kafka in .NET.",
+      "tldr": [
+        "Explores building a Kafka Lab in .NET for event-driven architectures.",
+        "Covers idempotent consumers, retry mechanics, and dead-letter topics."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "207be13b651b",
+      "title": "We let AI agents migrate our database. Here is how we checked their work",
+      "url": "https://dev.to/ebrahimsamir102/we-let-ai-agents-migrate-our-database-here-is-how-we-checked-their-work-173b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:19:19.000Z",
+      "summary": "AI coding agents (LLMs) are inherently probabilistic. Their most dangerous bugs aren't the ones that...",
+      "excerpt": "AI coding agents (LLMs) are inherently probabilistic. Their most dangerous bugs aren't the ones that...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares practical strategies for validating probabilistic AI agent database migrations.",
+      "tldr": [
+        "AI coding assistants are probabilistic and can introduce subtle bugs.",
+        "Explores verification methods used when letting AI agents migrate databases."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9165c4280a84",
+      "title": "Une transaction pour deux bases : du commit en deux phases à l'Outbox",
+      "url": "https://dev.to/mady_cisse/une-transaction-pour-deux-bases-du-commit-en-deux-phases-a-loutbox-nd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:59:45.000Z",
+      "summary": "Début des années 2010, sur un projet dans le secteur bancaire, je devais synchroniser des écritures...",
+      "excerpt": "Début des années 2010, sur un projet dans le secteur bancaire, je devais synchroniser des écritures...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines architectural patterns for synchronizing writes across multiple databases.",
+      "tldr": [
+        "Discusses synchronizing writes across databases from 2FA to the Outbox pattern.",
+        "Draws on historical banking sector project experiences."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1130521a88e5",
+      "title": "A C# Pagination Test That Passes Until Someone Creates an Order",
+      "url": "https://dev.to/najeebullah/a-c-pagination-test-that-passes-until-someone-creates-an-order-1ll0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:48:17.000Z",
+      "summary": "An orders API returns two rows on every page. Both requests succeed, yet the customer sees order 104...",
+      "excerpt": "An orders API returns two rows on every page. Both requests succeed, yet the customer sees order 104...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights subtle pagination bugs in APIs caused by concurrent data insertion.",
+      "tldr": [
+        "An orders API returns two rows per page and both requests succeed.",
+        "Concurrent ordering can cause customers to experience unexpected pagination gaps."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f56be9f413ef",
+      "title": "Beyond APIs: When to Call, When to Command, When to Announce",
+      "url": "https://dev.to/vectorloom/beyond-apis-when-to-call-when-to-command-when-to-announce-1i6e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:07:58.000Z",
+      "summary": "A .NET 10 and Azure microservices sample, using Microsoft's Zava DIY dataset, shows when to use an API call, a command or an event.",
+      "excerpt": "A .NET 10 and Azure microservices sample, using Microsoft's Zava DIY dataset, shows when to use an API call, a command or an event.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides .NET architects on when to choose APIs, commands, or events in microservices.",
+      "tldr": [
+        "Utilizes a .NET 10 and Azure microservices sample dataset.",
+        "Helps decide between making an API call, issuing a command, or announcing an event."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "68e4c43e86fc",
+      "title": "Thermal Receipt Printing in VB.NET with ESC/POS Raw Commands",
+      "url": "https://dev.to/solverteam_2bfcd15809a73c/thermal-receipt-printing-in-vbnet-with-escpos-raw-commands-27p3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:25:26.000Z",
+      "summary": "Most billing counters in India use a 58 mm or 80 mm thermal printer. Printing through a normal...",
+      "excerpt": "Most billing counters in India use a 58 mm or 80 mm thermal printer. Printing through a normal...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how to print receipts using ESC/POS raw commands in VB.NET.",
+      "tldr": [
+        "Billing counters frequently use 58mm or 80mm thermal printers.",
+        "Demonstrates thermal receipt printing using raw ESC/POS commands in VB.NET."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "825905a30698",
+      "title": "Section names helped my RAG search. Two releases later, they didn't.",
+      "url": "https://dev.to/ahmed_manai/section-names-helped-my-rag-search-two-releases-later-they-didnt-g3g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:21:38.000Z",
+      "summary": "Two days ago I wrote that naming PDF pages after their sections moved six search answers up in...",
+      "excerpt": "Two days ago I wrote that naming PDF pages after their sections moved six search answers up in...",
+      "score": 2,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes the shifting efficacy of section names in RAG document search pipelines.",
+      "tldr": [
+        "Naming PDF pages after sections initially improved search results.",
+        "Subsequent releases showed that this optimization strategy stopped helping."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0bda310bc0b2",
+      "title": "The Page Was Slow. The Code Was Fine. One Index Was Missing.",
+      "url": "https://dev.to/winlogictech/the-page-was-slow-the-code-was-fine-one-index-was-missing-2eji",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "A page that loads in 200 ms on your laptop and 6 seconds in production is one of the most common .NET...",
+      "excerpt": "A page that loads in 200 ms on your laptop and 6 seconds in production is one of the most common .NET...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how a single missing database index can severely degrade production performance.",
+      "tldr": [
+        "A page loads quickly locally but takes 6 seconds in production.",
+        "Identifies a missing database index as the root cause of the performance drop."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b95ea1ea3b5e",
+      "title": "محدِّد المعدل الذي أبقى كل مضيف اختبار على قيد الحياة",
+      "url": "https://dev.to/eslamashraf/l-rate-limiter-lly-kn-bykhlwy-kl-test-host-ysh-1hpk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:22:10.000Z",
+      "summary": "من المتوقع أن ينتهي مشروع اختبارات يبدأ مضيفًا (host) جديدًا في الذاكرة لكل صنف اختبار (test class)...",
+      "excerpt": "من المتوقع أن ينتهي مشروع اختبارات يبدأ مضيفًا (host) جديدًا في الذاكرة لكل صنف اختبار (test class)...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores test resource management and rate limiting strategies in .NET test hosts.",
+      "tldr": [
+        "Addresses resource consumption in test projects starting hosts per test class.",
+        "Implements a rate limiter to keep test hosts stable in memory."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "583a003cc841",
+      "title": "The rate limiter that kept every test host alive",
+      "url": "https://dev.to/eslamashraf/the-rate-limiter-that-kept-every-test-host-alive-32g8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:21:18.000Z",
+      "summary": "A test project that starts a fresh in-memory host per test class should end a run at a few tens of...",
+      "excerpt": "A test project that starts a fresh in-memory host per test class should end a run at a few tens of...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides rate limiting solutions to manage memory and stability in test suites.",
+      "tldr": [
+        "Test projects that start a fresh host per class can exhaust system resources.",
+        "A proper rate limiter keeps test execution stable and resource usage low."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1aee626e0772",
+      "title": "Prompt Injection in .NET AI Agents: How a Chatbot's Tool Call Can Become a BOLA Bypass",
+      "url": "https://dev.to/adrianbailador/prompt-injection-in-net-ai-agents-how-a-chatbots-tool-call-can-become-a-bola-bypass-j7m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:01:18.000Z",
+      "summary": "A few weeks after writing about Microsoft.Extensions.AI, I wired a support assistant into a side...",
+      "excerpt": "A few weeks after writing about Microsoft.Extensions.AI, I wired a support assistant into a side...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Uncovers security risks where prompt injection in .NET AI tools leads to BOLA bypasses.",
+      "tldr": [
+        "Wired a support assistant into a side application using Microsoft.Extensions.AI.",
+        "Demonstrates how a chatbot tool call can escalate into a BOLA bypass vulnerability."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "2fdfcc14032e",
       "title": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
@@ -76,7 +557,7 @@
       "publishedAt": "2026-12-28T08:14:13.000Z",
       "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
       "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "dotnet"
       ],
@@ -161,30 +642,6 @@
       "tldr": [
         "Compares free links versus Cloud API for sending bills on WhatsApp.",
         "Aimed at helping shopkeepers instantly send invoices after saving them."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ff19a993bd43",
-      "title": "Day 19: Deploy MCP Servers Using Docker and Azure",
-      "url": "https://dev.to/dev_skillstutorials/deploy-mcp-servers-using-docker-and-azure-17ab",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T02:30:00.000Z",
-      "summary": "🔔 Day 19 of our 20-Day MCP Series for .NET Developers is here! How do you take an MCP server from...",
-      "excerpt": "🔔 Day 19 of our 20-Day MCP Series for .NET Developers is here! How do you take an MCP server from...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guides .NET developers on containerizing and deploying Model Context Protocol servers.",
-      "tldr": [
-        "Part of a 20-Day MCP Series for .NET Developers.",
-        "Covers deploying MCP servers using Docker and Azure."
       ],
       "aiEnriched": true
     },
@@ -281,152 +738,6 @@
       "tldr": [
         "Discusses the real-world challenges of full application obfuscation in .NET.",
         "Explores alternative strategies for protecting intellectual property."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dfbebc82a72d",
-      "title": "Building 7 Production SaaS & ERP Platforms with .NET 10, Next.js & Flutter",
-      "url": "https://dev.to/momin_patel/building-7-production-saas-erp-platforms-with-net-10-nextjs-flutter-44n0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:30:33.000Z",
-      "summary": "At Ayat Technologies, we recently built and deployed 7 live enterprise SaaS & ERP...",
-      "excerpt": "At Ayat Technologies, we recently built and deployed 7 live enterprise SaaS & ERP...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Showcases enterprise architecture patterns using .NET 10 alongside modern frontend frameworks.",
-      "tldr": [
-        "Details the deployment of seven live enterprise SaaS and ERP platforms.",
-        "Built using a technology stack comprising .NET 10, Next.js, and Flutter."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "85650d363063",
-      "title": "Why We Built Zero-Upload Browser MKV Watch Parties (SignalR + WASM)",
-      "url": "https://dev.to/ali_shirazi/why-we-built-zero-upload-browser-mkv-watch-parties-signalr-wasm-20c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T17:01:24.000Z",
-      "summary": "Why Zero-Upload Synced Cinema? Most watch-party tools force users to either upload...",
-      "excerpt": "Why Zero-Upload Synced Cinema? Most watch-party tools force users to either upload...",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how to build synchronized web applications using SignalR and WebAssembly without media uploads.",
-      "tldr": [
-        "Eliminates the need for users to upload media files for watch parties.",
-        "Leverages SignalR and WebAssembly to achieve synchronized video playback."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a6834ab0b613",
-      "title": "NGB Platform v3.6.0: Observability & Diagnostics",
-      "url": "https://dev.to/ngbplatform/ngb-platform-v360-observability-diagnostics-4o4o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:19:03.000Z",
-      "summary": "I've just released NGB Platform v3.6.0 — Observability & Diagnostics. This is a technical...",
-      "excerpt": "I've just released NGB Platform v3.6.0 — Observability & Diagnostics. This is a technical...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Announces new observability and diagnostics features in the latest NGB Platform release.",
-      "tldr": [
-        "NGB Platform v3.6.0 has been officially released.",
-        "Focuses specifically on observability and diagnostics improvements."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5637d2c772a5",
-      "title": "Two orders, one credit limit: the race in \"buy now, pay in 30 days\"",
-      "url": "https://dev.to/storeflux/two-orders-one-credit-limit-the-race-in-buy-now-pay-in-30-days-4h65",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T15:58:46.000Z",
-      "summary": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
-      "excerpt": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights concurrency and credit limit race condition challenges in wholesale e-commerce systems.",
-      "tldr": [
-        "Addresses race conditions in 'buy now, pay in 30 days' wholesale ordering.",
-        "Manages multiple orders against a single customer credit limit."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8e63604921a4",
-      "title": "From Fragile Retry Loops to Durable Workflows: Building Reliable \\.NET Pipelines with Temporal",
-      "url": "https://dev.to/gunjankumardev/from-fragile-retry-loops-to-durable-workflows-building-reliable-net-pipelines-with-temporal-dbh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T15:50:00.000Z",
-      "summary": "From Fragile Retry Loops to Durable Workflows: Building Reliable .NET Pipelines with Temporal Tags:...",
-      "excerpt": "From Fragile Retry Loops to Durable Workflows: Building Reliable .NET Pipelines with Temporal Tags:...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves backend reliability by replacing fragile retry logic with durable workflows in .NET.",
-      "tldr": [
-        "Builds reliable .NET pipelines using Temporal instead of fragile retry loops.",
-        "Aimed at transitioning applications to durable workflow execution."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "28c283a20a6f",
-      "title": "Let Users Draw on an Image in Blazor: Server, WebAssembly, and the 32 KB Trap",
-      "url": "https://dev.to/snapapp/let-users-draw-on-an-image-in-blazor-server-webassembly-and-the-32-kb-trap-12g2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T15:31:59.000Z",
-      "summary": "How to get a marked-up picture from a canvas back to C# without breaking the SignalR connection, and a component that does it for you.",
-      "excerpt": "How to get a marked-up picture from a canvas back to C# without breaking the SignalR connection, and a component that does it for you.",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Provides a Blazor solution for transferring canvas image data back to C# without payload limits.",
-      "tldr": [
-        "Helps pass marked-up canvas pictures from Blazor to C# code.",
-        "Avoids breaking SignalR connections caused by large payload sizes."
       ],
       "aiEnriched": true
     }

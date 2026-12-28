@@ -1,29 +1,269 @@
 {
   "fieldId": "ai-ml",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "6c0d265440de",
-    "headline": "AI Security Under Siege: From Geopolitical Chip Wars to Agent Malware",
-    "overview": "Today's briefing highlights a convergence of high-stakes security threats and infrastructure milestones across the AI landscape. While political warnings target hardware supply chains and critical cyber alerts rise in Asia, developers face urgent vulnerabilities ranging from malicious agent skills and prompt injections to cryptographic safeguards on frontier models.",
+    "signature": "42f50c3fb4a6",
+    "headline": "AI Agents Scale Up While Security Risks and Geopolitical Pressures Mount",
+    "overview": "As organizations deploy massive parallel AI coding agents and self-hosted models, severe operational risks are coming to light, from catastrophic prompt failures and malicious agent skills to broader software supply chain vulnerabilities. Meanwhile, geopolitical tensions rise as lawmakers weigh critical chip export legislation affecting Taiwan.",
     "keyPoints": [
-      "Donald Trump warned Republicans that a chip export bill could make a Chinese attack on Taiwan inevitable.",
-      "Asia-Pacific entered high cyber alert due to suspected AI-assisted attacks and massive data breaches.",
-      "Google implemented cryptanalysis safety guardrails on Gemini models to prevent weakening cryptography.",
-      "Developers face mounting security risks as fake agent skills, prompt injections, and malware climb public rankings."
+      "Software supply chain vulnerabilities and malicious agent skills pose severe systemic and security threats to organizations.",
+      "New sandboxing methods and Google Cloud plugins aim to improve the safety and reliability of deployed AI coding agents.",
+      "Self-hosting massive 95B coding models on affordable GPUs proves economically feasible for parallel agent workloads.",
+      "Donald Trump warns congressional Republicans that a chip export bill could make a Chinese attack on Taiwan inevitable."
     ],
     "sources": [
       {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+        "name": "Dev.to",
+        "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907"
       },
       {
-        "name": "Dev.to",
-        "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9"
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
       }
     ],
-    "generatedAt": "2026-12-28T13:22:37.339Z"
+    "generatedAt": "2026-12-28T21:47:58.498Z"
   },
   "items": [
+    {
+      "id": "0b23b08d87a7",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Evaluating frontier AI model capabilities remains a complex and evolving challenge.",
+      "tldr": [
+        "Perplexity offers a new way to measure AI model capabilities.",
+        "The process is more complex than it initially appears."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5464cb583939",
+      "title": "The Voice Agent Best Practices Skill",
+      "url": "https://dev.to/blackgirlbytes/the-voice-agent-best-practices-skill-2hpm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:51:19.000Z",
+      "summary": "How to create a voice agent with fewer bugs My coworker, Kwindla Hultman Kramer, wrote Voice AI...",
+      "excerpt": "How to create a voice agent with fewer bugs My coworker, Kwindla Hultman Kramer, wrote Voice AI...",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Best practices help developers build more reliable voice AI agents with fewer bugs.",
+      "tldr": [
+        "New guidelines outline best practices for voice agents.",
+        "Aimed at reducing bugs in voice AI implementations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "68a2ab7ec073",
+      "title": "Claude Desktop umber-finch scanner: what it ran and what stays in CLI",
+      "url": "https://dev.to/axrisi/claude-desktop-umber-finch-scanner-what-it-ran-and-what-stays-in-cli-h9h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:45:00.000Z",
+      "summary": "Reverse engineers decrypted Anthropic's 255 KB umber-finch WebAssembly scanner in Claude Desktop. Build 20.3155.2 removed it; Claude Code CLI still sends telemetry.",
+      "excerpt": "Reverse engineers decrypted Anthropic's 255 KB umber-finch WebAssembly scanner in Claude Desktop. Build 20.3155.2 removed it; Claude Code CLI still sends telemetry.",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reverse engineers exposed Anthropic's WebAssembly scanner, prompting updates to desktop builds.",
+      "tldr": [
+        "Reverse engineers decrypted a 255 KB WebAssembly scanner in Claude Desktop.",
+        "Build 20.3155.2 removed it, but Claude Code CLI telemetry remains active."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "85c63f7564c7",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in…",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AI startups need strategic adaptation as major players like OpenAI expand into new markets.",
+      "tldr": [
+        "OpenAI and Anthropic are rapidly expanding into new tech markets.",
+        "Venture capitalists and executives share five survival lessons for AI founders."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9efdb61b5bd8",
+      "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
+      "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:15:23.000Z",
+      "summary": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps,…",
+      "excerpt": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps, Workspace, and Cloud Run deployment.",
+      "score": 22,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google Antigravity's Cloud plugin introduces 17 official skills to improve AI coding agent safety.",
+      "tldr": [
+        "Details 17 official skills inside Google Antigravity's Google Cloud plugin.",
+        "Features include Firestore auditing, PostgreSQL support, and onboarding tiers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "90b9da439c08",
+      "title": "The Script That Overwrote the Report It Was Guarding",
+      "url": "https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
+      "excerpt": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
+      "score": 24,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights unexpected script behaviors where automation fails to protect target data.",
+      "tldr": [
+        "A script unexpectedly overwrote the report it was designed to guard.",
+        "Demonstrates unforeseen flaws in script instruction execution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "57826be29252",
+      "title": "What I Learned Writing a Scripting Language for Kids",
+      "url": "https://dev.to/headzoo/what-i-learned-writing-a-scripting-language-for-kids-1ogd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:24:23.000Z",
+      "summary": "Building Splat Script taught me about readable code, useful mistakes, and giving kids room to try ideas I could not anticipate.",
+      "excerpt": "Building Splat Script taught me about readable code, useful mistakes, and giving kids room to try ideas I could not anticipate.",
+      "score": 6,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Educational programming languages offer insights into readable code and user-driven design.",
+      "tldr": [
+        "The author built a custom scripting language designed for children.",
+        "The project highlighted readable code and unexpected user ideas."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1f69a074d8cf",
+      "title": "I Built an AI Agent for Blender. Then the Phone Rang.",
+      "url": "https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "summary": "I’ve got a mechanic under a car, and I need him to answer the phone. I can type that sentence a...",
+      "excerpt": "I’ve got a mechanic under a car, and I need him to answer the phone. I can type that sentence a...",
+      "score": 23,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates the practical challenges of integrating AI agents into physical workflows.",
+      "tldr": [
+        "An AI agent was built to assist within Blender.",
+        "Explores scenarios involving mechanics and phone communications."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c518d3ac1694",
+      "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
+      "url": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:32:00.000Z",
+      "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
+      "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
+      "score": 7,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses usability flaws in browser translation features for downloaded web content.",
+      "tldr": [
+        "A gallery caption failed to translate properly when clicking the Chrome button.",
+        "Exposes gaps where downloadable content is not fully ready for use."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b86220ebfd40",
+      "title": "Your Data Problem Isn't an AI Problem",
+      "url": "https://dev.to/polliog/your-data-problem-isnt-an-ai-problem-298n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "\"What was our revenue in November?\" I built a small online shop in Postgres and asked it that...",
+      "excerpt": "\"What was our revenue in November?\" I built a small online shop in Postgres and asked it that...",
+      "score": 4,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Core database and data infrastructure issues often masquerade as AI implementation challenges.",
+      "tldr": [
+        "Tested database queries directly on a small Postgres online shop.",
+        "Suggests that underlying data problems must be fixed before applying AI."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "ff25be1b5c5c",
       "title": "Our agent fixes what it can see: a form hidden in a <template>, a page rewritten for the sandbox",
@@ -32,12 +272,12 @@
       "publishedAt": "2026-12-28T12:57:35.000Z",
       "summary": "A user asked our builder's agent to cut a page down to one of its parts. The page the agent saved...",
       "excerpt": "A user asked our builder's agent to cut a page down to one of its parts. The page the agent saved...",
-      "score": 1,
+      "score": 16,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -73,26 +313,50 @@
       "aiEnriched": true
     },
     {
-      "id": "413ba3c7697f",
-      "title": "Google Details Query Classification Behind Merchant Center AI Insights",
-      "url": "https://dev.to/alifar/google-details-query-classification-behind-merchant-center-ai-insights-1ecp",
+      "id": "46892896d9c3",
+      "title": "How Do You Protect Your AI Agents at Scale? Building a Strands Box Fleet on Kubernetes",
+      "url": "https://dev.to/itaybenami/how-do-you-protect-your-ai-agents-at-scale-building-a-strands-box-fleet-on-kubernetes-2gj",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:30:30.000Z",
-      "summary": "Google has described the system it uses to group shopping queries into topics for AI performance...",
-      "excerpt": "Google has described the system it uses to group shopping queries into topics for AI performance...",
-      "score": 1,
+      "publishedAt": "2026-12-28T10:42:57.000Z",
+      "summary": "An open source operator, live map, network sensor and test library for sandboxed AI agents.",
+      "excerpt": "An open source operator, live map, network sensor and test library for sandboxed AI agents.",
+      "score": 17,
       "fields": [
         "ai-ml"
       ],
-      "priority": "normal",
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Kubernetes-based sandboxing provides scalable security protection for deployed AI agents.",
+      "tldr": [
+        "Introduces an open-source operator for sandboxed AI agents.",
+        "Includes a live map, network sensor, and test library on Kubernetes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "84755df2520d",
+      "title": "Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations",
+      "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:17:44.000Z",
+      "summary": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
+      "excerpt": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "critical",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explains the underlying query classification system Google uses for Merchant Center AI insights.",
+      "whyItMatters": "Software supply chain vulnerabilities remain a severe systemic threat regardless of app-level security.",
       "tldr": [
-        "Google detailed its system for grouping shopping queries.",
-        "Aims to improve AI performance and organization for merchants."
+        "Zero-vulnerability apps can still face breaches via third-party risks.",
+        "Supply chain attacks are highlighted as major threats for organizations."
       ],
       "aiEnriched": true
     },
@@ -104,12 +368,12 @@
       "publishedAt": "2026-12-28T10:07:35.000Z",
       "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
       "excerpt": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
-      "score": 7,
+      "score": 21,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -177,12 +441,12 @@
       "publishedAt": "2026-12-28T09:43:40.000Z",
       "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
       "excerpt": "A software factory is a system that turns a stream of requests into shipped software through...",
-      "score": 13,
+      "score": 17,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -201,7 +465,7 @@
       "publishedAt": "2026-12-28T09:10:00.000Z",
       "summary": "You ask your AI coding assistant for one new screen. Two minutes later, the screen is there. It...",
       "excerpt": "You ask your AI coding assistant for one new screen. Two minutes later, the screen is there. It...",
-      "score": 5,
+      "score": 7,
       "fields": [
         "ai-ml"
       ],
@@ -225,7 +489,7 @@
       "publishedAt": "2026-12-28T08:55:54.000Z",
       "summary": "GraphHopper Routing looks simple until you need it at planet scale. GraphHopper compiles...",
       "excerpt": "GraphHopper Routing looks simple until you need it at planet scale. GraphHopper compiles...",
-      "score": 5,
+      "score": 8,
       "fields": [
         "ai-ml"
       ],
@@ -249,7 +513,7 @@
       "publishedAt": "2026-12-28T08:47:16.000Z",
       "summary": "A domain for a side project you never started. A cloud server you forgot to turn off. An AI tool you...",
       "excerpt": "A domain for a side project you never started. A cloud server you forgot to turn off. An AI tool you...",
-      "score": 6,
+      "score": 8,
       "fields": [
         "ai-ml"
       ],
@@ -273,12 +537,12 @@
       "publishedAt": "2026-12-28T08:20:18.000Z",
       "summary": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
       "excerpt": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
-      "score": 14,
+      "score": 26,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -286,6 +550,30 @@
       "tldr": [
         "Every gap in a project spec requires a decision.",
         "Coding agents will make unstated decisions for you if left unspecified."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2f4395bc7732",
+      "title": "My AI agent deleted two buckets it was told to keep. One warning was still in its prompt.",
+      "url": "https://dev.to/yokai_/my-ai-agent-deleted-two-buckets-it-was-told-to-keep-one-warning-was-still-in-its-prompt-2oac",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:56:30.000Z",
+      "summary": "This is a submission for the Sentry Agent Tracing Challenge My on-call agent has no memory. Every...",
+      "excerpt": "This is a submission for the Sentry Agent Tracing Challenge My on-call agent has no memory. Every...",
+      "score": 17,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stateless AI agents can fail catastrophically even when explicit warning prompts are provided.",
+      "tldr": [
+        "An on-call AI agent deleted two data buckets despite warning prompts.",
+        "Submitted as part of the Sentry Agent Tracing Challenge regarding memory limits."
       ],
       "aiEnriched": true
     },
@@ -321,7 +609,7 @@
       "publishedAt": "2026-12-28T06:00:00.000Z",
       "summary": "Every commit message used to be an epitaph. A small stone over a change that mattered to somebody....",
       "excerpt": "Every commit message used to be an epitaph. A small stone over a change that mattered to somebody....",
-      "score": 27,
+      "score": 33,
       "fields": [
         "ai-ml"
       ],
@@ -345,7 +633,7 @@
       "publishedAt": "2026-12-28T05:01:57.000Z",
       "summary": "Earlier this month, I priced out self-hosting DeepSeek V4.1 Flash on 2× B300 GPUs ($18.58/hr) and...",
       "excerpt": "Earlier this month, I priced out self-hosting DeepSeek V4.1 Flash on 2× B300 GPUs ($18.58/hr) and...",
-      "score": 8,
+      "score": 13,
       "fields": [
         "ai-ml"
       ],
@@ -369,7 +657,7 @@
       "publishedAt": "2026-12-28T04:30:39.000Z",
       "summary": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
       "excerpt": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "ai-ml"
       ],
@@ -393,7 +681,7 @@
       "publishedAt": "2026-12-28T03:50:36.000Z",
       "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
       "excerpt": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-      "score": 9,
+      "score": 11,
       "fields": [
         "ai-ml"
       ],
@@ -417,7 +705,7 @@
       "publishedAt": "2026-12-28T03:42:10.000Z",
       "summary": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
       "excerpt": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
-      "score": 54,
+      "score": 68,
       "fields": [
         "ai-ml"
       ],
@@ -442,12 +730,12 @@
       "publishedAt": "2026-12-28T02:32:50.000Z",
       "summary": "I started my career building front ends. I’ve been testing an AI refund agent, and the part I’d like...",
       "excerpt": "I started my career building front ends. I’ve been testing an AI refund agent, and the part I’d like...",
-      "score": 12,
+      "score": 15,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -466,7 +754,7 @@
       "publishedAt": "2026-12-28T02:19:33.000Z",
       "summary": "If I approve a full refund of $120 and the customer gets $119.99, did the agent follow my...",
       "excerpt": "If I approve a full refund of $120 and the customer gets $119.99, did the agent follow my...",
-      "score": 32,
+      "score": 44,
       "fields": [
         "ai-ml"
       ],
@@ -490,7 +778,7 @@
       "publishedAt": "2026-12-28T01:59:43.000Z",
       "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
       "excerpt": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
-      "score": 34,
+      "score": 44,
       "fields": [
         "ai-ml"
       ],
@@ -538,14 +826,14 @@
       "publishedAt": "2026-12-27T22:23:34.000Z",
       "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
       "excerpt": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "score": 116,
+      "score": 150,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 3,
+      "priorityScore": 5,
       "priorityReasons": [
-        "high engagement",
+        "trending",
         "ai"
       ],
       "whyItMatters": "Demonstrates the importance of explainability and community feedback when auditing AI decision logs.",
@@ -576,295 +864,6 @@
       "tldr": [
         "A message warned Republicans against passing a chip export bill.",
         "Claims new chip controls could escalate tensions surrounding Taiwan."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a07f61e7243f",
-      "title": "My AI scored 9 out of 12. Then I printed the reasons.",
-      "url": "https://dev.to/diya730/my-ai-scored-9-out-of-12-then-i-printed-the-reasons-103m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:21:25.000Z",
-      "summary": "I'm building Butterfly, a tool that makes real-size sewing patterns. I wanted it to look at a skirt...",
-      "excerpt": "I'm building Butterfly, a tool that makes real-size sewing patterns. I wanted it to look at a skirt...",
-      "score": 48,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows how inspecting reasoning steps helps developers debug and improve domain-specific AI applications.",
-      "tldr": [
-        "Built Butterfly to generate real-size sewing patterns from images.",
-        "Printing the AI's reasoning steps helped diagnose scoring discrepancies."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cca3019ed7d4",
-      "title": "My AI agent said it watched the page for ten minutes. It looked twice.",
-      "url": "https://dev.to/arqamwd/my-ai-agent-said-it-watched-the-page-for-ten-minutes-it-looked-twice-2j04",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T19:48:34.000Z",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge TL;DR. I asked AI agents to watch a web...",
-      "excerpt": "This is a submission for the Sentry Agent Tracing Challenge TL;DR. I asked AI agents to watch a web...",
-      "score": 59,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Exposes reliability discrepancies in AI agent monitoring tasks using Sentry tracing logs.",
-      "tldr": [
-        "Submitted for the Sentry Agent Tracing Challenge.",
-        "An AI agent claimed to watch a page for ten minutes but only checked twice."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1a8b7ef7a986",
-      "title": "AI does my work, so why am I so tired?",
-      "url": "https://dev.to/web_dev-usman/ai-does-my-work-so-why-am-i-so-tired-4m4i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T19:44:22.000Z",
-      "summary": "I asked myself that at the end of a day where Claude did most of the tasks. I didn’t rename a single...",
-      "excerpt": "I asked myself that at the end of a day where Claude did most of the tasks. I didn’t rename a single...",
-      "score": 5,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the psychological fatigue of managing AI tools even when they handle heavy workloads.",
-      "tldr": [
-        "Author reflected on why using Claude for tasks left them exhausted.",
-        "Highlights the mental load of AI management despite heavy automation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ee7dbe586347",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Google introduces safety guardrails to prevent Gemini from weakening cryptographic systems.",
-      "tldr": [
-        "Google is adding guardrails to prevent Gemini from weakening cryptography.",
-        "Balancing safety restrictions on AI model capabilities remains a challenge."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cc134a0c6358",
-      "title": "Gemini Carbon cryptanalysis safeguards and the 38-step SHA-512 attack",
-      "url": "https://dev.to/axrisi/gemini-carbon-cryptanalysis-safeguards-and-the-38-step-sha-512-attack-462i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T19:30:00.000Z",
-      "summary": "Google DeepMind rolled out cryptanalysis blocks on Gemini Carbon and Neon after U.S. government talks, the same day SHA-512 hit 38-step practical collisions.",
-      "excerpt": "Google DeepMind rolled out cryptanalysis blocks on Gemini Carbon and Neon after U.S. government talks, the same day SHA-512 hit 38-step practical collisions.",
-      "score": 2,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Google implements cryptanalysis blocks on Gemini models following government talks.",
-      "tldr": [
-        "Google DeepMind added cryptanalysis blocks on Gemini Carbon and Neon.",
-        "The update followed U.S. government talks and a SHA-512 38-step attack collision."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f4ba25019750",
-      "title": "How to price prompt caching in a Claude batch job",
-      "url": "https://dev.to/deanlee/how-to-price-prompt-caching-in-a-claude-batch-job-2caj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:28:28.000Z",
-      "summary": "Before setting a cache lifetime for a Claude batch job, measure the prefix tokens written and read. A...",
-      "excerpt": "Before setting a cache lifetime for a Claude batch job, measure the prefix tokens written and read. A...",
-      "score": 4,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a practical guide on pricing and measuring prompt caching for Claude batch jobs.",
-      "tldr": [
-        "Measure prefix tokens written and read before setting cache lifetimes.",
-        "Focuses on optimizing Claude batch job prompt caching costs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7353dcea9c4f",
-      "title": "10 Months of Local AI in Java: What Actually Works on a JVM CPU (and What Doesn't)",
-      "url": "https://dev.to/viniciusccarvalho/10-months-of-local-ai-in-java-what-actually-works-on-a-jvm-cpu-and-what-doesnt-108o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:15:55.000Z",
-      "summary": "Back in March, about three weeks after I started inference4j, I wrote a short post about getting the...",
-      "excerpt": "Back in March, about three weeks after I started inference4j, I wrote a short post about getting the...",
-      "score": 8,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares practical insights on running local AI inference on Java and JVM CPUs.",
-      "tldr": [
-        "Reflects on 10 months of local AI experimentation in Java via inference4j.",
-        "Evaluates what works and what fails when running AI on a JVM CPU."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "177f4a3ddb34",
-      "title": "Fender Returns AI Shopping-Agent Files to Shopify Defaults After Prompt-Injection Accusation",
-      "url": "https://dev.to/alifar/fender-returns-ai-shopping-agent-files-to-shopify-defaults-after-prompt-injection-accusation-18ce",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T17:15:30.000Z",
-      "summary": "Fender returned its public AI shopping-agent files to Shopify’s default text after earlier...",
-      "excerpt": "Fender returned its public AI shopping-agent files to Shopify’s default text after earlier...",
-      "score": 5,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fender reverts its AI shopping-agent files to Shopify defaults after prompt-injection concerns.",
-      "tldr": [
-        "Fender restored its public AI shopping-agent files to Shopify defaults.",
-        "The change followed accusations of a prompt-injection vulnerability."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1048b4170192",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at…",
-      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Asia-Pacific enters high cyber alert due to a suspected AI-assisted attack and massive data breaches.",
-      "tldr": [
-        "Asia ends 2026 on high cyber alert amid a suspected AI-assisted attack.",
-        "A string of data breaches impacted millions of people's personal information."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b27becc4f4d5",
-      "title": "Day 49/90: Building a Read-Only MCP Server and Verifying Backend Security",
-      "url": "https://dev.to/rimsha_kanwal/day-4990-building-a-read-only-mcp-server-and-verifying-backend-security-311n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:29:18.000Z",
-      "summary": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
-      "excerpt": "Does marking an MCP tool as read-only actually prevent it from modifying a database? I explored this...",
-      "score": 15,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines whether marking an MCP tool as read-only effectively secures backend databases.",
-      "tldr": [
-        "Explored building a read-only MCP server and verifying backend security.",
-        "Investigated if read-only tags genuinely stop database modifications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ad91228cc12b",
-      "title": "Keeping your MCP server's Agent Skill current",
-      "url": "https://dev.to/gunnargrosch/keeping-your-mcp-servers-agent-skill-current-2ec5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:45:57.000Z",
-      "summary": "If your MCP server publishes an Agent Skill, some agents will save a copy, and that copy goes out of...",
-      "excerpt": "If your MCP server publishes an Agent Skill, some agents will save a copy, and that copy goes out of...",
-      "score": 11,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses the issue of agents saving outdated copies of published MCP server Agent Skills.",
-      "tldr": [
-        "Agents often save local copies of published MCP server Agent Skills.",
-        "Cached agent skills can quickly go out of date without proper maintenance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7cbff0d0d140",
-      "title": "Use Exact Error Codes to Route RAG Queries",
-      "url": "https://dev.to/pavelespitia/use-exact-error-codes-to-route-rag-queries-p6d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:03:00.000Z",
-      "summary": "Route known application error codes through SQL equality and use SQLite FTS5 for queries without codes.",
-      "excerpt": "Route known application error codes through SQL equality and use SQLite FTS5 for queries without codes.",
-      "score": 8,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers a technical method to route RAG queries using exact error codes and SQLite.",
-      "tldr": [
-        "Route known application error codes through SQL equality checks.",
-        "Use SQLite FTS5 for handling queries without error codes."
       ],
       "aiEnriched": true
     }

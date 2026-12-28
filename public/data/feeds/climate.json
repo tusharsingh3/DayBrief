@@ -1,15 +1,15 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "084a192be92c",
-    "headline": "Extreme Weather Devastation and Climate Adaptation Define 2026",
-    "overview": "Global climate impacts reached critical levels in 2026, marked by unprecedented fires, floods, and a super El Niño reshaping coasts and wildlife habitats. Amidst these mounting environmental crises, innovative solutions emerged, from proposals for a UK youth climate service to urban green energy initiatives.",
+    "signature": "e34337024d2a",
+    "headline": "2026's Extreme Weather Highlights Global Climate Crisis and Adaptation",
+    "overview": "As unprecedented fires, floods, and droughts ravage global ecosystems and UK wildlife in 2026, innovative climate strategies emerge. Communities and policymakers are looking to green job initiatives, urban renewable energy projects, and wildlife adaptability insights to tackle ongoing environmental challenges.",
     "keyPoints": [
-      "Unprecedented 2026 extreme weather drove global devastation, severe UK droughts, and coastal destruction in the US.",
-      "A super El Niño event drastically reshaped landscapes and threatened properties along the US west coast.",
-      "A proposed UK climate and nature service aims to create green jobs while tackling youth unemployment.",
-      "Urban innovations explore turning local stadiums and sports venues into community clean energy hotspots."
+      "Unprecedented 2026 extreme weather events brought global devastation, severe heat, and choking fires.",
+      "Intense UK drought and severe weather heavily impacted local wildlife populations this year.",
+      "A proposed UK climate and nature service aims to generate green jobs and combat youth unemployment.",
+      "Urban stadiums and local sporting venues are being explored as potential hubs for clean energy."
     ],
     "sources": [
       {
@@ -17,7 +17,7 @@
         "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
       }
     ],
-    "generatedAt": "2026-12-28T13:25:08.785Z"
+    "generatedAt": "2026-12-28T21:50:16.651Z"
   },
   "items": [
     {
@@ -137,30 +137,6 @@
       "tldr": [
         "A new report details how heat and storms devastated wildlife across England, Wales, and Northern Ireland.",
         "Despite the damage, the year also brought thrilling wildlife sightings in parks and gardens."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "56ee6fe1db19",
-      "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
-      "source": "The Guardian Environment",
-      "publishedAt": "2026-12-27T16:00:55.000Z",
-      "summary": "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscape A super El Niño has fuelled extreme weather across…",
-      "excerpt": "Extreme weather, unpredictable oceans and the return of an ephemeral lake are just a few of the facets of a reshaped landscape\n\nA super El Niño has fuelled extreme weather across the American west: monstrous waves that pound coastal areas, and torrential downpour that has shattered rainfall records.\n\nAs the cyclic climate phenomenon approaches peak intensity in early 2027, its initial, adverse effects have come into view. Here are the most dramatic ways the west coast’s landscape has already been reshaped by the El Niño season.",
-      "score": 0,
-      "fields": [
-        "climate"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines how a super El Niño event drastically reshaped landscapes and weather on the US west coast.",
-      "tldr": [
-        "A super El Niño fueled extreme weather and unpredictable oceans across the US west.",
-        "Impacts include crumbling mansions, destroyed piers, and the return of an ephemeral lake."
       ],
       "aiEnriched": true
     }

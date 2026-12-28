@@ -1,15 +1,15 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "699bea638a3a",
-    "headline": "Supply Chain Risks and Security Loopholes Threaten Modern Web Apps",
-    "overview": "Today's developer landscape is dominated by critical security warnings, ranging from malicious AI agent skills and third-party supply chain vulnerabilities to pre-launch checkout flaws and Laravel DoS patches. Alongside these risks, teams are tackling complex database migrations and payment idempotency challenges to ensure production resilience.",
+    "signature": "ddd49a849ab3",
+    "headline": "Supply Chain Vulnerabilities and Critical Security Risks Dominate Web Dev",
+    "overview": "Today's frontend and web landscape is dominated by urgent security alerts, highlighting how malicious AI agent skills and third-party supply chain flaws can breach secure apps. Alongside major infrastructure warnings like hidden PostgreSQL locks and Laravel DoS patches, developers are also adopting architectural patterns like idempotency keys to safeguard payment APIs.",
     "keyPoints": [
-      "Malicious code disguised as AI agent skills poses active supply chain risks to development workflows.",
-      "Third-party breaches and pre-launch audit failures show apps can be compromised despite zero local vulnerabilities.",
-      "Laravel 11 requires urgent backporting to address the critical CVE-2026-142612 DoS vulnerability.",
-      "Implementing idempotency keys on payment APIs like UPI is vital to prevent accidental double-charging."
+      "Malicious code disguised as AI agent skills poses active supply chain risks.",
+      "Third-party breaches remain a top threat vector for zero-vulnerability apps.",
+      "A critical DoS vulnerability (CVE-2026-142612) affects Laravel 11.",
+      "Idempotency keys are essential to prevent double-charging on financial APIs like UPI."
     ],
     "sources": [
       {
@@ -17,57 +17,198 @@
         "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9"
       }
     ],
-    "generatedAt": "2026-12-28T13:22:52.054Z"
+    "generatedAt": "2026-12-28T21:48:04.953Z"
   },
   "items": [
     {
-      "id": "77142e02bd7c",
-      "title": "Wiring Physical Maschine+ Drum Pads to a 3D Cloud Run Rhythm Game Over Bidirectional Web MIDI (Built on Google Antigravity Apps at $0)",
-      "url": "https://dev.to/pulsar-k/wiring-physical-maschine-drum-pads-to-a-3d-cloud-run-rhythm-game-over-bidirectional-web-midi-4321",
+      "id": "5ccab65d24fe",
+      "title": "I Wrote That Webhook Order Does Not Matter in My Billing Code. One Handler Proves Me Wrong.",
+      "url": "https://dev.to/nabeelbaghoor/i-wrote-that-webhook-order-does-not-matter-in-my-billing-code-one-handler-proves-me-wrong-1a6c",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:07:12.000Z",
-      "summary": "When Google Antigravity launched Antigravity Apps (autonomous full-stack app building and zero-card...",
-      "excerpt": "When Google Antigravity launched Antigravity Apps (autonomous full-stack app building and zero-card...",
+      "publishedAt": "2026-12-28T21:35:59.000Z",
+      "summary": "In September I wrote about five code paths that write the same subscription row in my SaaS. I said...",
+      "excerpt": "In September I wrote about five code paths that write the same subscription row in my SaaS. I said...",
       "score": 0,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 3,
+      "priorityScore": 0,
       "priorityReasons": [
-        "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Demonstrates connecting physical MIDI drum pads to a cloud rhythm game using Web MIDI and Google Antigravity Apps.",
+      "whyItMatters": "Highlights edge cases in webhook handling order for SaaS billing systems.",
       "tldr": [
-        "Wired physical Maschine+ drum pads to a 3D Cloud Run rhythm game.",
-        "Uses bidirectional Web MIDI for real-time interaction.",
-        "Built on Google Antigravity Apps at zero cost."
+        "Webhook order can matter unexpectedly in multi-path SaaS billing code.",
+        "A specific handler exposed flaws in a sequential assumption."
       ],
       "aiEnriched": true
     },
     {
-      "id": "f753fc89c3cc",
-      "title": "🗳️ Help Name CrowdWide's Virtual Currency!",
-      "url": "https://dev.to/startupcafe/help-name-crowdwides-virtual-currency-29ee",
+      "id": "149135617747",
+      "title": "AI made Internet more accessible",
+      "url": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:02:39.000Z",
-      "summary": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
-      "excerpt": "I'm building CrowdWide, a community-driven platform where users can earn and spend virtual currency...",
-      "score": 50,
+      "publishedAt": "2026-12-28T18:09:40.000Z",
+      "summary": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
+      "excerpt": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
+      "score": 6,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 3,
+      "priorityScore": 0,
       "priorityReasons": [
-        "high engagement",
         "ai"
       ],
-      "whyItMatters": "Community engagement project seeking a virtual currency name for CrowdWide.",
+      "whyItMatters": "Examines how Google AI Overview impacts web accessibility for users.",
       "tldr": [
-        "Building CrowdWide as a community platform for earning and spending virtual currency.",
-        "Seeking suggestions to properly name the in-platform currency."
+        "Google AI Overview has changed how users consume web information.",
+        "AI summaries act as a primary reading source for many visitors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f4a76761f512",
+      "title": "A one-letter typo in my Git email hid 825 commits from my GitHub graph",
+      "url": "https://dev.to/abhishekjaiswal/a-one-letter-typo-in-my-git-email-hid-825-commits-from-my-github-graph-2457",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:56:03.000Z",
+      "summary": "My GitHub graph looked half empty, even in months when I'd been committing regularly. The commits...",
+      "excerpt": "My GitHub graph looked half empty, even in months when I'd been committing regularly. The commits...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how minor configuration typos can break GitHub contribution visibility.",
+      "tldr": [
+        "A one-letter typo in a Git email address hid 825 commits.",
+        "The error caused the author's GitHub contribution graph to look half empty."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3352adb545f3",
+      "title": "A scroll-driven product page in 143 lines of vanilla JavaScript",
+      "url": "https://dev.to/marwanahmed1/a-scroll-driven-product-page-in-143-lines-of-vanilla-javascript-dg8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:51:21.000Z",
+      "summary": "Every product page where the object moves instead of the page ends up with the same three parts: a...",
+      "excerpt": "Every product page where the object moves instead of the page ends up with the same three parts: a...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a compact implementation for scroll-driven product pages.",
+      "tldr": [
+        "Builds a scroll-driven product page using vanilla JavaScript.",
+        "Achieves the effect in just 143 lines of code."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "42804d51a863",
+      "title": "Why Using HTML5 Canvas to Strip EXIF Ruined My Photos (And How I Edited Binary Segments in Vanilla JS Instead)",
+      "url": "https://dev.to/nextdesigner/why-using-html5-canvas-to-strip-exif-ruined-my-photos-and-how-i-edited-binary-segments-in-vanilla-40mj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:54:39.000Z",
+      "summary": "When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same...",
+      "excerpt": "When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same...",
+      "score": 8,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores binary segment editing in vanilla JS to remove EXIF data safely.",
+      "tldr": [
+        "HTML5 Canvas can negatively affect image quality when stripping EXIF data.",
+        "Editing binary segments in vanilla JS offers a better alternative."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "dae7e1d89291",
+      "title": "My tabs deleted their own content for five months. 791 tests said they were fine.",
+      "url": "https://dev.to/chejholloway_30/my-tabs-deleted-their-own-content-for-five-months-791-tests-said-they-were-fine-4pg3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:04:32.000Z",
+      "summary": "Load a page with my Tabs component on it. First panel renders. 200ms later it's gone. No error, no...",
+      "excerpt": "Load a page with my Tabs component on it. First panel renders. 200ms later it's gone. No error, no...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes subtle UI bugs that bypass automated test suites.",
+      "tldr": [
+        "A tabs component deleted its own content silently for five months.",
+        "The bug went undetected despite 791 passing tests."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c518d3ac1694",
+      "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
+      "url": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:32:00.000Z",
+      "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
+      "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
+      "score": 7,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proposes improved translation button behavior for web browsers.",
+      "tldr": [
+        "Downloadable content is not always ready for translation in Chrome.",
+        "Discusses a better translate button approach for web text galleries."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "675854fc5b27",
+      "title": "CSV Pitfalls: Quotes, Commas, Embedded Newlines, Encodings, BOM and Excel",
+      "url": "https://dev.to/pulkitgovrani/csv-pitfalls-quotes-commas-embedded-newlines-encodings-bom-and-excel-3j64",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "CSV looks like the simplest data format there is: values separated by commas, rows separated by...",
+      "excerpt": "CSV looks like the simplest data format there is: values separated by commas, rows separated by...",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines common pitfalls when parsing and handling CSV data formats.",
+      "tldr": [
+        "CSV formatting involves hidden issues like quotes, commas, and BOM.",
+        "Handling embedded newlines and Excel quirks requires careful parsing."
       ],
       "aiEnriched": true
     },
@@ -123,14 +264,14 @@
       "aiEnriched": true
     },
     {
-      "id": "78b574aca599",
-      "title": "How I Built a Snowy 3D Lantern Alley Where Secret Letters Stay Sealed Until Midnight (Three.js + Workers KV)",
-      "url": "https://dev.to/andylantern/how-i-built-a-snowy-3d-lantern-alley-where-secret-letters-stay-sealed-until-midnight-threejs--56p4",
+      "id": "7ff8e82a9fec",
+      "title": "You Paid for the Website. Do You Actually Own It?",
+      "url": "https://dev.to/aujisse/you-paid-for-the-website-do-you-actually-own-it-5ckn",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:36:37.000Z",
-      "summary": "Yesterday I shared Lantern Alley, a tiny 3D snow-night web toy where you hang a lantern with a sealed...",
-      "excerpt": "Yesterday I shared Lantern Alley, a tiny 3D snow-night web toy where you hang a lantern with a sealed...",
-      "score": 0,
+      "publishedAt": "2026-12-28T10:22:24.000Z",
+      "summary": "I have seen a pattern that has nothing to do with design or code quality: a business pays for a...",
+      "excerpt": "I have seen a pattern that has nothing to do with design or code quality: a business pays for a...",
+      "score": 9,
       "fields": [
         "web-frontend"
       ],
@@ -139,34 +280,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Creative web toy demonstration utilizing Three.js and Workers KV.",
+      "whyItMatters": "Raises ownership questions regarding business website assets and code.",
       "tldr": [
-        "Built a 3D snow-night web toy called Lantern Alley.",
-        "Features sealed letters that remain locked until midnight."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "959f2c515401",
-      "title": "Our idle job queue ran 2.3 million UPDATEs in six days",
-      "url": "https://dev.to/regenioushq/our-idle-job-queue-ran-23-million-updates-in-six-days-2p7f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:29:07.000Z",
-      "summary": "Our background worker had almost nothing to do, and it was still the busiest client of our...",
-      "excerpt": "Our background worker had almost nothing to do, and it was still the busiest client of our...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights unexpected database query overhead from background worker idle states.",
-      "tldr": [
-        "An idle background worker executed 2.3 million UPDATEs in six days.",
-        "The inactive worker turned out to be the busiest database client."
+        "Explores whether businesses truly own the websites they pay for.",
+        "Identifies recurring patterns in web development ownership and control."
       ],
       "aiEnriched": true
     },
@@ -202,7 +319,7 @@
       "publishedAt": "2026-12-28T09:59:06.000Z",
       "summary": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
       "excerpt": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
-      "score": 3,
+      "score": 5,
       "fields": [
         "web-frontend"
       ],
@@ -226,12 +343,12 @@
       "publishedAt": "2026-12-28T09:12:54.000Z",
       "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
       "excerpt": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
-      "score": 14,
+      "score": 16,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -243,6 +360,54 @@
       "aiEnriched": true
     },
     {
+      "id": "30a7a0d0fbdd",
+      "title": "You're Still Installing nodemon. node --watch Replaced It.",
+      "url": "https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:00:13.000Z",
+      "summary": "Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules…",
+      "excerpt": "Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules quirk most tutorials never mention.",
+      "score": 6,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights native Node.js features that eliminate external dependencies.",
+      "tldr": [
+        "Node 22 built process reloading directly into the runtime via node --watch.",
+        "Developers no longer need to install nodemon for basic file watching."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5b665ca629df",
+      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
+      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:59:12.000Z",
+      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
+      "excerpt": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without a module-level variable that corrupts under concurrent requests.",
+      "score": 9,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how AsyncLocalStorage manages request context cleanly in Node.js.",
+      "tldr": [
+        "AsyncLocalStorage threads request-scoped data through async call chains.",
+        "Eliminates the need for manual prop drilling across functions."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "497e97bb5b2f",
       "title": "My List of Structs Kept Handing Me Copies",
       "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
@@ -250,7 +415,7 @@
       "publishedAt": "2026-12-28T08:14:13.000Z",
       "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
       "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "web-frontend"
       ],
@@ -298,7 +463,7 @@
       "publishedAt": "2026-12-28T06:03:25.000Z",
       "summary": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
       "excerpt": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
-      "score": 2,
+      "score": 3,
       "fields": [
         "web-frontend"
       ],
@@ -370,7 +535,7 @@
       "publishedAt": "2026-12-28T04:30:39.000Z",
       "summary": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
       "excerpt": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "web-frontend"
       ],
@@ -394,7 +559,7 @@
       "publishedAt": "2026-12-28T03:50:36.000Z",
       "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
       "excerpt": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-      "score": 9,
+      "score": 11,
       "fields": [
         "web-frontend"
       ],
@@ -435,6 +600,30 @@
       "aiEnriched": true
     },
     {
+      "id": "aa565bd54e2e",
+      "title": "Your Page Made 201 Queries. The ORM Called It Convenience 🐢",
+      "url": "https://dev.to/aheadkit/your-page-made-201-queries-the-orm-called-it-convenience-5dfj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T03:00:00.000Z",
+      "summary": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager…",
+      "excerpt": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager loading is the wrong fix.",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses database performance hits caused by ORM lazy loading.",
+      "tldr": [
+        "ORM lazy loading can silently trigger hundreds of N+1 queries.",
+        "Highlights how to catch excessive queries and apply eager loading."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "f13efa3cba8e",
       "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
       "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
@@ -442,7 +631,7 @@
       "publishedAt": "2026-12-28T02:56:27.000Z",
       "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
       "excerpt": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
-      "score": 25,
+      "score": 33,
       "fields": [
         "web-frontend"
       ],
@@ -507,6 +696,30 @@
       "aiEnriched": true
     },
     {
+      "id": "bbb0f407ea15",
+      "title": "Debugging WebAuthn Passkeys (CBOR/COSE) & OIDC JWK Keysets Locally Without Leaking Credentials",
+      "url": "https://dev.to/dev_in_the_fog/debugging-webauthn-passkeys-cborcose-oidc-jwk-keysets-locally-without-leaking-credentials-1kdn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T00:56:41.000Z",
+      "summary": "When WebAuthn passkey registration fails on Safari/Android or an OIDC identity provider roll-out...",
+      "excerpt": "When WebAuthn passkey registration fails on Safari/Android or an OIDC identity provider roll-out...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers local debugging strategies for WebAuthn passkeys and OIDC keysets.",
+      "tldr": [
+        "Focuses on debugging WebAuthn passkeys and OIDC JWK keysets locally.",
+        "Aims to troubleshoot issues without leaking sensitive credentials."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "bd3b544fdea4",
       "title": "From Cassette Tapes to AI",
       "url": "https://dev.to/headzoo/from-cassette-tapes-to-ai-b3g",
@@ -527,226 +740,6 @@
       "tldr": [
         "Reflects on personal and industry milestones from Apple's founding in 1976.",
         "Traces the generational shift in computing up to modern artificial intelligence."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2b8e427f4474",
-      "title": "My 'Export CSV' Button Exports the First Fifty Calls. Then the Commas Break the Rows.",
-      "url": "https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:34:44.000Z",
-      "summary": "I published a guide to slow dashboards this month. It has a section on exports, and one of its rules...",
-      "excerpt": "I published a guide to slow dashboards this month. It has a section on exports, and one of its rules...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses common CSV export bugs caused by unescaped commas breaking row formatting.",
-      "tldr": [
-        "Dashboards exporting limited rows can face formatting breaks when commas appear in data.",
-        "Highlights rules for robust data serialization in slow dashboard exports."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1e3c6275d65a",
-      "title": "Supabase vs Firebase vs Turso: Which Should You Pick in 2027?",
-      "url": "https://dev.to/thebitforge/supabase-vs-firebase-vs-turso-which-should-you-pick-in-2027-2e6j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:47:31.000Z",
-      "summary": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
-      "excerpt": "Supabase vs Firebase vs Turso compared on database design, pricing, auth, realtime and limits, with code examples and clear picks for each project.",
-      "score": 19,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Comprehensive 2027 comparison of database and backend platforms Supabase, Firebase, and Turso.",
-      "tldr": [
-        "Compares Supabase, Firebase, and Turso across database design and pricing.",
-        "Provides code examples and clear project recommendations for each tool."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "51e020eb15e0",
-      "title": "Writing a transparent GIF89a and LZW encoder in vanilla JavaScript",
-      "url": "https://dev.to/eyadarshad/writing-a-transparent-gif89a-and-lzw-encoder-in-vanilla-javascript-3ia7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:45:44.000Z",
-      "summary": "By Eyad Arshad · GitHub · SpriteForge When I built SpriteForge, I wanted the entire 2D sprite...",
-      "excerpt": "By Eyad Arshad · GitHub · SpriteForge When I built SpriteForge, I wanted the entire 2D sprite...",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Technical deep dive into building a transparent GIF89a and LZW encoder from scratch in JS.",
-      "tldr": [
-        "Created a custom LZW encoder and transparent GIF generator in vanilla JavaScript.",
-        "Built to support 2D sprite handling requirements for SpriteForge."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "af00a784babd",
-      "title": "I Got Tired of Losing Things in My Own Notes. So I Built MarkVault.",
-      "url": "https://dev.to/soham0047/i-got-tired-of-losing-things-in-my-own-notes-so-i-built-markvault-3f80",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:44:53.000Z",
-      "summary": "I write things down all the time, but finding them later is another story. That's what inspired me...",
-      "excerpt": "I write things down all the time, but finding them later is another story. That's what inspired me...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Personal developer project introduction aimed at solving note organization and retrieval.",
-      "tldr": [
-        "Built a custom note-taking application named MarkVault to fix personal search friction.",
-        "Designed to streamline the process of finding previously written notes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0d3b2db3d5c4",
-      "title": "Auditing 50 real domains in 12s with Node.js: UDP SPF truncation, fake CSR shells, and Content-Signal",
-      "url": "https://dev.to/seusunhao/auditing-50-real-domains-in-12s-with-nodejs-udp-spf-truncation-fake-csr-shells-and-2l45",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T15:13:52.000Z",
-      "summary": "Real benchmark auditing 50 domains with pure Node.js HTTP/DNS/TLS (no browser): why resolveTxt missed Shopify SPF records, 220KB HTML truncation bugs, llms.txt & Content-Signal…",
-      "excerpt": "Real benchmark auditing 50 domains with pure Node.js HTTP/DNS/TLS (no browser): why resolveTxt missed Shopify SPF records, 220KB HTML truncation bugs, llms.txt & Content-Signal stats, and actual $0.000796 cloud cost.",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Presents a high-performance Node.js benchmark auditing domains for DNS, SPF truncation, and content signals.",
-      "tldr": [
-        "Audited 50 real domains in 12 seconds using pure Node.js.",
-        "Analyzed UDP SPF truncation and HTML truncation bugs without a browser.",
-        "Explores modern protocols including llms.txt and Content-Signal."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9e051fcadc99",
-      "title": "Give Your AI Coding Assistant a Keyboard Test, Not an Accessibility Adjective",
-      "url": "https://dev.to/gde/give-your-ai-coding-assistant-a-keyboard-test-not-an-accessibility-adjective-1e9d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:22:00.000Z",
-      "summary": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
-      "excerpt": "Type Ink into a swatch name field. Select the middle letter, n, to replace. While that selection is...",
-      "score": 56,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Argues for practical keyboard testing of AI coding assistants rather than relying on abstract accessibility labels.",
-      "tldr": [
-        "Demonstrates practical keyboard testing scenarios for AI tools.",
-        "Highlights limitations of relying purely on accessibility adjectives."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9031be69d1e4",
-      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:09:43.000Z",
-      "summary": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "excerpt": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "score": 174,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 5,
-      "priorityReasons": [
-        "trending",
-        "ai"
-      ],
-      "whyItMatters": "Explains calendar edge cases and date handling quirks without blaming JavaScript itself.",
-      "tldr": [
-        "Examines unusual calendar behaviors around year-end scheduling.",
-        "Clarifies that such edge cases are not bugs in JavaScript."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2e82b6e27183",
-      "title": "llms.txt missing on 70/100 local sites. Google ignores it. Robots, sitemaps and schema do different jobs",
-      "url": "https://dev.to/juanauriti/llmstxt-missing-on-70100-local-sites-google-ignores-it-robots-sitemaps-and-schema-do-different-2hpf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:07:14.000Z",
-      "summary": "Seventy local sites out of 100 scored zero for llms.txt in an audit collected on 21 December 2026....",
-      "excerpt": "Seventy local sites out of 100 scored zero for llms.txt in an audit collected on 21 December 2026....",
-      "score": 7,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reviews the adoption status of llms.txt across local sites and clarifies how it differs from traditional SEO tools.",
-      "tldr": [
-        "Found llms.txt missing on 70 out of 100 audited local sites.",
-        "Notes that Google currently ignores the llms.txt standard.",
-        "Differentiates the roles of robots.txt, sitemaps, schema, and llms.txt."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bf5ec1e6b861",
-      "title": "Cubic-Bezier Easing Curves Explained: ease, ease-in-out, Custom Curves and Overshoot",
-      "url": "https://dev.to/pulkitgovrani/cubic-bezier-easing-curves-explained-ease-ease-in-out-custom-curves-and-overshoot-f65",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "summary": "Two animations with the same duration can feel completely different: one snappy and natural, the...",
-      "excerpt": "Two animations with the same duration can feel completely different: one snappy and natural, the...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Breaks down cubic-bezier easing curves to help developers craft snappy and natural web animations.",
-      "tldr": [
-        "Explains how cubic-bezier curves alter the feel of web animations.",
-        "Covers standard presets like ease and ease-in-out alongside custom curves."
       ],
       "aiEnriched": true
     }

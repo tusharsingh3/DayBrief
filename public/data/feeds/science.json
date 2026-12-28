@@ -1,15 +1,15 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "35ad9e84ebea",
-    "headline": "Extreme Weather Impacts Earth as Astronauts Tackle Space Station Repairs",
-    "overview": "Severe weather events dominate the globe today, from a powerful nor'easter threatening the US northeast to a deadly El Niño-linked heatwave in Bolivia. Meanwhile, in low-Earth orbit, International Space Station astronauts successfully completed a grueling six-hour spacewalk to fix a faulty cooling system pump.",
+    "signature": "b860787e2ede",
+    "headline": "Extreme Weather Meets Breakthroughs in Quantum Physics and Biotech",
+    "overview": "As the US Northeast braces for a powerful nor'easter, scientists are unveiling groundbreaking discoveries across multiple disciplines. From quantum material anomalies and JWST stellar insights to gut bacteria DNA-recording technology and new cancer treatment boosters, today's science briefs redefine the boundaries of tech and biology.",
     "keyPoints": [
-      "Major US northeast cities are bracing for flooding ahead of a powerful nor'easter storm.",
-      "An El Niño-linked heatwave in Bolivia has caused 13 deaths as temperatures hit 40°C.",
-      "ISS astronauts successfully completed a six-hour spacewalk to repair a faulty cooling system pump.",
-      "New studies reveal insights ranging from ancient straw dating in China's Library Cave to seafloor spreading."
+      "Major US northeast cities are bracing for flooding ahead of a powerful incoming nor'easter storm.",
+      "Physicists discovered that collective electron interactions can reverse magnetic responses in quantum materials.",
+      "New biotech allows gut bacteria to directly record dietary and environmental changes into their DNA.",
+      "JWST infrared detection of carbon-based molecules is offering fresh insights into the life cycle of stars."
     ],
     "sources": [
       {
@@ -18,20 +18,24 @@
       },
       {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html"
+        "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
+      },
+      {
+        "name": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
       }
     ],
-    "generatedAt": "2026-12-28T13:25:03.054Z"
+    "generatedAt": "2026-12-28T21:50:11.194Z"
   },
   "items": [
     {
-      "id": "049658803af3",
-      "title": "Bits of straw reveal when China's Library Cave was sealed",
-      "url": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html",
+      "id": "459d37601c46",
+      "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+      "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T13:20:01.000Z",
-      "summary": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up,…",
-      "excerpt": "Whoever hid more than 60,000 manuscripts and artworks in a Buddhist cave in northwestern China took considerable trouble to make the doorway disappear. They walled it up, plastered over it and repainted the corridor outside.",
+      "publishedAt": "2026-12-28T21:20:01.000Z",
+      "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast.…",
+      "excerpt": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
       "score": 0,
       "fields": [
         "science"
@@ -41,21 +45,22 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Analysis of straw in China's Library Cave helps date when over 60,000 hidden manuscripts were sealed.",
+      "whyItMatters": "Combining storm motion tracking and deep learning helps prevent catastrophic flash floods in steep mountain terrain.",
       "tldr": [
-        "Straw and materials used to wall up a Buddhist cave in China were analyzed.",
-        "The discovery sheds light on when tens of thousands of manuscripts were hidden."
+        "Intense rain on steep terrain reaches rivers very fast.",
+        "Mistimed storm forecasts lead to inaccurate flood warnings.",
+        "New method blends storm motion with deep learning to improve short-term forecasts."
       ],
       "aiEnriched": true
     },
     {
-      "id": "7fffa192ce45",
-      "title": "The initial stages of seafloor spreading are not necessarily hot",
-      "url": "https://phys.org/news/2026-12-stages-seafloor-necessarily-hot.html",
+      "id": "262a61d1b9c3",
+      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T13:00:01.000Z",
-      "summary": "A multi-institutional team that included researchers at AIST conducted high-precision reflection seismic surveys and measured crustal heat flow in the southern part of the Okinawa…",
-      "excerpt": "A multi-institutional team that included researchers at AIST conducted high-precision reflection seismic surveys and measured crustal heat flow in the southern part of the Okinawa Trough, demonstrating that seafloor spreading can proceed even when magmatic activity is limited. Details of these findings are published in the journal Progress in Earth and Planetary Science.",
+      "publishedAt": "2026-12-28T21:00:01.000Z",
+      "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of…",
+      "excerpt": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
       "score": 0,
       "fields": [
         "science"
@@ -65,21 +70,22 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Seismic surveys reveal that initial stages of seafloor spreading are not necessarily hot.",
+      "whyItMatters": "Microscope-driven infrared light targeting enables precise, step-by-step control over molecular chemical reactions.",
       "tldr": [
-        "Researchers conducted high-precision reflection seismic surveys in the Okinawa region.",
-        "Data showed that initial seafloor spreading processes can be relatively cool."
+        "Selective excitation of molecular vibrations aids chemical control.",
+        "Vibrational energy forms a quantized ladder in molecules.",
+        "Microscope tips focus infrared light to excite carbon monoxide step by step."
       ],
       "aiEnriched": true
     },
     {
-      "id": "4acd31f39aff",
-      "title": "'The Last of Us' fungus: Zombie-ant corpses really do last",
-      "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
+      "id": "4c0683e44a91",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T12:00:01.000Z",
-      "summary": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant…",
-      "excerpt": "Ahead of the 2027 return of HBO's popular post-apocalyptic drama, a study of the real-world fungus that inspired the show's zombifying infection has revealed that it causes ant corpses to \"hang on\"—both literally and figuratively—far longer than was previously expected.",
+      "publishedAt": "2026-12-28T20:40:01.000Z",
+      "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
+      "excerpt": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
       "score": 0,
       "fields": [
         "science"
@@ -89,21 +95,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Real-world study of the zombifying fungus from 'The Last of Us' shows infected ant corpses persist.",
+      "whyItMatters": "The year 2027 promises a major lineup of celestial spectacles involving the sun and moon.",
       "tldr": [
-        "A study investigated the real-world fungus that inspired the TV series.",
-        "Researchers found that zombifying fungi leave long-lasting ant corpses."
+        "The moon and sun are teaming up for major space events in 2027.",
+        "The year is anticipated to be a banner period for space spectaculars."
       ],
       "aiEnriched": true
     },
     {
-      "id": "93477d68b7df",
-      "title": "Lens-inspired approach could prepare giant quantum states with over 10,000 photons",
-      "url": "https://phys.org/news/2026-12-lens-approach-giant-quantum-states.html",
+      "id": "6961aaeed159",
+      "title": "Surveillance cameras more focused on diverse communities, study reveals",
+      "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T11:40:01.000Z",
-      "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information…",
-      "excerpt": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particles).",
+      "publishedAt": "2026-12-28T20:28:43.000Z",
+      "summary": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a…",
+      "excerpt": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
       "score": 0,
       "fields": [
         "science"
@@ -113,21 +119,118 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "A lens-inspired approach enables the preparation of giant quantum states with over 10,000 photons.",
+      "whyItMatters": "A new study reveals that public surveillance cameras disproportionately focus on diverse communities.",
       "tldr": [
-        "New methods allow precise control over the quantum states of light.",
-        "The technique could advance sensitive measurement tools and quantum information."
+        "Everyday movements during routine trips are frequently recorded.",
+        "A new study reveals surveillance cameras focus more heavily on diverse communities."
       ],
       "aiEnriched": true
     },
     {
-      "id": "215023a9094a",
-      "title": "ISS astronauts partially repair cooling system during second spacewalk",
-      "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html",
+      "id": "30e5b2a296bb",
+      "title": "New framework guides responsible use of generative AI in online higher education",
+      "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T10:50:10.000Z",
-      "summary": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA…",
-      "excerpt": "Two astronauts undertook a second spacewalk Sunday to repair a broken cooling system aboard the International Space Station (ISS), but a further excursion will be required, NASA said.",
+      "publishedAt": "2026-12-28T20:20:01.000Z",
+      "summary": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence…",
+      "excerpt": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in online higher education: Implications and teaching strategies through the lens of the diffusion of innovations theory,\" published in Artificial Intelligence in Education, offers research-informed recommendations for instructional design, faculty development, assessment practices and institutional policy.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A new peer-reviewed framework helps higher education institutions responsibly integrate generative AI.",
+      "tldr": [
+        "Scholars from the University of Phoenix published a peer-reviewed study.",
+        "The framework guides responsible integration of generative AI in online higher education."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e3133c69e6d8",
+      "title": "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
+      "url": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T20:00:04.000Z",
+      "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible…",
+      "excerpt": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New survey insights offer practical pathways to overcoming consumer resistance to sustainable edible insects.",
+      "tldr": [
+        "Edible insects offer a sustainable food alternative.",
+        "A study published in the International Journal of Gastronomy and Food Science explores acceptance paths."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "15f1e352f7eb",
+      "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
+      "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T20:00:01.000Z",
+      "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and…",
+      "excerpt": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker. The findings support the proposal of a new structure, termed a host-guest coamorphous structure, elucidating how molecules are accommodated within disordered materials.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Uncovering host-guest structures in polymer amorphous regions deepens our understanding of disordered materials.",
+      "tldr": [
+        "Understanding molecular entry into disordered materials is vital.",
+        "Researchers uncovered host-guest structures in the amorphous regions of a polymer."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "49b6916c418a",
+      "title": "New study reveals masses of both stars in HD 70510",
+      "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T19:40:01.000Z",
+      "summary": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination…",
+      "excerpt": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination often prevents astronomers from determining the individual masses of stars in non-eclipsing systems. Stellar pulsations offer an independent way to constrain stellar properties and help overcome this limitation.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Determining the masses of both stars in HD 70510 improves our understanding of stellar structure and evolution.",
+      "tldr": [
+        "Stellar masses are essential for understanding stellar structure and evolution.",
+        "Binary systems provide valuable mass constraints despite orbital inclination challenges.",
+        "A new study reveals the exact masses of both stars in HD 70510."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4c7b108af73a",
+      "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
+      "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T19:30:01.000Z",
+      "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure…",
+      "excerpt": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab tests, the sodium-containing sample let protons, or positively charged hydrogen ions, pass through it more easily than through any previously reported PBA. Such materials are promising for use as solid electrolytes in fuel cells and other energy technologies. The study was published in Angewandte Chemie International Edition on Dec. 28, 2026.",
       "score": 0,
       "fields": [
         "science"
@@ -137,21 +240,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "ISS astronauts performed a second spacewalk to address a broken cooling system.",
+      "whyItMatters": "Scientists synthesized a previously thought impossible nickel-based Prussian blue analog with metal sites at every junction.",
       "tldr": [
-        "Two astronauts undertook a spacewalk Sunday to repair the ISS cooling system.",
-        "A further excursion is still required to complete the repairs, according to NASA."
+        "A research team led by Kyushu University synthesized a novel Prussian blue analog.",
+        "The three-dimensional framework features nickel ions at every metal site."
       ],
       "aiEnriched": true
     },
     {
-      "id": "33a665dec4a8",
-      "title": "Creeping saltwater is killing Gambia's crops",
-      "url": "https://phys.org/news/2026-12-saltwater-gambia-crops.html",
+      "id": "ec166945e067",
+      "title": "New bioink balances printing stability and cellular dynamics",
+      "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T10:48:45.000Z",
-      "summary": "Mollifa Sanneh pointed to a patch of salt in the dirt while walking between his worn-out peanut field and his neighbors' mostly failed rice paddies, a crusty symbol of hardship in…",
-      "excerpt": "Mollifa Sanneh pointed to a patch of salt in the dirt while walking between his worn-out peanut field and his neighbors' mostly failed rice paddies, a crusty symbol of hardship in his rural Gambian village.",
+      "publishedAt": "2026-12-28T19:20:01.000Z",
+      "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is…",
+      "excerpt": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
       "score": 0,
       "fields": [
         "science"
@@ -161,10 +264,684 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Creeping saltwater intrusion is severely damaging crops and agriculture in Gambia.",
+      "whyItMatters": "A novel bioink balances printing stability with cellular dynamics to improve extrusion bioprinting.",
       "tldr": [
-        "Farmers in Gambia face failing peanut fields and rice paddies due to saltwater.",
-        "Salt crusts in the soil are causing widespread agricultural hardship."
+        "Extrusion bioprinting constructs tissue-like structures using living cells and hydrogel bioinks.",
+        "Balancing printing stability and cellular dynamics has been a major challenge."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0da56662dc36",
+      "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+      "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T19:10:01.000Z",
+      "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional…",
+      "excerpt": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong Kong (CityUHK) and his research team reveals that collective electron rearrangement can reverse the sign of orbital magnetic susceptibility under specific conditions. The findings overturn a long-standing theoretical assumption in the scientific community and establish a vital framework for interpreting future nanoscale magnetic imaging experiments.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Collective electron interactions can reverse magnetic responses in quantum materials, defying conventional physics.",
+      "tldr": [
+        "Applying a weak magnetic field to moiré quantum materials triggers unexpected responses.",
+        "Magnetic responses can go in the exact opposite direction of conventional expectations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "da56318fbabb",
+      "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
+      "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T19:00:06.000Z",
+      "summary": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling…",
+      "excerpt": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's human-induced warming, these new results from research led by CNRS scientists suggest that natural carbon reservoirs kept responding to the initial warming for several centuries. The results are the subject of two studies published on Dec. 21 in Nature Communications.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Antarctic ice core data reveals a 500-year lag between peak temperatures and CO2 levels during past deglaciations.",
+      "tldr": [
+        "Antarctic air bubbles preserve historical records of past warmings.",
+        "A 500-year lag occurred between peak temperature and peak atmospheric CO2 during past deglaciations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "349e4aaffa44",
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T19:00:04.000Z",
+      "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting…",
+      "excerpt": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and collected the photons it emitted. This fluorescence makes it possible to measure the ion's motional frequencies and use them to track variations in the magnetic field.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Using a single calcium ion as a sensor accurately characterizes liquid-helium-free superconducting magnet stability.",
+      "tldr": [
+        "Researchers used a single calcium ion as a precise magnetic field sensor.",
+        "The technique measured the stability of a 7-tesla superconducting magnet."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "955bdcce9e8a",
+      "title": "Color by numbers: A simple formula predicts how dyes absorb light",
+      "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T18:40:03.000Z",
+      "summary": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a…",
+      "excerpt": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make the search for useful new dyes much faster.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A newly discovered simple formula predicts dye light absorption, reducing reliance on trial and error.",
+      "tldr": [
+        "Designing new dyes with specific colors has traditionally relied heavily on trial and error.",
+        "A simple formula can now successfully predict how dyes absorb light."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "260d584c20af",
+      "title": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
+      "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T18:40:01.000Z",
+      "summary": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the…",
+      "excerpt": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through the analysis of dental wear in two fossil populations of vervet monkeys (cf. Chlorocebus) from the Middle Awash region of Ethiopia, highlighting the potential of combining different dental analytical techniques to reconstruct the ecology of fossil species.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Dental wear analysis provides fresh insights into the feeding behaviors of Pleistocene primates in Ethiopia.",
+      "tldr": [
+        "An international study was led by CENIEH to examine fossil dental wear.",
+        "The findings offer new insights into Pleistocene primate feeding behaviors in Ethiopia."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "216820b9c5e5",
+      "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+      "url": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T18:20:04.000Z",
+      "summary": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial…",
+      "excerpt": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial transfer RNAs (tRNAs) of budding yeast. The study, published in Nature Communications, shows that these modifications change selectively in response to limited metabolite supply and heat stress.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A complete tRNA modification atlas maps stress responses within yeast mitochondria.",
+      "tldr": [
+        "Researchers mapped a complete atlas of chemical modifications in mitochondrial tRNA.",
+        "The findings highlight stress responses within yeast mitochondria."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f3e11350243b",
+      "title": "Open global sound library captures the buzz of 53 mosquito species",
+      "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T18:20:01.000Z",
+      "summary": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors,…",
+      "excerpt": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used to detect mosquitoes and identify their species. These technologies can use either photos (of whole mosquitoes or their wings) or, interestingly, sounds. However, AI models require large data libraries for training and validation.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An open global sound library captures acoustic data from 53 mosquito species to help monitor vectors.",
+      "tldr": [
+        "Mosquito-borne diseases place a heavy burden on human and animal health.",
+        "An open sound library has captured the distinct buzz of 53 mosquito species."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b60ef01555e7",
+      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T18:00:06.000Z",
+      "summary": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to…",
+      "excerpt": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in space at infrared wavelengths.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "JWST infrared detection of carbon-based molecules offers fresh insights into stellar life cycles.",
+      "tldr": [
+        "Observations from NASA's James Webb Space Telescope aided chemical analysis.",
+        "Researchers achieved the first infrared detection of a specific class of carbon-based molecules."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "26fc75b32186",
+      "title": "Some house paints can release airborne 'forever chemicals,' small study finds",
+      "url": "https://phys.org/news/2026-12-house-airborne-chemicals-small.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T18:00:04.000Z",
+      "summary": "Volatile organic compounds (VOCs) evaporate into the air from drying paint, even when it's labeled \"low VOC\" or \"zero VOC.\" Some house paints contain PFAS and other fluorinated…",
+      "excerpt": "Volatile organic compounds (VOCs) evaporate into the air from drying paint, even when it's labeled \"low VOC\" or \"zero VOC.\" Some house paints contain PFAS and other fluorinated compounds because these substances can help create smooth or glossy finishes. \"Considering how widely paints are used in indoor environments, we became interested in investigating whether these materials could release fluorinated compounds into the air during the drying process,\" says Emanuela Gionfriddo, the corresponding author of a study published in Environmental Science & Technology.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A small study reveals that some house paints can release airborne PFAS and forever chemicals.",
+      "tldr": [
+        "Volatile organic compounds evaporate from drying paint even when labeled low-VOC.",
+        "Some house paints contain PFAS and other fluorinated compounds that become airborne."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2aa8129ebe72",
+      "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
+      "url": "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T17:40:06.000Z",
+      "summary": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is…",
+      "excerpt": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is essential for proper cell function, known as RNA polymerase III, recovers when it becomes stalled during the process of transcribing the genetic information contained in DNA. The study has been published in the journal Nature Communications.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "High-resolution visualization reveals how stalled essential cellular machinery recovers step by step.",
+      "tldr": [
+        "Researchers reconstructed how a stalled essential cellular enzyme recovers.",
+        "The step-by-step recovery process was captured at high resolution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bebabc89f7b5",
+      "title": "Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry",
+      "url": "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T17:20:03.000Z",
+      "summary": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized…",
+      "excerpt": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized by the distinct molecular composition of its inner and outer layers. The outer layer is rich in phosphatidylcholine (PC) and sphingolipids, while the cytoplasm-facing inner layer has more phosphatidylserine (PS) and phosphatidylethanolamine. This membrane phospholipid asymmetry is essential for cellular functions like signal transduction and vesicle formation and is actively maintained by lipid transporters such as flippases.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Membrane-insertable peptides offer a new tool for manipulating plasma membrane lipid asymmetry.",
+      "tldr": [
+        "Eukaryotic cell membranes feature dynamic, asymmetric lipid structures.",
+        "A membrane-insertable peptide acts as a tool to manipulate this lipid asymmetry."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3689645162da",
+      "title": "New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules",
+      "url": "https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T17:13:00.000Z",
+      "summary": "Viral infections and host antiviral immunity are locked in a continuous and complex battle. How viruses deploy diverse strategies to evade host antiviral defenses is a fundamental…",
+      "excerpt": "Viral infections and host antiviral immunity are locked in a continuous and complex battle. How viruses deploy diverse strategies to evade host antiviral defenses is a fundamental question in virology. Stress granules (SGs) are dynamic cytoplasmic assemblies composed of RNA, translation initiation factors and various RNA-binding proteins, and recent studies have highlighted their important roles in host antiviral immunity. However, how reoviruses regulate SGs—and how SGs in turn shape viral infection—remains poorly understood.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New research shows how reoviruses hijack host autophagy to dismantle antiviral stress granules.",
+      "tldr": [
+        "Viruses and host antiviral immunity are locked in a continuous battle.",
+        "Reoviruses hijack host autophagy mechanisms to dismantle antiviral stress granules."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2b09a374e3b4",
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T17:07:57.000Z",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially…",
+      "excerpt": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Just 20 minutes of daily meditation can strengthen brain activity linked to recognizing and avoiding mistakes.",
+      "tldr": [
+        "Mindfulness practice can strengthen brain activity associated with error recognition.",
+        "A 20-minute meditation session can help individuals make fewer mistakes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7c8f4e26503d",
+      "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
+      "url": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T17:00:05.000Z",
+      "summary": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed,…",
+      "excerpt": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A systematic review of 60 studies on scaffold-free 3D biological constructs found that almost half did not quantitatively analyze all the imaging data they collected, and only 37% quantitatively connected image-derived features with mechanical measurements.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Linking imaging data of lab-grown 3D tissues with mechanical properties unlocks unused research insights.",
+      "tldr": [
+        "Studies on lab-grown 3D biological tissues often leave imaging data unanalyzed.",
+        "Researchers successfully linked this imaging data with tissue mechanical properties."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1ec12e32fc7c",
+      "title": "New technology enables gut bacteria to record environmental changes in their DNA",
+      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T17:00:03.000Z",
+      "summary": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA,…",
+      "excerpt": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfully reconstructed past events in the gut using fecal samples alone. The technology could open new avenues for research into personalized nutrition and the early signs of disease. The study, led by Professor Sung Sun Yim from the Graduate School of Engineering Biology, in collaboration with Professor Harris H. Wang's team at Columbia University, was published in the journal Nature Chemical Biology on Dec. 10, 2026.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New technology enables gut bacteria to record dietary and environmental changes directly into their DNA.",
+      "tldr": [
+        "A KAIST-led team developed a novel bacterial recording technology.",
+        "Gut bacteria can record responses to dietary components directly in their DNA over time."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "610a3842738a",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T16:53:48.000Z",
+      "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings…",
+      "excerpt": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New simulations show how wave-like dark matter could be detected through distortions in cosmic light.",
+      "tldr": [
+        "Astrophysicists developed new simulations regarding wave-like dark matter.",
+        "The models show hidden fingerprints left in light from distant cosmic objects."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b74304c56331",
+      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+      "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T16:40:01.000Z",
+      "summary": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of…",
+      "excerpt": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS) has developed a gas adsorption crystallography method through three-dimensional electron diffraction (3D ED). The method enables the atomic-scale structural evolution of zeolites to be resolved at different gas pressures. By revealing the host–guest interactions underlying zeolite adsorption, this study provides a new strategy for understanding adsorption mechanisms and structure-performance relationships. This study was published in Science on Dec. 17.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Researchers mapped the gas adsorption evolution of flexible zeolites using 3D electron diffraction.",
+      "tldr": [
+        "DICP researchers studied flexible zeolites using 3D electron diffraction.",
+        "The work reveals gas adsorption evolution in these materials."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "184a01840270",
+      "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+      "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T16:20:04.000Z",
+      "summary": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and…",
+      "excerpt": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA receptor respond rapidly to GABA. The study involved Ehime University, Kindai University and Heinrich Heine University Düsseldorf and was published in Nature Communications.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Lipids in cell membranes regulate inhibitory receptors that control nerve cell activity.",
+      "tldr": [
+        "GABA helps keep nerve cell activity in check as an inhibitory chemical.",
+        "A specific cell membrane lipid speeds up the receptor that quiets nerve cells."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "45f64e770382",
+      "title": "Researchers identify protein switch in early human embryonic development",
+      "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T16:00:01.000Z",
+      "summary": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first…",
+      "excerpt": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few embryos could develop beyond the eight-cell stage. The study, published in Developmental Cell on Dec. 24, was led by Professor Guo Fan from the Institute of Zoology of the Chinese Academy of Sciences, in collaboration with Professors Liang Dan and Cao Yunxia from the First Affiliated Hospital of Anhui Medical University.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Scientists identified the KLF17 protein switch critical for early human embryonic development.",
+      "tldr": [
+        "Protein KLF17 helps human embryos activate essential development genes.",
+        "Reducing KLF17 levels disrupted early embryonic development stages."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b1c276f5d938",
+      "title": "A guessing game hints at when children's pattern predictions become more adultlike",
+      "url": "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T15:40:03.000Z",
+      "summary": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
+      "excerpt": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A simple guessing game provides insight into how children develop adult-like pattern predictions.",
+      "tldr": [
+        "A study used a screen-based game involving a moving star.",
+        "The game tests when children's pattern predictions shift."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "97d3194b5f9d",
+      "title": "Researchers propose a new method for detecting quantum coherence",
+      "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T15:40:01.000Z",
+      "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical…",
+      "excerpt": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation, but in practice, the process can be extremely resource-intensive.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A proposed detection method improves our ability to measure quantum coherence in tech.",
+      "tldr": [
+        "Quantum coherence is crucial for quantum computers and sensors.",
+        "Researchers proposed a new method for detecting this fundamental property."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4db2dae7ad7c",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T15:23:23.000Z",
+      "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough…",
+      "excerpt": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Selenium was found to activate an immune biological switch that resolves gut inflammation.",
+      "tldr": [
+        "Researchers discovered selenium helps shut down gut inflammation.",
+        "The mineral activates a biological switch restoring tissue health."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "591d1873e40b",
+      "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
+      "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T15:20:02.000Z",
+      "summary": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the…",
+      "excerpt": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the United States' demand for REEs. Yet the waste material from U.S. aluminum refineries is brimming with REEs. Researchers simply hadn't found a cost-effective way to extract them. But now, a new study published in Science reports that a group of researchers may have found a better way to extract these valuable materials, potentially reducing U.S. reliance on imports in the future and reducing environmental hazards.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Over 70% of rare earth elements can potentially be recovered from aluminum refinery waste.",
+      "tldr": [
+        "Rare earth elements are vital for modern electronics and defense systems.",
+        "Most rare earth elements in aluminum refinery waste may be recoverable."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ae65ca36e93e",
+      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T14:50:22.000Z",
+      "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that…",
+      "excerpt": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "UK Biobank data analysis suggests vitamin D could reduce cancer deaths by up to 13%.",
+      "tldr": [
+        "Vitamin D could cut cancer deaths by 13% for certain individuals.",
+        "Benefits depend on existing baseline levels of the vitamin in the body."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c51a9e4cc1bd",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-28T14:16:14.000Z",
+      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "excerpt": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The Quadrantid meteor shower is active, offering peak viewing between January 3 and 4, 2027.",
+      "tldr": [
+        "The 'fireball' meteor shower runs until January 12, 2027.",
+        "Peak viewing is expected between January 3 and 4."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5a4af2500231",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T10:42:26.000Z",
+      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer…",
+      "excerpt": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The eye health supplement zeaxanthin may enhance the immune system's ability to fight cancer.",
+      "tldr": [
+        "Zeaxanthin is a natural nutrient commonly used to protect eyesight.",
+        "Early experiments show it could supercharge cancer treatments."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ee7c27b3d6a3",
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T09:53:23.000Z",
+      "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern…",
+      "excerpt": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discovery of a rare 140,000-year-old Denisovan forearm bone reveals new human relative traits.",
+      "tldr": [
+        "Scientists found the first known Denisovan forearm bone in Southwest China.",
+        "The fossil shows a blend of Neanderthal-like and modern traits."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f9f85d01fbce",
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-28T01:38:02.000Z",
+      "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the…",
+      "excerpt": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Scientists discovered a strange form of one-dimensional quantum magnetism in sodium superoxide.",
+      "tldr": [
+        "Sodium superoxide exhibits quantum magnetism operating in one dimension.",
+        "The phenomenon occurs when the material is cooled to extremely low temperatures."
       ],
       "aiEnriched": true
     },
@@ -189,206 +966,6 @@
       "tldr": [
         "Cities including New York, Philadelphia, and Washington face flood watches.",
         "A powerful nor'easter is forecast to sweep through the region."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8a4e4264343c",
-      "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
-      "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-27T22:00:01.000Z",
-      "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the…",
-      "excerpt": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Study suggests kea parrots and dolphins may use play calls to express joy.",
-      "tldr": [
-        "Research compared expressions of joy across three socially complex species.",
-        "The findings suggest play calls communicate positive emotional states."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9defaf17cb95",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "url": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-27T21:44:10.000Z",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "BBC World",
-          "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-          "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "whyItMatters": "Astronauts completed a six-hour spacewalk to fix a faulty pump on the ISS.",
-      "tldr": [
-        "Anil Menon and Joshua Kutryk conducted a spacewalk on the space station.",
-        "The astronauts spent several hours repairing a faulty pump."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7fa5650a940a",
-      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
-      "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-27T20:20:01.000Z",
-      "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only…",
-      "excerpt": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Sex change capabilities may protect anemonefish populations against extinction risks.",
-      "tldr": [
-        "Anemonefish live in strict social hierarchies on coral reefs.",
-        "Ability to change sex could help buffer populations from extinction."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "823179e7a71b",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-27T19:07:14.000Z",
-      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Astronauts successfully executed a six-hour spacewalk to fix a faulty pump on the ISS.",
-      "tldr": [
-        "Anil Menon and Joshua Kutryk worked for hours outside the space station.",
-        "The spacewalk was aimed at fixing a faulty pump on the ISS."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d66b264cfd4e",
-      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-27T16:03:59.000Z",
-      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute…",
-      "excerpt": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Switching to regular table salt alternatives can help lower blood pressure.",
-      "tldr": [
-        "A simple salt substitute helps millions control blood pressure.",
-        "Few people currently take advantage of this dietary adjustment."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dc78af40260b",
-      "title": "The mummy’s curse may be real, but it’s not supernatural",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-27T15:58:36.000Z",
-      "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals.…",
-      "excerpt": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of the public to these hidden hazards.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Mummified remains sold online can harbor dangerous fungal spores and toxic chemicals.",
-      "tldr": [
-        "Scientists warn that ancient mummy curses have a biological basis.",
-        "Online mummified remains may contain toxic embalming chemicals and spores."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f930121209e9",
-      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
-      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-27T15:00:01.000Z",
-      "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral…",
-      "excerpt": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Historical climate events and vanishing beavers may have shaped Eurasian language spread.",
-      "tldr": [
-        "The 4.2 ka climate event altered landscapes and cultures across Eurasia.",
-        "Changes may relate to the early spread of ancestral Finnish and Hungarian."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "592a876d217e",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-27T13:34:38.000Z",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An El Niño-linked heatwave in Bolivia caused 13 deaths as temperatures hit 40°C.",
-      "tldr": [
-        "President Rodrigo Paz confirmed 13 deaths due to extreme heat.",
-        "Temperatures in the affected areas reached 40°C amid an El Niño event."
       ],
       "aiEnriched": true
     }

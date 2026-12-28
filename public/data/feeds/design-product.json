@@ -1,25 +1,361 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "8cdc745b32ed",
-    "headline": "Engineering Robust UI: From State Management to Conversion Friction",
-    "overview": "Today's design and engineering insights focus on eliminating hidden friction across the stack. From fixing e-commerce conversion killers and state-leaking recipes to leveraging AI for pre-ship UI reviews, developers and designers are sharpening their focus on robust user experiences.",
+    "signature": "399a93052abf",
+    "headline": "Building Trust, Fluid Interfaces, and Core UX Fundamentals",
+    "overview": "Today's design and product developments highlight the critical shift toward building user trust in LLMs, optimizing foundational states over flashy work, and refining micro-interactions like motion and checkout flows. From engineering inspectable AI workbenches to fixing leaky app state and mobile friction, designers are focusing on substance.",
     "keyPoints": [
-      "Real-world poll data reveals mobile dominance with QR codes outperforming typed links five to one.",
-      "Leverage AI tools to review your UI code and catch deployment issues early.",
-      "Prevent state leaking across dynamic components by carefully choosing between index-keyed and recipe-keyed state.",
-      "Identify and fix silent UX friction points that quietly drain e-commerce conversion rates."
+      "Successful B2B LLM integration demands clear use cases, cost management, and explicit user trust.",
+      "Core app states like loading, empty, and errors define the true user experience rather than extra work.",
+      "UAE eCommerce platforms are targeting late-funnel drop-offs by fixing mobile friction and address errors.",
+      "Fluid 'Oil UI' design approaches and careful motion durations ensure interfaces feel smooth without wait times."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/chobonggi3/an-ingredient-checklist-that-leaks-across-recipes-index-keyed-vs-recipe-keyed-state-simulated-on-1n8j"
+        "url": "https://dev.to/kzsaleshub/ai-in-your-product-how-to-embed-an-llm-so-users-trust-the-result-4772"
       }
     ],
-    "generatedAt": "2026-12-28T13:24:03.747Z"
+    "generatedAt": "2026-12-28T21:49:13.646Z"
   },
   "items": [
+    {
+      "id": "ded1c9f55736",
+      "title": "Loading, Empty, and Error States Are Not Extra Work. They Are the App.",
+      "url": "https://dev.to/salmanrahman360/loading-empty-and-error-states-are-not-extra-work-they-are-the-app-pk0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:39:35.000Z",
+      "summary": "Loading, Empty, and Error States Are Not Extra Work. They Are the App. When I design a new...",
+      "excerpt": "Loading, Empty, and Error States Are Not Extra Work. They Are the App. When I design a new...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Core app states like loading, empty, and errors define the actual user experience.",
+      "tldr": [
+        "Loading, empty, and error states shape the entire app experience.",
+        "Treating them as core design elements improves product quality."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "79ed168d6383",
+      "title": "Our loan demo accidentally became a memory test",
+      "url": "https://dev.to/arnav_angarkar/our-loan-demo-accidentally-became-a-memory-test-51dp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:48:03.000Z",
+      "summary": "“How much will be short?” A builder trying our loan demo had a fair complaint. By the time Yaani...",
+      "excerpt": "“How much will be short?” A builder trying our loan demo had a fair complaint. By the time Yaani...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "User testing a loan demo revealed unexpected memory test feedback from builders.",
+      "tldr": [
+        "A builder using a loan demo raised a complaint about short amounts.",
+        "The feedback highlighted unexpected usability insights during testing."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "87733ea14ee3",
+      "title": "UAE eCommerce Checkout Conversion: Reducing Failed COD Orders, Fixing Address Errors and Speeding Up Mobile Checkout",
+      "url": "https://dev.to/munavarsahad/uae-ecommerce-checkout-conversion-reducing-failed-cod-orders-fixing-address-errors-and-speeding-1099",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:36:20.000Z",
+      "summary": "Most UAE online stores do not lose sales on the product page. They lose them in the last two or three...",
+      "excerpt": "Most UAE online stores do not lose sales on the product page. They lose them in the last two or three...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "UAE eCommerce conversion drops late in the funnel due to COD, address, and mobile friction.",
+      "tldr": [
+        "Most UAE stores lose sales in the final checkout stages.",
+        "Fixing failed COD orders and address errors boosts mobile conversion."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fd80b8dbe6d2",
+      "title": "Designing an Inspectable AI Engineering Workbench: Boundary Scenarios, Reversible Motion & Bilingual GEO",
+      "url": "https://dev.to/holyboom_81/designing-an-inspectable-ai-engineering-workbench-boundary-scenarios-reversible-motion--3ede",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:33:58.000Z",
+      "summary": "How holyboom.github.io pairs honest AI workflow boundary scenarios and reversible scroll-linked motion with bilingual Schema.org @graph and llms-full.txt.",
+      "excerpt": "How holyboom.github.io pairs honest AI workflow boundary scenarios and reversible scroll-linked motion with bilingual Schema.org @graph and llms-full.txt.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Inspectable AI workbenches require boundary scenarios, reversible motion, and bilingual GEO.",
+      "tldr": [
+        "Combines honest AI workflows with reversible scroll-linked motion.",
+        "Includes bilingual Schema.org graph and llms-full.txt support."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7aad3ceecc11",
+      "title": "Getting caught should answer one question: why?",
+      "url": "https://dev.to/husband_sk/getting-caught-should-answer-one-question-why-3lol",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:52:50.000Z",
+      "summary": "Four managers with flashlights walk the street in Seoul Rush Hour, a hide-and-seek game I make for...",
+      "excerpt": "Four managers with flashlights walk the street in Seoul Rush Hour, a hide-and-seek game I make for...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Game design insights from developing Seoul Rush Hour focus on core mechanics and goals.",
+      "tldr": [
+        "Involves managers walking streets in the hide-and-seek game Seoul Rush Hour.",
+        "Explores design choices behind catching players in the game."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "01c04d560cb3",
+      "title": "Oil UI: A Skill for Interfaces That Feel Smooth",
+      "url": "https://dev.to/its2pawan/oil-ui-a-skill-for-interfaces-that-feel-smooth-52ka",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:44:52.000Z",
+      "summary": "AI disclosure: This post was written with AI assistance from the author's project notes and topics,...",
+      "excerpt": "AI disclosure: This post was written with AI assistance from the author's project notes and topics,...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Oil UI introduces specialized design approaches for achieving fluid, smooth interfaces.",
+      "tldr": [
+        "Explores interface design patterns that feel exceptionally smooth.",
+        "Developed using project notes with AI assistance."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7d62ab458003",
+      "title": "Why I’m Rethinking Motion Design on My Portfolio Website",
+      "url": "https://dev.to/insaninsights/why-im-rethinking-motion-design-on-my-portfolio-website-4n03",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:51:29.000Z",
+      "summary": "I recently worked on an eight-second neon loading animation in After Effects. Eight seconds feels...",
+      "excerpt": "I recently worked on an eight-second neon loading animation in After Effects. Eight seconds feels...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Motion design duration on portfolios needs careful re-evaluation to avoid long wait times.",
+      "tldr": [
+        "The author evaluated an eight-second neon loading animation in After Effects.",
+        "Highlights how long eight seconds feels in web portfolio interactions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cc19f159ce94",
+      "title": "Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent",
+      "url": "https://dev.to/tafons_app/designing-tafons-a-swipe-to-apply-job-search-where-speed-never-bypasses-consent-5fko",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:30:14.000Z",
+      "summary": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at...",
+      "excerpt": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tafons balances swipe-to-apply job search speed with explicit user consent.",
+      "tldr": [
+        "Uses a single gesture to prepare customized job applications.",
+        "Requires an explicit user confirmation before sending any data."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "053bbfb7d9c2",
+      "title": "Infinite numbers, rhythm and UX ♾️",
+      "url": "https://dev.to/aranzaortega/infinite-numbers-rhythm-and-ux-4jl2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:54:53.000Z",
+      "summary": "This year, I read Rhythm, pattern in time (book)...",
+      "excerpt": "This year, I read Rhythm, pattern in time (book)...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exploring the intersection of mathematical rhythms, infinite numbers, and user experience.",
+      "tldr": [
+        "Examines concepts from the book Rhythm, pattern in time.",
+        "Relates rhythm and infinite numbers to digital UX design."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c518d3ac1694",
+      "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
+      "url": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:32:00.000Z",
+      "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
+      "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
+      "score": 7,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improving browser translation features prevents awkward or broken media caption translations.",
+      "tldr": [
+        "Gallery captions often fail simple browser translation tasks.",
+        "Proposes better translation handling for web content like Chrome."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6326ca694dd9",
+      "title": "AI in your product: how to embed an LLM so users trust the result",
+      "url": "https://dev.to/kzsaleshub/ai-in-your-product-how-to-embed-an-llm-so-users-trust-the-result-4772",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "Where AI features in a B2B product create value, how to pick a use case, design for trust, evaluate quality and calculate per-user query cost.",
+      "excerpt": "Where AI features in a B2B product create value, how to pick a use case, design for trust, evaluate quality and calculate per-user query cost.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Embedding LLMs successfully in B2B products requires trust, clear use cases, and cost management.",
+      "tldr": [
+        "Focuses on finding valuable AI use cases for B2B applications.",
+        "Covers trust design, quality evaluation, and per-user query costs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "17d3c9644a37",
+      "title": "Figma MCP workflow: the moodboard is the only input that comes from your eye",
+      "url": "https://dev.to/phongdesigns/figma-mcp-workflow-the-moodboard-is-the-only-input-that-comes-from-your-eye-26p3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "summary": "Last week I drew the whole workflow on one page.",
+      "excerpt": "Last week I drew the whole workflow on one page.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Figma MCP workflows integrate moodboards as the primary visual human input.",
+      "tldr": [
+        "Maps out an end-to-end design workflow on a single page.",
+        "Relies on moodboards as the core input driven by designer intuition."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ea0dcae51df8",
+      "title": "What a stranger test taught me about usability",
+      "url": "https://dev.to/abdul_rehman_3fe7afbbdab5/what-a-stranger-test-taught-me-about-usability-47me",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:44:11.000Z",
+      "summary": "I spent a lot of time making FREQ. feel like a physical radio, with a tuning dial, buttons and...",
+      "excerpt": "I spent a lot of time making FREQ. feel like a physical radio, with a tuning dial, buttons and...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stranger testing reveals vital usability truths for physical-inspired digital interfaces.",
+      "tldr": [
+        "The app FREQ. was built to mimic a physical radio with dials and buttons.",
+        "Stranger testing provided key insights into real-world app usability."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6c4fde34983a",
+      "title": "Why Digital Lending Apps in India Use Bank Statements Instead of Just Salary Slips",
+      "url": "https://dev.to/taplend/why-digital-lending-apps-in-india-use-bank-statements-instead-of-just-salary-slips-3d88",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T12:02:44.000Z",
+      "summary": "When you build a lending product for Tier 2 and Tier 3 India, one ground reality hits fast: bahut...",
+      "excerpt": "When you build a lending product for Tier 2 and Tier 3 India, one ground reality hits fast: bahut...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Digital lending in India relies on bank statements instead of salary slips for ground-reality accuracy.",
+      "tldr": [
+        "Addresses ground realities of building lending products in Tier 2 and Tier 3 India.",
+        "Explains why bank statements are preferred over salary slips."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "e3e33df0b0a1",
       "title": "A Back-to-Top Button Using IntersectionObserver",
@@ -381,78 +717,6 @@
       "aiEnriched": true
     },
     {
-      "id": "944a2bf3eae8",
-      "title": "A game map with no tile server: one PNG, 54 points, and the zoom math",
-      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/a-game-map-with-no-tile-server-one-png-54-points-and-the-zoom-math-29b6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:18:08.000Z",
-      "summary": "A game map usually means tiles: a folder of 256px images, a zoom pyramid, a library to stitch them. I...",
-      "excerpt": "A game map usually means tiles: a folder of 256px images, a zoom pyramid, a library to stitch them. I...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Simplify game map rendering using a single PNG and custom zoom math instead of tile servers.",
-      "tldr": [
-        "Traditional game maps rely on complex tile servers and zoom pyramids.",
-        "This approach uses one PNG image and 54 points with custom zoom math."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "91794859a9d7",
-      "title": "img2img keeps swapping your face — it is one number that decides",
-      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/img2img-keeps-swapping-your-face-it-is-one-number-that-decides-3878",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:16:25.000Z",
-      "summary": "People upload a photo into an \"AI photo editor\", press generate, and get back a stranger wearing the...",
-      "excerpt": "People upload a photo into an \"AI photo editor\", press generate, and get back a stranger wearing the...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understand how a single configuration number prevents face-swapping errors in AI editors.",
-      "tldr": [
-        "Users often get unexpected results when uploading photos to AI photo editors.",
-        "A single number determines whether img2img swaps faces incorrectly."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f58cb3d9de67",
-      "title": "Service reminders drivers can confirm in one tap",
-      "url": "https://dev.to/localwebnotes/service-reminders-drivers-can-confirm-in-one-tap-3a0b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:00:00.000Z",
-      "summary": "A booking form gets a driver into the diary. A reminder is what gets the car into the bay. The weak...",
-      "excerpt": "A booking form gets a driver into the diary. A reminder is what gets the car into the bay. The weak...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Increase service bookings by streamlining customer confirmation flows into single taps.",
-      "tldr": [
-        "Booking forms get drivers into the diary, but reminders drive actual attendance.",
-        "Designed to let drivers confirm service reminders in a single tap."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "ac6d3e32b76e",
       "title": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state, simulated on 30 recipes",
       "url": "https://dev.to/chobonggi3/an-ingredient-checklist-that-leaks-across-recipes-index-keyed-vs-recipe-keyed-state-simulated-on-1n8j",
@@ -473,270 +737,6 @@
       "tldr": [
         "Examines an ingredient checklist bug where state leaks across different recipes.",
         "Simulated and tested across 30 distinct recipes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0b8fd929a781",
-      "title": "My friend thought my AI writing tool checked for plagiarism",
-      "url": "https://dev.to/lechakrawarthy/my-friend-thought-my-ai-writing-tool-checked-for-plagiarism-5144",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:30:00.000Z",
-      "summary": "I gave my roommate [ship]ping and let him figure it out. He recorded an introduction, played it back...",
-      "excerpt": "I gave my roommate [ship]ping and let him figure it out. He recorded an introduction, played it back...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Recognize user misconceptions about AI writing tools and plagiarism checks.",
-      "tldr": [
-        "Tested an AI writing tool with a roommate to observe real-world assumptions.",
-        "The user mistakenly believed the tool automatically checked for plagiarism."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6067298c206e",
-      "title": "Your product works. Would anybody stay? Invented customers with limited patience",
-      "url": "https://dev.to/ivan_goranov/your-product-works-would-anybody-stay-invented-customers-with-limited-patience-1d7b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T21:26:35.000Z",
-      "summary": "I kept shipping demos that worked and still felt wrong. Tests told me what was broken, not the moment...",
-      "excerpt": "I kept shipping demos that worked and still felt wrong. Tests told me what was broken, not the moment...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Test product retention by simulating customers with limited patience.",
-      "tldr": [
-        "Functional demos can still feel wrong when tested against real user patience.",
-        "Traditional tests indicate what is broken rather than when users lose interest."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f0ce979b6d1a",
-      "title": "A Hindi question exposed a bug in our policy reader",
-      "url": "https://dev.to/arnav_angarkar/a-hindi-question-exposed-a-bug-in-our-policy-reader-3pd0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T20:20:18.000Z",
-      "summary": "Someone trying our app for the first time asked, in Hindi, when he could cash out his...",
-      "excerpt": "Someone trying our app for the first time asked, in Hindi, when he could cash out his...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Uncover unexpected edge cases in policy readers through multilingual user inputs.",
-      "tldr": [
-        "A first-time user asked a question in Hindi about cashing out funds.",
-        "The query exposed a hidden bug within the application's policy reader."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c1f56d330197",
-      "title": "We built a desktop tiger who can steal the word “work”",
-      "url": "https://dev.to/farmannestudio/we-built-a-desktop-tiger-who-can-steal-the-word-work-267e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T20:04:33.000Z",
-      "summary": "In our 30-second demo, Nala catches the mouse pointer. Then she steals the word “work” and sneezes it...",
-      "excerpt": "In our 30-second demo, Nala catches the mouse pointer. Then she steals the word “work” and sneezes it...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explore playful desktop interactions through creative animated software demos.",
-      "tldr": [
-        "Features a desktop tiger named Nala built for a 30-second product demo.",
-        "The character catches mouse pointers and playfully steals words."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6c3fe96712cd",
-      "title": "6 rooms, same question",
-      "url": "https://dev.to/majidzeno/6-rooms-same-question-4kb1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T19:24:14.000Z",
-      "summary": "Back in 2023, ChatGPT was already brilliant, a tool where you can throw any question and find an...",
-      "excerpt": "Back in 2023, ChatGPT was already brilliant, a tool where you can throw any question and find an...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflect on the evolution of AI tools and user interactions since 2023.",
-      "tldr": [
-        "Compares current AI capabilities with the state of ChatGPT in 2023.",
-        "Examines how users query and interact with conversational AI models."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a072ae3aaad0",
-      "title": "What does your sale countdown do when it reaches zero?",
-      "url": "https://dev.to/bedirhandev/what-does-your-sale-countdown-do-when-it-reaches-zero-1ppn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T17:17:30.000Z",
-      "summary": "This is how a lot of sale banners get their deadline: const end = new Date(Date.now() + 24 * 60 *...",
-      "excerpt": "This is how a lot of sale banners get their deadline: const end = new Date(Date.now() + 24 * 60 *...",
-      "score": 3,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ensure sale banners handle expiration gracefully instead of breaking when the timer hits zero.",
-      "tldr": [
-        "Many sale banners calculate deadlines dynamically using simple timestamp additions.",
-        "Highlights the importance of planning what happens when the countdown expires."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0053d8611d4f",
-      "title": "I asked an AI Dieter Rams to review my settings screen. He called it an advertisement",
-      "url": "https://dev.to/romene/i-asked-an-ai-dieter-rams-to-review-my-settings-screen-he-called-it-an-advertisement-3ble",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T17:16:25.000Z",
-      "summary": "Ask an AI to build you a settings screen and the first pass usually works. Every toggle is there....",
-      "excerpt": "Ask an AI to build you a settings screen and the first pass usually works. Every toggle is there....",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "AI-generated UI designs often lean towards flashy ad-like layouts rather than functional, minimalist interfaces.",
-      "tldr": [
-        "AI was asked to review a newly built app settings screen.",
-        "The generated layout was criticized for resembling an advertisement."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fa677a245fcf",
-      "title": "Why the shop floor doesn't use new software: 5 reasons",
-      "url": "https://dev.to/arturas_tichonovas/why-the-shop-floor-doesnt-use-new-software-5-reasons-4lgh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:51:57.000Z",
-      "summary": "Before I started building software, I worked in manufacturing as a machine operator, a foreman and a...",
-      "excerpt": "Before I started building software, I worked in manufacturing as a machine operator, a foreman and a...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understanding shop floor resistance helps product teams build tools that workers will actually adopt.",
-      "tldr": [
-        "Examined five primary reasons manufacturing workers reject new software.",
-        "Insights stem from the author's real experience as a machine operator and foreman."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e80930367f41",
-      "title": "What three months of real live-poll rooms showed: 89% phones, QR beat links 5 to 1",
-      "url": "https://dev.to/aastha_agnihotri/what-three-months-of-real-live-poll-rooms-showed-89-phones-qr-beat-links-5-to-1-4ahg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "summary": "Observed ratios from production live polls and quizzes: mobile share, QR vs typed links, completion, and what response counts really mean.",
-      "excerpt": "Observed ratios from production live polls and quizzes: mobile share, QR vs typed links, completion, and what response counts really mean.",
-      "score": 2,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Real-world engagement metrics show mobile dominance and a 5-to-1 preference for QR codes over typed links.",
-      "tldr": [
-        "Live-poll production data reveals 89% mobile device usage.",
-        "QR codes outperformed typed links by a margin of 5 to 1."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8a74850f21e4",
-      "title": "A stranger tested my app and found the bug I missed",
-      "url": "https://dev.to/abdul_rehman_3fe7afbbdab5/a-stranger-tested-my-app-and-found-the-bug-i-missed-3l36",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T15:34:18.000Z",
-      "summary": "Automated tests are important, but they can't replace watching someone use your app for the first...",
-      "excerpt": "Automated tests are important, but they can't replace watching someone use your app for the first...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Observing real users interact with an application uncovers critical bugs that automated tests routinely miss.",
-      "tldr": [
-        "Automated tests remain essential but cannot replace live user observation.",
-        "A stranger testing the app successfully exposed hidden bugs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "eedecb7937d6",
-      "title": "Smriti (স্ মৃত ি) — Speak once. Hear them forever.",
-      "url": "https://dev.to/egoisticcoder/smriti-smrti-speak-once-hear-them-forever-3ebe",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T13:45:06.000Z",
-      "summary": "Inspiration Families take thousands of photos every year, yet the laughter, recipes, and context ...",
-      "excerpt": "Inspiration Families take thousands of photos every year, yet the laughter, recipes, and context ...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Capturing oral history preserves crucial family voices, recipes, and context that photos miss.",
-      "tldr": [
-        "Families capture thousands of photos but often lose audio context and voices.",
-        "The tool focuses on preserving laughter, recipes, and personal stories."
       ],
       "aiEnriched": true
     }

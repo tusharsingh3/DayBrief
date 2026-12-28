@@ -1,25 +1,385 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "455030856e73",
-    "headline": "Hidden DB Traps: Postgres Locks, Unicode Gotchas, and False Cache Security",
-    "overview": "Today's database insights reveal how seemingly minor technical details—like open transactions during fast Postgres migrations or Unicode normalization mismatches—can trigger unexpected downtime and data bugs. Meanwhile, developers are reminded that a 99% Redis cache hit rate can still mask severe underlying primary database overloads.",
+    "signature": "cfd15665fd6f",
+    "headline": "Hidden Database Pitfalls: From Silent Locks to Unicode Traps",
+    "overview": "Today's database insights focus on hidden performance killers and data integrity traps. Engineers are uncovering how minor query tweaks, Unicode mismatches, and migration oversights can trigger massive production bottlenecks.",
     "keyPoints": [
-      "Open transactions can cause fast Postgres migrations to lock tables and cause severe production downtime.",
-      "A 99% Redis cache hit rate can create a false sense of security while your primary database remains overloaded.",
-      "Unicode normalization differences between client and database can cause duplicate customer accounts.",
-      "Postgres may bypass existing indexes in favor of sequential scans due to stats, predicates, and heap fetches."
+      "Seven PostgreSQL migration lock traps can cause silent production downtime if unaddressed.",
+      "Unicode normalization clashes allowed clients to bypass KYC checks and broke support searches.",
+      "Adding NULLS LAST to a top-rated query caused indexes to be skipped, slowing execution times.",
+      "Deleting a single customer primary key unexpectedly triggered full-table scans on orders."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/thenorthlinestudio/this-migration-takes-3-ms-it-took-the-app-down-for-9-seconds-2151"
+        "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p"
       }
     ],
-    "generatedAt": "2026-12-28T13:23:10.266Z"
+    "generatedAt": "2026-12-28T21:48:15.563Z"
   },
   "items": [
+    {
+      "id": "cf5682d05392",
+      "title": "Devrim GÜNDÜZ: SLES 16.1 and OpenSuSE Leap 16.1 packages are now available",
+      "url": "https://postgr.es/p/9JV",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-28T20:07:00.000Z",
+      "summary": "Added SLES 16.1 and LEAP 16.1 support to PostgreSQL RPM repository: https://zypp.postgresql.org/news/sles-16.1-leap-16.1-packages-available/ Please see https://zypp.postgresql.org…",
+      "excerpt": "Added SLES 16.1 and LEAP 16.1 support to PostgreSQL RPM repository:\n\nhttps://zypp.postgresql.org/news/sles-16.1-leap-16.1-packages-available/\n\nPlease see https://zypp.postgresql.org for installation instructions.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "SLES 16.1 and OpenSuSE Leap 16.1 packages are now available in the PostgreSQL RPM repository.",
+      "tldr": [
+        "Added SLES 16.1 support to PostgreSQL RPM repository.",
+        "Added OpenSuSE Leap 16.1 support to PostgreSQL RPM repository."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ebb02c5d297b",
+      "title": "Why Your Comment Disappears When You Refresh",
+      "url": "https://dev.to/archstack/why-your-comment-disappears-when-you-refresh-2d7b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:41:09.000Z",
+      "summary": "Replication lag in plain words, and how to let users read their own writes.",
+      "excerpt": "Replication lag in plain words, and how to let users read their own writes.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains replication lag in plain words and how to enable users to read their own writes.",
+      "tldr": [
+        "Covers the concept of replication lag.",
+        "Explains how to let users read their own writes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "250c0af38f28",
+      "title": "Building a movie database with country-wise box office data using Wikipedia and Wikidata",
+      "url": "https://dev.to/inbatmi/building-a-movie-database-with-country-wise-box-office-data-using-wikipedia-and-wikidata-1n11",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:11:51.000Z",
+      "summary": "I wanted a quick way to answer questions like \"how much did this film make in India vs the US?\"...",
+      "excerpt": "I wanted a quick way to answer questions like \"how much did this film make in India vs the US?\"...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates building a movie database with country-wise box office data using Wikipedia and Wikidata.",
+      "tldr": [
+        "Builds a movie database using Wikipedia and Wikidata.",
+        "Answers country-specific box office questions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d2ebb6fcc9da",
+      "title": "Never charge twice for one AI job: request keys, one transaction, and refunds that run once",
+      "url": "https://dev.to/coderwenzi/never-charge-twice-for-one-ai-job-request-keys-one-transaction-and-refunds-that-run-once-1i6j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:10:09.000Z",
+      "summary": "A paid AI job should be charged once, even when the user double-clicks, the network drops, or a...",
+      "excerpt": "A paid AI job should be charged once, even when the user double-clicks, the network drops, or a...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ensures paid AI jobs are charged exactly once even during double-clicks or network drops.",
+      "tldr": [
+        "Prevents double-charging for AI jobs during network drops.",
+        "Uses request keys and single transactions for reliable refunds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d10a10b7c5d9",
+      "title": "Deleting one customer can scan your whole orders table",
+      "url": "https://dev.to/bedirhandev/deleting-one-customer-can-scan-your-whole-orders-table-1d45",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:15:50.000Z",
+      "summary": "A customer asks you to delete their account. You run one DELETE, by primary key, on a table with a...",
+      "excerpt": "A customer asks you to delete their account. You run one DELETE, by primary key, on a table with a...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows how deleting a single customer by primary key can unexpectedly scan an entire orders table.",
+      "tldr": [
+        "Deleting a customer can trigger a full table scan on orders.",
+        "Highlights performance pitfalls in seemingly simple delete operations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "22bd66ae700a",
+      "title": "Adding NULLS LAST to my \"top rated\" query made it skip the index and take 330 ms instead of 0.02",
+      "url": "https://dev.to/muhammad_adnan_61b78b9816/adding-nulls-last-to-my-top-rated-query-made-it-skip-the-index-and-take-330-ms-instead-of-002-37cn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:13:33.000Z",
+      "summary": "A \"top rated products\" list, with an index on rating: CREATE INDEX products_rating_idx ON products...",
+      "excerpt": "A \"top rated products\" list, with an index on rating: CREATE INDEX products_rating_idx ON products...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Adding NULLS LAST to a query caused it to skip the index and drastically degrade performance.",
+      "tldr": [
+        "Adding NULLS LAST caused a top-rated query to skip the index.",
+        "Query execution time increased from 0.02ms to 330ms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f54e4c9f2e36",
+      "title": "Practical Architecture for PLC Integration with ERP, MES & Cloud Databases",
+      "url": "https://dev.to/pratikshakale200/practical-architecture-for-plc-integration-with-erp-mes-cloud-databases-69b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:22:58.000Z",
+      "summary": "Manufacturing floors generate real-time operational truth inside Programmable Logic Controllers...",
+      "excerpt": "Manufacturing floors generate real-time operational truth inside Programmable Logic Controllers...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores practical architecture for integrating manufacturing PLCs with ERP, MES, and cloud databases.",
+      "tldr": [
+        "Focuses on real-time operational data from PLCs.",
+        "Integrates manufacturing hardware with cloud databases and ERP systems."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4be827cc9d27",
+      "title": "\"value too long for type character varying(20)\": Postgres won't say which column",
+      "url": "https://dev.to/dudko-dev/value-too-long-for-type-character-varying20-postgres-wont-say-which-column-2foa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:21:24.000Z",
+      "summary": "One query names the column behind Postgres error 22001. Then what widening a varchar costs, measured on PostgreSQL 14, 18 and 19, and what can block it.",
+      "excerpt": "One query names the column behind Postgres error 22001. Then what widening a varchar costs, measured on PostgreSQL 14, 18 and 19, and what can block it.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifies the query revealing Postgres error 22001 and tests the cost of widening varchar columns.",
+      "tldr": [
+        "Finds the specific column behind Postgres error 22001.",
+        "Measures the cost of widening varchar columns across Postgres versions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0218a07a79d1",
+      "title": "Transactions in Axion: When to add them?",
+      "url": "https://dev.to/startupcafe/transactions-in-axion-when-to-add-them-h6k",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:16:29.000Z",
+      "summary": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
+      "excerpt": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
+      "score": 10,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the debate around when to use transactions in Axion databases.",
+      "tldr": [
+        "Discusses when to add transactions in Axion.",
+        "Analyates use cases for and against transaction usage."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a871aee44843",
+      "title": "\"1,399,851 results\" is the most expensive text on your page",
+      "url": "https://dev.to/thenorthlinestudio/1399851-results-is-the-most-expensive-text-on-your-page-4gli",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:13:21.000Z",
+      "summary": "The same Postgres served 15,000 pages a second. We added the little grey number above the table, and it served 75. Here's why counting is so slow, and four ways to stop paying for…",
+      "excerpt": "The same Postgres served 15,000 pages a second. We added the little grey number above the table, and it served 75. Here's why counting is so slow, and four ways to stop paying for it.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how adding a simple count display drastically reduced database throughput.",
+      "tldr": [
+        "A count element dropped page throughput from 15,000 to 75 per second.",
+        "Explains why counting is slow and offers ways to fix it."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "54706d2f67bb",
+      "title": "Jobin Augustine: Logical Failover Slots for Subscriptions a PostgreSQL-Part1-Built-in Features",
+      "url": "https://postgr.es/p/9JU",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-28T15:16:45.000Z",
+      "summary": "Part 1 — PostgreSQL Built-in Features (this post) Part 2 — PostgreSQL cluster managed by Patroni 4.1.5 (latest stable) Part 3 — PostgreSQL cluster managed by Patroni 5.0+ with…",
+      "excerpt": "Part 1 — PostgreSQL Built-in Features (this post)\n\nPart 2 — PostgreSQL cluster managed by Patroni 4.1.5 (latest stable)\n\nPart 3 — PostgreSQL cluster managed by Patroni 5.0+ with manage_synchronized_standby_slots\n\nLogical replication is everywhere today: subscriptions between PostgreSQL clusters, CDC pipelines (Debezium, Kafka Connect), data distribution to reporting databases. Every one of these consumers depends on a logical replication slot that lives on the publisher.\n\nFor years, that slot had a big weakness: it existed only on the primary . Physical standbys did not have it. When the primary failed and a standby was promoted, the new primary had no slot, and every subscriber was left with three options, none of them perfect:\n\nRecreate the slot and resync all tables from scratch (for large databases, hours or days).\n\nRecreate the slot at the current position and accept data loss for everything that happened between the last confirmed position and the failover.\n\nLet the HA tool manage the slot. Patroni was the first to offer a real answer. Since Patroni 2.1 (PostgreSQL 11+), Patroni can copy a logical slot to the replicas, so a slot declared as a permanent slot in Patroni’s dynamic configuration survives a failover. We described this feature when it came out, in How Patroni Addresses the Problem of the Logical Replication Slot Failover in a PostgreSQL Cluster . In short, you declare the slot like this:\n\n# patronictl edit-config slots: sub_orders: type: logical database: postgres plugin: pgoutput\n\nWhat this does: Patroni creates the slot on the leader, keeps a copy on every replica and…",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Part 1 of a series covers built-in features for logical failover slots for subscriptions in PostgreSQL.",
+      "tldr": [
+        "Focuses on PostgreSQL built-in features for logical failover.",
+        "First part of a series covering Patroni cluster management."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ebd7085f2674",
+      "title": "SHRIDHAR KHANAL: Why statement_timeout Can’t Stop a Query Stuck in ClientWrite",
+      "url": "https://postgr.es/p/9JT",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "summary": "What this covers: why a PostgreSQL query waiting on ClientWrite keeps running even after statement_timeout , pg_cancel_backend() , and transaction_timeout , what does end it, and…",
+      "excerpt": "What this covers: why a PostgreSQL query waiting on ClientWrite keeps running even after statement_timeout , pg_cancel_backend() , and transaction_timeout , what does end it, and a Docker test that shows it.\n\nWe set statement_timeout to five minutes so that no query can run longer than that. Then pg_stat_activity shows a query that has been active for three hours, with wait_event set to ClientWrite . We run pg_cancel_backend() on it; the function returns true , and the query keeps running.\n\nThis is not a PostgreSQL bug. The backend is waiting for the client to take its rows, and until it does, the cancel has to wait too. To see why, we first need to know what ClientWrite means.\n\nA query waiting on ClientWrite is stuck sending rows to a client that has stopped reading them.\n\nstatement_timeout , pg_cancel_backend() and transaction_timeout all fire, but take effect only when the client reads again.\n\npg_terminate_backend() ends the stuck query, because a terminate closes the connection.\n\ntcp_user_timeout and PgBouncer’s query_timeout can close such connections without anyone watching.\n\nWhat does ClientWrite mean?\n\nEvery client connection is served by its own server process, called a backend. The backend sends results through a socket, the connection endpoint that the OS manages. The OS keeps a small buffer for that socket on each machine. The backend writes rows into the send buffer on the database server. The server’s OS moves them over the network into the receive buffer on the client machine. The application, such as psql, then reads them out, which frees space for more rows.\n\nNow suppose the…",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains why PostgreSQL statement_timeout fails to stop queries stuck in ClientWrite.",
+      "tldr": [
+        "Analyzes why statement_timeout cannot stop ClientWrite queries.",
+        "Examines limitations of pg_cancel_backend and transaction_timeout."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6c6014f01705",
+      "title": "Spring @Transactional Didn't Roll Back a Checked Exception",
+      "url": "https://dev.to/proofoffix/spring-transactional-didnt-roll-back-a-checked-exception-2p78",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "The card was declined, the exception fired, and the order still committed. Spring's default rollback rule, reproduced in a small Spring Boot app, and the fix with its cost.",
+      "excerpt": "The card was declined, the exception fired, and the order still committed. Spring's default rollback rule, reproduced in a small Spring Boot app, and the fix with its cost.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains why Spring's @Transactional does not roll back on checked exceptions by default.",
+      "tldr": [
+        "Reproduces Spring's default rollback behavior with checked exceptions.",
+        "Provides the fix and outlines its cost in a Spring Boot app."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "69088023d534",
+      "title": "My backups were minus one behind",
+      "url": "https://dev.to/varsha_tolani/my-backups-were-minus-one-behind-1193",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:52:17.000Z",
+      "summary": "`I have a small key-value database that I wrote in C++. One main server takes the writes and two...",
+      "excerpt": "`I have a small key-value database that I wrote in C++. One main server takes the writes and two...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recounts a key-value database backup issue involving a main server and two replicas.",
+      "tldr": [
+        "Involves a custom C++ key-value database.",
+        "Discusses backup synchronization issues between servers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9ead5979364f",
+      "title": "Write SQL Date Ranges Without Losing the Last Event",
+      "url": "https://dev.to/roktim_ashraful/write-sql-date-ranges-without-losing-the-last-event-3gk9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:30:00.000Z",
+      "summary": "Liquid syntax error: 'raw' tag was never closed",
+      "excerpt": "Liquid syntax error: 'raw' tag was never closed",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses writing SQL date ranges without losing the final event.",
+      "tldr": [
+        "Focuses on querying SQL date ranges correctly.",
+        "Addresses common pitfalls involving boundary events."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "eccccda0e52a",
       "title": "Postgres skipped your index? Check these four things in order",
@@ -41,30 +401,6 @@
       "tldr": [
         "Queries that should use indices sometimes execute sequential scans.",
         "A step-by-step checklist helps diagnose why Postgres skips your index."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "adc1910444dc",
-      "title": "A green sitemap job can still skip a published URL",
-      "url": "https://dev.to/perfectwebgroup/a-green-sitemap-job-can-still-skip-a-published-url-2f6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:40:46.000Z",
-      "summary": "Reproduce an offset pagination gap with four rows and two batches.",
-      "excerpt": "Reproduce an offset pagination gap with four rows and two batches.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights pagination gaps in offset-based queries that can cause missing data.",
-      "tldr": [
-        "Demonstrates an offset pagination gap using four rows across two batches.",
-        "Explains why green sitemap jobs can skip published URLs."
       ],
       "aiEnriched": true
     },
@@ -125,7 +461,7 @@
       "publishedAt": "2026-12-28T11:48:22.000Z",
       "summary": "A SQL JOIN combines rows from two tables into one result. The type of JOIN decides which rows you get...",
       "excerpt": "A SQL JOIN combines rows from two tables into one result. The type of JOIN decides which rows you get...",
-      "score": 6,
+      "score": 9,
       "fields": [
         "databases"
       ],
@@ -142,30 +478,6 @@
       "aiEnriched": true
     },
     {
-      "id": "463708e8f633",
-      "title": "pgx 5.14 adds a host name check to verify-ca and changes LoadTypes",
-      "url": "https://dev.to/importstatic/pgx-514-adds-a-host-name-check-to-verify-ca-and-changes-loadtypes-2pgb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:35:39.000Z",
-      "summary": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
-      "excerpt": "Originally published on ImportStatic. If a Go service connects to PostgreSQL through pgx with...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Version 5.14 of pgx introduces important security updates and type loading changes for Go apps.",
-      "tldr": [
-        "Adds a host name check to verify-ca for secure PostgreSQL connections.",
-        "Includes modifications to LoadTypes in the Go driver."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "4469d43a843d",
       "title": "MongoDB Vector Search Tutorial with AI Embedding Providers",
       "url": "https://dev.to/visualeaf/mongodb-vector-search-tutorial-with-ai-embedding-providers-4g86",
@@ -173,7 +485,7 @@
       "publishedAt": "2026-12-28T11:10:40.000Z",
       "summary": "A customer writes, “I paid twice.” Your support database has tickets titled “Extra card payment with...",
       "excerpt": "A customer writes, “I paid twice.” Your support database has tickets titled “Extra card payment with...",
-      "score": 3,
+      "score": 4,
       "fields": [
         "databases"
       ],
@@ -197,7 +509,7 @@
       "publishedAt": "2026-12-28T10:51:18.000Z",
       "summary": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it,…",
       "excerpt": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it, normalized at the edge, and cleaned up 212 duplicate accounts.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "databases"
       ],
@@ -310,14 +622,14 @@
       "aiEnriched": true
     },
     {
-      "id": "c9ee0a0b4252",
-      "title": "Half A Year Back From The Archive",
-      "url": "https://dev.to/anton_brilliantov/half-a-year-back-from-the-archive-3109",
+      "id": "8b42bfb4ba46",
+      "title": "Writing an Agent Spec: Goals, Limits and Stop Conditions",
+      "url": "https://dev.to/botsailorofficial/writing-an-agent-spec-goals-limits-and-stop-conditions-p99",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:29:02.000Z",
-      "summary": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with…",
-      "excerpt": "A change lost half a year of payload of one source. I restored the backup into a separate schema, built the task list myself, and the data was poured back by tasks: a queue with statuses, a copy into the receiver in one transaction, an insert that does not duplicate. The first attempt through the application collected twenty-one review points; the second was a one-off branch from a tag that must never be merged.",
-      "score": 0,
+      "publishedAt": "2026-12-28T06:21:36.000Z",
+      "summary": "Introduction A customer asks about a product on Instagram, pays through WhatsApp, then...",
+      "excerpt": "Introduction A customer asks about a product on Instagram, pays through WhatsApp, then...",
+      "score": 2,
       "fields": [
         "databases"
       ],
@@ -326,58 +638,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Shares a practical real-world data recovery story using isolated database backups and task queues.",
+      "whyItMatters": "Covers writing agent specs with clear goals, limits, and stop conditions for workflows.",
       "tldr": [
-        "Restored a lost half-year data payload from a backup into a separate schema.",
-        "Used a custom task queue to successfully pour the data back."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a799b0ad3413",
-      "title": "How to Know When a Business Has Outgrown Spreadsheets",
-      "url": "https://dev.to/mindsols/how-to-know-when-a-business-has-outgrown-spreadsheets-e7k",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:02:12.000Z",
-      "summary": "Spreadsheets are one of the best pieces of software ever built. Almost every small business starts on...",
-      "excerpt": "Spreadsheets are one of the best pieces of software ever built. Almost every small business starts on...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Recognize the operational tipping points when growing businesses must transition away from using spreadsheets.",
-      "tldr": [
-        "Spreadsheets are foundational tools for nearly all early-stage small businesses.",
-        "Explores indicators that show when a business has outgrown spreadsheet workflows."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e0d14c10b7cf",
-      "title": "Your migration passes on an empty database. Replay it on a copy of production",
-      "url": "https://dev.to/julesrobineau/your-migration-passes-on-an-empty-database-replay-it-on-a-copy-of-production-2f51",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:03:00.000Z",
-      "summary": "CI tests your SQL on an empty database. Four ordinary migrations pass there, three fail on a filled one and the fourth blocks the table.",
-      "excerpt": "CI tests your SQL on an empty database. Four ordinary migrations pass there, three fail on a filled one and the fourth blocks the table.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reminds developers that empty-database CI tests fail to catch migration locking and failure issues.",
-      "tldr": [
-        "Migrations passing on empty databases can fail or block tables on filled data.",
-        "Recommends replaying migrations on production database copies during CI."
+        "Details how to write an agent specification.",
+        "Defines goals, limits, and stop conditions."
       ],
       "aiEnriched": true
     },
@@ -485,7 +749,7 @@
       "publishedAt": "2026-12-28T03:00:00.000Z",
       "summary": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager…",
       "excerpt": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager loading is the wrong fix.",
-      "score": 0,
+      "score": 1,
       "fields": [
         "databases"
       ],
@@ -498,6 +762,30 @@
       "tldr": [
         "A single page rendering 100 rows generated 201 individual database queries.",
         "Explains how lazy loading hides the N+1 problem and when to use eager loading."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e57602e6f65c",
+      "title": "Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci",
+      "url": "https://postgr.es/p/9JW",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already…",
+      "excerpt": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already has.\n\nIn the lab, PostgreSQL behind a SQL proxy rejected the duplicate too. The Python driver raised the same exception and returned the same numeric code. But the field that held ORA-00001 was empty . An application checking that string would have missed the duplicate.\n\nThat’s what to look for when someone offers to move an Oracle application without rewriting it. Which parts of the conversation with the database have to stay exactly the same?\n\nTwo ways to keep the SQL\n\nA runtime SQL proxy sits between the application and PostgreSQL. It receives a query while the application is running, translates it and sends the result or error back. The two products below differ before the first query arrives.\n\nOne request: read invoice 1. Follow either path from top to bottom. Application Send Oracle SQL with a bound invoice number.\n\nReplace the driver or client library on the documented path.\n\nGateway: accept Oracle SQL through a PostgreSQL-facing client interface.\n\nTranslate the statement for PostgreSQL.\n\nKeep the Oracle Thin driver. Change the connection endpoint.\n\nProxy: accept the Oracle wire protocol (TNS/TTC).\n\nTranslate the statement for PostgreSQL with orafce installed.\n\nPostgreSQL reads the row. The result travels back through the proxy. The application should see 125.50 and “open”.\n\nConverting SQL in source control changes the application once. A proxy stays on the request path. A database extension such as orafce supplies…",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores migrating from Oracle to PostgreSQL without a full rewrite using Liberatii and DbSaci.",
+      "tldr": [
+        "Discusses migrating from Oracle to PostgreSQL without a rewrite.",
+        "Highlights tools like Liberatii and DbSaci."
       ],
       "aiEnriched": true
     },
@@ -522,6 +810,30 @@
       "tldr": [
         "Companies planning to leave Oracle face wide variance in migration duration estimates.",
         "Explores how to build a structured Oracle-to-PostgreSQL migration practice on Azure."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1a8acfa4e986",
+      "title": "Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst",
+      "url": "https://postgr.es/p/9JX",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "summary": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether…",
+      "excerpt": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether every application needs a server that large.\n\nTo see why, start with a smaller example from Azure Catalyst. Five Oracle instances. All five are Ready with conditions . Now look above the chart: Discovery success: 20% . Only one instance supplied database-level data. Start with that one.\n\nThe Azure Portal screenshots and figures come from Microsoft Learn’s Oracle assessment example , not a run in my lab. The 20-server budget is a separate planning scenario, not a recommendation from that report. Select any screenshot to see it at full size.\n\nWhat the partner offers for free\n\nOne application, one conversation with its owner and a DBA, one page with a decision. Use an existing report. The customer can share the screen; you don’t need a copy of the database or a password.\n\nIf the customer has no report, agree separately who will set up discovery, check licensing and collect data. The word free describes the partner’s first review . It doesn’t promise free infrastructure, a conversion trial or a migration quote.\n\nDownload the editable one-page Word template or skip to the completed example .\n\nHow to get the report\n\nAzure Catalyst documentation still uses the name Azure Migrate for these steps. The Oracle assessment is in preview and evaluates standalone Oracle databases. Finding an instance in a cluster doesn’t establish that the assessment covers the cluster.\n\nFor an on-premises database, record the Oracle version and e…",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Evaluates the cost of running PostgreSQL on Azure using the Azure Catalyst assessment tool.",
+      "tldr": [
+        "Offers a free Oracle to PostgreSQL assessment with Azure Catalyst.",
+        "Calculates projected infrastructure costs for production servers."
       ],
       "aiEnriched": true
     },
@@ -594,198 +906,6 @@
       "tldr": [
         "Allows Claude Code to inspect failed database operations without sharing root passwords.",
         "Originally published on nuclr.dev to improve developer debugging workflows."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "95dbe8d346c2",
-      "title": "Why a 99% Redis Cache Hit Rate Can Hide an Overloaded Database",
-      "url": "https://dev.to/najeebullah/why-a-99-redis-cache-hit-rate-can-hide-an-overloaded-database-3gbn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T20:01:38.000Z",
-      "summary": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
-      "excerpt": "A checkout dashboard shows a 99% Redis hit rate. The database is at capacity. Which number would you...",
-      "score": 8,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A high Redis cache hit rate can create a false sense of security while leaving your primary database completely overloaded.",
-      "tldr": [
-        "A checkout dashboard displaying a 99% Redis hit rate can still leave the underlying database at full capacity.",
-        "Highlights the discrepancy between cache metrics and actual database load limits."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d92ae062911",
-      "title": "ORA-08103: The Report Died Halfway Through. Nothing Was Dropped.",
-      "url": "https://dev.to/uptimearchitect/ora-08103-the-report-died-halfway-through-nothing-was-dropped-1nie",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T18:22:16.000Z",
-      "summary": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and…",
-      "excerpt": "What ORA-08103 'object no longer exists' really means, measured on Oracle Database Free 26ai with a query paused mid-scan while another session ran DDL: TRUNCATE, MOVE ONLINE and partition maintenance fail the reader when it goes back to the extent map, a reader can return every old row of a table that is already empty, an index survives REBUILD ONLINE only until its space is reused, and SHRINK SPACE raises ORA-10632, which WHEN OTHERS doesn't catch. Nothing is corrupt. With a lab that proves each step.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the root cause of the ORA-08103 error during concurrent DDL and query operations on Oracle 26ai.",
-      "tldr": [
-        "Investigates the ORA-08103 'object no longer exists' error in Oracle Database Free 26ai.",
-        "Tests mid-scan query behavior while running DDL commands like TRUNCATE and MOVE ONLINE."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "31d97e007fd8",
-      "title": "This migration takes 3 ms. It took the app down for 9 seconds",
-      "url": "https://dev.to/thenorthlinestudio/this-migration-takes-3-ms-it-took-the-app-down-for-9-seconds-2151",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T17:12:10.000Z",
-      "summary": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one…",
-      "excerpt": "Adding a column in Postgres is instant. Unless someone left a transaction open. We broke a table under live traffic on purpose, timed 12 common migrations, and found the one setting that would have saved us.",
-      "score": 10,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights how open transactions can cause fast Postgres schema migrations to lock tables and cause downtime.",
-      "tldr": [
-        "Adding a Postgres column is instant unless an open transaction blocks it.",
-        "Testing 12 common migrations under live traffic revealed unexpected downtime risks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "184ce3cca9dd",
-      "title": "Deleting a User Is 14 Deletes and a Lie You Tell Backups 🗑️",
-      "url": "https://dev.to/aheadkit/deleting-a-user-is-14-deletes-and-a-lie-you-tell-backups-2f6b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "summary": "One hypothetical deletion request, followed from the button to the backups. Foreign keys, soft delete leaks, anonymisation, tombstones, and how to prove the job actually finished.",
-      "excerpt": "One hypothetical deletion request, followed from the button to the backups. Foreign keys, soft delete leaks, anonymisation, tombstones, and how to prove the job actually finished.",
-      "score": 8,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines the hidden complexity of user data deletion across foreign keys, soft deletes, and backups.",
-      "tldr": [
-        "Analyzes a single deletion request from UI button down to the database backups.",
-        "Covers foreign keys, soft delete leaks, anonymisation, and tombstones."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5637d2c772a5",
-      "title": "Two orders, one credit limit: the race in \"buy now, pay in 30 days\"",
-      "url": "https://dev.to/storeflux/two-orders-one-credit-limit-the-race-in-buy-now-pay-in-30-days-4h65",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T15:58:46.000Z",
-      "summary": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
-      "excerpt": "Wholesale buyers often don't pay at checkout. They order on terms (\"net 30\") up to a credit limit....",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses race conditions in net-30 wholesale ordering systems when enforcing credit limits.",
-      "tldr": [
-        "Explores concurrency challenges in 'buy now, pay in 30 days' wholesale models.",
-        "Examines managing credit limits when multiple orders are placed simultaneously."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9c87e3355a4e",
-      "title": "Replacing DuckDB-WASM's Parquet extension with hyparquet for an offline CSP app",
-      "url": "https://dev.to/ilque/replacing-duckdb-wasms-parquet-extension-with-hyparquet-for-an-offline-csp-app-4gib",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T14:30:06.000Z",
-      "summary": "A lot of browser-based developer tools claim to be \"local-first\" or \"zero-upload.\" Open Chrome...",
-      "excerpt": "A lot of browser-based developer tools claim to be \"local-first\" or \"zero-upload.\" Open Chrome...",
-      "score": 2,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details the replacement of DuckDB-WASM's Parquet extension with hyparquet for offline CSP apps.",
-      "tldr": [
-        "Replaces the Parquet extension in DuckDB-WASM with hyparquet.",
-        "Aims to improve local-first, zero-upload developer tools in the browser."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "215e5255167a",
-      "title": "Which PostgreSQL index type do you need? A map of the six built-in types",
-      "url": "https://dev.to/mehmetakar/which-postgresql-index-type-do-you-need-a-map-of-the-six-built-in-types-1og5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T13:44:45.000Z",
-      "summary": "Most people who search for \"postgres index types\" already have a query that is slow, and they want to...",
-      "excerpt": "Most people who search for \"postgres index types\" already have a query that is slow, and they want to...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a comprehensive guide to choosing the right index type among PostgreSQL's six built-in options.",
-      "tldr": [
-        "Maps out the six built-in PostgreSQL index types for developers.",
-        "Helps diagnose slow queries to determine the appropriate index selection."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4cb99f7c5589",
-      "title": "Your Index Exists. Postgres Looked at It and Said No 🗄️",
-      "url": "https://dev.to/aheadkit/your-index-exists-postgres-looked-at-it-and-said-no-28i6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T13:30:00.000Z",
-      "summary": "A seq scan with a perfectly good index nearby is usually a clue, not a bug. A clinic for selectivity, stale stats, mismatched predicates, composite order, and Heap Fetches.",
-      "excerpt": "A seq scan with a perfectly good index nearby is usually a clue, not a bug. A clinic for selectivity, stale stats, mismatched predicates, composite order, and Heap Fetches.",
-      "score": 8,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains why PostgreSQL chooses sequential scans over available indexes due to stats, predicates, and heap fetches.",
-      "tldr": [
-        "Examines why Postgres might bypass a valid index in favor of a sequential scan.",
-        "Diagnoses selectivity, stale statistics, mismatched predicates, and heap fetches."
       ],
       "aiEnriched": true
     }

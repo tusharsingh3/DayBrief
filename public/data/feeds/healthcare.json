@@ -1,20 +1,20 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-28T13:22:04.267Z",
+  "updatedAt": "2026-12-28T21:47:41.922Z",
   "brief": {
-    "signature": "30efdd8fd3e2",
-    "headline": "Global Outbreaks, Policy Hurdles, and Longevity Hype Dominate Healthcare",
-    "overview": "Today's healthcare landscape is defined by critical public health crises and sweeping policy shifts. Congo's confirmed Ebola cases have surpassed 14,000, while systemic policy bottlenecks continue to hinder HIV prevention efforts. Meanwhile, researchers weigh the anti-aging potential of GLP-1s against mounting clinical caution.",
+    "signature": "ddbf3a8f2f74",
+    "headline": "Healthcare Dilemmas: From ICE Fear in Clinics to the GLP-1 Longevity Hype",
+    "overview": "Today's healthcare landscape reveals deep systemic and policy strains, from clinicians facing distress over ICE-related patient fears to outdated regulations hindering HIV prevention. Meanwhile, researchers debate whether blockbuster GLP-1 drugs can truly deliver on longevity promises as new privacy and digital health trends emerge.",
     "keyPoints": [
-      "Confirmed Ebola cases in Congo have officially surpassed 14,000 amid mounting fatalities.",
-      "Researchers are investigating whether popular GLP-1 metabolic drugs could double as longevity treatments.",
-      "Outdated American health policies are reportedly obstructing access to crucial HIV prevention tools.",
-      "California is set to expand genetic privacy protections against life and disability insurance on Jan. 1."
+      "Doctors report secondary psychological distress attempting to treat immigrant patients fearful of ICE.",
+      "Researchers investigate whether popular metabolic GLP-1 drugs can double as anti-aging treatments.",
+      "Critics argue outdated American health policies are holding back crucial HIV prevention tools.",
+      "California is set to extend genetic privacy protections against life and disability insurance on Jan. 1."
     ],
     "sources": [
       {
         "name": "NPR Health",
-        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
       },
       {
         "name": "STAT News",
@@ -25,9 +25,34 @@
         "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-28T13:25:06.110Z"
+    "generatedAt": "2026-12-28T21:50:15.650Z"
   },
   "items": [
+    {
+      "id": "f7d43cd77201",
+      "title": "I travelled six hours a day to watch my husband die",
+      "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-28T21:34:45.000Z",
+      "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "excerpt": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Highlights systemic gaps in rural end-of-life care availability.",
+      "tldr": [
+        "Eileen Jones traveled six hours daily for her husband's care.",
+        "She cites a lack of local rural hospital care as the primary issue."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "49a2bc67737e",
       "title": "Grant for charity's pen pal befriending service",
@@ -361,30 +386,6 @@
       "tldr": [
         "Yoganshi Bhatt traveled to India for medical treatment.",
         "She is seeking care at a hospital specializing in women's health."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5a3b93d83b4f",
-      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "source": "NPR Health",
-      "publishedAt": "2026-12-27T19:07:38.000Z",
-      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.\n\n(Image credit: Dieudonne Dirole)",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The escalating Ebola outbreak in Congo continues to record mounting fatalities.",
-      "tldr": [
-        "Confirmed Ebola cases in Congo have topped 14,000.",
-        "The Health Ministry reported 7,066 deaths since May."
       ],
       "aiEnriched": true
     }
