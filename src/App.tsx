@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Bookmark,
   Check,
@@ -17,6 +17,7 @@ import { BriefCard, type BriefOption } from './components/BriefCard';
 import { FieldPickerModal } from './components/FieldPickerModal';
 import { PriorityBadge } from './components/PriorityBadge';
 import { SourceHealthModal } from './components/SourceHealthModal';
+import { SponsorCard, type SponsorItem } from './components/SponsorCard';
 import type { Article, FieldBrief, FieldFeed, MetaData, SortMode } from './types';
 import {
   formatRelativeTime,
@@ -68,6 +69,7 @@ export function App() {
   );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [copiedShare, setCopiedShare] = useState(false);
+  const [sponsors, setSponsors] = useState<SponsorItem[]>([]);
   const [dark, setDark] = useState<boolean>(() => {
     const stored = loadJsonStorage<string | null>(STORAGE_THEME, null);
     if (stored === 'dark') return true;
@@ -118,6 +120,11 @@ export function App() {
         setError(err instanceof Error ? err.message : 'Unable to load feeds');
         setLoading(false);
       });
+
+    fetch('/sponsors.json')
+      .then((res) => (res.ok ? (res.json() as Promise<SponsorItem[]>) : []))
+      .then((items) => setSponsors(Array.isArray(items) ? items : []))
+      .catch(() => setSponsors([]));
   }, []);
 
   useEffect(() => {
@@ -413,6 +420,18 @@ export function App() {
     return list;
   }, [savedOnly, activeFilterField, selectedFields, briefs, fieldMap]);
 
+  const activeSponsor = useMemo(() => {
+    if (savedOnly) return null;
+    return sponsors.find((s) => {
+      if (!s.active) return false;
+      if (!s.fields || s.fields.length === 0) return true;
+      if (activeFilterField !== 'all' && activeFilterField !== 'custom') {
+        return s.fields.includes(activeFilterField);
+      }
+      return s.fields.some((f) => selectedFields.includes(f));
+    }) ?? null;
+  }, [savedOnly, sponsors, activeFilterField, selectedFields]);
+
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
       <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-stone-50/90 backdrop-blur-md dark:border-stone-800/80 dark:bg-stone-950/90">
@@ -673,8 +692,8 @@ export function App() {
               const isSaved = savedSet.has(item.id);
               const isFocused = idx === focusedIndex;
               return (
+                <Fragment key={item.id}>
                 <li
-                  key={item.id}
                   ref={(el) => {
                     itemRefs.current[idx] = el;
                   }}
@@ -784,6 +803,10 @@ export function App() {
                     </div>
                   </div>
                 </li>
+                {activeSponsor && idx === Math.min(3, articles.length - 1) && (
+                  <SponsorCard sponsor={activeSponsor} />
+                )}
+                </Fragment>
               );
             })}
           </ol>

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "example-slot",
+    "active": false,
+    "label": "Your Product Here",
+    "title": "Reach developers reading the daily brief",
+    "description": "One clean, static sponsor card per feed. No tracking scripts, no popups.",
+    "url": "https://github.com/tusharsingh3/DayBrief",
+    "cta": "Learn more",
+    "fields": []
+  }
+]
