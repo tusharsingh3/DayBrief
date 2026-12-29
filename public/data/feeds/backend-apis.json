@@ -1,25 +1,437 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "af878f28bf86",
-    "headline": "OpenSSH 10.7 Drops as Critical RSA Flaws Hit Passport Infrastructure",
-    "overview": "Backend security takes center stage today with the release of OpenSSH 10.7 alongside alarming discoveries of insecure RSA keys in official passport-issuing certificates. Meanwhile, database and systems engineers are optimizing workflows with deep dives into SQLite data integrity configurations and parallel algorithmic processing.",
+    "signature": "9162fe9a984f",
+    "headline": "Backend & API Brief: Critical Security Flaws and Data Integrity Pitfalls",
+    "overview": "Today's backend landscape highlights severe data integrity and security risks, from double-charging bugs caused by failed idempotency to critical SSRF vectors in Go and Unicode KYC bypasses. Meanwhile, foundational shifts emerge as Linux man-pages face a funding crisis and the historic Morris Worm source code is recovered after 38 years.",
     "keyPoints": [
-      "OpenSSH 10.7 arrives, bringing vital updates and features for secure remote infrastructure administration.",
-      "Security researchers uncover vulnerable RSA keys within official Chinese passport-issuing certificates.",
-      "New technical guides examine how to safely configure SQLite with synchronous=NORMAL without risking data loss.",
-      "Developers explore performance gains by shifting from sequential to parallel maximum subarray sum computations."
+      "Improper idempotency handling led to severe double-charging risks when server responses were lost.",
+      "Go applications face critical SSRF vulnerabilities unless validation targets dialed IPs instead of URLs.",
+      "Unicode normalization mismatches allowed duplicate accounts to bypass KYC verification checks.",
+      "Linux man-pages are currently unmaintained due to a persistent funding deficit."
     ],
     "sources": [
       {
+        "name": "Dev.to",
+        "url": "https://dev.to/commitpath/i-retried-one-payment-of-100-with-the-same-idempotency-key-the-customer-paid-2000-19bk"
+      },
+      {
         "name": "Lobsters",
-        "url": "https://www.openssh.org/releasenotes.html"
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
       }
     ],
-    "generatedAt": "2026-12-28T21:48:08.527Z"
+    "generatedAt": "2026-12-29T04:04:45.161Z"
   },
   "items": [
+    {
+      "id": "c607ba8a9b82",
+      "title": "The refund that rolled itself back",
+      "url": "https://dev.to/abdulahmed_dev/the-refund-that-rolled-itself-back-120l",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:39:11.000Z",
+      "summary": "I was re-reading the billing code in one of my own projects, a service that sells AI video, image and...",
+      "excerpt": "I was re-reading the billing code in one of my own projects, a service that sells AI video, image and...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines billing logic flaws and edge cases in projects selling digital AI media services.",
+      "tldr": [
+        "Re-evaluated billing code implementation details for AI video and image services.",
+        "Explores unexpected behaviors in refund processing logic."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "447d1f3a6016",
+      "title": "Why Max Compression Is a Mistake in Real-Time Systems: Brotli vs. Gzip in Practice",
+      "url": "https://dev.to/otavioemanoel/why-max-compression-is-a-mistake-in-real-time-systems-brotli-vs-gzip-in-practice-38n2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:06:33.000Z",
+      "summary": "If you operate high-frequency WebSocket or streaming services, you already know the pattern:...",
+      "excerpt": "If you operate high-frequency WebSocket or streaming services, you already know the pattern:...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares Brotli and Gzip compression performance trade-offs in real-time WebSocket systems.",
+      "tldr": [
+        "Max compression can negatively impact real-time streaming architectures.",
+        "Analyzes practical differences between Brotli and Gzip under high-frequency loads."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "22a7517c40d7",
+      "title": "Connection Pooling: لماذا تنفد اتصالات قاعدة البيانات في تطبيقك",
+      "url": "https://dev.to/abdeldjalilchougui/connection-pooling-lmdh-tnfd-tslt-qd-lbynt-fy-ttbyqk-435c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:05:17.000Z",
+      "summary": "لماذا يفشل فتح اتصال جديد بقاعدة البيانات لكل طلب تحت الضغط، وكيف يحل الـ connection pool المشكلة، وكيف تضبط حجمه دون أن تنفد الاتصالات.",
+      "excerpt": "لماذا يفشل فتح اتصال جديد بقاعدة البيانات لكل طلب تحت الضغط، وكيف يحل الـ connection pool المشكلة، وكيف تضبط حجمه دون أن تنفد الاتصالات.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how connection pooling prevents database exhaustion under high traffic loads.",
+      "tldr": [
+        "Opening a new database connection per request fails under heavy traffic.",
+        "Details how connection pools resolve this and how to configure optimal sizing."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3222956589fe",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-29T02:54:04.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The original source code of the historic Morris Worm has been recovered after 38 years.",
+      "tldr": [
+        "Original source code of the Morris Worm recovered after nearly four decades.",
+        "Provides a rare look into early computer security history."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "50ce8baab4b0",
+      "title": "`threading.local` Is Not Request-Local: Why a Thread Pool Leaks One User Into the Next Request",
+      "url": "https://dev.to/fluyliu/threadinglocal-is-not-request-local-why-a-thread-pool-leaks-one-user-into-the-next-request-518o",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:49:26.000Z",
+      "summary": "There is a subtle bug waiting in code that stores request data in threading.local. On the surface,...",
+      "excerpt": "There is a subtle bug waiting in code that stores request data in threading.local. On the surface,...",
+      "score": 2,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how threading.local leaks user context across requests in thread pools.",
+      "tldr": [
+        "threading.local is not request-local when used with thread pools.",
+        "Can cause critical data leaks where one user's state spills into subsequent requests."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "dd784e9891c5",
+      "title": "Writing an SSE server from scratch: A contextual introduction to nio4r",
+      "url": "https://dev.to/luizfilipecosta/writing-an-sse-server-from-scratch-a-contextual-introduction-to-nio4r-4bi2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:10:33.000Z",
+      "summary": "I was just looking for a reason to understand better NIO4R. I found this Ruby gem when I was reading...",
+      "excerpt": "I was just looking for a reason to understand better NIO4R. I found this Ruby gem when I was reading...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores building an SSE server from scratch to understand the nio4r Ruby gem.",
+      "tldr": [
+        "Walks through writing a Server-Sent Events server from scratch.",
+        "Provides a contextual introduction to using the nio4r library in Ruby."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7a798d85aee4",
+      "title": "Three GCS Bucket Errors That Caught Us Off Guard (PAP 412, UBLA 400, and CORS 200)",
+      "url": "https://dev.to/ccman82/three-gcs-bucket-errors-that-caught-us-off-guard-pap-412-ubla-400-and-cors-200-1j2n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:09:33.000Z",
+      "summary": "If you manage Google Cloud Storage buckets across several teams, sooner or later someone pings you...",
+      "excerpt": "If you manage Google Cloud Storage buckets across several teams, sooner or later someone pings you...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides troubleshooting solutions for common Google Cloud Storage bucket configuration errors.",
+      "tldr": [
+        "Addresses specific GCS bucket errors including PAP 412, UBLA 400, and CORS 200.",
+        "Helps multi-team cloud environments resolve storage policy conflicts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f76234abac8e",
+      "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+      "url": "https://blog.magnolia-ca.eu/signer",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-29T02:09:25.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses using Merkle trees as a cryptographic final line of defense.",
+      "tldr": [
+        "Explores practical applications of Merkle trees for data integrity verification.",
+        "Poses a technical challenge for secure system architectures."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3956d4123d4b",
+      "title": "Why Transactional Emails Go to Spam: Bounces, Complaints and Suppression Lists",
+      "url": "https://dev.to/pangeran888/why-transactional-emails-go-to-spam-bounces-complaints-and-suppression-lists-3c88",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:00:00.000Z",
+      "summary": "Why transactional emails land in spam, how hard bounces and complaints hurt deliverability, and how to build a suppression list that works.",
+      "excerpt": "Why transactional emails land in spam, how hard bounces and complaints hurt deliverability, and how to build a suppression list that works.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains email deliverability pitfalls like hard bounces, complaints, and suppression lists.",
+      "tldr": [
+        "Examines why transactional emails incorrectly land in spam folders.",
+        "Outlines the importance of handling hard bounces and building suppression lists."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b76f4a1e6678",
+      "title": "Effective ML Revisited (2011)",
+      "url": "https://blog.janestreet.com/effective-ml-revisited",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-29T01:42:21.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Revisits foundational machine learning engineering practices from 2011.",
+      "tldr": [
+        "Re-examines legacy principles and strategies for effective machine learning.",
+        "Offers a retrospective look at older industry approaches."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "09ad1b2030b1",
+      "title": "E-Commerce Promotion Engines: Coupon Rules, Stacking Limits, Flash Sales, and Price Consistency",
+      "url": "https://dev.to/_64d22c63e58edaafb5671/e-commerce-promotion-engines-coupon-rules-stacking-limits-flash-sales-and-price-consistency-95g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:24:48.000Z",
+      "summary": "Promotions become complicated when an online store combines item discounts, category coupons, member...",
+      "excerpt": "Promotions become complicated when an online store combines item discounts, category coupons, member...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines complex architectural logic for e-commerce promotion and coupon stacking engines.",
+      "tldr": [
+        "Explores coupon rules, stacking limits, and flash sales in e-commerce.",
+        "Addresses maintaining price consistency when combining multiple discounts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a98c0b855c91",
+      "title": "Freight Exception Management: Delay Alerts, Damage Claims, Proof of Delivery, and Carrier Disputes",
+      "url": "https://dev.to/_64d22c63e58edaafb5671/freight-exception-management-delay-alerts-damage-claims-proof-of-delivery-and-carrier-disputes-58ko",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:24:22.000Z",
+      "summary": "Even a well-planned freight movement can encounter trouble. A truck misses a delivery window, cartons...",
+      "excerpt": "Even a well-planned freight movement can encounter trouble. A truck misses a delivery window, cartons...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines backend workflows for managing freight exceptions, delay alerts, and carrier disputes.",
+      "tldr": [
+        "Covers handling missed delivery windows and damaged cargo claims.",
+        "Explores system requirements for proof of delivery and carrier disputes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3fe02b89e9b2",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-29T01:08:58.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Linux man-pages lack maintenance due to an ongoing funding deficit.",
+      "tldr": [
+        "Linux man-pages are no longer actively maintained.",
+        "The stoppage is attributed to a lack of proper funding."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "533bebc2e32a",
+      "title": "CQRS Explained: separate models for writing and reading",
+      "url": "https://dev.to/abdeldjalilchougui/cqrs-explained-separate-models-for-writing-and-reading-2jga",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:35:10.000Z",
+      "summary": "How Command Query Responsibility Segregation splits the write model from the read model, from simple in-code separation to separate stores.",
+      "excerpt": "How Command Query Responsibility Segregation splits the write model from the read model, from simple in-code separation to separate stores.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Breaks down Command Query Responsibility Segregation (CQRS) architectural patterns.",
+      "tldr": [
+        "Explains how CQRS separates write models from read models.",
+        "Ranges from simple in-code separation to entirely separate data stores."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f2045e9afba3",
+      "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "url": "https://arxiv.org/abs/2612.17672",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-29T00:19:08.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces ReFlex, a tool for verifying real-world distributed systems in Rust using refinement.",
+      "tldr": [
+        "Focuses on verifying real-world distributed systems using Rust.",
+        "Leverages refinement techniques for enhanced system correctness."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "001516e8d48d",
+      "title": "New Faster Captcha: Sentinel",
+      "url": "https://dev.to/modernmakers/new-faster-captcha-sentinel-2a8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T21:53:28.000Z",
+      "summary": "AI builders like Lovable, Bolt, Replit and v0 can get a sign-up form live in minutes. That form is...",
+      "excerpt": "AI builders like Lovable, Bolt, Replit and v0 can get a sign-up form live in minutes. That form is...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents Sentinel, a faster captcha designed to secure rapid AI-generated signup forms.",
+      "tldr": [
+        "Targeted at fast AI deployment tools like Lovable, Bolt, and Replit.",
+        "Aims to secure quick sign-up forms without hurting user experience."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f1e6530c1d8a",
+      "title": "Building Retry-Safe Receipt Ingestion with SHA-256 and PostgreSQL",
+      "url": "https://dev.to/abdulrazzaq27/building-retry-safe-receipt-ingestion-with-sha-256-and-postgresql-192m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T21:24:56.000Z",
+      "summary": "How SPARK combines content hashing, PostgreSQL uniqueness constraints, durable background jobs and transactional checkpoints to prevent duplicate financial records.",
+      "excerpt": "How SPARK combines content hashing, PostgreSQL uniqueness constraints, durable background jobs and transactional checkpoints to prevent duplicate financial records.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how to build duplicate-resistant receipt ingestion using PostgreSQL and content hashing.",
+      "tldr": [
+        "Combines content hashing with PostgreSQL uniqueness constraints.",
+        "Uses durable background jobs and transactional checkpoints to prevent duplicates."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "4cec0e4182fd",
       "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
@@ -45,13 +457,13 @@
       "aiEnriched": true
     },
     {
-      "id": "724a1b6f347e",
-      "title": "SQLite with synchronous=NORMAL, without losing data",
-      "url": "https://obeli.sk/blog/group-fsync",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-28T19:31:29.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
+      "id": "e8ce844d046e",
+      "title": "Why I Built a Receive-Only OTP API with Long-Polling and $0 Idle Inboxes",
+      "url": "https://dev.to/otp_hook/why-i-built-a-receive-only-otp-api-with-long-polling-and-0-idle-inboxes-41np",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:13:25.000Z",
+      "summary": "In end-to-end test suites, signup flows, and automated verification pipelines, paying a fixed monthly...",
+      "excerpt": "In end-to-end test suites, signup flows, and automated verification pipelines, paying a fixed monthly...",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -61,10 +473,82 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Examines how to safely configure SQLite with synchronous=NORMAL without sacrificing data integrity.",
+      "whyItMatters": "Explains building a cost-effective receive-only OTP API using long-polling.",
       "tldr": [
-        "Focuses on SQLite database configuration settings.",
-        "Analyzes data safety risks under synchronous=NORMAL."
+        "Designed for test suites, signup flows, and automated verification pipelines.",
+        "Achieves zero idle inbox costs using long-polling techniques."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5dc31fdb0970",
+      "title": "What really happens when you tap your card, end to end",
+      "url": "https://dev.to/abdulrhmanmetwelly/what-really-happens-when-you-tap-your-card-end-to-end-odj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T19:50:52.000Z",
+      "summary": "Your card touches a terminal. Two seconds later a receipt prints, and a number changes in your...",
+      "excerpt": "Your card touches a terminal. Two seconds later a receipt prints, and a number changes in your...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Walks through the complex end-to-end backend and payment rails triggered when tapping a card.",
+      "tldr": [
+        "Traces transactions from a terminal tap to the printed receipt.",
+        "Explores the underlying financial network communication steps."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "85ab13da90ed",
+      "title": "The Stripe webhook is fixed. Which orders are still missing?",
+      "url": "https://dev.to/valerysatsura/the-stripe-webhook-is-fixed-which-orders-are-still-missing-4jah",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T19:47:36.000Z",
+      "summary": "Your first test purchase after a fix produces one order. Support still has twelve open tickets. How...",
+      "excerpt": "Your first test purchase after a fix produces one order. Support still has twelve open tickets. How...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines how to reconcile missing orders and persistent support tickets after fixing webhook bugs.",
+      "tldr": [
+        "Addresses post-fix discrepancies in payment webhook processing.",
+        "Helps engineers track down orders that failed to record during outages."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ebb02c5d297b",
+      "title": "Why Your Comment Disappears When You Refresh",
+      "url": "https://dev.to/archstack/why-your-comment-disappears-when-you-refresh-2d7b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T18:41:09.000Z",
+      "summary": "Replication lag in plain words, and how to let users read their own writes.",
+      "excerpt": "Replication lag in plain words, and how to let users read their own writes.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains database replication lag and how to implement read-your-own-writes consistency.",
+      "tldr": [
+        "Defines replication lag in simple terms.",
+        "Explores strategies to ensure users can immediately see their own submitted comments."
       ],
       "aiEnriched": true
     },
@@ -89,6 +573,102 @@
       "tldr": [
         "Explains why newer operating systems cannot easily run on older phones.",
         "Critiques the role of device trees in hardware compatibility."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b2c9d5c17309",
+      "title": "I retried one payment of 100 with the same idempotency key. The customer paid 2000.",
+      "url": "https://dev.to/commitpath/i-retried-one-payment-of-100-with-the-same-idempotency-key-the-customer-paid-2000-19bk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:28:11.000Z",
+      "summary": "A customer pays 100. Your server commits the payment, but the response is lost on the way back. The...",
+      "excerpt": "A customer pays 100. Your server commits the payment, but the response is lost on the way back. The...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights critical double-charging risks caused by improper idempotency and lost server responses.",
+      "tldr": [
+        "Retrying a payment using the same key resulted in duplicate charges when responses were lost.",
+        "Stresses the importance of robust idempotency implementation in financial APIs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "98d410ef473b",
+      "title": "Building a Reliable Webhook Delivery Service in Go",
+      "url": "https://dev.to/vysakh/building-a-reliable-webhook-delivery-service-in-go-1cfc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:32:17.000Z",
+      "summary": "Webhooks are a simple way for applications to communicate. When something happens in one system, it...",
+      "excerpt": "Webhooks are a simple way for applications to communicate. When something happens in one system, it...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines architectural best practices for building a reliable webhook delivery service in Go.",
+      "tldr": [
+        "Focuses on dependable inter-application communication via webhooks.",
+        "Written in Go to ensure high performance and reliability."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2fd08a715c96",
+      "title": "Why a 9 AM cron job runs at the wrong local time",
+      "url": "https://dev.to/musanmaz/why-a-9-am-cron-job-can-run-at-noon-in-istanbul-2aaj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:18:17.000Z",
+      "summary": "A pull request contains 0 9 * * 1-5. The ticket asks for a report to be delivered at 9 AM on...",
+      "excerpt": "A pull request contains 0 9 * * 1-5. The ticket asks for a report to be delivered at 9 AM on...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains common timezone pitfalls when scheduling cron jobs to run at specific local times.",
+      "tldr": [
+        "Examines why cron expressions can misfire due to timezone discrepancies.",
+        "Helps debug scheduling issues in automated reporting workflows."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0218a07a79d1",
+      "title": "Transactions in Axion: When to add them?",
+      "url": "https://dev.to/startupcafe/transactions-in-axion-when-to-add-them-h6k",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:16:29.000Z",
+      "summary": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
+      "excerpt": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
+      "score": 15,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides guidance on when and when not to use database transactions in Axion applications.",
+      "tldr": [
+        "Explores best practices for transaction management in Axion.",
+        "Weighs the trade-offs of adding transactions to data operations."
       ],
       "aiEnriched": true
     },
@@ -165,6 +745,30 @@
       "aiEnriched": true
     },
     {
+      "id": "f292a1e3ec3e",
+      "title": "When an API Times Out but the Operation Succeeds",
+      "url": "https://dev.to/adrayesus/when-an-api-times-out-but-the-operation-succeeds-55hc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:50:20.000Z",
+      "summary": "An offline Python demonstration of ambiguous API outcomes, duplicate creation, idempotency, and evidence-driven recovery.",
+      "excerpt": "An offline Python demonstration of ambiguous API outcomes, duplicate creation, idempotency, and evidence-driven recovery.",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates handling ambiguous API timeouts and implementing idempotency to prevent duplicate operations in Python.",
+      "tldr": [
+        "Explores offline Python demo of ambiguous API outcomes.",
+        "Covers duplicate creation, idempotency, and recovery."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "941e3c49c67b",
       "title": "Ho-ho-ho, it's a new pkgsrc (2026Q4) branch",
       "url": "https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html",
@@ -185,6 +789,30 @@
       "tldr": [
         "Introduces the new 2026Q4 pkgsrc branch.",
         "Serves as a routine update for the package collection ecosystem."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6c6014f01705",
+      "title": "Spring @Transactional Didn't Roll Back a Checked Exception",
+      "url": "https://dev.to/proofoffix/spring-transactional-didnt-roll-back-a-checked-exception-2p78",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "The card was declined, the exception fired, and the order still committed. Spring's default rollback rule, reproduced in a small Spring Boot app, and the fix with its cost.",
+      "excerpt": "The card was declined, the exception fired, and the order still committed. Spring's default rollback rule, reproduced in a small Spring Boot app, and the fix with its cost.",
+      "score": 2,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains why Spring @Transactional fails to roll back checked exceptions by default and shows how to fix it.",
+      "tldr": [
+        "Checked exceptions do not trigger default Spring rollbacks.",
+        "Demonstrates the issue and fix in a Spring Boot app."
       ],
       "aiEnriched": true
     },
@@ -213,6 +841,30 @@
       "aiEnriched": true
     },
     {
+      "id": "3efaf7d9e7af",
+      "title": "SSRF in Go: check the IP you dial, not the URL you were given",
+      "url": "https://dev.to/polycratia/ssrf-in-go-check-the-ip-you-dial-not-the-url-you-were-given-2g32",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:21:46.000Z",
+      "summary": "If your service fetches URLs supplied by strangers, it can be pointed at your own network. A...",
+      "excerpt": "If your service fetches URLs supplied by strangers, it can be pointed at your own network. A...",
+      "score": 4,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights critical SSRF vulnerabilities in Go where validation must target dialed IPs rather than provided URLs.",
+      "tldr": [
+        "Fetching user-supplied URLs risks internal network exposure.",
+        "Security requires checking the actual dialed IP address."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "57dfde052218",
       "title": "Insecure RSA Keys in China's Passport-issuing certificates",
       "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
@@ -233,6 +885,78 @@
       "tldr": [
         "Discovers security issues in certificate keys used by passport systems.",
         "Highlights cryptographic implementation risks in government infrastructure."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2e2e065c0321",
+      "title": "Two Byte Sequences for One e-acute Let 212 Customers Pass KYC Twice and Made Support Search Come Up Empty",
+      "url": "https://dev.to/darshan_turakhia/two-byte-sequences-for-one-21m2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:51:18.000Z",
+      "summary": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it,…",
+      "excerpt": "iOS keyboards sent decomposed Unicode (NFD) while our web form sent composed (NFC). Postgres compared bytes, so the same name was two different strings. How we found it, normalized at the edge, and cleaned up 212 duplicate accounts.",
+      "score": 2,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows how Unicode normalization mismatches (NFC vs NFD) allowed duplicate user accounts and bypassed KYC.",
+      "tldr": [
+        "iOS keyboards sent NFD while web forms sent NFC Unicode.",
+        "Postgres treated identical names as different byte strings."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c88643450767",
+      "title": "Your tsconfig Path Aliases Break at Runtime. Use # Imports Instead",
+      "url": "https://dev.to/sascha-ms/your-tsconfig-path-aliases-break-at-runtime-use-imports-instead-4fn0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:51:02.000Z",
+      "summary": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
+      "excerpt": "Why paths aliases in tsconfig.json fail outside the editor, and how the imports field in package.json fixes it for Node.js, esbuild and Vitest.",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares tsconfig path aliases with package.json # imports to fix runtime failures across Node, esbuild, and Vitest.",
+      "tldr": [
+        "tsconfig path aliases frequently fail outside of editors.",
+        "Using package.json imports field resolves runtime issues."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fb262736589e",
+      "title": "Backpressure: What Happens When Consumers Can't Keep Up",
+      "url": "https://dev.to/scaledojo_ee02b8b3725aa97/backpressure-what-happens-when-consumers-cant-keep-up-3gj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T10:25:40.000Z",
+      "summary": "Your producer sends 1,000 messages a second. Your consumer handles 600. Where do the other 400 go? If...",
+      "excerpt": "Your producer sends 1,000 messages a second. Your consumer handles 600. Where do the other 400 go? If...",
+      "score": 5,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines backpressure management when data producers outpace consumers in backend architectures.",
+      "tldr": [
+        "Analyzes system behavior when producers outpace consumers.",
+        "Addresses handling message overflow in data pipelines."
       ],
       "aiEnriched": true
     },
@@ -285,6 +1009,78 @@
       "aiEnriched": true
     },
     {
+      "id": "5b665ca629df",
+      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
+      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:59:12.000Z",
+      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
+      "excerpt": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without a module-level variable that corrupts under concurrent requests.",
+      "score": 13,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how Node.js AsyncLocalStorage maintains request-scoped data across asynchronous call chains without prop drilling.",
+      "tldr": [
+        "Threads request-scoped data through async call chains.",
+        "Eliminates the need for manual parameter passing."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fc225e357755",
+      "title": "My SQL Query Took 121ms. Why Did Node.js Take 1,465ms?",
+      "url": "https://dev.to/taqui/my-sql-query-took-121ms-why-did-nodejs-take-1465ms-23l9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T07:01:39.000Z",
+      "summary": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
+      "excerpt": "So in my last article, I used a 120ms timer to explain how a server can handle 1,000 requests per...",
+      "score": 48,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigates performance discrepancies between fast database queries and total Node.js request handling time.",
+      "tldr": [
+        "Compares a 121ms SQL query against 1,465ms Node.js execution.",
+        "Explores factors affecting server-side request throughput."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4f96612e50b0",
+      "title": "What I Learned Building a BNPL Payment Platform",
+      "url": "https://dev.to/weichen31490/what-i-learned-building-a-bnpl-payment-platform-3op5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:37:27.000Z",
+      "summary": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
+      "excerpt": "Building a BNPL Platform — Part 01 Building a Buy Now, Pay Later (BNPL) platform changed the way I...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares practical engineering lessons learned while designing and building a Buy Now, Pay Later payment platform.",
+      "tldr": [
+        "Outlines architectural insights from building a BNPL platform.",
+        "Focuses on real-world financial transaction challenges."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "21c4d14e6093",
       "title": "FM Radio Cartridge for Game Boy",
       "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
@@ -309,6 +1105,30 @@
       "aiEnriched": true
     },
     {
+      "id": "85f80ac0256b",
+      "title": "Your UPI Payment API Will Be Called Twice. Idempotency Keys Stop the Double Charge.",
+      "url": "https://dev.to/karanray444/your-upi-payment-api-will-be-called-twice-idempotency-keys-stop-the-double-charge-5c08",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T06:00:54.000Z",
+      "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
+      "excerpt": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Emphasizes the necessity of idempotency keys in payment APIs to prevent double charging during duplicate calls.",
+      "tldr": [
+        "Payment APIs frequently receive duplicate requests.",
+        "Idempotency keys prevent accidental double charges."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "7ef0fda18596",
       "title": "30 years on Linux, and where I'm going from there",
       "url": "https://chronicles.mad-scientist.club/tales/xxx",
@@ -329,30 +1149,6 @@
       "tldr": [
         "Chronicles 30 years of working within the Linux ecosystem.",
         "Shares long-term perspectives on operating systems and tools."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e3f931ae6bf3",
-      "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
-      "url": "https://cargo-portable.netlify.app",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-28T03:42:03.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Simplifies Rust cross-compilation by eliminating heavy system dependencies like Docker or GCC.",
-      "tldr": [
-        "Cross-compiles portable Rust binaries without requiring Docker or GCC.",
-        "Removes the need for a preinstalled cross-compiler sysroot."
       ],
       "aiEnriched": true
     }

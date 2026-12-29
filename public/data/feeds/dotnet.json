@@ -1,15 +1,15 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "2c717a974434",
-    "headline": "Security Risks, EF Core Fixes, and Performance Tweaks in .NET",
-    "overview": "Today's briefing explores critical security vulnerabilities like AI prompt injection and BOLA bypasses, alongside practical performance optimizations. Developers can also leverage new tools like Codex for Visual Studio 0.8.0 and techniques to avoid costly struct copying using C# collections.",
+    "signature": "1f4de6eebab4",
+    "headline": "Securing .NET AI Agents and Optimizing High-Performance C# Pipelines",
+    "overview": "Today's developer landscape highlights critical security vulnerabilities in .NET AI agent tool calls alongside performance optimizations for C# applications. Engineers are adopting robust practices like structured outputs for LLMs and memory-efficient data parsing to build resilient production systems.",
     "keyPoints": [
-      "Prompt injection in .NET AI tools can create dangerous BOLA bypass vulnerabilities.",
-      "Avoid costly struct copying in C# collections by utilizing CollectionsMarshal.AsSpan.",
-      "Codex for Visual Studio 0.8.0 is now available, featuring local Codex support.",
-      "Fix concurrency race conditions in EF Core applications to prevent coupon logic bugs."
+      "Prompt injections in .NET AI agents can exploit tool calls, creating dangerous BOLA bypass vulnerabilities.",
+      "Avoid costly struct copying in C# collections by leveraging CollectionsMarshal.AsSpan.",
+      "Improve webhook performance dramatically by using Utf8JsonReader instead of full document parsing.",
+      "Replace brittle string parsing in C# with production-ready structured outputs for LLMs."
     ],
     "sources": [
       {
@@ -17,9 +17,129 @@
         "url": "https://dev.to/adrianbailador/prompt-injection-in-net-ai-agents-how-a-chatbots-tool-call-can-become-a-bola-bypass-j7m"
       }
     ],
-    "generatedAt": "2026-12-28T21:48:20.885Z"
+    "generatedAt": "2026-12-29T04:05:11.971Z"
   },
   "items": [
+    {
+      "id": "9638c49f5dd8",
+      "title": "ClojureCLR or JCOReflector? Part 2: making the JVM route feel like Clojure with NetClj",
+      "url": "https://dev.to/mario_mastrodicasa/clojureclr-or-jcoreflector-part-2-making-the-jvm-route-feel-like-clojure-with-netclj-2kch",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:09:49.000Z",
+      "summary": "In the previous article I compared two ways of getting Clojure and .NET together, and ended on an...",
+      "excerpt": "In the previous article I compared two ways of getting Clojure and .NET together, and ended on an...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores bridging Clojure and .NET using NetClj to create a native-feeling ecosystem.",
+      "tldr": [
+        "Compares approaches for integrating Clojure with .NET.",
+        "Focuses on using NetClj to make the JVM route feel native."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4a97e909ce5f",
+      "title": "Stop Parsing LLM Prose in C# — Structured Outputs the Production Way",
+      "url": "https://dev.to/sagarjaybhay/stop-parsing-llm-prose-in-c-structured-outputs-the-production-way-56l1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:18:06.000Z",
+      "summary": "If your C# code is splitting an LLM reply on newlines, hunting for colons, or hoping the model...",
+      "excerpt": "If your C# code is splitting an LLM reply on newlines, hunting for colons, or hoping the model...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates production-ready structured outputs in C# instead of brittle string parsing.",
+      "tldr": [
+        "Avoids fragile string parsing for LLM replies in C#.",
+        "Implements reliable structured outputs for production."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "07f43f0d96de",
+      "title": "Designing Typed Boundaries: Call Python engines in C#",
+      "url": "https://dev.to/grantwatsondev/designing-typed-boundaries-call-python-engines-in-c-elg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:15:11.000Z",
+      "summary": "Master Blazor Python gRPC integration! Learn to build typed boundaries for scientific computing with Protocol Buffers in this deep dive guide.",
+      "excerpt": "Master Blazor Python gRPC integration! Learn to build typed boundaries for scientific computing with Protocol Buffers in this deep dive guide.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a guide on integrating Python engines into C# using Blazor and gRPC.",
+      "tldr": [
+        "Covers Blazor Python gRPC integration for scientific computing.",
+        "Teaches how to build typed boundaries using Protocol Buffers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5a7969f6c88d",
+      "title": "The Case for Modernizing Visual Basic",
+      "url": "https://dev.to/donny_joyce/the-case-for-modernizing-visual-basic-1ph3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T23:30:11.000Z",
+      "summary": "The Visual Basic language has been around for over 35 years since its debut by Bill Gates at Windows...",
+      "excerpt": "The Visual Basic language has been around for over 35 years since its debut by Bill Gates at Windows...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses the ongoing relevance and potential modernization of Visual Basic after 35 years.",
+      "tldr": [
+        "Reflects on the 35-year history of the Visual Basic language.",
+        "Makes the case for modernizing legacy VB implementations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "eedaaf27cd49",
+      "title": "Why I Built Klyroo: A Modular Headless + UI Ecosystem for .NET, Blazor, MAUI, and AI Agents",
+      "url": "https://dev.to/gpoumarat/why-i-built-klyroo-a-modular-headless-ui-ecosystem-for-net-blazor-maui-and-ai-agents-2300",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T22:00:12.000Z",
+      "summary": "Most business applications in .NET end up rebuilding the same six features: An accessible component...",
+      "excerpt": "Most business applications in .NET end up rebuilding the same six features: An accessible component...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces Klyroo, a modular ecosystem for .NET, Blazor, MAUI, and AI agents.",
+      "tldr": [
+        "Addresses repetitive feature building in .NET business apps.",
+        "Combines modular headless architecture with UI and AI support."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "a90568859b5d",
       "title": "Codex for Visual Studio 0.8.0 Released",
@@ -53,7 +173,7 @@
       "publishedAt": "2026-12-28T20:56:53.000Z",
       "summary": "LLC means \"limited liability company\". You know that, and I know that. My sanctions screener did...",
       "excerpt": "LLC means \"limited liability company\". You know that, and I know that. My sanctions screener did...",
-      "score": 4,
+      "score": 13,
       "fields": [
         "dotnet"
       ],
@@ -234,30 +354,6 @@
       "tldr": [
         "Characterization tests act as a safety net for legacy .NET code.",
         "Test what legacy code actually does instead of what it should do."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "46bd90195919",
-      "title": "Building a Kafka Lab in .NET: Idempotent Consumers, Retries and Dead-Letter Topics",
-      "url": "https://dev.to/manoharij/building-a-kafka-lab-in-net-idempotent-consumers-retries-and-dead-letter-topics-2oc3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:24:16.000Z",
-      "summary": "Why this post exists In my last post I compared Kafka, Azure Service Bus and Event Hubs on...",
-      "excerpt": "Why this post exists In my last post I compared Kafka, Azure Service Bus and Event Hubs on...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows how to implement robust messaging patterns with Kafka in .NET.",
-      "tldr": [
-        "Explores building a Kafka Lab in .NET for event-driven architectures.",
-        "Covers idempotent consumers, retry mechanics, and dead-letter topics."
       ],
       "aiEnriched": true
     },
@@ -581,7 +677,7 @@
       "publishedAt": "2026-12-28T07:15:40.000Z",
       "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
       "excerpt": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the real cost turned out to be CPU, not allocations.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "dotnet"
       ],
@@ -642,102 +738,6 @@
       "tldr": [
         "Compares free links versus Cloud API for sending bills on WhatsApp.",
         "Aimed at helping shopkeepers instantly send invoices after saving them."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "09f0c00ee5f7",
-      "title": "Where the UI stops in a camping POS",
-      "url": "https://dev.to/waximestudio/where-the-ui-stops-in-a-camping-pos-401g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:38:37.000Z",
-      "summary": "A firewood order is a good test for a campground POS. The guest orders on the booking site, the store...",
-      "excerpt": "A firewood order is a good test for a campground POS. The guest orders on the booking site, the store...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines real-world UI and workflow challenges in building campground point-of-sale systems.",
-      "tldr": [
-        "Uses a firewood order to test campground POS workflows.",
-        "Bridges online booking site orders with store fulfillment."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f0d589e483e4",
-      "title": "Shrinking a Recur-Enabled Devcontainer: From 15.6 GB to 4.04 GB",
-      "url": "https://dev.to/marc_noon/shrinking-a-recur-enabled-devcontainer-from-156-gb-to-404-gb-177",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T00:12:14.000Z",
-      "summary": "Universal devcontainer images are convenient, but a general-purpose image can carry far more than a...",
-      "excerpt": "Universal devcontainer images are convenient, but a general-purpose image can carry far more than a...",
-      "score": 6,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides practical optimization techniques for shrinking bloated development container images.",
-      "tldr": [
-        "Reduces universal devcontainer image size from 15.6 GB down to 4.04 GB.",
-        "Addresses excess bloat found in general-purpose container images."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2a419068cada",
-      "title": "A reader found a data-loss bug in my library. My test had missed it.",
-      "url": "https://dev.to/rahib_khan/a-reader-found-a-data-loss-bug-in-my-library-my-test-had-missed-it-4emh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T22:47:49.000Z",
-      "summary": "In August I wrote about DbSignal, my open-source .NET library that tells your app when another...",
-      "excerpt": "In August I wrote about DbSignal, my open-source .NET library that tells your app when another...",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights the value of robust test suites in catching edge-case data-loss bugs in open-source libraries.",
-      "tldr": [
-        "A user discovered a data-loss bug in the open-source .NET library DbSignal.",
-        "The library's original test suite failed to catch the issue."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "26b6da309cba",
-      "title": "Why I Stopped Obfuscating My Entire .NET App (And What I Do Instead)",
-      "url": "https://dev.to/rustemsoft/why-i-stopped-obfuscating-my-entire-net-app-and-what-i-do-instead-382a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T22:43:10.000Z",
-      "summary": "Most of us learn about code protection the hard way: we build a .NET application, realize anyone can...",
-      "excerpt": "Most of us learn about code protection the hard way: we build a .NET application, realize anyone can...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares practical developer insights on balancing code security with application maintainability in .NET.",
-      "tldr": [
-        "Discusses the real-world challenges of full application obfuscation in .NET.",
-        "Explores alternative strategies for protecting intellectual property."
       ],
       "aiEnriched": true
     }

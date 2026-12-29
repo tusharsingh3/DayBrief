@@ -1,15 +1,15 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "399a93052abf",
-    "headline": "Building Trust, Fluid Interfaces, and Core UX Fundamentals",
-    "overview": "Today's design and product developments highlight the critical shift toward building user trust in LLMs, optimizing foundational states over flashy work, and refining micro-interactions like motion and checkout flows. From engineering inspectable AI workbenches to fixing leaky app state and mobile friction, designers are focusing on substance.",
+    "signature": "91eb86457472",
+    "headline": "Building User Trust and Eliminating UX Friction in Modern Product Design",
+    "overview": "Today's design and product developments emphasize building deep user trust and removing hidden friction across the entire user journey. From successfully embedding LLMs in B2B tools to refining core app states, micro-interactions, and checkout flows, product teams are learning that foundational details define the true user experience.",
     "keyPoints": [
-      "Successful B2B LLM integration demands clear use cases, cost management, and explicit user trust.",
-      "Core app states like loading, empty, and errors define the true user experience rather than extra work.",
-      "UAE eCommerce platforms are targeting late-funnel drop-offs by fixing mobile friction and address errors.",
-      "Fluid 'Oil UI' design approaches and careful motion durations ensure interfaces feel smooth without wait times."
+      "Embedding LLMs successfully in B2B products demands strict focus on trust, clear use cases, and cost management.",
+      "Core app states like loading, empty, and error screens are not extra work—they define the actual user experience.",
+      "UAE eCommerce conversion drops due to late-funnel friction, including cash-on-delivery and address errors.",
+      "Shifting mobile game ad triggers from timers to player taps significantly improves the overall user experience."
     ],
     "sources": [
       {
@@ -17,9 +17,81 @@
         "url": "https://dev.to/kzsaleshub/ai-in-your-product-how-to-embed-an-llm-so-users-trust-the-result-4772"
       }
     ],
-    "generatedAt": "2026-12-28T21:49:13.646Z"
+    "generatedAt": "2026-12-29T04:05:33.890Z"
   },
   "items": [
+    {
+      "id": "144e41d45893",
+      "title": "We stopped opening ads on a timer. The player's tap starts the break now",
+      "url": "https://dev.to/nabigame/we-stopped-opening-ads-on-a-timer-the-players-tap-starts-the-break-now-478c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:26:43.000Z",
+      "summary": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
+      "excerpt": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shifting ad triggers to player taps improves user experience in mobile games.",
+      "tldr": [
+        "Crazy Free Kick stopped using timed ad breaks.",
+        "Player taps now initiate the ad break instead."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7d669654cb4b",
+      "title": "Fitting HTML5 Canvas Games Above the Fold on 1366 768 Laptops and 320px Phones",
+      "url": "https://dev.to/fox123616/fitting-html5-canvas-games-above-the-fold-on-1366x768-laptops-and-320px-phones-3a70",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:07:21.000Z",
+      "summary": "One of the quietest conversion killers on a browser-game site is vertical overflow: a player lands on...",
+      "excerpt": "One of the quietest conversion killers on a browser-game site is vertical overflow: a player lands on...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Preventing vertical overflow on browser-game sites boosts conversion rates.",
+      "tldr": [
+        "Vertical overflow is a major conversion killer for browser games.",
+        "Layouts must fit above the fold on laptops and small phones."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "faa9a8085de7",
+      "title": "Designing an estimate approval flow with photos customers actually understand",
+      "url": "https://dev.to/localwebnotes/designing-an-estimate-approval-flow-with-photos-customers-actually-understand-59io",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:00:59.000Z",
+      "summary": "Short answer: an estimate approval page works when a driver can see, on one phone screen, what was...",
+      "excerpt": "Short answer: an estimate approval page works when a driver can see, on one phone screen, what was...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Clear photo estimates on a single screen improve customer approval workflows.",
+      "tldr": [
+        "Estimate approval pages succeed when drivers see everything on one screen.",
+        "Using customer-friendly photos prevents confusion during approvals."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "ded1c9f55736",
       "title": "Loading, Empty, and Error States Are Not Extra Work. They Are the App.",
@@ -28,7 +100,7 @@
       "publishedAt": "2026-12-28T20:39:35.000Z",
       "summary": "Loading, Empty, and Error States Are Not Extra Work. They Are the App. When I design a new...",
       "excerpt": "Loading, Empty, and Error States Are Not Extra Work. They Are the App. When I design a new...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "design-product"
       ],
@@ -196,7 +268,7 @@
       "publishedAt": "2026-12-28T15:30:14.000Z",
       "summary": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at...",
       "excerpt": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "design-product"
       ],
@@ -244,7 +316,7 @@
       "publishedAt": "2026-12-28T14:32:00.000Z",
       "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
       "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
-      "score": 7,
+      "score": 14,
       "fields": [
         "design-product"
       ],
@@ -665,78 +737,6 @@
       "tldr": [
         "Built an AI meme tool to explore underlying product complexities.",
         "Discovered that almost none of the difficulty lies in the image itself."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0c092c869b02",
-      "title": "autocomplete Attributes: Let the Phone Fill Your Lead Form for the Customer",
-      "url": "https://dev.to/hiba_e/autocomplete-attributes-let-the-phone-fill-your-lead-form-for-the-customer-3io1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:31:27.000Z",
-      "summary": "Typing on a phone is slow. Every field in a lead form is a chance for someone to give up. Yet the...",
-      "excerpt": "Typing on a phone is slow. Every field in a lead form is a chance for someone to give up. Yet the...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Leverage autocomplete attributes to reduce mobile form abandonment.",
-      "tldr": [
-        "Typing on a mobile device is slow and leads to form abandonment.",
-        "Proper autocomplete attributes allow phones to auto-fill lead forms."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "94446a953f86",
-      "title": "Designing a Privacy-First Dream App: No-Signup Drafts and Four-Act Scroll Stories",
-      "url": "https://dev.to/gallantxk/designing-a-privacy-first-dream-app-no-signup-drafts-and-four-act-scroll-stories-287i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:24:41.000Z",
-      "summary": "When someone wakes up at 3:14 a.m. and types a vivid dream into a website, the last thing they want...",
-      "excerpt": "When someone wakes up at 3:14 a.m. and types a vivid dream into a website, the last thing they want...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Design privacy-focused experiences with frictionless drafting and engaging scroll stories.",
-      "tldr": [
-        "Targeted at users writing down vivid dreams in the middle of the night.",
-        "Features no-signup drafts and a four-act scroll story design."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ac6d3e32b76e",
-      "title": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state, simulated on 30 recipes",
-      "url": "https://dev.to/chobonggi3/an-ingredient-checklist-that-leaks-across-recipes-index-keyed-vs-recipe-keyed-state-simulated-on-1n8j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T22:17:15.000Z",
-      "summary": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state,...",
-      "excerpt": "An ingredient checklist that leaks across recipes: index-keyed vs recipe-keyed state,...",
-      "score": 3,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Prevent state leaking across recipes by choosing between index-keyed and recipe-keyed state.",
-      "tldr": [
-        "Examines an ingredient checklist bug where state leaks across different recipes.",
-        "Simulated and tested across 30 distinct recipes."
       ],
       "aiEnriched": true
     }

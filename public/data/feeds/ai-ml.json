@@ -1,15 +1,15 @@
 {
   "fieldId": "ai-ml",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "42f50c3fb4a6",
-    "headline": "AI Agents Scale Up While Security Risks and Geopolitical Pressures Mount",
-    "overview": "As organizations deploy massive parallel AI coding agents and self-hosted models, severe operational risks are coming to light, from catastrophic prompt failures and malicious agent skills to broader software supply chain vulnerabilities. Meanwhile, geopolitical tensions rise as lawmakers weigh critical chip export legislation affecting Taiwan.",
+    "signature": "9bb6d6531b74",
+    "headline": "AI Agents and Supply Chains Strain Security and Developer Workflows",
+    "overview": "Today's developments highlight escalating security and reliability challenges across the AI and software ecosystem. From stateless agent failures and supply chain vulnerabilities to Anthropic's WebAssembly scanner update, organizations face mounting pressures as automation reshapes engineering workflows.",
     "keyPoints": [
-      "Software supply chain vulnerabilities and malicious agent skills pose severe systemic and security threats to organizations.",
-      "New sandboxing methods and Google Cloud plugins aim to improve the safety and reliability of deployed AI coding agents.",
-      "Self-hosting massive 95B coding models on affordable GPUs proves economically feasible for parallel agent workloads.",
-      "Donald Trump warns congressional Republicans that a chip export bill could make a Chinese attack on Taiwan inevitable."
+      "Software supply chain threats persist as a systemic risk regardless of app-level security.",
+      "Stateless AI agents can fail catastrophically even when explicit warning prompts are included.",
+      "Reverse engineering of Anthropic's WebAssembly scanner prompted recent desktop build updates.",
+      "Kubernetes-based sandboxing is emerging as a scalable method to secure deployed AI agents."
     ],
     "sources": [
       {
@@ -18,12 +18,156 @@
       },
       {
         "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
       }
     ],
-    "generatedAt": "2026-12-28T21:47:58.498Z"
+    "generatedAt": "2026-12-29T04:04:28.520Z"
   },
   "items": [
+    {
+      "id": "27ae29ae0be0",
+      "title": "Coloquei prompts para evoluir no Google Cloud, e uma única reflexão deu o mesmo resultado",
+      "url": "https://dev.to/gde/coloquei-prompts-para-evoluir-no-google-cloud-e-uma-unica-reflexao-deu-o-mesmo-resultado-41b1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:20:29.000Z",
+      "summary": "Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em inglês e em...",
+      "excerpt": "Gastei cerca de US$ 60 testando algoritmos evolutivos em prompts do Gemini (em inglês e em...",
+      "score": 3,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares evolutionary algorithms to single reflection on Gemini prompts.",
+      "tldr": [
+        "Spent about $60 testing evolutionary algorithms on Gemini prompts.",
+        "A single reflection matched the performance of evolutionary tests."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3ad73ec7d48b",
+      "title": "Before You Let Your Agent Cook, Blow Its Mind",
+      "url": "https://dev.to/copyleftdev/before-you-let-your-agent-cook-blow-its-mind-40e6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:18:43.000Z",
+      "summary": "A coding agent writes a refund worker and a passing test. TLA+ finds a second $18 refund. Replay the counterexample and see what breaks the fix.",
+      "excerpt": "A coding agent writes a refund worker and a passing test. TLA+ finds a second $18 refund. Replay the counterexample and see what breaks the fix.",
+      "score": 1,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores formal verification methods like TLA+ to catch hidden bugs in agent code.",
+      "tldr": [
+        "Coding agent wrote a refund worker and a passing test.",
+        "TLA+ found a second $18 refund counterexample."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5be1f75c0833",
+      "title": "Pip and the Two Truths: What an AI Agent Should Do When Its Memories Disagree",
+      "url": "https://dev.to/amananandrai/pip-and-the-two-truths-what-an-ai-agent-should-do-when-its-memories-disagree-2c8g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:15:00.000Z",
+      "summary": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+      "excerpt": "This is a sequel to Pip the Robot Who Forgot Everything, a storybook guide to agent memory. You can...",
+      "score": 8,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines how AI agents should resolve conflicting memories through a storybook guide.",
+      "tldr": [
+        "Acts as a sequel to the storybook guide Pip the Robot Who Forgot Everything.",
+        "Focuses on managing conflicting memories in AI agents."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "098198d513f9",
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:07:31.000Z",
+      "summary": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "excerpt": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "score": 13,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tests whether complex prompt evolution outperforms simple reflection on Google Cloud.",
+      "tldr": [
+        "Spent roughly $60 testing evolutionary algorithms on Gemini prompts.",
+        "Found that a single reflection achieved matching results."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c9f18b4d6afc",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber…",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes how AI adoption shifts labor markets and increases cybersecurity demands.",
+      "tldr": [
+        "AI is squeezing junior programmers and altering job markets.",
+        "Future roles may focus heavily on defending against new security holes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8b27ce2d26eb",
+      "title": "Coding With AI: The Ideas We Can Finally Afford to Try",
+      "url": "https://dev.to/manuelarte/coding-with-ai-the-ideas-we-can-finally-afford-to-try-4e0f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T21:37:10.000Z",
+      "summary": "The most important change AI has brought to my coding is not that I can produce code faster. It is...",
+      "excerpt": "The most important change AI has brought to my coding is not that I can produce code faster. It is...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on how AI enables developers to experiment with previously unaffordable software ideas.",
+      "tldr": [
+        "The primary value of AI in coding is not just speed.",
+        "It allows developers to explore new ideas they could not afford to try before."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "0b23b08d87a7",
       "title": "Can a word-guessing game keep AI under control?",
@@ -56,7 +200,7 @@
       "publishedAt": "2026-12-28T20:51:19.000Z",
       "summary": "How to create a voice agent with fewer bugs My coworker, Kwindla Hultman Kramer, wrote Voice AI...",
       "excerpt": "How to create a voice agent with fewer bugs My coworker, Kwindla Hultman Kramer, wrote Voice AI...",
-      "score": 2,
+      "score": 9,
       "fields": [
         "ai-ml"
       ],
@@ -121,30 +265,6 @@
       "aiEnriched": true
     },
     {
-      "id": "9efdb61b5bd8",
-      "title": "Inside Google Antigravity's Google Cloud Plugin: 17 Official Skills That Turn AI Coding Agents into Safe Cloud Engineers",
-      "url": "https://dev.to/gde/inside-google-antigravitys-google-cloud-plugin-17-official-skills-that-turn-ai-coding-agents-into-gpm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:15:23.000Z",
-      "summary": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps,…",
-      "excerpt": "A deep engineering breakdown of all 17 skills inside Google Antigravity's Google Cloud plugin: Starter Tier onboarding, independent Firestore rules auditing, PostgreSQL, Maps, Workspace, and Cloud Run deployment.",
-      "score": 22,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Google Antigravity's Cloud plugin introduces 17 official skills to improve AI coding agent safety.",
-      "tldr": [
-        "Details 17 official skills inside Google Antigravity's Google Cloud plugin.",
-        "Features include Firestore auditing, PostgreSQL support, and onboarding tiers."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "90b9da439c08",
       "title": "The Script That Overwrote the Report It Was Guarding",
       "url": "https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md",
@@ -152,7 +272,7 @@
       "publishedAt": "2026-12-28T16:00:00.000Z",
       "summary": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
       "excerpt": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
-      "score": 24,
+      "score": 26,
       "fields": [
         "ai-ml"
       ],
@@ -193,6 +313,30 @@
       "aiEnriched": true
     },
     {
+      "id": "91edb463ced4",
+      "title": "Human-in-the-loop AI agent: an approval gate in 77 lines of Node.js",
+      "url": "https://dev.to/gpiechnik/human-in-the-loop-ai-agent-an-approval-gate-in-77-lines-of-nodejs-3l96",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T15:04:04.000Z",
+      "summary": "A human-in-the-loop AI agent approval workflow comes down to one table. The agent writes down what it...",
+      "excerpt": "A human-in-the-loop AI agent approval workflow comes down to one table. The agent writes down what it...",
+      "score": 9,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates implementing a human approval gate for AI agents in under 80 lines.",
+      "tldr": [
+        "Builds a human-in-the-loop approval workflow using Node.js.",
+        "Relies on a single table where the agent logs its actions."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "1f69a074d8cf",
       "title": "I Built an AI Agent for Blender. Then the Phone Rang.",
       "url": "https://dev.to/dansasser/i-built-an-ai-agent-for-blender-then-the-phone-rang-4hjh",
@@ -200,7 +344,7 @@
       "publishedAt": "2026-12-28T15:00:00.000Z",
       "summary": "I’ve got a mechanic under a car, and I need him to answer the phone. I can type that sentence a...",
       "excerpt": "I’ve got a mechanic under a car, and I need him to answer the phone. I can type that sentence a...",
-      "score": 23,
+      "score": 31,
       "fields": [
         "ai-ml"
       ],
@@ -224,7 +368,7 @@
       "publishedAt": "2026-12-28T14:32:00.000Z",
       "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
       "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
-      "score": 7,
+      "score": 14,
       "fields": [
         "ai-ml"
       ],
@@ -289,30 +433,6 @@
       "aiEnriched": true
     },
     {
-      "id": "288a9b5d76a5",
-      "title": "See what used up your tokens in Qwen Code and opencode",
-      "url": "https://dev.to/theagentplane/see-what-used-up-your-tokens-in-qwen-code-and-opencode-499c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:43:31.000Z",
-      "summary": "One command lists your most expensive prompts, with a reason next to each, and no model is called to answer it.",
-      "excerpt": "One command lists your most expensive prompts, with a reason next to each, and no model is called to answer it.",
-      "score": 15,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a command-line method to audit token usage in Qwen Code and opencode without calling models.",
-      "tldr": [
-        "A new command lists your most expensive prompts.",
-        "Provides reasons next to each prompt without calling an AI model."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "46892896d9c3",
       "title": "How Do You Protect Your AI Agents at Scale? Building a Strands Box Fleet on Kubernetes",
       "url": "https://dev.to/itaybenami/how-do-you-protect-your-ai-agents-at-scale-building-a-strands-box-fleet-on-kubernetes-2gj",
@@ -368,7 +488,7 @@
       "publishedAt": "2026-12-28T10:07:35.000Z",
       "summary": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
       "excerpt": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
-      "score": 21,
+      "score": 34,
       "fields": [
         "ai-ml"
       ],
@@ -441,7 +561,7 @@
       "publishedAt": "2026-12-28T09:43:40.000Z",
       "summary": "A software factory is a system that turns a stream of requests into shipped software through...",
       "excerpt": "A software factory is a system that turns a stream of requests into shipped software through...",
-      "score": 17,
+      "score": 20,
       "fields": [
         "ai-ml"
       ],
@@ -454,6 +574,54 @@
       "tldr": [
         "Software factories turn request streams into shipped software.",
         "Traces historical roots from Hitachi's 1969 systems to modern bots."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b753aaf9646a",
+      "title": "I Built 18 Mac Widgets in One Day With Claude Code",
+      "url": "https://dev.to/attacomsian/i-built-18-mac-widgets-in-one-day-with-claude-code-a7c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:33:09.000Z",
+      "summary": "The first time the Agents widget ran on my Mac, it counted 16 open chats in tools like Claude Code...",
+      "excerpt": "The first time the Agents widget ran on my Mac, it counted 16 open chats in tools like Claude Code...",
+      "score": 1,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Showcases rapid prototyping of multiple macOS widgets using Claude Code.",
+      "tldr": [
+        "Built 18 Mac widgets in a single day using Claude Code.",
+        "Monitored active chats across multiple developer tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "18ab92ee7af2",
+      "title": "I gave my AI agent $1 to fix 232 accessibility issues. A second agent rejected most of its work.",
+      "url": "https://dev.to/mossab_arektout/i-gave-my-ai-agent-1-to-fix-232-accessibility-issues-a-second-agent-rejected-most-of-its-work-42l3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T09:12:54.000Z",
+      "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
+      "excerpt": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
+      "score": 28,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights multi-agent code review workflows and quality control challenges.",
+      "tldr": [
+        "Gave an AI agent $1 to fix 232 accessibility issues in a Next.js blog.",
+        "A second agent reviewed and rejected most of the first agent's work."
       ],
       "aiEnriched": true
     },
@@ -537,7 +705,7 @@
       "publishedAt": "2026-12-28T08:20:18.000Z",
       "summary": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
       "excerpt": "Every gap in your spec is a decision. If you don't make it, your coding agent will, and it won't tell...",
-      "score": 26,
+      "score": 29,
       "fields": [
         "ai-ml"
       ],
@@ -561,7 +729,7 @@
       "publishedAt": "2026-12-28T07:56:30.000Z",
       "summary": "This is a submission for the Sentry Agent Tracing Challenge My on-call agent has no memory. Every...",
       "excerpt": "This is a submission for the Sentry Agent Tracing Challenge My on-call agent has no memory. Every...",
-      "score": 17,
+      "score": 19,
       "fields": [
         "ai-ml"
       ],
@@ -626,30 +794,6 @@
       "aiEnriched": true
     },
     {
-      "id": "8350ded69284",
-      "title": "I self-hosted a 95B coding model on a $2.69/hr GPU and ran 24 parallel agents against it",
-      "url": "https://dev.to/sivarampg/i-self-hosted-a-95b-coding-model-on-a-269hr-gpu-and-ran-24-parallel-agents-against-it-5faa",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:01:57.000Z",
-      "summary": "Earlier this month, I priced out self-hosting DeepSeek V4.1 Flash on 2× B300 GPUs ($18.58/hr) and...",
-      "excerpt": "Earlier this month, I priced out self-hosting DeepSeek V4.1 Flash on 2× B300 GPUs ($18.58/hr) and...",
-      "score": 13,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Proves the economic and technical feasibility of self-hosting massive coding models for parallel agent workloads.",
-      "tldr": [
-        "Self-hosted a 95B coding model using a high-performance GPU setup.",
-        "Successfully ran 24 parallel coding agents against the local model."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "6415d4cf34d3",
       "title": "Everyone is building an app and nobody is using it. Here's what I'd do before writing code.",
       "url": "https://dev.to/manthanbhatt/everyone-is-building-an-app-and-nobody-is-using-it-heres-what-id-do-before-writing-code-1jci",
@@ -670,200 +814,6 @@
       "tldr": [
         "Addresses the common issue of building apps with no active users.",
         "Proposes preliminary steps for founders to secure real users first."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d1ee11d5877",
-      "title": "Your AI Agent's New Skill Could Be Malware",
-      "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:50:36.000Z",
-      "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-      "excerpt": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-      "score": 11,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Warns developers about security risks tied to malicious or fake agent skills climbing public rankings.",
-      "tldr": [
-        "Fake agent skills were found climbing rankings on skills.sh.",
-        "Advises developers to verify skills before installation to avoid malware."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5c6ad94e10b0",
-      "title": "My agent scored all 10 jobs, then submitted an empty list. The status said success.",
-      "url": "https://dev.to/kidkender/my-agent-scored-all-10-jobs-then-submitted-an-empty-list-the-status-said-success-3al7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:42:10.000Z",
-      "summary": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
-      "excerpt": "I have a small agent that scores freelance jobs for me. I send it 10 jobs, it reads my profile and...",
-      "score": 68,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Highlights debugging challenges when an AI agent reports success despite returning empty results.",
-      "tldr": [
-        "An automated agent scored freelance jobs based on a user profile.",
-        "The agent incorrectly submitted an empty list while reporting success."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ad405ef43060",
-      "title": "My refund agent timed out twice. Would you show a “Try again” button?",
-      "url": "https://dev.to/raju_dandigam/my-refund-agent-timed-out-twice-would-you-show-a-try-again-button-554b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T02:32:50.000Z",
-      "summary": "I started my career building front ends. I’ve been testing an AI refund agent, and the part I’d like...",
-      "excerpt": "I started my career building front ends. I’ve been testing an AI refund agent, and the part I’d like...",
-      "score": 15,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Raises UX design considerations for handling API timeouts and retry states in AI-driven tools.",
-      "tldr": [
-        "Tested an AI refund agent that experienced multiple timeouts.",
-        "Raises UI questions regarding proper error handling and retry buttons."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bc68adef6730",
-      "title": "Does a $120 approval cover $119.99? Testing a HazelJS refund agent",
-      "url": "https://dev.to/gde/does-a-120-approval-cover-11999-testing-a-hazeljs-refund-agent-odb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T02:19:33.000Z",
-      "summary": "If I approve a full refund of $120 and the customer gets $119.99, did the agent follow my...",
-      "excerpt": "If I approve a full refund of $120 and the customer gets $119.99, did the agent follow my...",
-      "score": 44,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tests edge cases in monetary precision and rule-following for automated financial agents like HazelJS.",
-      "tldr": [
-        "Tested whether a refund agent accurately executes approval amounts.",
-        "Explores discrepancies between a $120 approval and a $119.99 payout."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ce14e735ab7c",
-      "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
-      "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:59:43.000Z",
-      "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
-      "excerpt": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
-      "score": 44,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Uses Sentry tracing to debug unexpected duplicate transaction retries in an AI refund workflow.",
-      "tldr": [
-        "Built as part of the Sentry Agent Tracing Challenge.",
-        "Traced a single approval that incorrectly triggered multiple refunds."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bd3b544fdea4",
-      "title": "From Cassette Tapes to AI",
-      "url": "https://dev.to/headzoo/from-cassette-tapes-to-ai-b3g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T00:46:38.000Z",
-      "summary": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
-      "excerpt": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
-      "score": 7,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflects on technological history from early computing and cassette tapes to modern artificial intelligence.",
-      "tldr": [
-        "Traces personal and technological history starting from the 1970s.",
-        "Connects early computing milestones to the modern rise of AI."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "81b3fde8e8e8",
-      "title": "Over 400 comments fixed my AI audit record",
-      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T22:23:34.000Z",
-      "summary": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "excerpt": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
-      "score": 150,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 5,
-      "priorityReasons": [
-        "trending",
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates the importance of explainability and community feedback when auditing AI decision logs.",
-      "tldr": [
-        "Addressed audit record gaps months after an AI made a decision.",
-        "Community feedback helped correct and refine the AI audit trail."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d8e8d9067c21",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Donald Trump reportedly warns congressional Republicans that a chip export bill risks severe geopolitical escalation.",
-      "tldr": [
-        "A message warned Republicans against passing a chip export bill.",
-        "Claims new chip controls could escalate tensions surrounding Taiwan."
       ],
       "aiEnriched": true
     }

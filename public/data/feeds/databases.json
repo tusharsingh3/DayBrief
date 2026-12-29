@@ -1,15 +1,15 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "cfd15665fd6f",
-    "headline": "Hidden Database Pitfalls: From Silent Locks to Unicode Traps",
-    "overview": "Today's database insights focus on hidden performance killers and data integrity traps. Engineers are uncovering how minor query tweaks, Unicode mismatches, and migration oversights can trigger massive production bottlenecks.",
+    "signature": "97447febadd5",
+    "headline": "Hidden Database Pitfalls: From Silent Locks to Double-Charging Idempotency Failures",
+    "overview": "Today's database engineering insights expose critical production risks hiding in plain sight, from silent migration lock traps and catastrophic full-table scans to payment idempotency failures and index-skipping query modifiers.",
     "keyPoints": [
-      "Seven PostgreSQL migration lock traps can cause silent production downtime if unaddressed.",
-      "Unicode normalization clashes allowed clients to bypass KYC checks and broke support searches.",
-      "Adding NULLS LAST to a top-rated query caused indexes to be skipped, slowing execution times.",
-      "Deleting a single customer primary key unexpectedly triggered full-table scans on orders."
+      "Prevent production downtime by identifying seven common PostgreSQL migration lock traps and their safe SQL fixes.",
+      "A single customer deletion triggered an unexpected full-table scan, highlighting relational indexing oversights.",
+      "Improper idempotency key handling led to a customer being charged 2000 instead of 100 on a retried payment.",
+      "Adding NULLS LAST to a query caused it to bypass the index entirely, spiking latency from 0.02ms to 330ms."
     ],
     "sources": [
       {
@@ -17,9 +17,177 @@
         "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p"
       }
     ],
-    "generatedAt": "2026-12-28T21:48:15.563Z"
+    "generatedAt": "2026-12-29T04:05:09.700Z"
   },
   "items": [
+    {
+      "id": "ebbf35d835dd",
+      "title": "مشكلة استعلامات N+1: لماذا ترسل صفحة واحدة مئات الاستعلامات",
+      "url": "https://dev.to/abdeldjalilchougui/mshkl-stlmt-n1-lmdh-trsl-sfh-whd-myt-lstlmt-2gfa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:09:17.000Z",
+      "summary": "كيف تظهر مشكلة N+1 مع الـ ORM والتحميل الكسول، وكيف تكتشفها في السجلات، وكيف تعالجها بالـ join والـ prefetch والتجميع.",
+      "excerpt": "كيف تظهر مشكلة N+1 مع الـ ORM والتحميل الكسول، وكيف تكتشفها في السجلات، وكيف تعالجها بالـ join والـ prefetch والتجميع.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how to identify and fix the performance-draining N+1 query problem caused by ORMs.",
+      "tldr": [
+        "N+1 issues arise from lazy loading in ORM queries.",
+        "Fix performance hits using joins, prefetching, and batching."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0404d2a3a28d",
+      "title": "Diagnosing an Oracle Database Hang with Real-Time ADDM",
+      "url": "https://dev.to/yuandatabase/diagnosing-an-oracle-database-hang-with-real-time-addm-1kf0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:44:52.000Z",
+      "summary": "What can you do when an Oracle database hangs or stops responding? Traditionally, restarting the...",
+      "excerpt": "What can you do when an Oracle database hangs or stops responding? Traditionally, restarting the...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides DBAs on troubleshooting unresponsive Oracle databases without resorting to quick reboots.",
+      "tldr": [
+        "Diagnose Oracle database hangs using Real-Time ADDM.",
+        "Avoids traditional and disruptive restart methods."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "19961362d749",
+      "title": "Supabase or Neon costs spiking? Our app monitor was the culprit",
+      "url": "https://dev.to/uehara/supabase-or-neon-costs-spiking-our-app-monitor-was-the-culprit-1ajo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:01:18.000Z",
+      "summary": "A health check ran every 10 seconds, keeping Neon running for five days and driving costs above what...",
+      "excerpt": "A health check ran every 10 seconds, keeping Neon running for five days and driving costs above what...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how overly aggressive app monitoring can accidentally trigger massive cloud database costs.",
+      "tldr": [
+        "Frequent health checks kept Neon running continuously for five days.",
+        "Unexpectedly high cloud bills resulted from the monitoring setup."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f6b3e83e0d61",
+      "title": "Listing and renaming Postgres tables: what the catalog shows, and what the rename leaves behind",
+      "url": "https://dev.to/mehmetakar/listing-and-renaming-postgres-tables-what-the-catalog-shows-and-what-the-rename-leaves-behind-pmd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:49:14.000Z",
+      "summary": "Two questions bring people to the catalog most often: which tables exist, and what happens when I...",
+      "excerpt": "Two questions bring people to the catalog most often: which tables exist, and what happens when I...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores PostgreSQL system catalogs and reveals what happens under the hood when renaming tables.",
+      "tldr": [
+        "Examines system catalog data for existing Postgres tables.",
+        "Details the internal side effects of renaming database tables."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5ffc38461cbd",
+      "title": "ERROR 1506: keep the foreign key and partition only the history table",
+      "url": "https://dev.to/mer_go_2e02357bc2e0ccdaf3/error-1506-keep-the-foreign-key-and-partition-only-the-history-table-4g5b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T22:00:04.000Z",
+      "summary": "I wanted to drop old orders by year, so I tried to partition orders. MySQL refused, because the table...",
+      "excerpt": "I wanted to drop old orders by year, so I tried to partition orders. MySQL refused, because the table...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a practical solution for MySQL partitioning limitations involving foreign keys.",
+      "tldr": [
+        "MySQL blocks direct table partitioning when foreign keys are present.",
+        "Partition only the history table to successfully drop old records."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a36f326046f5",
+      "title": "Field encryption in Node.js: key changes, copied values and five tests",
+      "url": "https://dev.to/informityx_ai/field-encryption-in-nodejs-key-changes-copied-values-and-five-tests-59np",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T21:28:38.000Z",
+      "summary": "This article was created with the help of AI. We ran the code before publishing it. It is adapted...",
+      "excerpt": "This article was created with the help of AI. We ran the code before publishing it. It is adapted...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates field-level encryption implementation in Node.js using key management and testing.",
+      "tldr": [
+        "Covers key changes and copied values in Node.js encryption.",
+        "Includes five practical tests to validate secure field handling."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6788a733264a",
+      "title": "Every table in my database looked fine. The errors were between them.",
+      "url": "https://dev.to/generaterealdata/every-table-in-my-database-looked-fine-the-errors-were-between-them-42e9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:48:34.000Z",
+      "summary": "relational-profiler is a free, open-source tool that checks a whole database, not one table at a time. It finds the links between tables from the data and shows what does not fit.",
+      "excerpt": "relational-profiler is a free, open-source tool that checks a whole database, not one table at a time. It finds the links between tables from the data and shows what does not fit.",
+      "score": 6,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces a tool to discover hidden data discrepancies and structural anomalies across relational databases.",
+      "tldr": [
+        "Relational-profiler checks whole databases instead of single tables.",
+        "Automatically finds data anomalies and missing links between tables."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "cf5682d05392",
       "title": "Devrim GÜNDÜZ: SLES 16.1 and OpenSuSE Leap 16.1 packages are now available",
@@ -45,54 +213,6 @@
       "aiEnriched": true
     },
     {
-      "id": "ebb02c5d297b",
-      "title": "Why Your Comment Disappears When You Refresh",
-      "url": "https://dev.to/archstack/why-your-comment-disappears-when-you-refresh-2d7b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:41:09.000Z",
-      "summary": "Replication lag in plain words, and how to let users read their own writes.",
-      "excerpt": "Replication lag in plain words, and how to let users read their own writes.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains replication lag in plain words and how to enable users to read their own writes.",
-      "tldr": [
-        "Covers the concept of replication lag.",
-        "Explains how to let users read their own writes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "250c0af38f28",
-      "title": "Building a movie database with country-wise box office data using Wikipedia and Wikidata",
-      "url": "https://dev.to/inbatmi/building-a-movie-database-with-country-wise-box-office-data-using-wikipedia-and-wikidata-1n11",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:11:51.000Z",
-      "summary": "I wanted a quick way to answer questions like \"how much did this film make in India vs the US?\"...",
-      "excerpt": "I wanted a quick way to answer questions like \"how much did this film make in India vs the US?\"...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates building a movie database with country-wise box office data using Wikipedia and Wikidata.",
-      "tldr": [
-        "Builds a movie database using Wikipedia and Wikidata.",
-        "Answers country-specific box office questions."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "d2ebb6fcc9da",
       "title": "Never charge twice for one AI job: request keys, one transaction, and refunds that run once",
       "url": "https://dev.to/coderwenzi/never-charge-twice-for-one-ai-job-request-keys-one-transaction-and-refunds-that-run-once-1i6j",
@@ -113,6 +233,54 @@
       "tldr": [
         "Prevents double-charging for AI jobs during network drops.",
         "Uses request keys and single transactions for reliable refunds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f575e308dbf9",
+      "title": "The LEFT JOIN Gotcha That Quietly Drops Rows (and a Simple Mental Model for SQL JOINs)",
+      "url": "https://dev.to/mjlynch123/the-left-join-gotcha-that-quietly-drops-rows-and-a-simple-mental-model-for-sql-joins-ghm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:48:35.000Z",
+      "summary": "A LEFT JOIN is supposed to keep every row from the left table, so it can be surprising when a query...",
+      "excerpt": "A LEFT JOIN is supposed to keep every row from the left table, so it can be surprising when a query...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Clarifies SQL join logic to prevent unexpected row drops during LEFT JOIN operations.",
+      "tldr": [
+        "Explains why LEFT JOINs can unexpectedly drop rows in queries.",
+        "Offers a simple mental model to understand SQL joins properly."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b2c9d5c17309",
+      "title": "I retried one payment of 100 with the same idempotency key. The customer paid 2000.",
+      "url": "https://dev.to/commitpath/i-retried-one-payment-of-100-with-the-same-idempotency-key-the-customer-paid-2000-19bk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T17:28:11.000Z",
+      "summary": "A customer pays 100. Your server commits the payment, but the response is lost on the way back. The...",
+      "excerpt": "A customer pays 100. Your server commits the payment, but the response is lost on the way back. The...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes critical edge cases in payment processing where idempotency failures lead to double charging.",
+      "tldr": [
+        "Lost network responses can trigger risky payment retries.",
+        "Demonstrates how a single idempotency key flaw caused severe billing errors."
       ],
       "aiEnriched": true
     },
@@ -165,30 +333,6 @@
       "aiEnriched": true
     },
     {
-      "id": "f54e4c9f2e36",
-      "title": "Practical Architecture for PLC Integration with ERP, MES & Cloud Databases",
-      "url": "https://dev.to/pratikshakale200/practical-architecture-for-plc-integration-with-erp-mes-cloud-databases-69b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:22:58.000Z",
-      "summary": "Manufacturing floors generate real-time operational truth inside Programmable Logic Controllers...",
-      "excerpt": "Manufacturing floors generate real-time operational truth inside Programmable Logic Controllers...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores practical architecture for integrating manufacturing PLCs with ERP, MES, and cloud databases.",
-      "tldr": [
-        "Focuses on real-time operational data from PLCs.",
-        "Integrates manufacturing hardware with cloud databases and ERP systems."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "4be827cc9d27",
       "title": "\"value too long for type character varying(20)\": Postgres won't say which column",
       "url": "https://dev.to/dudko-dev/value-too-long-for-type-character-varying20-postgres-wont-say-which-column-2foa",
@@ -209,30 +353,6 @@
       "tldr": [
         "Finds the specific column behind Postgres error 22001.",
         "Measures the cost of widening varchar columns across Postgres versions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0218a07a79d1",
-      "title": "Transactions in Axion: When to add them?",
-      "url": "https://dev.to/startupcafe/transactions-in-axion-when-to-add-them-h6k",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:16:29.000Z",
-      "summary": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
-      "excerpt": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
-      "score": 10,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the debate around when to use transactions in Axion databases.",
-      "tldr": [
-        "Discusses when to add transactions in Axion.",
-        "Analyates use cases for and against transaction usage."
       ],
       "aiEnriched": true
     },
@@ -316,7 +436,7 @@
       "publishedAt": "2026-12-28T14:00:00.000Z",
       "summary": "The card was declined, the exception fired, and the order still committed. Spring's default rollback rule, reproduced in a small Spring Boot app, and the fix with its cost.",
       "excerpt": "The card was declined, the exception fired, and the order still committed. Spring's default rollback rule, reproduced in a small Spring Boot app, and the fix with its cost.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "databases"
       ],
@@ -353,30 +473,6 @@
       "tldr": [
         "Involves a custom C++ key-value database.",
         "Discusses backup synchronization issues between servers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9ead5979364f",
-      "title": "Write SQL Date Ranges Without Losing the Last Event",
-      "url": "https://dev.to/roktim_ashraful/write-sql-date-ranges-without-losing-the-last-event-3gk9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:30:00.000Z",
-      "summary": "Liquid syntax error: 'raw' tag was never closed",
-      "excerpt": "Liquid syntax error: 'raw' tag was never closed",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses writing SQL date ranges without losing the final event.",
-      "tldr": [
-        "Focuses on querying SQL date ranges correctly.",
-        "Addresses common pitfalls involving boundary events."
       ],
       "aiEnriched": true
     },
@@ -714,198 +810,6 @@
       "tldr": [
         "Analyzed 26,722 actual ingredient lines within a recipe application.",
         "Discovered that half of the recorded amount fields were completely empty."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "881df94b652d",
-      "title": "Beyond Apache IoTDB: The Growing Ecosystem of Apache TsFile",
-      "url": "https://dev.to/timecho/beyond-apache-iotdb-the-growing-ecosystem-of-apache-tsfile-40l1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:01:30.000Z",
-      "summary": "TL;DR: Apache TsFile is the time-series file format used by Apache IoTDB, but its value extends...",
-      "excerpt": "TL;DR: Apache TsFile is the time-series file format used by Apache IoTDB, but its value extends...",
-      "score": 5,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discover how Apache TsFile extends beyond Apache IoTDB to serve the broader time-series data ecosystem.",
-      "tldr": [
-        "Apache TsFile serves as the underlying time-series file format for Apache IoTDB.",
-        "The format's utility and ecosystem value extend well beyond its parent project."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "aa565bd54e2e",
-      "title": "Your Page Made 201 Queries. The ORM Called It Convenience 🐢",
-      "url": "https://dev.to/aheadkit/your-page-made-201-queries-the-orm-called-it-convenience-5dfj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "summary": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager…",
-      "excerpt": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager loading is the wrong fix.",
-      "score": 1,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identify how ORM lazy loading causes the N+1 query problem and learn how to optimize excessive database roundtrips.",
-      "tldr": [
-        "A single page rendering 100 rows generated 201 individual database queries.",
-        "Explains how lazy loading hides the N+1 problem and when to use eager loading."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e57602e6f65c",
-      "title": "Taras Kloba: Oracle to PostgreSQL Without a Full Rewrite? Liberatii and DbSaci",
-      "url": "https://postgr.es/p/9JW",
-      "source": "Planet PostgreSQL",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already…",
-      "excerpt": "An invoice arrives twice. The application tries to insert it twice. Oracle rejects the second insert, and the application recognizes ORA-00001 and shows the invoice it already has.\n\nIn the lab, PostgreSQL behind a SQL proxy rejected the duplicate too. The Python driver raised the same exception and returned the same numeric code. But the field that held ORA-00001 was empty . An application checking that string would have missed the duplicate.\n\nThat’s what to look for when someone offers to move an Oracle application without rewriting it. Which parts of the conversation with the database have to stay exactly the same?\n\nTwo ways to keep the SQL\n\nA runtime SQL proxy sits between the application and PostgreSQL. It receives a query while the application is running, translates it and sends the result or error back. The two products below differ before the first query arrives.\n\nOne request: read invoice 1. Follow either path from top to bottom. Application Send Oracle SQL with a bound invoice number.\n\nReplace the driver or client library on the documented path.\n\nGateway: accept Oracle SQL through a PostgreSQL-facing client interface.\n\nTranslate the statement for PostgreSQL.\n\nKeep the Oracle Thin driver. Change the connection endpoint.\n\nProxy: accept the Oracle wire protocol (TNS/TTC).\n\nTranslate the statement for PostgreSQL with orafce installed.\n\nPostgreSQL reads the row. The result travels back through the proxy. The application should see 125.50 and “open”.\n\nConverting SQL in source control changes the application once. A proxy stays on the request path. A database extension such as orafce supplies…",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores migrating from Oracle to PostgreSQL without a full rewrite using Liberatii and DbSaci.",
-      "tldr": [
-        "Discusses migrating from Oracle to PostgreSQL without a rewrite.",
-        "Highlights tools like Liberatii and DbSaci."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "eaaa9e06c957",
-      "title": "Taras Kloba: How to Build an Oracle to PostgreSQL Migration Practice on Azure",
-      "url": "https://postgr.es/p/9JR",
-      "source": "Planet PostgreSQL",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take? You ask three times and get three answers. 58 days of work. 133. And,…",
-      "excerpt": "Imagine: your company has decided to leave Oracle, and the board asks one question. How long will it take?\n\nYou ask three times and get three answers. 58 days of work. 133. And, with the help of AI, anything between 77 and 224.\n\nI didn’t make these numbers up. They all belong to the same database, which I built to test migration tools . The tools count the code. They know nothing about your team: how fast it works, which questions it has answered before, and how it proves that the new database gives the same results as the old one.\n\nWith one database, you can live with that. With ten, or with a new customer every few months, you need more than a good project. You need a practice: people, rules, templates and tests that make the tenth migration a routine.\n\nMy migration guide takes you through one migration, from the first assessment to the day you switch Oracle off. This article is for companies with more than one ahead of them, their own or their customers’. It has a plan in five steps, my toolkit, an Excel workbook with templates , and a list of what the Microsoft ecosystem does for you and what it leaves to you.\n\nI’ve led or advised on more than 30 migrations to PostgreSQL. Today I work at Microsoft, where I support partners on the technical side. So the examples come from Azure, and I don’t review the services of other providers. The advice is mine, not Microsoft’s. The numbers come from my lab, the database of an invented retailer, and not from a customer. The facts about products and programs are from the end of December 2026. They change often, so follow the links before you…",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Plan realistic timelines and practices for migrating enterprise database infrastructure from Oracle to PostgreSQL on Azure.",
-      "tldr": [
-        "Companies planning to leave Oracle face wide variance in migration duration estimates.",
-        "Explores how to build a structured Oracle-to-PostgreSQL migration practice on Azure."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1a8acfa4e986",
-      "title": "Taras Kloba: A Free Oracle to PostgreSQL Assessment with Azure Catalyst",
-      "url": "https://postgr.es/p/9JX",
-      "source": "Planet PostgreSQL",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "summary": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether…",
-      "excerpt": "Would you approve $700,000 a year for PostgreSQL on Azure? For 20 production servers with a standby each, the calculator comes close : $701,940.94. The harder question is whether every application needs a server that large.\n\nTo see why, start with a smaller example from Azure Catalyst. Five Oracle instances. All five are Ready with conditions . Now look above the chart: Discovery success: 20% . Only one instance supplied database-level data. Start with that one.\n\nThe Azure Portal screenshots and figures come from Microsoft Learn’s Oracle assessment example , not a run in my lab. The 20-server budget is a separate planning scenario, not a recommendation from that report. Select any screenshot to see it at full size.\n\nWhat the partner offers for free\n\nOne application, one conversation with its owner and a DBA, one page with a decision. Use an existing report. The customer can share the screen; you don’t need a copy of the database or a password.\n\nIf the customer has no report, agree separately who will set up discovery, check licensing and collect data. The word free describes the partner’s first review . It doesn’t promise free infrastructure, a conversion trial or a migration quote.\n\nDownload the editable one-page Word template or skip to the completed example .\n\nHow to get the report\n\nAzure Catalyst documentation still uses the name Azure Migrate for these steps. The Oracle assessment is in preview and evaluates standalone Oracle databases. Finding an instance in a cluster doesn’t establish that the assessment covers the cluster.\n\nFor an on-premises database, record the Oracle version and e…",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Evaluates the cost of running PostgreSQL on Azure using the Azure Catalyst assessment tool.",
-      "tldr": [
-        "Offers a free Oracle to PostgreSQL assessment with Azure Catalyst.",
-        "Calculates projected infrastructure costs for production servers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7bcc222474be",
-      "title": "Same code, opposite advice: sizing a Postgres pool",
-      "url": "https://dev.to/sandrosd/same-code-opposite-advice-sizing-a-postgres-pool-32m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T23:01:23.000Z",
-      "summary": "Postgres connection pool size: why the same test gave opposite answers on two machines, and how to pick yours from measurements.",
-      "excerpt": "Postgres connection pool size: why the same test gave opposite answers on two machines, and how to pick yours from measurements.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Determine optimal PostgreSQL connection pool sizes based on empirical hardware measurements rather than generic advice.",
-      "tldr": [
-        "Identifies why identical connection pool tests yield conflicting results across different machines.",
-        "Demonstrates how to choose the correct pool size using direct application measurements."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "71004b99e6ea",
-      "title": "Chris van Eijk: cannot execute INSERT in a read-only transaction: causes",
-      "url": "https://postgr.es/p/9JQ",
-      "source": "Planet PostgreSQL",
-      "publishedAt": "2026-12-27T23:00:12.000Z",
-      "summary": "Measured on PostgreSQL 17 and 18: eight setups give the same 25006 text. How to tell a standby from a read-only setting, and why SET fails.",
-      "excerpt": "Measured on PostgreSQL 17 and 18: eight setups give the same 25006 text. How to tell a standby from a read-only setting, and why SET fails.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understand the root causes of the PostgreSQL 25006 error when executing write operations inside read-only transactions.",
-      "tldr": [
-        "Tested across PostgreSQL 17 and 18 to isolate the common 'cannot execute INSERT in a read-only transaction' error.",
-        "Explains how to differentiate standbys from read-only settings and why SET commands fail."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d96c380fea7f",
-      "title": "How to give Claude Code access to your database without giving it the password",
-      "url": "https://dev.to/nuclr/how-to-give-claude-code-access-to-your-database-without-giving-it-the-password-ip1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-27T22:44:28.000Z",
-      "summary": "Originally published at nuclr.dev. You want Claude Code to tell you why orders failed last night,...",
-      "excerpt": "Originally published at nuclr.dev. You want Claude Code to tell you why orders failed last night,...",
-      "score": 5,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Securely grant AI assistants like Claude Code read-only database visibility without exposing master connection credentials.",
-      "tldr": [
-        "Allows Claude Code to inspect failed database operations without sharing root passwords.",
-        "Originally published on nuclr.dev to improve developer debugging workflows."
       ],
       "aiEnriched": true
     }

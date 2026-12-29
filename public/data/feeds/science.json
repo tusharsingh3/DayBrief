@@ -1,6 +1,6 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
     "signature": "b860787e2ede",
     "headline": "Extreme Weather Meets Breakthroughs in Quantum Physics and Biotech",
@@ -28,6 +28,78 @@
     "generatedAt": "2026-12-28T21:50:11.194Z"
   },
   "items": [
+    {
+      "id": "8b954607eb80",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T02:20:01.000Z",
+      "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability,…",
+      "excerpt": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New machine-learning frameworks significantly improve the prediction accuracy of destructive grasshopper plagues.",
+      "tldr": [
+        "Researchers developed two new machine-learning frameworks for grasshopper prediction.",
+        "The models integrate insect developmental mechanisms to improve outbreak accuracy."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "05d497433132",
+      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T23:40:01.000Z",
+      "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led…",
+      "excerpt": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ordered gold nanoparticle superlattices achieve large-area and uniform optical field enhancement.",
+      "tldr": [
+        "Ultrasmall gold nanoparticles were assembled into ordered monolayer superlattices.",
+        "The technique spreads optical enhancement beyond isolated hot spots."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c21a64bcd486",
+      "title": "The Double Cluster in Perseus isn't a true binary after all",
+      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-28T22:40:01.000Z",
+      "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between…",
+      "excerpt": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Post-Gaia data reveals that the famous Double Cluster in Perseus is not a true binary open cluster.",
+      "tldr": [
+        "The Double Cluster in Perseus was long thought to be a binary open cluster.",
+        "Post-Gaia data disproves its status as the only known binary open cluster."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "459d37601c46",
       "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
@@ -729,54 +801,6 @@
       "aiEnriched": true
     },
     {
-      "id": "b1c276f5d938",
-      "title": "A guessing game hints at when children's pattern predictions become more adultlike",
-      "url": "https://phys.org/news/2026-12-game-hints-children-pattern-adultlike.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T15:40:03.000Z",
-      "summary": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
-      "excerpt": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A simple guessing game provides insight into how children develop adult-like pattern predictions.",
-      "tldr": [
-        "A study used a screen-based game involving a moving star.",
-        "The game tests when children's pattern predictions shift."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "97d3194b5f9d",
-      "title": "Researchers propose a new method for detecting quantum coherence",
-      "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T15:40:01.000Z",
-      "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical…",
-      "excerpt": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation, but in practice, the process can be extremely resource-intensive.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A proposed detection method improves our ability to measure quantum coherence in tech.",
-      "tldr": [
-        "Quantum coherence is crucial for quantum computers and sensors.",
-        "Researchers proposed a new method for detecting this fundamental property."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "4db2dae7ad7c",
       "title": "A common mineral may hold the key to shutting down gut inflammation",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
@@ -798,30 +822,6 @@
       "tldr": [
         "Researchers discovered selenium helps shut down gut inflammation.",
         "The mineral activates a biological switch restoring tissue health."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "591d1873e40b",
-      "title": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
-      "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T15:20:02.000Z",
-      "summary": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the…",
-      "excerpt": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the United States' demand for REEs. Yet the waste material from U.S. aluminum refineries is brimming with REEs. Researchers simply hadn't found a cost-effective way to extract them. But now, a new study published in Science reports that a group of researchers may have found a better way to extract these valuable materials, potentially reducing U.S. reliance on imports in the future and reducing environmental hazards.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Over 70% of rare earth elements can potentially be recovered from aluminum refinery waste.",
-      "tldr": [
-        "Rare earth elements are vital for modern electronics and defense systems.",
-        "Most rare earth elements in aluminum refinery waste may be recoverable."
       ],
       "aiEnriched": true
     },
@@ -918,54 +918,6 @@
       "tldr": [
         "Scientists found the first known Denisovan forearm bone in Southwest China.",
         "The fossil shows a blend of Neanderthal-like and modern traits."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f9f85d01fbce",
-      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T01:38:02.000Z",
-      "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the…",
-      "excerpt": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Scientists discovered a strange form of one-dimensional quantum magnetism in sodium superoxide.",
-      "tldr": [
-        "Sodium superoxide exhibits quantum magnetism operating in one dimension.",
-        "The phenomenon occurs when the material is cooled to extremely low temperatures."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c1affd856d14",
-      "title": "US northeast braces for another powerful winter storm",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-27T22:04:40.000Z",
-      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Major US northeast cities brace for flooding and a powerful nor'easter storm.",
-      "tldr": [
-        "Cities including New York, Philadelphia, and Washington face flood watches.",
-        "A powerful nor'easter is forecast to sweep through the region."
       ],
       "aiEnriched": true
     }

@@ -1,15 +1,15 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "e34337024d2a",
-    "headline": "2026's Extreme Weather Highlights Global Climate Crisis and Adaptation",
-    "overview": "As unprecedented fires, floods, and droughts ravage global ecosystems and UK wildlife in 2026, innovative climate strategies emerge. Communities and policymakers are looking to green job initiatives, urban renewable energy projects, and wildlife adaptability insights to tackle ongoing environmental challenges.",
+    "signature": "7d9377c5527c",
+    "headline": "Extreme Weather Defining 2026 as Conservation Fights Back",
+    "overview": "Global climate devastation marks 2026 with unprecedented heat, fires, and floods, severely impacting everything from UK wildlife to international ecosystems. Yet, resilience is emerging through US environmental victories, innovative urban conservation strategies, and green job proposals.",
     "keyPoints": [
-      "Unprecedented 2026 extreme weather events brought global devastation, severe heat, and choking fires.",
-      "Intense UK drought and severe weather heavily impacted local wildlife populations this year.",
-      "A proposed UK climate and nature service aims to generate green jobs and combat youth unemployment.",
-      "Urban stadiums and local sporting venues are being explored as potential hubs for clean energy."
+      "Unprecedented extreme weather events, deadly heat, and floods have caused widespread global devastation throughout 2026.",
+      "Severe drought and extreme conditions have taken a heavy toll on native UK wildlife populations this year.",
+      "Key US environmental victories successfully defied federal rollbacks to protect crucial conservation areas.",
+      "Proposed UK climate service initiatives aim to create green jobs while tackling youth unemployment."
     ],
     "sources": [
       {
@@ -17,9 +17,33 @@
         "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
       }
     ],
-    "generatedAt": "2026-12-28T21:50:16.651Z"
+    "generatedAt": "2026-12-29T04:06:35.345Z"
   },
   "items": [
+    {
+      "id": "504b0ca31597",
+      "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+      "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-28T13:00:22.000Z",
+      "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists…",
+      "excerpt": "Researchers and activists have secured important victories despite a president set on removing protections\n\nDespite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels.\n\nWhile the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea.",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights key environmental victories in the US amid political challenges to conservation protections.",
+      "tldr": [
+        "Researchers and activists secured important environmental victories.",
+        "Successes occurred despite political efforts to remove protections."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "4e3fe6005b68",
       "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",

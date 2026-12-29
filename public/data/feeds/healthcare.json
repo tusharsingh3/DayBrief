@@ -1,33 +1,81 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "ddbf3a8f2f74",
-    "headline": "Healthcare Dilemmas: From ICE Fear in Clinics to the GLP-1 Longevity Hype",
-    "overview": "Today's healthcare landscape reveals deep systemic and policy strains, from clinicians facing distress over ICE-related patient fears to outdated regulations hindering HIV prevention. Meanwhile, researchers debate whether blockbuster GLP-1 drugs can truly deliver on longevity promises as new privacy and digital health trends emerge.",
+    "signature": "de0204aceffa",
+    "headline": "Seasonal Health Warnings Meet Breakthrough Diagnostics and Policy Shifts",
+    "overview": "As the NHS issues urgent alerts over a festive spike in heart attacks and rising alcohol-related liver illness in older adults, medical innovation pushes forward with novel Alzheimer's blood tests and anti-aging research into GLP-1s. Meanwhile, providers grapple with systemic pressures from patient fear of immigration enforcement to outdated HIV prevention policies.",
     "keyPoints": [
-      "Doctors report secondary psychological distress attempting to treat immigrant patients fearful of ICE.",
-      "Researchers investigate whether popular metabolic GLP-1 drugs can double as anti-aging treatments.",
-      "Critics argue outdated American health policies are holding back crucial HIV prevention tools.",
-      "California is set to extend genetic privacy protections against life and disability insurance on Jan. 1."
+      "The NHS warns of an end-of-year surge in heart attacks and rising alcohol-related liver disease among older adults in England.",
+      "A new blood test capable of detecting Alzheimer's-associated brain changes is driving significant patient interest.",
+      "California is expanding genetic privacy protections to shield consumers from life and disability insurance discrimination starting January 1.",
+      "Healthcare providers report secondary psychological distress attempting to treat immigrant patients fearful of ICE enforcement."
     ],
     "sources": [
       {
+        "name": "BBC Health",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
         "name": "NPR Health",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease"
       },
       {
         "name": "STAT News",
         "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage"
-      },
-      {
-        "name": "BBC Health",
-        "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-28T21:50:15.650Z"
+    "generatedAt": "2026-12-29T04:06:16.370Z"
   },
   "items": [
+    {
+      "id": "6620453c2c56",
+      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-29T03:21:17.000Z",
+      "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+      "excerpt": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The NHS has issued a public warning about an increased risk of heart attacks during the festive period.",
+      "tldr": [
+        "NHS warns of a seasonal heart attack spike during the festive period.",
+        "The public is advised to stay vigilant and recognize key warning signs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b8840b6eecaa",
+      "title": "New blood test can detect changes associated with Alzheimer's disease",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-28T22:04:32.000Z",
+      "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+      "excerpt": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A new blood test can detect Alzheimer's-associated brain changes, driving high patient interest.",
+      "tldr": [
+        "A new blood test can identify brain changes linked to Alzheimer's disease.",
+        "An increasing number of patients are asking their doctors about this test."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "f7d43cd77201",
       "title": "I travelled six hours a day to watch my husband die",

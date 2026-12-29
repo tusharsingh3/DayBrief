@@ -1,33 +1,607 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "d790fd979172",
-    "headline": "U.S. Strikes Cuba Sparking Global Fallout and Diplomatic Rupture",
-    "overview": "Washington's direct military strike on a Havana naval facility has shattered regional stability, prompting Cuba to sever diplomatic ties as international condemnation mounts. Meanwhile, European tensions deepen as Russian strikes hit Ukraine and a missile breaches Finnish airspace.",
+    "signature": "4cf43a97db97",
+    "headline": "U.S. Strikes Cuba, Sparking Regional Crisis and Global Fallout",
+    "overview": "A dramatic U.S. military strike on a Havana naval facility has shattered regional stability, prompting Cuba to sever diplomatic ties and vow absolute defiance. Meanwhile, escalating violence in Nigeria, rising casualties in Gaza, and a fatal building collapse in Germany compound a volatile global landscape.",
     "keyPoints": [
-      "The U.S. launched a sudden precision military strike on a Havana naval facility, sparking widespread international condemnation.",
-      "Cuba severed diplomatic ties with the U.S. in response to what it termed a treacherous attack, raising fears of wider escalation.",
-      "Russian strikes killed eight people in Ukraine, while President Putin confirmed a Russian missile entered Finnish airspace.",
-      "A tragic crowd crush at a concert in Cameroon resulted in 21 deaths, leading to the detention of the event's organizers."
+      "U.S. airstrikes target a Havana naval facility, prompting Cuba to cut diplomatic ties and condemn the action.",
+      "Global leaders issue widespread condemnation following the sudden U.S. military escalation against Cuba.",
+      "Gunmen kill at least 21 people in northwestern Nigeria's Zamfara State amid a spike in pre-election violence.",
+      "A building collapse in western Germany leaves at least two people dead and several others missing."
     ],
     "sources": [
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+      },
       {
         "name": "BBC World",
         "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
-      },
-      {
         "name": "NPR World",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
       }
     ],
-    "generatedAt": "2026-12-28T21:49:57.231Z"
+    "generatedAt": "2026-12-29T04:06:05.093Z"
   },
   "items": [
+    {
+      "id": "040a6fa835fd",
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T03:57:13.000Z",
+      "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+      "excerpt": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The UK FCA warns consumers against sharing bank logins with AI and cautions tech firms on unauthorized financial services.",
+      "tldr": [
+        "The UK Financial Conduct Authority issued a warning against sharing bank logins with AI agents.",
+        "Tech firms could face regulatory action if their AI tools provide unauthorized financial services."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "249392dfe4d1",
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T03:20:50.000Z",
+      "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+      "excerpt": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A building collapse in western Germany has left at least two people dead and several others missing.",
+      "tldr": [
+        "At least two people died and several are missing following a building collapse in Leverkusen, Germany.",
+        "The local fire department estimates that 16 people were inside the building during the incident."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4a29f4e016f5",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-29T02:58:07.000Z",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A direct U.S. military strike on a Havana naval facility marks a major escalation in regional tensions.",
+      "tldr": [
+        "President Trump confirmed the U.S. struck a naval facility in Havana.",
+        "The action follows days of speculation regarding potential military intervention."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "71c09a7bdde3",
+      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+      "url": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T02:30:44.000Z",
+      "summary": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+      "excerpt": "Stocks rise in Japan, South Korea, Taiwan and Hong Kong as investors brush off fallout from the attacks.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Asian stock markets rose as investors shrugged off the fallout from recent US strikes on Cuba.",
+      "tldr": [
+        "Stock markets in Japan, South Korea, Taiwan, and Hong Kong climbed following the US military action.",
+        "Investors largely brushed off the potential geopolitical fallout from the attacks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e59c5846d146",
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T02:11:39.000Z",
+      "summary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+      "excerpt": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Escalating border fighting in Sudan and rising Ethiopia tensions prompt UN warnings of severe regional consequences.",
+      "tldr": [
+        "Thousands are fleeing border fighting in Sudan amid mounting tensions with Ethiopia.",
+        "The UN chief warned of devastating consequences if regional powers fail to end hostilities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "39018ef03c41",
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T01:57:06.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Saddam Haftar has formally taken the oath as eastern Libya's new military commander.",
+      "tldr": [
+        "Saddam Haftar officially took the oath of office as eastern Libya's new military commander."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a1b2aafd2644",
+      "title": "What does the US stand to gain from attacking Cuba?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T01:54:56.000Z",
+      "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+      "excerpt": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Experts question the security rationale behind the US attack on Cuba, citing political and economic interests.",
+      "tldr": [
+        "Analysts question the stated security rationale for Trump's military strikes against Cuba.",
+        "Experts point to potential domestic political and economic interests instead."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "52e5775be283",
+      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T00:56:13.000Z",
+      "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+      "excerpt": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Southern Australia faces severe wildfire threats as catastrophic risk warnings and total fire bans are issued.",
+      "tldr": [
+        "Total fire bans are in force across parts of Victoria and South Australia.",
+        "Extreme heat and strong winds are driving catastrophic bushfire risks in the region."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6bb903c49deb",
+      "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+      "source": "NPR World",
+      "publishedAt": "2026-12-29T00:44:56.000Z",
+      "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids…",
+      "excerpt": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Berlin emergency responders and hospitals are taking proactive steps to curb annual New Year's Eve fireworks injuries.",
+      "tldr": [
+        "Emergency responders in Berlin are calling for a strict fireworks ban to prevent chaos and injuries.",
+        "A local hospital launched an educational program aimed at kids to reduce accident rates."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2ca7c1d84ad3",
+      "title": "Trump blames Cuba for funding Black Lives Matter protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T00:18:06.000Z",
+      "summary": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "excerpt": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "US President Trump has accused Cuba of funding Black Lives Matter protests and civil unrest in Minnesota.",
+      "tldr": [
+        "President Donald Trump accused Cuba of funding Black Lives Matter protests in the United States.",
+        "The allegations target purported Cuban involvement in unrest within Minnesota."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d0bb4917e4c2",
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
+      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T00:11:14.000Z",
+      "summary": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+      "excerpt": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Morocco's appointment of its first ambassador to Israel faces renewed public opposition due to the Gaza war.",
+      "tldr": [
+        "Zineb Bentahila was appointed as Morocco's first ambassador to Israel.",
+        "The move has reignited public opposition to normalization amid the ongoing Gaza conflict."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f2806cd97769",
+      "title": "Why did the US attack Cuba?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T00:09:28.000Z",
+      "summary": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+      "excerpt": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Al Jazeera breaks down the timing and motivations behind the recent unexpected US military attack on Cuba.",
+      "tldr": [
+        "Al Jazeera analyst Hala Al Shami examines the timing of the recent US strikes on Cuba."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "72884ff634cf",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-29T00:08:40.000Z",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "excerpt": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Canada is increasingly leveraging its cultural successes as a soft power tool to assert national sovereignty.",
+      "tldr": [
+        "Canadian storytellers achieved massive international success with various cultural hits.",
+        "The country is actively utilizing its culture as a soft power play."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3070628baf5d",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-29T00:02:30.000Z",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "excerpt": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Former Prime Minister Hasina's failed homecoming exposes vulnerabilities in India's regional strategy toward Bangladesh.",
+      "tldr": [
+        "Sheikh Hasina’s foiled homecoming exposed risks in India's backing of the Awami League.",
+        "The incident has further strained diplomatic relations between New Delhi and Dhaka."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ec304b4d68d8",
+      "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "summary": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+      "excerpt": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Cuba vows defiance after U.S. military strikes",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+        }
+      ],
+      "whyItMatters": "Cuba cuts diplomatic ties with the US and vows zero concessions following American military airstrikes.",
+      "tldr": [
+        "Cuba formally cut diplomatic ties with the US following American military strikes.",
+        "President Miguel Diaz-Canel stated his government will refuse any concessions under pressure."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "41703000ef04",
+      "title": "British couple imprisoned in Iran plead for international help",
+      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T23:34:13.000Z",
+      "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+      "excerpt": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A British couple imprisoned in Iran has launched a hunger strike and pleaded for urgent international intervention.",
+      "tldr": [
+        "Craig and Lindsay Foreman are on a hunger strike inside Iran's Evin Prison.",
+        "The imprisoned British couple urged global bodies and governments to help secure their release."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d0cc51a5ca65",
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "source": "NPR World",
+      "publishedAt": "2026-12-28T23:12:47.000Z",
+      "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that…",
+      "excerpt": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.\n\n(Image credit: Rebecca Blackwell)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Cuban expatriates in Miami's Little Havana celebrated the US military strikes against the island nation.",
+      "tldr": [
+        "Hundreds of Cubans gathered in Little Havana, Miami, to celebrate the US military attack.",
+        "Many members of the diaspora view the strike as a glimmer of hope for change."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4dfa1fc05b6c",
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T23:01:08.000Z",
+      "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+      "excerpt": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Gunmen kill at least 21 people in northwestern Nigeria's Zamfara State amid a spike in pre-election violence.",
+      "tldr": [
+        "At least 21 people were killed by gunmen in Nigeria’s northwestern Zamfara State.",
+        "The attack precedes an upcoming election rally and follows a recent wave of violence."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4eb7c70d9487",
+      "title": "Why did Trump strike Cuba now?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T22:34:25.000Z",
+      "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "excerpt": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The Trump administration's strike on Cuba represents an escalation of its ongoing pressure campaign against Havana.",
+      "tldr": [
+        "The US military strike builds directly on an ongoing Washington campaign against Havana."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f88710353954",
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T21:59:32.000Z",
+      "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "excerpt": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The Palestinian death toll in Gaza reaches 75,000 following ongoing Israeli military operations.",
+      "tldr": [
+        "The killing of Anwar Abu Rayala pushed the recorded death toll in Gaza to 75,000 Palestinians.",
+        "Casualties have accumulated continuously since the outbreak of war in October 2023."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "420a330e6713",
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "source": "NPR World",
+      "publishedAt": "2026-12-28T21:59:07.000Z",
+      "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military…",
+      "excerpt": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+        }
+      ],
+      "whyItMatters": "Cuba vows defiance after US precision airstrikes target a Cuban navy shipyard.",
+      "tldr": [
+        "The US military conducted precision airstrikes against a Cuban navy shipyard.",
+        "President Trump claimed the strikes destroyed offensive capabilities, a charge Cuba denies."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "aafe55b71910",
+      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T21:57:04.000Z",
+      "summary": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+      "excerpt": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        }
+      ],
+      "whyItMatters": "President Trump justified the Cuba strikes by invoking the Monroe Doctrine and asserting US regional dominance.",
+      "tldr": [
+        "Donald Trump cited the Monroe Doctrine during a speech defending the military strikes on Cuba.",
+        "The US president emphasized regional dominance and homeland security as key drivers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a53a8f53d8f2",
+      "title": "World reacts to US strikes on Cuba",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-28T21:54:37.000Z",
+      "summary": "Protests have erupted around the world following US strikes on Cuba.",
+      "excerpt": "Protests have erupted around the world following US strikes on Cuba.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Protests have erupted internationally following the United States' military strikes on Cuba.",
+      "tldr": [
+        "Global demonstrations and protests broke out in response to the US military action against Cuba."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b2aa08584b66",
       "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
@@ -49,31 +623,6 @@
       "tldr": [
         "Manchester United expected to dominate transfer window activity.",
         "Real Madrid, Barcelona, and Arsenal are also pursuing major targets."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4a29f4e016f5",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T20:28:25.000Z",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "excerpt": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "A direct U.S. military strike on a Havana naval facility marks a major escalation in regional tensions.",
-      "tldr": [
-        "President Trump confirmed the U.S. struck a naval facility in Havana.",
-        "The action follows days of speculation regarding potential military intervention."
       ],
       "aiEnriched": true
     },
@@ -103,7 +652,7 @@
     },
     {
       "id": "0c4f98ab9601",
-      "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+      "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
       "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-28T20:28:00.000Z",
@@ -271,263 +820,6 @@
       "aiEnriched": true
     },
     {
-      "id": "2a67843aea7e",
-      "title": "Damage and destruction at Cuban site after US strikes",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T18:20:01.000Z",
-      "summary": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
-      "excerpt": "Soldiers inspect damage at a Havana military facility after US strikes hit a Cuban naval shipyard.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows physical aftermath and infrastructure impact from direct U.S. strikes on Cuba.",
-      "tldr": [
-        "Soldiers inspected damage at a Havana military facility.",
-        "Strikes hit a Cuban naval shipyard and related sites."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9fa89a5e5e0f",
-      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T18:15:48.000Z",
-      "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
-      "excerpt": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Details deadly strikes in Ukraine and an inadvertent missile breach into Finnish airspace.",
-      "tldr": [
-        "Russian strikes killed eight people in Ukraine.",
-        "Putin confirmed a cruise missile unintentionally entered Finland last week."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4ef0ebe4bd8c",
-      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T17:52:55.000Z",
-      "summary": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
-      "excerpt": "US President Donald Trump says Cuba’s weapons programme threatened US security, Cuba rejects the claim.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "CNBC Top News",
-          "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
-        }
-      ],
-      "whyItMatters": "Outlines the official U.S. justification for launching military strikes against Cuba.",
-      "tldr": [
-        "President Trump stated Cuba was a direct threat to the U.S. homeland.",
-        "Cuba has rejected claims regarding its weapons program."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7aced9b9ada7",
-      "title": "Building in Istanbul collapses onto highway during demolition",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/building-in-istanbul-collapses-onto-highway-during-demolition?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T17:37:18.000Z",
-      "summary": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
-      "excerpt": "An 11-storey building collapsed onto a highway in Istanbul while it was undergoing controlled demolition.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reports on an urban safety accident during a demolition project in Istanbul.",
-      "tldr": [
-        "An 11-storey building collapsed onto a highway during controlled demolition.",
-        "The incident occurred in Istanbul, Turkey."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c6a0162ff3b8",
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T17:12:17.000Z",
-      "summary": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
-      "excerpt": "FAA extends airspace restrictions after US attack; airlines reroute flights to avoid Cuban airspace.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "CNBC Top News",
-          "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
-        }
-      ],
-      "whyItMatters": "Reflects immediate disruptions to regional aviation following U.S. air strikes on Cuba.",
-      "tldr": [
-        "Major airlines have halted flights to Cuba following the attacks.",
-        "The FAA extended airspace restrictions, causing carriers to reroute."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "198bbf582cf9",
-      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T17:00:00.000Z",
-      "summary": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
-      "excerpt": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines Greece's strict stance on border enforcement and asylum policies.",
-      "tldr": [
-        "The Greek Migration Minister defended the country's border protection policies.",
-        "Greece continues its crackdown on asylum seekers and undocumented migrants."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "334723abe022",
-      "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-      "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:58:49.000Z",
-      "summary": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
-      "excerpt": "In Sudanese displacement camp, destitute mothers divide and sell prescribed malnutrition paste to buy basic items.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Sheds light on severe humanitarian distress and coping strategies in Sudanese displacement camps.",
-      "tldr": [
-        "Destitute mothers in Darfur are selling children's prescribed malnutrition paste.",
-        "The sales aim to cover basic family survival needs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "89af6fba6fc3",
-      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:53:12.000Z",
-      "summary": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-      "excerpt": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Humanizes the personal tragedies and loss experienced during the war in Gaza.",
-      "tldr": [
-        "A Gaza photographer captured joyful wedding moments before conflict escalated.",
-        "Some wedding photos have since become tributes to husbands killed in the war."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f18e4e872874",
-      "title": "Cuba is forced to fight on two fronts",
-      "url": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:47:59.000Z",
-      "summary": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
-      "excerpt": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Assesses the compounding pressures faced by the Cuban population from internal and external forces.",
-      "tldr": [
-        "The Cuban people face hardship from both domestic governance and a hostile superpower.",
-        "The population is described as being forced to fight on two fronts."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ef04e21e902f",
-      "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:45:53.000Z",
-      "summary": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
-      "excerpt": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Captures local and tourist perspectives near a strategic global shipping chokepoint.",
-      "tldr": [
-        "Tourists are visiting a cafe overlooking the Strait of Hormuz.",
-        "The location provides a front-row seat to ongoing regional tensions."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "6124e22bbddd",
       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
       "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
@@ -548,151 +840,6 @@
       "tldr": [
         "Photographs show the aftermath of U.S. military strikes on Cuba.",
         "Targets included a drone facility and naval shipyard at the port of Havana."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d9c71dd3d392",
-      "title": "US Congress reacts to Trump’s military attack on Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:39:37.000Z",
-      "summary": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
-      "excerpt": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights domestic political friction in the U.S. over unauthorized military actions.",
-      "tldr": [
-        "Democratic lawmakers accused the president of bypassing Congress.",
-        "Critics warn the action escalates tensions and risks dragging the U.S. into a new conflict."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a4784f784c14",
-      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:35:06.000Z",
-      "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
-      "excerpt": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates immediate financial market reactions to sudden geopolitical conflict.",
-      "tldr": [
-        "U.S. markets dipped amid escalating geopolitical tensions and the Cuba strike.",
-        "Defense stocks like Lockheed Martin, Northrop Grumman, and RTX saw slight gains."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "77b3c7a3b620",
-      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T16:06:56.000Z",
-      "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-      "excerpt": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Questions the validity of official justifications for military escalation against Cuba.",
-      "tldr": [
-        "Experts note a lack of evidence supporting U.S. claims about offensive Cuban drones.",
-        "Doubts remain regarding whether Havana actually posed a direct missile threat."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1e4d092a1cb1",
-      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-      "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T15:34:24.000Z",
-      "summary": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-      "excerpt": "The US has long maintained an anti-Cuba policy and also sought control over the island.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides historical background on long-standing U.S. foreign policy objectives toward Cuba.",
-      "tldr": [
-        "The U.S. has maintained a consistent anti-Cuba policy across multiple administrations.",
-        "Historical actions reflect ongoing U.S. attempts to control the island."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "26256b0084f2",
-      "title": "US launches strike on Cuba: What we know",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T15:22:57.000Z",
-      "summary": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-      "excerpt": "Cuban officials denounce US strike as unjustified, assert military readiness to repel aggression and defend sovereignty.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Summarizes the immediate situation and official stances following the U.S. military strike on Cuba.",
-      "tldr": [
-        "The U.S. launched a military strike on Cuba, drawing international condemnation.",
-        "Cuban officials denounced the action as unjustified and asserted military readiness."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6b97067e4f84",
-      "title": "Indian students detained during protest against US strike on Cuba",
-      "url": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T15:04:43.000Z",
-      "summary": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-      "excerpt": "Indian police detained students in New Delhi as they protested the US attack on Cuba.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Global protests erupt as Indian police detain students demonstrating against the US strike on Cuba.",
-      "tldr": [
-        "Indian police detained students in New Delhi during a protest.",
-        "Demonstrators gathered to oppose the recent US attack on Cuba."
       ],
       "aiEnriched": true
     },
@@ -718,30 +865,6 @@
       "tldr": [
         "The US launched a precision strike against Cuba overnight.",
         "World leaders from France to Mexico and Brazil swiftly condemned the attack."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f6b7c0d36089",
-      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-28T14:55:28.000Z",
-      "summary": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-      "excerpt": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Political divisions in Israel spill into schools, triggering student brawls over teacher remarks.",
-      "tldr": [
-        "A teacher's remarks on Arabs and protests sparked a student brawl.",
-        "The incident highlights how political divisions are entering Israeli classrooms."
       ],
       "aiEnriched": true
     },
@@ -840,30 +963,6 @@
       "tldr": [
         "Residents in Havana reported hearing drones and feeling explosions.",
         "Donald Trump confirmed the execution of a precision strike on the country."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3c442ee91374",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T10:58:53.000Z",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "excerpt": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ousted leader Sheikh Hasina's persistence from exile highlights ongoing political instability in Bangladesh.",
-      "tldr": [
-        "Sheikh Hasina vowed to return to Bangladesh despite facing a death sentence.",
-        "The 79-year-old former prime minister remains in exile."
       ],
       "aiEnriched": true
     },
@@ -978,7 +1077,7 @@
       "priority": "critical",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources",
+        "3 sources",
         "ai"
       ],
       "whyItMatters": "Conflicting justifications between Washington and Havana over the Havana airstrikes raise fears of wider regional escalation.",
@@ -992,12 +1091,17 @@
           "source": "CNBC Top News",
           "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
           "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+        },
+        {
+          "source": "Al Jazeera",
+          "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss"
         }
       ]
     },
     {
       "id": "9383efc3b846",
-      "title": "Japan executes man who stabbed 19 people in a care home",
+      "title": "Japan executes man who stabbed 19 people to death in a care home",
       "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "publishedAt": "2026-12-28T07:15:27.000Z",
@@ -1016,187 +1120,6 @@
       "tldr": [
         "Japan executed two men on death row.",
         "One inmate was jailed for stabbing 19 people in a care home."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1e5e5fc74eb2",
-      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-      "source": "NPR World",
-      "publishedAt": "2026-12-28T06:31:56.000Z",
-      "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of…",
-      "excerpt": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.\n\n(Image credit: Danial Hakim)",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "3 sources",
-        "ai"
-      ],
-      "whyItMatters": "Singapore's charges against Megaspeed escalate international legal scrutiny over illicit Nvidia AI chip transfers.",
-      "tldr": [
-        "Megaspeed International was charged in Singapore over alleged fraudulent purchases and chip transfers.",
-        "The firm sits at the center of a US investigation involving Nvidia."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "TechCrunch",
-          "title": "Megaspeed now faces criminal charges in Singapore",
-          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
-        }
-      ]
-    },
-    {
-      "id": "176ea3f75694",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T03:37:58.000Z",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Singapore becomes the first jurisdiction to formally press charges in the high-profile Nvidia chip scandal.",
-      "tldr": [
-        "Singapore charged Megaspeed over alleged illegal transfers of Nvidia AI chips.",
-        "The company faces scrutiny regarding chip smuggling allegations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1829b34c4596",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T03:10:33.000Z",
-      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "excerpt": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A student-led movement claims a landslide presidential election victory in Serbia.",
-      "tldr": [
-        "Student List candidate Radomir Saičić secured 83.7% of the vote.",
-        "Preliminary data from pollster CRTA indicates a decisive victory."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0acab085b340",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-28T01:13:42.000Z",
-      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "excerpt": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A massive crowd crush at a Cameroon concert results in 21 deaths, prompting organizer detentions.",
-      "tldr": [
-        "Twenty-one people died in a crush at the Tiakola concert at Ngoa-Ekelle military stadium.",
-        "Event organizers were detained after attendance vastly exceeded venue capacity."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4228a7be445e",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-27T23:05:52.000Z",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "excerpt": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ukraine's successful deployment of home-made ballistic missiles marks a major milestone in its defense capabilities.",
-      "tldr": [
-        "Zelensky hailed a strike on Russia utilizing solely Ukrainian ballistic and cruise missiles.",
-        "Ukraine successfully put home-made ballistic missiles into operational use."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f904532cbb48",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-27T22:37:54.000Z",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "excerpt": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Extreme weather and record Himalayan precipitation trigger fatal avalanches and landslides.",
-      "tldr": [
-        "At least 12 people died in the Himalayan region over 48 hours.",
-        "Experts link heavier precipitation and avalanches to El Niño."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "44cccc89f131",
-      "title": "Indian nun who accused a bishop of rape launches a clothing brand",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-      "source": "NPR World",
-      "publishedAt": "2026-12-27T22:01:16.000Z",
-      "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-      "excerpt": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "An Indian nun who accused a bishop of rape starts a new clothing venture.",
-      "tldr": [
-        "The nun launched a clothing brand named 'Stand By Me'."
       ],
       "aiEnriched": true
     }

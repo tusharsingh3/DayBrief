@@ -1,29 +1,78 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "c3b0c99b5410",
-    "headline": "Critical Software Flaws, Supply Chain Attacks, and Major Breaches Hit Global Security",
-    "overview": "Today's security landscape is dominated by critical zero-day exploits and infrastructure breaches. From Blackboard and HaloPSA rushing to take systems offline, to supply chain poisoning on PyPI and npm, organizations face intense pressure to patch and rotate credentials.",
+    "signature": "50e05e9ea789",
+    "headline": "Global Security Crisis: Zero-Days, Enterprise Breaches, and Supply Chain Attacks",
+    "overview": "Critical zero-day exploits are forcing urgent offline measures for platforms like HaloPSA and mailcow, while major data breaches hit Japan's My Number Portal and Blackboard's global LMS. Meanwhile, software supply chains face intense pressure from backdoored PyPI releases to malicious npm packages.",
     "keyPoints": [
-      "HaloPSA and Blackboard took platforms offline following critical zero-day attacks and security breaches.",
-      "Critical unauthenticated RCE and admin creation flaws target Apache ActiveMQ and Cacti setups.",
-      "Attackers poisoned 9 PyPI AdalFlow releases and hid a RAT inside an npm package's SVG logo.",
-      "Mistral AI disclosed a security breach, while Google joined OpenAI and Anthropic in banning encryption-cracking."
+      "Active zero-day attacks force self-hosted HaloPSA users offline, alongside critical SOGo flaws exposing mailcow servers.",
+      "Data breaches impact Japan's My Number Portal for 300,000 citizens and cause a global Blackboard LMS outage.",
+      "Malicious versions of the AdalFlow Python library on PyPI distribute persistent credential-stealing malware.",
+      "Mistral AI discloses a security breach affecting early November sandboxes, urging users to rotate credentials."
     ],
     "sources": [
       {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage"
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
       },
       {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
       }
     ],
-    "generatedAt": "2026-12-28T21:48:47.654Z"
+    "generatedAt": "2026-12-29T04:05:17.784Z"
   },
   "items": [
+    {
+      "id": "02f577df0603",
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:01:25.000Z",
+      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after…",
+      "excerpt": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.\n\nThe only release with",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Active attacks target a default SOGo flaw in mailcow, risking exposure of all server mailboxes.",
+      "tldr": [
+        "Mailcow warns of active attacks exploiting a default SOGo flaw.",
+        "The vulnerability can expose every mailbox on affected servers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7394f1700893",
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-28T22:51:08.000Z",
+      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000…",
+      "excerpt": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A government portal breach in Japan exposes sensitive data for 300,000 citizens and halts services.",
+      "tldr": [
+        "Japan's Digital Agency disclosed an unauthorized access incident.",
+        "The breach potentially exposes data of 300,000 people and suspends online services."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "60fce2bf138a",
       "title": "Blackboard confirms security breach behind global LMS outage",
@@ -394,55 +443,6 @@
       "tldr": [
         "Apache ActiveMQ Classic contains a critical unauthenticated RCE flaw.",
         "The vulnerability impacts brokers with WebSocket connectors enabled."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e0e651f89c24",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T03:49:24.000Z",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher…",
-      "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.\n\nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Halo took its hosted PSA platform offline after a public exploit allowed unauthenticated remote code execution.",
-      "tldr": [
-        "A no-login exploit chain for HaloPSA was published publicly.",
-        "Halo responded by taking its entire hosted PSA platform offline."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1535b36aa7ac",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T03:04:29.000Z",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project…",
-      "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.\n\nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.\n\nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A Vim text editor vulnerability allows arbitrary command execution when opening crafted files.",
-      "tldr": [
-        "Opening crafted text files in vulnerable Vim versions can execute OS commands.",
-        "The exploit works despite strict modeline security checks."
       ],
       "aiEnriched": true
     }

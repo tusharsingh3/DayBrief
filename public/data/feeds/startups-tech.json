@@ -1,15 +1,15 @@
 {
   "fieldId": "startups-tech",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "9978bb4fcf93",
-    "headline": "Cyberattacks and Geopolitical Tech Strains Dominate the Wire",
-    "overview": "Major scientific publisher Springer Nature remains offline following a multi-day cyberattack as cybersecurity vulnerabilities loom large. Meanwhile, geopolitical and regulatory pressures mount as Trump allows a strict AI export control bill to become law and Megaspeed faces criminal charges over illegal chip transfers.",
+    "signature": "e90e2308d857",
+    "headline": "Cyberattacks Paralyze Science Publishers as Strict AI Controls Become Law",
+    "overview": "Major publishing platforms remain offline following a multi-day cyberattack, highlighting escalating digital vulnerabilities. Meanwhile, geopolitical and regulatory pressures mount as a strict AI export control bill targeting China becomes law without a presidential signature.",
     "keyPoints": [
-      "Springer Nature websites remain offline for days following a severe cyberattack.",
-      "Trump will allow a strict AI export control bill targeting China to become law.",
+      "Springer Nature websites remain offline for days following a severe cybersecurity incident.",
       "Megaspeed faces criminal charges in Singapore over an illegal Nvidia chip transfer.",
-      "Perplexity proposes a novel word-guessing game method to measure frontier AI capabilities."
+      "A strict AI export control bill targeting China becomes law despite lacking a signature.",
+      "AI labor shifts in 2027 squeeze junior tech roles while increasing security demands."
     ],
     "sources": [
       {
@@ -22,12 +22,36 @@
       },
       {
         "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
       }
     ],
-    "generatedAt": "2026-12-28T21:49:24.991Z"
+    "generatedAt": "2026-12-29T04:05:41.202Z"
   },
   "items": [
+    {
+      "id": "c9f18b4d6afc",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber…",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AI is shifting labor dynamics in tech, squeezing junior roles while creating new demands for cybersecurity defenders.",
+      "tldr": [
+        "AI has not caused a job apocalypse yet but is squeezing junior programmers.",
+        "The technology is increasing the need for professionals to patch security holes."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "0b23b08d87a7",
       "title": "Can a word-guessing game keep AI under control?",
@@ -67,27 +91,22 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "3 sources",
+        "2 sources",
         "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "CNBC Top News",
-          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
-        },
-        {
-          "source": "NPR World",
-          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
-        }
       ],
       "whyItMatters": "Megaspeed faces criminal charges over a major illegal Nvidia chip transfer.",
       "tldr": [
         "Singapore charged Megaspeed over an alleged illegal server transfer.",
         "The case involves about $162 million in servers with Nvidia chips."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        }
+      ]
     },
     {
       "id": "1d959f648758",
@@ -299,19 +318,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Major scientific publisher websites remain offline for days following a cyberattack.",
+      "tldr": [
+        "Springer Nature websites have been offline for days.",
+        "Outages follow a cyberattack detected on December 24th."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "BleepingComputer",
           "title": "Academic publishing giant Springer Nature hit by cyberattack",
           "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
         }
-      ],
-      "whyItMatters": "Major scientific publisher websites remain offline for days following a cyberattack.",
-      "tldr": [
-        "Springer Nature websites have been offline for days.",
-        "Outages follow a cyberattack detected on December 24th."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "15b7a4e9afca",
@@ -331,19 +350,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Trump allows a strict AI export control bill targeting China to become law.",
+      "tldr": [
+        "President Trump will not sign the export control bill, but will let it pass.",
+        "The bill limits China's access to advanced AI chips."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "CNBC Top News",
           "title": "Trump says he will let export control bill become law without his signature",
           "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
         }
-      ],
-      "whyItMatters": "Trump allows a strict AI export control bill targeting China to become law.",
-      "tldr": [
-        "President Trump will not sign the export control bill, but will let it pass.",
-        "The bill limits China's access to advanced AI chips."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "a3c99c54e5d5",
@@ -608,54 +627,6 @@
       "tldr": [
         "There is a pervasive feeling that AI development is moving at an insufficient speed.",
         "The AI race serves as a versatile excuse for ongoing industry shifts."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d8e8d9067c21",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Trump warns that chip export controls could dramatically increase geopolitical conflict risks.",
-      "tldr": [
-        "Donald Trump warned congressional Republicans against a chip export bill.",
-        "He claimed the legislation would make a conflict over Taiwan inevitable."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0104056583cb",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "excerpt": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Alternative apps offer practical ways to combat doomscrolling and encourage productive habits.",
-      "tldr": [
-        "Breaking the cycle of doomscrolling remains a widespread challenge.",
-        "Specific apps can help redirect screen time toward engaging and productive content."
       ],
       "aiEnriched": true
     }

@@ -1,25 +1,145 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "ddd49a849ab3",
-    "headline": "Supply Chain Vulnerabilities and Critical Security Risks Dominate Web Dev",
-    "overview": "Today's frontend and web landscape is dominated by urgent security alerts, highlighting how malicious AI agent skills and third-party supply chain flaws can breach secure apps. Alongside major infrastructure warnings like hidden PostgreSQL locks and Laravel DoS patches, developers are also adopting architectural patterns like idempotency keys to safeguard payment APIs.",
+    "signature": "cf65d79d833c",
+    "headline": "Securing the Stack: From Supply Chain Vulnerabilities to Database Migrations",
+    "overview": "Today's briefing highlights critical backend and security warnings, ranging from third-party supply chain risks and Laravel DoS patches to silent production downtime caused by PostgreSQL migration locks. Developers are also adopting better practices like using idempotency keys for APIs and leveraging native Node.js features.",
     "keyPoints": [
-      "Malicious code disguised as AI agent skills poses active supply chain risks.",
-      "Third-party breaches remain a top threat vector for zero-vulnerability apps.",
-      "A critical DoS vulnerability (CVE-2026-142612) affects Laravel 11.",
-      "Idempotency keys are essential to prevent double-charging on financial APIs like UPI."
+      "Supply chain attacks remain a top threat, proving secure apps can still face breaches.",
+      "A critical DoS vulnerability (CVE-2026-142612) requires backporting a fix to Laravel 11.",
+      "PostgreSQL migration lock traps can pass staging and trigger silent production downtime.",
+      "Idempotency keys are essential on financial APIs like UPI to prevent double-charging."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9"
+        "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907"
       }
     ],
-    "generatedAt": "2026-12-28T21:48:04.953Z"
+    "generatedAt": "2026-12-29T04:04:32.903Z"
   },
   "items": [
+    {
+      "id": "d4b16b743ca3",
+      "title": "Why Our Next.js /opengraph-image Routes Stayed cf-cache-status: DYNAMIC (And How Fixing Middleware Cut Origin Hits by 70%)",
+      "url": "https://dev.to/benjiandai/why-our-nextjs-opengraph-image-routes-stayed-cf-cache-status-dynamic-and-how-fixing-middleware-2p64",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:49:24.000Z",
+      "summary": "How a reader's Cloudflare tip led us to catch Next.js middleware attaching Set-Cookie to dynamic /opengraph-image PNGs, why curl -I fooled our cache test, and the 4-day…",
+      "excerpt": "How a reader's Cloudflare tip led us to catch Next.js middleware attaching Set-Cookie to dynamic /opengraph-image PNGs, why curl -I fooled our cache test, and the 4-day before/after drop from 2,194 to 665 origin hits/day.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fixing a Next.js middleware issue that incorrectly attached cookies to image routes reduced origin hits by 70%.",
+      "tldr": [
+        "Next.js middleware attached Set-Cookie headers to dynamic /opengraph-image PNGs.",
+        "Fixing the middleware issue cut origin hits by 70% on Cloudflare."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8b0fc0dc0b2a",
+      "title": "Writing a PDF by hand for an image-to-PDF tool (no library, JPEGs go in byte-for-byte)",
+      "url": "https://dev.to/freecompressjpg/writing-a-pdf-by-hand-for-an-image-to-pdf-tool-no-library-jpegs-go-in-byte-for-byte-4b80",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:42:34.000Z",
+      "summary": "For the image-to-PDF tool on FreeCompressJPG I had two goals: the photos stay on the device, and the...",
+      "excerpt": "For the image-to-PDF tool on FreeCompressJPG I had two goals: the photos stay on the device, and the...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Writing a custom PDF generator by hand keeps images local and embeds JPEGs byte-for-byte without heavy libraries.",
+      "tldr": [
+        "Built a custom image-to-PDF tool without external libraries.",
+        "Ensures photos stay on the device while appending JPEGs byte-for-byte."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b9817660f727",
+      "title": "Next.js `notFound()` vs Returning a 404 Page in App Router: When Each One Actually Triggers and What the Difference Costs You",
+      "url": "https://dev.to/jsmanifest/nextjs-notfound-vs-returning-a-404-page-in-app-router-when-each-one-actually-triggers-and-1p0h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:35:14.000Z",
+      "summary": "Learn when Next.js notFound() triggers a real 404 versus manually rendering a not-found page, what each approach costs in HTTP status, SEO, and streaming behavior, and which…",
+      "excerpt": "Learn when Next.js notFound() triggers a real 404 versus manually rendering a not-found page, what each approach costs in HTTP status, SEO, and streaming behavior, and which pattern to reach for in the App Router.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding the difference between Next.js notFound() and manual 404 rendering optimizes SEO, status codes, and streaming.",
+      "tldr": [
+        "Explores differences between notFound() and manual 404 page rendering in Next.js App Router.",
+        "Compares impact on HTTP status codes, SEO performance, and streaming behavior."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "296e3392ee0d",
+      "title": "JSON Lines (JSONL / NDJSON) Explained: When to Use It and How to Stream It",
+      "url": "https://dev.to/pulkitgovrani/json-lines-jsonl-ndjson-explained-when-to-use-it-and-how-to-stream-it-3pmo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:30:00.000Z",
+      "summary": "A 2 GB JSON array is a problem. You can't parse it until you've read all of it, you can't append a...",
+      "excerpt": "A 2 GB JSON array is a problem. You can't parse it until you've read all of it, you can't append a...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "JSON Lines format solves memory limitations of massive JSON arrays by enabling line-by-line streaming.",
+      "tldr": [
+        "Large JSON arrays require complete memory loading before parsing.",
+        "JSON Lines (JSONL/NDJSON) format allows efficient streaming and data appending."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "719338705e02",
+      "title": "Why RGB Distance Ruins Cross-Stitch Grids (and Fixing It with CIELAB in TypeScript)",
+      "url": "https://dev.to/lht916304584/why-rgb-distance-ruins-cross-stitch-grids-and-fixing-it-with-cielab-in-typescript-2m5k",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:10:08.000Z",
+      "summary": "When I first built a browser tool to turn photos into cross-stitch and tapestry crochet charts, the...",
+      "excerpt": "When I first built a browser tool to turn photos into cross-stitch and tapestry crochet charts, the...",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Switching from standard RGB distance to CIELAB color space improves accuracy in browser-based cross-stitch grid tools.",
+      "tldr": [
+        "Standard RGB distance algorithms yield poor results for cross-stitch color matching.",
+        "Implementing CIELAB color space in TypeScript fixes grid accuracy for image conversion."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "5ccab65d24fe",
       "title": "I Wrote That Webhook Order Does Not Matter in My Billing Code. One Handler Proves Me Wrong.",
@@ -28,7 +148,7 @@
       "publishedAt": "2026-12-28T21:35:59.000Z",
       "summary": "In September I wrote about five code paths that write the same subscription row in my SaaS. I said...",
       "excerpt": "In September I wrote about five code paths that write the same subscription row in my SaaS. I said...",
-      "score": 0,
+      "score": 4,
       "fields": [
         "web-frontend"
       ],
@@ -41,6 +161,78 @@
       "tldr": [
         "Webhook order can matter unexpectedly in multi-path SaaS billing code.",
         "A specific handler exposed flaws in a sequential assumption."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "854dfbafeda4",
+      "title": "What Undo Has to Remember",
+      "url": "https://dev.to/raminmousavi/what-undo-has-to-remember-2okn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T21:06:35.000Z",
+      "summary": "I started Pikaso in 2020. It's an open-source library for building image croppers and design editors...",
+      "excerpt": "I started Pikaso in 2020. It's an open-source library for building image croppers and design editors...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An architectural look at state management and memory requirements for implementing undo functionality in design tools.",
+      "tldr": [
+        "Reflects on lessons learned building Pikaso, an open-source image cropper and design editor.",
+        "Examines the state data required to implement reliable undo features."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "afcc32af2bbb",
+      "title": "My Honeypot Is a 2048 Game — and the Bots Keep Playing",
+      "url": "https://dev.to/thiper/my-honeypot-is-a-2048-game-and-the-bots-keep-playing-m0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:58:18.000Z",
+      "summary": "Versão em português: Meu honeypot é um jogo 2048 Original article, with the full story: Como uso...",
+      "excerpt": "Versão em português: Meu honeypot é um jogo 2048 Original article, with the full story: Como uso...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Using a playable 2048 web game as a functional security honeypot effectively traps and engages automated scanning bots.",
+      "tldr": [
+        "A 2048 web game serves as a creative honeypot to trap automated bots.",
+        "Bots actively attempt to play the game, providing insight into scanner behavior."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "662db312e8fb",
+      "title": "Meu honeypot é um jogo 2048: o que aprendi enganando scanners com ilusionismo",
+      "url": "https://dev.to/thiper/meu-honeypot-e-um-jogo-2048-o-que-aprendi-enganando-scanners-com-ilusionismo-5gfi",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T20:52:39.000Z",
+      "summary": "Fala, comunidade! Eu sou o Thiago Caboclo Pereira, ilusionista conhecido como Thiper, de Campo...",
+      "excerpt": "Fala, comunidade! Eu sou o Thiago Caboclo Pereira, ilusionista conhecido como Thiper, de Campo...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A developer shares insights on using a browser-based 2048 game as a honeypot to trick security scanners.",
+      "tldr": [
+        "Discusses the creation of a 2048 game honeypot by illusionist and developer Thiago Caboclo Pereira.",
+        "Explores lessons learned from tricking automated scanners with illusion techniques."
       ],
       "aiEnriched": true
     },
@@ -69,14 +261,14 @@
       "aiEnriched": true
     },
     {
-      "id": "f4a76761f512",
-      "title": "A one-letter typo in my Git email hid 825 commits from my GitHub graph",
-      "url": "https://dev.to/abhishekjaiswal/a-one-letter-typo-in-my-git-email-hid-825-commits-from-my-github-graph-2457",
+      "id": "16887cbb7a01",
+      "title": "My Server Couldn't Draw the Cedi Sign",
+      "url": "https://dev.to/elliot_brenya/my-server-couldnt-draw-the-cedi-sign-2b7l",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:56:03.000Z",
-      "summary": "My GitHub graph looked half empty, even in months when I'd been committing regularly. The commits...",
-      "excerpt": "My GitHub graph looked half empty, even in months when I'd been committing regularly. The commits...",
-      "score": 0,
+      "publishedAt": "2026-12-28T18:00:00.000Z",
+      "summary": "Two fonts, one missing character, and a fallback font that fixed the blank space where ₵ should be.",
+      "excerpt": "Two fonts, one missing character, and a fallback font that fixed the blank space where ₵ should be.",
+      "score": 6,
       "fields": [
         "web-frontend"
       ],
@@ -85,34 +277,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates how minor configuration typos can break GitHub contribution visibility.",
+      "whyItMatters": "Proper font fallbacks resolve missing character rendering bugs on web servers.",
       "tldr": [
-        "A one-letter typo in a Git email address hid 825 commits.",
-        "The error caused the author's GitHub contribution graph to look half empty."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3352adb545f3",
-      "title": "A scroll-driven product page in 143 lines of vanilla JavaScript",
-      "url": "https://dev.to/marwanahmed1/a-scroll-driven-product-page-in-143-lines-of-vanilla-javascript-dg8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:51:21.000Z",
-      "summary": "Every product page where the object moves instead of the page ends up with the same three parts: a...",
-      "excerpt": "Every product page where the object moves instead of the page ends up with the same three parts: a...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a compact implementation for scroll-driven product pages.",
-      "tldr": [
-        "Builds a scroll-driven product page using vanilla JavaScript.",
-        "Achieves the effect in just 143 lines of code."
+        "A missing character caused a blank space when rendering the Cedi (₵) currency sign.",
+        "Configuring a proper font fallback successfully resolved the rendering issue."
       ],
       "aiEnriched": true
     },
@@ -124,7 +292,7 @@
       "publishedAt": "2026-12-28T16:54:39.000Z",
       "summary": "When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same...",
       "excerpt": "When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same...",
-      "score": 8,
+      "score": 10,
       "fields": [
         "web-frontend"
       ],
@@ -141,6 +309,31 @@
       "aiEnriched": true
     },
     {
+      "id": "b54bab238a1f",
+      "title": "How I built deterministic ghost racing in the browser with WebAssembly and Cloudflare",
+      "url": "https://dev.to/tepomi/how-i-built-deterministic-ghost-racing-in-the-browser-with-webassembly-and-cloudflare-25l7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T16:04:40.000Z",
+      "summary": "I just launched Tepomi, a one-button frog pole-vault game that runs in a browser tab: hold to bend a...",
+      "excerpt": "I just launched Tepomi, a one-button frog pole-vault game that runs in a browser tab: hold to bend a...",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Combining WebAssembly and Cloudflare enables high-performance deterministic ghost racing mechanics directly in browser tabs.",
+      "tldr": [
+        "Built 'Tepomi', a one-button frog pole-vault browser game.",
+        "Utilizes WebAssembly and Cloudflare to achieve deterministic ghost racing."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "dae7e1d89291",
       "title": "My tabs deleted their own content for five months. 791 tests said they were fine.",
       "url": "https://dev.to/chejholloway_30/my-tabs-deleted-their-own-content-for-five-months-791-tests-said-they-were-fine-4pg3",
@@ -148,7 +341,7 @@
       "publishedAt": "2026-12-28T16:04:32.000Z",
       "summary": "Load a page with my Tabs component on it. First panel renders. 200ms later it's gone. No error, no...",
       "excerpt": "Load a page with my Tabs component on it. First panel renders. 200ms later it's gone. No error, no...",
-      "score": 3,
+      "score": 7,
       "fields": [
         "web-frontend"
       ],
@@ -172,7 +365,7 @@
       "publishedAt": "2026-12-28T14:32:00.000Z",
       "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
       "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
-      "score": 7,
+      "score": 14,
       "fields": [
         "web-frontend"
       ],
@@ -319,7 +512,7 @@
       "publishedAt": "2026-12-28T09:59:06.000Z",
       "summary": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
       "excerpt": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
-      "score": 5,
+      "score": 7,
       "fields": [
         "web-frontend"
       ],
@@ -343,7 +536,7 @@
       "publishedAt": "2026-12-28T09:12:54.000Z",
       "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
       "excerpt": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
-      "score": 16,
+      "score": 28,
       "fields": [
         "web-frontend"
       ],
@@ -367,7 +560,7 @@
       "publishedAt": "2026-12-28T09:00:13.000Z",
       "summary": "Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules…",
       "excerpt": "Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules quirk most tutorials never mention.",
-      "score": 6,
+      "score": 8,
       "fields": [
         "web-frontend"
       ],
@@ -384,6 +577,30 @@
       "aiEnriched": true
     },
     {
+      "id": "7e2f7e9f5fbf",
+      "title": "HTTP Caching Explained: The Complete Guide",
+      "url": "https://dev.to/parsajiravand/http-caching-explained-the-complete-guide-3p49",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T08:59:43.000Z",
+      "summary": "HTTP caching explained end to end: Cache-Control directives, ETag validation, immutable static assets, and CDN rules — plus a copy-paste cheat sheet.",
+      "excerpt": "HTTP caching explained end to end: Cache-Control directives, ETag validation, immutable static assets, and CDN rules — plus a copy-paste cheat sheet.",
+      "score": 6,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A comprehensive overview of HTTP caching fundamentals helps developers optimize web performance using CDNs and headers.",
+      "tldr": [
+        "Covers HTTP caching fundamentals including Cache-Control directives and ETag validation.",
+        "Includes guidance on immutable static assets, CDN rules, and a reference cheat sheet."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "5b665ca629df",
       "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
       "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
@@ -391,7 +608,7 @@
       "publishedAt": "2026-12-28T08:59:12.000Z",
       "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
       "excerpt": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without a module-level variable that corrupts under concurrent requests.",
-      "score": 9,
+      "score": 13,
       "fields": [
         "web-frontend"
       ],
@@ -439,7 +656,7 @@
       "publishedAt": "2026-12-28T07:15:40.000Z",
       "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
       "excerpt": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the real cost turned out to be CPU, not allocations.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "web-frontend"
       ],
@@ -452,30 +669,6 @@
       "tldr": [
         "Standard parsers index entire JSON bodies just to read a single top-level field.",
         "Using Utf8JsonReader to bail early significantly optimizes webhook parsing performance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f295ca3f28a7",
-      "title": "JavaScript `Array.fromAsync`: Collecting Paginated Streams Without a Manual Loop",
-      "url": "https://dev.to/jsmanifest/javascript-arrayfromasync-collecting-paginated-streams-without-a-manual-loop-1ahf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:03:25.000Z",
-      "summary": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
-      "excerpt": "Array.fromAsync turns any async iterable, paginated API generator, or ReadableStream into a plain array in one awaited call. No manual push loop required.",
-      "score": 3,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Introduces Array.fromAsync for cleanly collecting streams without manual loops.",
-      "tldr": [
-        "Array.fromAsync converts async iterables or streams into arrays in a single awaited call.",
-        "Eliminates the need for writing manual push loops for paginated APIs."
       ],
       "aiEnriched": true
     },
@@ -548,198 +741,6 @@
       "tldr": [
         "Many applications are built without finding active users or market demand.",
         "Outlines essential validation steps founders should take prior to development."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d1ee11d5877",
-      "title": "Your AI Agent's New Skill Could Be Malware",
-      "url": "https://dev.to/divyesh5981/your-ai-agents-new-skill-could-be-malware-2gk9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:50:36.000Z",
-      "summary": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-      "excerpt": "Fake agent skills climbed skills.sh rankings. Here is how to check before you install. You search...",
-      "score": 11,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Malicious code disguised as AI agent skills poses active supply chain risks.",
-      "tldr": [
-        "Fake agent skills have been detected climbing rankings on skills registries.",
-        "Developers must audit external agent capabilities carefully before installation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9851a7104f25",
-      "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
-      "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:30:00.000Z",
-      "summary": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
-      "excerpt": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Handy quick-reference guide for constructing curl commands for API requests.",
-      "tldr": [
-        "Covers methods, headers, JSON bodies, authentication, and necessary curl flags.",
-        "Serves as a fast way to test APIs or share bug reproduction steps."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "aa565bd54e2e",
-      "title": "Your Page Made 201 Queries. The ORM Called It Convenience 🐢",
-      "url": "https://dev.to/aheadkit/your-page-made-201-queries-the-orm-called-it-convenience-5dfj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:00:00.000Z",
-      "summary": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager…",
-      "excerpt": "One orders page, 100 rows, and a query log that will not stop scrolling. Here is how the N+1 problem hides behind lazy loading, how to catch it with query counts, and when eager loading is the wrong fix.",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses database performance hits caused by ORM lazy loading.",
-      "tldr": [
-        "ORM lazy loading can silently trigger hundreds of N+1 queries.",
-        "Highlights how to catch excessive queries and apply eager loading."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f13efa3cba8e",
-      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
-      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T02:56:27.000Z",
-      "summary": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
-      "excerpt": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
-      "score": 33,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Advanced React engineering tutorial building a real-world EV charging dashboard.",
-      "tldr": [
-        "Applies core React primitives beyond basic introductory tutorials.",
-        "Focuses on architectural patterns for complex dashboard states."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f8296b7851cd",
-      "title": "Before we turned on ads, a read-only audit of our checkout returned 23 P0s: the 4 patterns behind them",
-      "url": "https://dev.to/bujasaju/before-we-turned-on-ads-a-read-only-audit-of-our-checkout-returned-23-p0s-the-4-patterns-behind-54mg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:30:34.000Z",
-      "summary": "We run a small paid web service (Four Pillars / saju readings in five languages) with three checkout...",
-      "excerpt": "We run a small paid web service (Four Pillars / saju readings in five languages) with three checkout...",
-      "score": 3,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights critical checkout flow vulnerabilities discovered during pre-launch audits.",
-      "tldr": [
-        "A read-only audit of a paid web service checkout uncovered 23 priority-zero issues.",
-        "Identifies four distinct recurring patterns behind the payment vulnerabilities."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c9c891e44580",
-      "title": "I Audited 28 Shopify & SaaS Sites for ChatGPT/Perplexity Readiness: 100% of Reachable Stores Missed Return-Policy Schema",
-      "url": "https://dev.to/xingmxteam/i-audited-28-shopify-saas-sites-for-chatgptperplexity-readiness-100-of-reachable-stores-missed-526d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T01:23:01.000Z",
-      "summary": "Most \"Generative Engine Optimization (GEO)\" advice online falls into two traps: Overpromising:...",
-      "excerpt": "Most \"Generative Engine Optimization (GEO)\" advice online falls into two traps: Overpromising:...",
-      "score": 4,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "SEO audit reveals widespread absence of return-policy schema on Shopify and SaaS sites.",
-      "tldr": [
-        "Audited 28 Shopify and SaaS sites for ChatGPT and Perplexity readiness.",
-        "Found that 100% of reachable stores missed crucial return-policy schema data."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bbb0f407ea15",
-      "title": "Debugging WebAuthn Passkeys (CBOR/COSE) & OIDC JWK Keysets Locally Without Leaking Credentials",
-      "url": "https://dev.to/dev_in_the_fog/debugging-webauthn-passkeys-cborcose-oidc-jwk-keysets-locally-without-leaking-credentials-1kdn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T00:56:41.000Z",
-      "summary": "When WebAuthn passkey registration fails on Safari/Android or an OIDC identity provider roll-out...",
-      "excerpt": "When WebAuthn passkey registration fails on Safari/Android or an OIDC identity provider roll-out...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers local debugging strategies for WebAuthn passkeys and OIDC keysets.",
-      "tldr": [
-        "Focuses on debugging WebAuthn passkeys and OIDC JWK keysets locally.",
-        "Aims to troubleshoot issues without leaking sensitive credentials."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bd3b544fdea4",
-      "title": "From Cassette Tapes to AI",
-      "url": "https://dev.to/headzoo/from-cassette-tapes-to-ai-b3g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T00:46:38.000Z",
-      "summary": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
-      "excerpt": "Steve Jobs left Atari to help start Apple the year I was born. That was 1976. By twelve, I was...",
-      "score": 7,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Retrospective personal essay tracing technological evolution from cassette tapes to AI.",
-      "tldr": [
-        "Reflects on personal and industry milestones from Apple's founding in 1976.",
-        "Traces the generational shift in computing up to modern artificial intelligence."
       ],
       "aiEnriched": true
     }

@@ -1,15 +1,15 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "fff2af1d4af1",
-    "headline": "Geopolitical Shocks Meet Monetary Friction and Trade Controls",
-    "overview": "Markets navigate high-stakes geopolitical tension following a U.S. military strike on Cuba and the subsequent closure of its airspace, even as crude prices edge lower. Meanwhile, escalating trade policies, White House pressure on the Federal Reserve, and new chip export controls test investor sentiment across global sectors.",
+    "signature": "034dbcd64341",
+    "headline": "Geopolitical Flashpoints and Fed Friction Shake Global Markets",
+    "overview": "Global markets face mounting pressure today as a U.S. military strike on Cuba and escalating tensions in the Strait of Hormuz collide with fresh trade curbs on Beijing. Meanwhile, domestic monetary policy remains a battleground as political friction intensifies between the White House and the Federal Reserve.",
     "keyPoints": [
-      "The U.S. military strike on Cuba and subsequent airspace closure raised regional conflict fears, though crude prices dipped.",
-      "President Trump labeled the Federal Reserve the nation's biggest enemy while intensifying calls for lower interest rates.",
-      "A chip export-control bill will become law without Trump's signature, threatening broader ripples across the AI sector.",
-      "Singapore charged former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds tied to server transfers."
+      "The U.S. launched a military strike on Cuba, citing a direct threat to the homeland as geopolitical tensions escalate.",
+      "Tougher U.S. chip export curbs on China are set to become law, testing fragile trade relations and AI supply chains.",
+      "President Trump labeled the Federal Reserve the nation's biggest enemy while aggressively pushing for lower interest rates.",
+      "Crude and natural-gas prices edge lower despite shipping risks and energy market concerns driven by recent conflicts."
     ],
     "sources": [
       {
@@ -21,9 +21,257 @@
         "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
       }
     ],
-    "generatedAt": "2026-12-28T21:49:40.385Z"
+    "generatedAt": "2026-12-29T04:05:46.260Z"
   },
   "items": [
+    {
+      "id": "c1a840c46f27",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T03:59:33.000Z",
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "excerpt": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Geopolitical tensions in Hormuz threaten global trade and energy markets amid ongoing vessel attacks.",
+      "tldr": [
+        "Dozens of vessels were attacked in and around Hormuz starting Dec. 14.",
+        "Iran conditions direct talks on Washington meeting its specific demands."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0837c78a6ec2",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T03:55:19.000Z",
+      "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "excerpt": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New export controls challenge fragile U.S.-China trade relations and tech supply chains.",
+      "tldr": [
+        "Tougher U.S. chip curbs test the current trade truce between Washington and Beijing.",
+        "The legislation follows a six-month extension of the existing trade truce."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e628589146d0",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T03:44:43.000Z",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "excerpt": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Regional conflicts test digital asset resilience, with exchange flows recovering despite disruptions.",
+      "tldr": [
+        "The Iran war disrupted Dubai's crypto industry before exchange flows recovered.",
+        "Oil prices and U.S. sanctions may impact future market performance in 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3faf4f721e97",
+      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T03:39:54.000Z",
+      "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+      "excerpt": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Markets start the final trading week of 2026 cautiously as major indexes post early losses.",
+      "tldr": [
+        "S&P 500 futures remain flat following a negative start to the holiday-shortened week.",
+        "The three major indexes closed lower in Monday's trading session."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "978f6012d2be",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T02:47:37.000Z",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "excerpt": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "critical",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "whyItMatters": "The U.S. military strike on Cuba signals potential escalation and direct geopolitical conflict.",
+      "tldr": [
+        "Trump called the military strike on Cuba a complete success.",
+        "The administration suggested further military action remains possible."
+      ],
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "NPR World",
+          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        }
+      ]
+    },
+    {
+      "id": "b53704957f5c",
+      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-29T02:39:00.000Z",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights psychological disconnects in personal finance regarding retirement savings and earnings.",
+      "tldr": [
+        "Retirees express fear that their accumulated 401(k) funds will eventually run out.",
+        "Behavioral habits cause individuals to treat current paychecks as endless resources."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2395f1777a1d",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-29T01:30:00.000Z",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects widespread reader interest in retirement security, working later in life, and financial disputes.",
+      "tldr": [
+        "The most popular Moneyist letter of the year came from a Walmart worker in his 70s.",
+        "Other popular topics included the future of Social Security and marital finance disputes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "abcdc15b65a8",
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-29T01:15:00.000Z",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "excerpt": "“He has given them until March 2027 to move out.”",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A family property dispute arises as a brother evicts his sisters from their family home by March 2027.",
+      "tldr": [
+        "A family dispute emerged over the eviction of sisters from a family home.",
+        "The family member managing the property set a move-out deadline of March 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9c639e95d2e9",
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-29T00:50:00.000Z",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "excerpt": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides conversational talking points on trending topics like AI and wealth for holiday gatherings.",
+      "tldr": [
+        "Offers small talk suggestions focused on artificial intelligence and wealth.",
+        "Designed to help readers navigate holiday conversation starters."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ff5dc567488e",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-28T22:02:35.000Z",
+      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "U.S. investors are shifting capital into domestic prediction markets following Indian regulatory hurdles.",
+      "tldr": [
+        "U.S. investors faced regulatory losses in India.",
+        "Capital is now shifting to back domestic prediction markets."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "5b3efb4a5838",
       "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
@@ -45,30 +293,6 @@
       "tldr": [
         "Oil prices edged lower on Monday.",
         "A brief price spike followed a U.S. military strike on Cuba."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ff5dc567488e",
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T21:20:46.000Z",
-      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "U.S. investors are shifting capital into domestic prediction markets following Indian regulatory hurdles.",
-      "tldr": [
-        "U.S. investors faced regulatory losses in India.",
-        "Capital is now shifting to back domestic prediction markets."
       ],
       "aiEnriched": true
     },
@@ -181,17 +405,9 @@
         "finance"
       ],
       "priority": "normal",
-      "priorityScore": 4,
+      "priorityScore": 0,
       "priorityReasons": [
-        "2 sources",
         "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Major airlines halt flights to Cuba after US air strikes",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss"
-        }
       ],
       "whyItMatters": "Travelers face disruptions and limited insurance coverage following U.S. military strikes.",
       "tldr": [
@@ -297,30 +513,6 @@
       "aiEnriched": true
     },
     {
-      "id": "abcdc15b65a8",
-      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "summary": "“He has given them until March 2027 to move out.”",
-      "excerpt": "“He has given them until March 2027 to move out.”",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A family property dispute arises as a brother evicts his sisters from their family home by March 2027.",
-      "tldr": [
-        "A family dispute emerged over the eviction of sisters from a family home.",
-        "The family member managing the property set a move-out deadline of March 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "59140a722fde",
       "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
       "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
@@ -364,43 +556,6 @@
       "tldr": [
         "New controls target AI exports to China.",
         "Optical stocks fell while rare earth stocks rallied."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "978f6012d2be",
-      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T18:11:48.000Z",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "excerpt": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "critical",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "3 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
-        },
-        {
-          "source": "NPR World",
-          "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
-        }
-      ],
-      "whyItMatters": "The U.S. military strike on Cuba signals potential escalation and direct geopolitical conflict.",
-      "tldr": [
-        "Trump called the military strike on Cuba a complete success.",
-        "The administration suggested further military action remains possible."
       ],
       "aiEnriched": true
     },
@@ -468,7 +623,7 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "3 sources",
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Singapore charged former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds tied to server transfers.",
@@ -482,37 +637,8 @@
           "source": "TechCrunch",
           "title": "Megaspeed now faces criminal charges in Singapore",
           "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
-        },
-        {
-          "source": "NPR World",
-          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
         }
       ]
-    },
-    {
-      "id": "f217052a06de",
-      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-28T17:06:00.000Z",
-      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-      "excerpt": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Claiming Social Security benefits early can lock in permanent cuts as trust fund concerns loom.",
-      "tldr": [
-        "Minimum claiming ages risk locking in deep lifetime cuts.",
-        "Trust fund projections show reduced scheduled payouts."
-      ],
-      "aiEnriched": true
     },
     {
       "id": "74287a3a59ed",
@@ -539,54 +665,6 @@
       "aiEnriched": true
     },
     {
-      "id": "fd4422bae12a",
-      "title": "The retirement cost families aren’t talking about",
-      "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-28T16:55:00.000Z",
-      "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
-      "excerpt": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Long-term healthcare costs often catch families unprepared during retirement.",
-      "tldr": [
-        "Retirement healthcare costs are frequently overlooked.",
-        "Long-term care differences become apparent later in life."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a3c8aaea9a04",
-      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T16:52:31.000Z",
-      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "excerpt": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The U.S. closed airspace to commercial flights over Cuba following a military strike.",
-      "tldr": [
-        "U.S. airspace to Cuba was closed for commercial flights following an attack.",
-        "American Airlines operates heavily between the U.S. and Cuba."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "6387ed7978a3",
       "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
       "url": "https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html",
@@ -608,30 +686,6 @@
       "tldr": [
         "Josh Brown highlighted Marriott and Airbnb as buying opportunities.",
         "Earnings and chart momentum guide the 2027 outlook."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3a0a8f3f7a49",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-28T15:58:00.000Z",
-      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-      "excerpt": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Balancing retirement plans with sudden family caregiving demands is a major concern.",
-      "tldr": [
-        "Retirement plans often clash with family caregiving requests.",
-        "Leaving jobs for grandchild care was a top reader question."
       ],
       "aiEnriched": true
     },
@@ -833,54 +887,6 @@
       "tldr": [
         "The world's wealthiest investors are turning selective on AI investments for 2027.",
         "Private credit remains a point of divided opinion among top investors."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "176ea3f75694",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-28T03:37:58.000Z",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Singapore became the first country to charge Megaspeed in an escalating Nvidia chip smuggling scandal.",
-      "tldr": [
-        "Singapore became the first country to file charges against Megaspeed.",
-        "The firm faces scrutiny over alleged chip smuggling and executive conduct."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "645c1c50532b",
-      "title": "Japan’s megabanks are betting billions on India’s credit boom",
-      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T02:01:54.000Z",
-      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "excerpt": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Japan's megabanks are making billion-dollar investments to capitalize on India's credit boom.",
-      "tldr": [
-        "Japanese banking giants are placing billion-dollar bets on India's growth.",
-        "Western lenders continue to take a more cautious approach to the market."
       ],
       "aiEnriched": true
     }

@@ -1,29 +1,341 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "153d890ad33c",
-    "headline": "Apple Scores Legal Wins, ChatGPT Launches On-Device Prototyping, and WhatsApp Upgrades Security",
-    "overview": "Apple secured legal developments in both its OpenAI document battle and the ongoing Epic Games antitrust litigation. Meanwhile, OpenAI pushed mobile capabilities forward with direct iPhone app prototyping in ChatGPT, and WhatsApp bolstered security for iPhone users with new post-quantum encryption.",
+    "signature": "258bd3442d73",
+    "headline": "Regulatory Pressure Mounts as Mobile Platforms Face New Security and Supply Shifts",
+    "overview": "EU regulators have cracked down on addictive design with a hefty fine against TikTok, while major legal and supply chain developments shake up the Apple ecosystem. At the same time, new tools from OpenAI and WhatsApp are expanding mobile prototyping and post-quantum privacy capabilities.",
     "keyPoints": [
-      "Apple secured a partial document order against OpenAI and Tang Tan, though searches must be narrowed.",
-      "OpenAI now enables live, direct iPhone app prototyping right from the ChatGPT mobile app.",
-      "WhatsApp is upgrading user chat privacy on iPhones by implementing post-quantum encryption protection.",
-      "A federal judge will independently review 50 disputed Apple documents concerning App Store commissions."
+      "The EU slapped TikTok with a €1.91 billion fine targeting addictive features like infinite scroll.",
+      "The DoD removed a potential Apple RAM supplier from its military blocklist, altering supply dynamics.",
+      "OpenAI now allows users to prototype live iPhone apps directly inside ChatGPT on mobile.",
+      "WhatsApp is rolling out advanced post-quantum encryption to secure iPhone user chats."
     ],
     "sources": [
       {
-        "name": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches"
+        "name": "Dev.to",
+        "url": "https://dev.to/brenoalvim/the-eu-fined-tiktok-eu191-billion-over-infinite-scroll-i-built-a-browser-extension-and-an-android-309f"
       },
       {
-        "name": "Dev.to",
-        "url": "https://dev.to/member_4f5723a6/the-file-picker-is-where-small-android-apps-go-to-die-2946"
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist"
       }
     ],
-    "generatedAt": "2026-12-28T21:49:00.578Z"
+    "generatedAt": "2026-12-29T04:05:27.374Z"
   },
   "items": [
+    {
+      "id": "099e8cfc96ef",
+      "title": "The EU fined TikTok €1.91 billion over infinite scroll. I built a browser extension and an Android app to get out of the feed",
+      "url": "https://dev.to/brenoalvim/the-eu-fined-tiktok-eu191-billion-over-infinite-scroll-i-built-a-browser-extension-and-an-android-309f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:32:24.000Z",
+      "summary": "On December 17 the European Commission fined TikTok €1.91 billion over how the app is designed:...",
+      "excerpt": "On December 17 the European Commission fined TikTok €1.91 billion over how the app is designed:...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The EU's massive fine highlights strict regulatory scrutiny over addictive app design features like infinite scroll.",
+      "tldr": [
+        "The European Commission fined TikTok €1.91 billion over its app design.",
+        "The penalty specifically targets the mechanics behind infinite scroll feeds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4a9155f75e3a",
+      "title": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK holds",
+      "url": "https://dev.to/chobonggi3/a-636-mb-dex-527-entries-zero-so-files-what-else-the-102-photo-size-reducer-apk-holds-87j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:21:47.000Z",
+      "summary": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK...",
+      "excerpt": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Technical teardowns of APK structures offer developers practical insights into app optimization and packaging.",
+      "tldr": [
+        "Analyzed the internal components of the 1.0.2 Photo Size Reducer APK.",
+        "Found a 6.36 MB dex file with 527 entries and zero .so files."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6e8eb33ed75a",
+      "title": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle, measured",
+      "url": "https://dev.to/chobonggi3/four-camera-attempts-one-css-brightness-filter-simple-mirrors-12-mb-ios-web-bundle-measured-196m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:19:41.000Z",
+      "summary": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle,...",
+      "excerpt": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle,...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzing lightweight web bundles helps developers optimize performance and resource usage on iOS apps.",
+      "tldr": [
+        "Examined Simple Mirror's 1.2 MB iOS web bundle.",
+        "The app utilizes four camera attempts and a single CSS brightness filter."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2ae428144187",
+      "title": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store page",
+      "url": "https://dev.to/chobonggi3/one-app-51-play-locales-two-ui-languages-measuring-photo-size-reducers-store-page-1d5g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:41:15.000Z",
+      "summary": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store...",
+      "excerpt": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Localization analysis helps developers understand multi-language support and market reach in the Play Store.",
+      "tldr": [
+        "Examined the store page setup for Photo Size Reducer.",
+        "The app supports 51 Play locales across two UI languages."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "144e41d45893",
+      "title": "We stopped opening ads on a timer. The player's tap starts the break now",
+      "url": "https://dev.to/nabigame/we-stopped-opening-ads-on-a-timer-the-players-tap-starts-the-break-now-478c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:26:43.000Z",
+      "summary": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
+      "excerpt": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Changing ad delivery mechanisms improves user experience and engagement in mobile games.",
+      "tldr": [
+        "NabiGame stopped opening ads on a timer in Crazy Free Kick.",
+        "Ad breaks now initiate directly from player taps."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "410a3ca6efd8",
+      "title": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's 184-line AdMob composable",
+      "url": "https://dev.to/chobonggi3/an-8-second-banner-clock-a-30-second-retry-and-four-states-reading-simple-mirrors-184-line-admob-1nl4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:59:58.000Z",
+      "summary": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's...",
+      "excerpt": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Deep dives into AdMob implementations provide technical guidance for handling ad states in mobile apps.",
+      "tldr": [
+        "Analyzed Simple Mirror's 184-line AdMob composable code.",
+        "Features an 8-second banner clock, 30-second retry, and four states."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0d5ea174dcce",
+      "title": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web bundle contains",
+      "url": "https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T01:57:32.000Z",
+      "summary": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web...",
+      "excerpt": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Inspecting web bundle payloads sheds light on the footprint of modern translation and photo features.",
+      "tldr": [
+        "Analyzed the web bundle contents of Photo Read.",
+        "Found over 1.2 million bytes of main JavaScript handling photo and translation tasks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5f6cb1882377",
+      "title": "Mirror mode and the audio clock: flipping video, skeleton and beat markers together on a phone",
+      "url": "https://dev.to/mirrostep/mirror-mode-and-the-audio-clock-flipping-video-skeleton-and-beat-markers-together-on-a-phone-4045",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:46:16.000Z",
+      "summary": "Three layers that must move together Mirror mode sounds like a checkbox. In a dance...",
+      "excerpt": "Three layers that must move together Mirror mode sounds like a checkbox. In a dance...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Synchronizing complex visual and audio layers is crucial for creating smooth multimedia mobile experiences.",
+      "tldr": [
+        "Explored synchronizing video mirror mode, skeleton tracking, and beat markers.",
+        "Required multiple layers to move together seamlessly on a mobile device."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e8e80f0d187d",
+      "title": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project actually ships (read from source)",
+      "url": "https://dev.to/chobonggi3/two-permissions-nine-packages-one-130-mb-web-bundle-what-simple-mirrors-android-project-55bg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T23:45:15.000Z",
+      "summary": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project...",
+      "excerpt": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Source code reviews of simple Android projects reveal exact permission and package configurations.",
+      "tldr": [
+        "Examined the actual source of Simple Mirror's Android project.",
+        "Ships with two permissions, nine packages, and a 1.30 MB web bundle."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "daaff6dd1d8e",
+      "title": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native plugin (read from the 1.0.2 APK)",
+      "url": "https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T23:42:46.000Z",
+      "summary": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native...",
+      "excerpt": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding native plugin communication helps developers optimize hybrid mobile application architectures.",
+      "tldr": [
+        "Looked inside the 1.0.2 APK of Photo Size Reducer.",
+        "Identified a 957,968-byte JS bundle communicating with its native plugin."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2b13c1caf71e",
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-28T22:15:19.000Z",
+      "summary": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply. more…",
+      "excerpt": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The DoD's reversal on CXMT could significantly alter supply chain dynamics and RAM sourcing options for Apple.",
+      "tldr": [
+        "The Department of Defense removed CXMT from its Chinese military company blocklist.",
+        "The decision could impact Apple's future RAM supply chain."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "67e7bc5ce571",
+      "title": "What each price band buys in Pakistan: medians from 845 phones",
+      "url": "https://dev.to/shamstechpk/what-each-price-band-buys-in-pakistan-medians-from-845-phones-4cb1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T22:09:10.000Z",
+      "summary": "I run SpecsDekh, a phone price and specs site for Pakistan. Every phone on it has a spec sheet, and...",
+      "excerpt": "I run SpecsDekh, a phone price and specs site for Pakistan. Every phone on it has a spec sheet, and...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Regional pricing and specification medians provide valuable market insights for emerging mobile economies.",
+      "tldr": [
+        "Analyzed specification and pricing medians from 845 phones in Pakistan.",
+        "Data compiled via the regional phone spec site SpecsDekh."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b172c57ca311",
+      "title": "Your landing page has no reviews. Your app store page does.",
+      "url": "https://dev.to/idansalman/your-landing-page-has-no-reviews-your-app-store-page-does-lb5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T22:05:45.000Z",
+      "summary": "Every indie app landing page I review has the same hole: screenshots, features, pricing — and zero...",
+      "excerpt": "Every indie app landing page I review has the same hole: screenshots, features, pricing — and zero...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Leveraging existing app store social proof can significantly improve the conversion rate of indie landing pages.",
+      "tldr": [
+        "Many indie app landing pages omit reviews despite having them on app stores.",
+        "Integrating store reviews can bridge the gap in landing page conversions."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "1b9794188798",
       "title": "My MX Master 4 is even better now with this TextSniper shortcut",
@@ -434,30 +746,6 @@
       "aiEnriched": true
     },
     {
-      "id": "8b7efd15d8dc",
-      "title": "Testers say your app is not available? 8 reasons in a Google Play closed test, and the fixes",
-      "url": "https://dev.to/asifkhanfrompakistan/testers-say-your-app-is-not-available-8-reasons-in-a-google-play-closed-test-and-the-fixes-i7m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:32:32.000Z",
-      "summary": "You found your testers and sent them the link. Then the messages start: \"it says the app is not...",
-      "excerpt": "You found your testers and sent them the link. Then the messages start: \"it says the app is not...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Troubleshoot common availability issues when setting up Google Play closed tests for apps.",
-      "tldr": [
-        "Lists eight reasons testers see 'app not available' errors.",
-        "Provides actionable fixes for closed test distribution."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "a8f1c244e655",
       "title": "Offline GPS route tracking on iOS that survives a crash",
       "url": "https://dev.to/asjadanwar/offline-gps-route-tracking-on-ios-that-survives-a-crash-539j",
@@ -478,54 +766,6 @@
       "tldr": [
         "Designed for off-road racing and overland expeditions.",
         "Ensures tracking data survives unexpected app crashes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1e549b8841ae",
-      "title": "Your $39.99/Year Paywall Is Not $39.99",
-      "url": "https://dev.to/idansalman/your-3999year-paywall-is-not-3999-4f7h",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T15:36:39.000Z",
-      "summary": "When I priced my subscription app, I did what most of us do: looked at competitors, picked...",
-      "excerpt": "When I priced my subscription app, I did what most of us do: looked at competitors, picked...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Re-evaluates subscription pricing strategies beyond standard competitor copying.",
-      "tldr": [
-        "Challenges conventional app subscription price points.",
-        "Offers perspective on optimizing app monetization models."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "709316d979a0",
-      "title": "How to add Query in some codes",
-      "url": "https://dev.to/code_fixing/how-to-add-query-in-some-codes-334b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T15:32:51.000Z",
-      "summary": "/* * query.java * Database query and search activity. * Allows users to run Query 1, 2, 3 or...",
-      "excerpt": "/* * query.java * Database query and search activity. * Allows users to run Query 1, 2, 3 or...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A quick code reference for implementing database search queries in Java activities.",
-      "tldr": [
-        "Demonstrates database query and search activity setup.",
-        "Guides developers on executing multiple query types."
       ],
       "aiEnriched": true
     },
@@ -585,7 +825,7 @@
       "publishedAt": "2026-12-28T14:01:39.000Z",
       "summary": "Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link.…",
       "excerpt": "Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link. Testers fill in a short form, you approve them when you have a minute,",
-      "score": 0,
+      "score": 5,
       "fields": [
         "mobile"
       ],
@@ -674,6 +914,30 @@
       "aiEnriched": true
     },
     {
+      "id": "400986fa517a",
+      "title": "Why Apple rejects your privacy policy (Guideline 5.1.1) and a checklist to pass",
+      "url": "https://dev.to/iamkahanikaar/why-apple-rejects-your-privacy-policy-guideline-511-and-a-checklist-to-pass-28np",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T13:30:04.000Z",
+      "summary": "Your build passes review, except for one line in the rejection: Guideline 5.1.1 - Legal - Privacy -...",
+      "excerpt": "Your build passes review, except for one line in the rejection: Guideline 5.1.1 - Legal - Privacy -...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Navigating privacy policy guidelines prevents costly submission rejections during the Apple review process.",
+      "tldr": [
+        "Explored common reasons for Apple rejecting apps under Guideline 5.1.1.",
+        "Provided a checklist to help developers pass privacy policy reviews."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "03d848059df5",
       "title": "Two Mistakes I Shipped, Two I Caught Just in Time: 4 Things to Check Before You Release an iOS App",
       "url": "https://dev.to/mork_studio/two-mistakes-i-shipped-two-i-caught-just-in-time-4-things-to-check-before-you-release-an-ios-app-43gf",
@@ -695,246 +959,6 @@
       "tldr": [
         "Shares lessons from shipping and catching mistakes before release.",
         "Built using AI agents and tools."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "54b56e6b01e1",
-      "title": "Shipping 0-Warning HTML5 Playable Ads Across 6 Ad Networks (AppLovin, Meta, Google UAC, Unity, Mintegral & TikTok)",
-      "url": "https://dev.to/clip2playable/shipping-0-warning-html5-playable-ads-across-6-ad-networks-applovin-meta-google-uac-unity-igk",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:06:40.000Z",
-      "summary": "If you have ever built an HTML5 playable ad and uploaded the exact same bundle to AppLovin, Meta,...",
-      "excerpt": "If you have ever built an HTML5 playable ad and uploaded the exact same bundle to AppLovin, Meta,...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides technical insights for deploying HTML5 playable ads across major networks with zero warnings.",
-      "tldr": [
-        "Covers deployment across AppLovin, Meta, Google UAC, Unity, Mintegral, and TikTok.",
-        "Details challenges of using the exact same bundle across networks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "95b2cbeeb67f",
-      "title": "Dear Browser Makers, Developers Have Smartphones Too.",
-      "url": "https://dev.to/uni_uni/dear-browser-makers-developers-have-smartphones-too-15nf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:06:23.000Z",
-      "summary": "Something remarkable happened to me today. I left a grocery store, took out my smartphone, and...",
-      "excerpt": "Something remarkable happened to me today. I left a grocery store, took out my smartphone, and...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers a developer perspective on the importance of mobile-friendly browser capabilities.",
-      "tldr": [
-        "Reflects on everyday mobile usage by software developers.",
-        "Appeals directly to browser makers for better mobile tools."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3576fdf884fc",
-      "title": "Getting logcat logs for an Android bug report: adb, filters, Android Studio and Take bug report",
-      "url": "https://dev.to/midgedev/getting-logcat-logs-for-an-android-bug-report-adb-filters-android-studio-and-take-bug-report-30p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:00:00.000Z",
-      "summary": "\"The app crashed\" isn't much to go on. The stack trace is sitting in the phone's log, though, and...",
-      "excerpt": "\"The app crashed\" isn't much to go on. The stack trace is sitting in the phone's log, though, and...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Helps Android developers efficiently debug app crashes using logcat, adb, filters, and Android Studio.",
-      "tldr": [
-        "Explains how to retrieve stack traces from phone logs.",
-        "Covers tools like adb, filters, and Android Studio bug reports."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b7617a662f80",
-      "title": "[Boost]",
-      "url": "https://dev.to/varshan/-o82",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:33:11.000Z",
-      "summary": "How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi ...",
-      "excerpt": "How to Connect Flutter on a Real Phone to localhost (FastAPI / Ollama) Over Encrypted Wi-Fi ...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn how to connect a Flutter app on a physical device to localhost services over Wi-Fi.",
-      "tldr": [
-        "Connects Flutter on a real phone to localhost over encrypted Wi-Fi",
-        "Targets local development with FastAPI and Ollama"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9a70d7ee6fb2",
-      "title": "How to Reclaim 8 GB of iPhone Photo Storage Locally Without $7/Week Subscription Cleaners",
-      "url": "https://dev.to/tabtested/how-to-reclaim-8-gb-of-iphone-photo-storage-locally-without-7week-subscription-cleaners-2og6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:19:39.000Z",
-      "summary": "Every few months, an iPhone hits the same wall: \"iPhone Storage Almost Full.\" For most people, the...",
-      "excerpt": "Every few months, an iPhone hits the same wall: \"iPhone Storage Almost Full.\" For most people, the...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reclaim iPhone storage locally without paying for recurring subscription cleaner apps.",
-      "tldr": [
-        "Addresses frequent 'iPhone Storage Almost Full' warnings",
-        "Avoids costly weekly subscription cleaner apps"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c210c78fe638",
-      "title": "Give the office a Flutter queue of leads that said yes but have no job yet, whichever field service app you picked",
-      "url": "https://dev.to/hasnan_khan_dev_0/give-the-office-a-flutter-queue-of-leads-that-said-yes-but-have-no-job-yet-whichever-field-service-4b6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:00:05.000Z",
-      "summary": "This article was drafted with AI help and reviewed by the author. Picking a field service tool, and...",
-      "excerpt": "This article was drafted with AI help and reviewed by the author. Picking a field service tool, and...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explore practical field service app workflows for managing newly acquired leads.",
-      "tldr": [
-        "Focuses on a Flutter queue of leads ready for job assignment",
-        "Aids in selecting the right field service app tools"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7202689b44d2",
-      "title": "Why Does My AI Membership App Still Say ‘Renew’ After I’ve Paid?",
-      "url": "https://dev.to/appagentixsandiego/why-does-my-ai-membership-app-still-say-renew-after-ive-paid-42ma",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:20:24.000Z",
-      "summary": "The receipt is on my screen. Why is the AI assistant asking me to pay again? You can reproduce this...",
-      "excerpt": "The receipt is on my screen. Why is the AI assistant asking me to pay again? You can reproduce this...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Troubleshoot subscription receipt syncing issues in AI membership mobile applications.",
-      "tldr": [
-        "Investigates why AI apps prompt for payment after a successful transaction",
-        "Provides steps to reproduce and fix receipt verification errors"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "205b8a30d503",
-      "title": "AI Photo Editor App Cost in 2026: A Real Build Breakdown",
-      "url": "https://dev.to/neemiidev/ai-photo-editor-app-cost-in-2026-a-real-build-breakdown-26f0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:12:57.000Z",
-      "summary": "An AI photo editor app costs about $15,000–$40,000 to build with Flutter, plus $0.03–$0.13 per AI image to run. Real numbers from the Evoke AI build.",
-      "excerpt": "An AI photo editor app costs about $15,000–$40,000 to build with Flutter, plus $0.03–$0.13 per AI image to run. Real numbers from the Evoke AI build.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Breaks down the realistic financial investment required to build and operate an AI photo editor app.",
-      "tldr": [
-        "Building an AI photo editor with Flutter costs between $15,000 and $40,000.",
-        "AI generation costs range from $0.03 to $0.13 per image."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "141a8823abbd",
-      "title": "Silent SMS Explained: The Type 0 Message Your Phone Never Shows You",
-      "url": "https://dev.to/ghostsmsorg/silent-sms-explained-the-type-0-message-your-phone-never-shows-you-1lig",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:24:51.000Z",
-      "summary": "Every SMS your phone shows you was allowed to be shown. One kind isn't: a message the network...",
-      "excerpt": "Every SMS your phone shows you was allowed to be shown. One kind isn't: a message the network...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understand silent SMS messages and how Type 0 network communications operate invisibly.",
-      "tldr": [
-        "Explains Type 0 messages that never display on your phone screen",
-        "Details background network messaging mechanics"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d2b00d12282f",
-      "title": "Balancing Visual Clarity and Gentle Feedback in Casual ASMR Care Games",
-      "url": "https://dev.to/aniq_52/balancing-visual-clarity-and-gentle-feedback-in-casual-asmr-care-games-23f7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:29:26.000Z",
-      "summary": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
-      "excerpt": "Casual ASMR care games rely on predictable, tactile step-by-step interactions. On compact Android...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Balance visual clarity and haptic feedback when designing compact Android ASMR games.",
-      "tldr": [
-        "Focuses on tactile, step-by-step interactions in casual ASMR care games",
-        "Optimizes visual clarity for compact Android screens"
       ],
       "aiEnriched": true
     },
@@ -1031,78 +1055,6 @@
       "tldr": [
         "Analyzes data patterns across 26,722 recipe ingredient lines",
         "Measures completeness and formatting trends in mobile cooking apps"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "50b896db0f28",
-      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
-      "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-28T02:39:52.000Z",
-      "summary": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified…",
-      "excerpt": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer.\n\nNow, because of the memory crisis, the M6 Mac mini starts at $899 for the same amount of storage and memory. It’s unfortunately no longer a great value. Could Apple fix that?",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Evaluate the possibility of an even lower-cost entry model in Apple's Mac desktop lineup.",
-      "tldr": [
-        "Analyzes the impact of Apple's $499/$599 M4 Mac mini pricing",
-        "Discusses market demand for cheaper desktop hardware options"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "66147e048e99",
-      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
-      "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-28T02:25:44.000Z",
-      "summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
-      "excerpt": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Access free exclusive DJ mixes on Apple Music Club during New Year's Eve without a subscription.",
-      "tldr": [
-        "Apple Music Club is airing 12 exclusive DJ mixes",
-        "Available to stream live for free without an active subscription"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "245567e17696",
-      "title": "These are the first things I do when setting up a new Mac",
-      "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-27T22:31:57.000Z",
-      "summary": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my…",
-      "excerpt": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work.\n\nFrom System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my favorite tips for getting started with a new Mac.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Helps users personalize and streamline their new Mac setup process.",
-      "tldr": [
-        "Highlights preferred settings for a new Mac.",
-        "Focuses on macOS customization options."
       ],
       "aiEnriched": true
     }

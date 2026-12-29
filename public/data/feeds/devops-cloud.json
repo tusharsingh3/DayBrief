@@ -1,33 +1,33 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-28T21:47:41.922Z",
+  "updatedAt": "2026-12-29T04:04:14.546Z",
   "brief": {
-    "signature": "c797833d628b",
-    "headline": "DevOps Security Under Fire: Docker, Edge Auth, and Supply Chain Flaws",
-    "overview": "Today's briefing highlights critical security blind spots across the stack, from Docker bypassing host firewalls and edge-to-origin URI decoding mismatches to exposed TLS keys in container images. Meanwhile, recent supply chain incidents underscore the urgent need for strict Node.js CI gating and robust SBOM generation.",
+    "signature": "c4cca1014662",
+    "headline": "Navigating Critical Infrastructure Security and Cloud Cost Realities",
+    "overview": "Today's DevOps landscape exposes critical edge-to-origin authentication gaps, Docker firewall bypasses, and supply chain vulnerabilities. Meanwhile, cost and reliability insights highlight dramatic pricing divergences between serverless platforms and hidden risks in Kubernetes admission webhooks.",
     "keyPoints": [
-      "Docker can directly manipulate iptables to bypass host firewall configurations and publish ports.",
-      "URI decoding inconsistencies between edge and origin allow attackers to bypass Cloudflare Access.",
-      "Exposed TLS private keys in container images risk swift revocation by Certificate Authorities.",
-      "Recent npm incidents highlight the critical need for SBOM generation and strict CI gating."
+      "Inconsistent URI decoding let a %2F URL bypass Cloudflare Access authentication.",
+      "Docker can directly manipulate iptables, bypassing strict host firewall rules.",
+      "Processing 100M API requests cost $33.40 on Cloudflare Workers versus $179.80 on Lambda.",
+      "Node.js supply chain security demands strict SBOM generation and automated CI gating."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/minamagdyrushdy/your-firewall-says-deny-and-docker-publishes-the-port-anyway-2ee5"
+        "url": "https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh"
       }
     ],
-    "generatedAt": "2026-12-28T21:48:39.991Z"
+    "generatedAt": "2026-12-29T04:05:15.263Z"
   },
   "items": [
     {
-      "id": "4c8aeef58b4d",
-      "title": "Bye Hijacked AI Libraries: Offline Forensic Replay of 3 Real PyPI Attacks (litellm, ultralytics, num2words) With Local Rust + 4B/35B Models",
-      "url": "https://dev.to/900_bytes/bye-hijacked-ai-libraries-offline-forensic-replay-of-3-real-pypi-attacks-litellm-ultralytics-4dgh",
+      "id": "bb498e0e7079",
+      "title": "Hanging on a Single (server) Thread",
+      "url": "https://dev.to/fernanda_nadhiftya/hanging-on-a-single-server-thread-57am",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T21:37:41.000Z",
-      "summary": "Disclosure: I built AntiBluff (open-source Rust CLI + macOS GPUI desktop app). This write-up walks...",
-      "excerpt": "Disclosure: I built AntiBluff (open-source Rust CLI + macOS GPUI desktop app). This write-up walks...",
+      "publishedAt": "2026-12-29T02:42:28.000Z",
+      "summary": "Say, you’re playing truth or dare against a bunch of DevOps engineers. If you ever ran out of nasty...",
+      "excerpt": "Say, you’re playing truth or dare against a bunch of DevOps engineers. If you ever ran out of nasty...",
       "score": 0,
       "fields": [
         "devops-cloud"
@@ -37,11 +37,130 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates offline forensic replay of real PyPI attacks using Rust and local AI models.",
+      "whyItMatters": "A casual look at single-threaded server constraints in DevOps.",
       "tldr": [
-        "Walks through offline forensic replay of 3 real PyPI attacks (litellm, ultralytics, num2words).",
-        "Uses an open-source Rust CLI and macOS GPUI desktop app called AntiBluff.",
-        "Leverages local Rust and 4B/35B models to detect hijacked AI libraries."
+        "Discusses server threading concepts through a casual narrative.",
+        "Targeted at DevOps engineers and developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "451d86691ec4",
+      "title": "Claude Code's Bash(sed *) allow rule ran xargs sed on 2.1.346 and refuses it on 2.1.357. Our own script still got through",
+      "url": "https://dev.to/rulestack/claude-codes-bashsed-allow-rule-ran-xargs-sed-on-21346-and-refuses-it-on-21357-our-own-32ab",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T02:17:00.000Z",
+      "summary": "We gave Claude Code one allow rule, Bash(sed *), and asked for the same edit in 11 shell shapes....",
+      "excerpt": "We gave Claude Code one allow rule, Bash(sed *), and asked for the same edit in 11 shell shapes....",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights unexpected behavioral differences in Claude Code's shell allow rules across versions.",
+      "tldr": [
+        "Tested Claude Code with a single Bash allow rule across 11 shell shapes.",
+        "Observed version-dependent execution blocks and script bypasses."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8bf6006a528d",
+      "title": "One 100M-Request API, Three Bills: $33.40 on Workers, $179.80 on Lambda",
+      "url": "https://dev.to/kartalioai/one-100m-request-api-three-bills-3340-on-workers-17980-on-lambda-48g5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:47:59.000Z",
+      "summary": "Same 100M requests, 200ms and 512MB: Lambda $179.80, Workers $33.40, Cloud Run $40.88. Three meters, one 74.2ms crossing point.",
+      "excerpt": "Same 100M requests, 200ms and 512MB: Lambda $179.80, Workers $33.40, Cloud Run $40.88. Three meters, one 74.2ms crossing point.",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a direct cost comparison for 100M API requests across Lambda, Workers, and Cloud Run.",
+      "tldr": [
+        "Evaluated 100M requests across three platforms with identical parameters.",
+        "Cloudflare Workers cost $33.40, Cloud Run $40.88, and AWS Lambda $179.80."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b5ff9e73fb2e",
+      "title": "Your Batch Said Complete With 6 Items Missing: 811 Duplicate Acks Paid for 379 Lost Ones. A Manifest Ledger Sealed All 80.",
+      "url": "https://dev.to/yuya_ai_lab/your-batch-said-complete-with-6-items-missing-811-duplicate-acks-paid-for-379-lost-ones-a-1eil",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T00:12:08.000Z",
+      "summary": "One day of batch work: 80 batches, 32,000 manifest items, 24 workers. A counter decremented by acks sealed 73 batches, 68 of them with missing outputs (446 items). An idempotent…",
+      "excerpt": "One day of batch work: 80 batches, 32,000 manifest items, 24 workers. A counter decremented by acks sealed 73 batches, 68 of them with missing outputs (446 items). An idempotent ack set sealed none. A manifest ledger with leases, heartbeats and store reconciliation sealed all 80 with zero missing.",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines batch processing data consistency issues and idempotent manifest ledger fixes.",
+      "tldr": [
+        "A batch run processed 32,000 items with several missing outputs due to ack counters.",
+        "An idempotent manifest ledger was used to seal and track the batches."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ef5dffc371e8",
+      "title": "Why does docker compose up recreate my container?",
+      "url": "https://dev.to/breezedelegate/why-does-docker-compose-up-recreate-my-container-2a39",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T23:46:40.000Z",
+      "summary": "You change two lines in a Compose file and run docker compose up -d. Two containers are recreated....",
+      "excerpt": "You change two lines in a Compose file and run docker compose up -d. Two containers are recreated....",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains the common configuration triggers behind unexpected container recreation in Docker Compose.",
+      "tldr": [
+        "Explores why containers are recreated after changing compose file lines.",
+        "Aims to clarify Docker Compose update behaviors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "21b50a38a5e4",
+      "title": "How we catch disguised proxies on shared containers with Mistral (0% false positives, $0.0014/review)",
+      "url": "https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T22:45:36.000Z",
+      "summary": "At Eurobase Cloud, we build and operate a European cloud hosting platform for developers and coding...",
+      "excerpt": "At Eurobase Cloud, we build and operate a European cloud hosting platform for developers and coding...",
+      "score": 6,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates a cost-effective AI approach to detecting disguised proxies on shared containers.",
+      "tldr": [
+        "Eurobase Cloud implemented Mistral to catch disguised proxies.",
+        "Achieved 0% false positives at a cost of $0.0014 per review."
       ],
       "aiEnriched": true
     },
@@ -225,7 +344,7 @@
       "publishedAt": "2026-12-28T16:00:00.000Z",
       "summary": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
       "excerpt": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
-      "score": 24,
+      "score": 26,
       "fields": [
         "devops-cloud"
       ],
@@ -249,7 +368,7 @@
       "publishedAt": "2026-12-28T15:00:01.000Z",
       "summary": "Cloudflare does not decode %2F and Laravel does: with that difference, a URL walked past the edge control in front of my admin. How I closed it, and why the real defense is…",
       "excerpt": "Cloudflare does not decode %2F and Laravel does: with that difference, a URL walked past the edge control in front of my admin. How I closed it, and why the real defense is validating the Access JWT at the origin.",
-      "score": 2,
+      "score": 4,
       "fields": [
         "devops-cloud"
       ],
@@ -411,6 +530,30 @@
       "aiEnriched": true
     },
     {
+      "id": "47378243effc",
+      "title": "The heartbeat was 15.010 seconds old. My app moved to the wrong server.",
+      "url": "https://dev.to/samuelmbabhazi/the-heartbeat-was-15010-seconds-old-my-app-moved-to-the-wrong-server-126j",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-28T11:19:25.000Z",
+      "summary": "The deploy read the last heartbeat from my server. It was 15.010 seconds old. The server was up. It...",
+      "excerpt": "The deploy read the last heartbeat from my server. It was 15.010 seconds old. The server was up. It...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Illustrates how a slightly delayed heartbeat can cause unintended server migration during deploys.",
+      "tldr": [
+        "A deploy read a server heartbeat that was 15.010 seconds old.",
+        "The stale heartbeat caused the app to move to the wrong server."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "fcc3d40ebea0",
       "title": "Your firewall says deny, and Docker publishes the port anyway",
       "url": "https://dev.to/minamagdyrushdy/your-firewall-says-deny-and-docker-publishes-the-port-anyway-2ee5",
@@ -442,7 +585,7 @@
       "publishedAt": "2026-12-28T09:51:22.000Z",
       "summary": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown…",
       "excerpt": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed.",
-      "score": 9,
+      "score": 11,
       "fields": [
         "devops-cloud"
       ],
@@ -507,150 +650,6 @@
       "aiEnriched": true
     },
     {
-      "id": "2ff2868d782c",
-      "title": "Your TLS private key is in a container image, and the CA will revoke it within 24 hours of someone noticing",
-      "url": "https://dev.to/xdsai/your-tls-private-key-is-in-a-container-image-and-the-ca-will-revoke-it-within-24-hours-of-someone-3h0p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:20:02.000Z",
-      "summary": "TLS private keys end up in Docker images, git history, CI logs, and Terraform state far more often than teams admit. Once anyone reports one, the Baseline Requirements give the CA…",
-      "excerpt": "TLS private keys end up in Docker images, git history, CI logs, and Terraform state far more often than teams admit. Once anyone reports one, the Baseline Requirements give the CA 24 hours to revoke. Here's how keys leak, how to find them first, and",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposed TLS private keys in container images risk swift revocation by Certificate Authorities.",
-      "tldr": [
-        "TLS private keys frequently leak into Docker images, git history, and CI logs.",
-        "CAs are required to revoke exposed keys shortly after public reporting."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1fe56e476df8",
-      "title": "My microVM answered every packet, and the host threw the answers away",
-      "url": "https://dev.to/c1982/my-microvm-answered-every-packet-and-the-host-threw-the-answers-away-2mea",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:01:58.000Z",
-      "summary": "One of 280 wakes took 23 seconds instead of half a second. The app was fine, the firewall was fine, and udev had changed a MAC address.",
-      "excerpt": "One of 280 wakes took 23 seconds instead of half a second. The app was fine, the firewall was fine, and udev had changed a MAC address.",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Unnoticed network interface changes can introduce severe latency spikes in virtualized environments.",
-      "tldr": [
-        "A routine microVM wake operation took 23 seconds instead of milliseconds.",
-        "Investigation revealed that udev had unexpectedly altered a MAC address."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d52e42516bb4",
-      "title": "A list of batch jobs works until someone installs Ninja",
-      "url": "https://dev.to/muneeb_asif/a-list-of-batch-jobs-works-until-someone-installs-ninja-2i08",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:47:30.000Z",
-      "summary": "Put a build and a web server on the same Linux machine and the web server gets slower. On my 8-CPU...",
-      "excerpt": "Put a build and a web server on the same Linux machine and the web server gets slower. On my 8-CPU...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Mixing heavy build tools and web servers on limited hardware can degrade production performance.",
-      "tldr": [
-        "Running heavy batch jobs and web servers on the same Linux host causes slowdowns.",
-        "Resource contention on multi-core CPUs impacts web responsiveness."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d79968d1d480",
-      "title": "I fixed my coding agent's done-check. Then I found a second one",
-      "url": "https://dev.to/dot_phil/i-fixed-my-coding-agents-done-check-then-i-found-a-second-one-5dgg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:37:06.000Z",
-      "summary": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
-      "excerpt": "A follow-up on the CI and UI checks, the cases readers found, and a second filter I missed.",
-      "score": 18,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Coding agents require robust verification checks to ensure tasks are genuinely complete.",
-      "tldr": [
-        "Follow-up analysis revealed overlooked filters in coding agent completion checks.",
-        "Addressing these edge cases improves overall agent reliability."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8df3519e371d",
-      "title": "What's running on your laptop right now? I built a map for it",
-      "url": "https://dev.to/jani_712/whats-running-on-your-laptop-right-now-i-built-a-map-for-it-465o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:09:39.000Z",
-      "summary": "Every developer knows this moment: EADDRINUSE: port 3000 is already in use. In use by what?...",
-      "excerpt": "Every developer knows this moment: EADDRINUSE: port 3000 is already in use. In use by what?...",
-      "score": 1,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Introduces a mapping tool to help developers identify processes holding local network ports hostage.",
-      "tldr": [
-        "Addresses the common development frustration of encountering EADDRINUSE errors.",
-        "Builds a utility map to identify what is running on local ports like port 3000."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b53a7c90dcdd",
-      "title": "How I gave an AI agent a shell and Telegram and made it safe (a personal Jarvis in my pocket)",
-      "url": "https://dev.to/stebas/how-i-gave-an-ai-agent-a-shell-and-telegram-and-made-it-safe-a-personal-jarvis-in-my-pocket-54oj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:21:09.000Z",
-      "summary": "A personal AI agent with real access, a cloud front and a home VM, visas for the whole family, and the layers that keep it safe - allowlist, explicit yes, separate Unix users,…",
-      "excerpt": "A personal AI agent with real access, a cloud front and a home VM, visas for the whole family, and the layers that keep it safe - allowlist, explicit yes, separate Unix users, git-crypt, evals as a release gate.",
-      "score": 1,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Granting AI agents system access requires rigorous sandboxing and multi-layered security controls.",
-      "tldr": [
-        "A personal AI agent was integrated with shell access and Telegram securely.",
-        "Safety relies on allowlists, explicit user consent, and isolated Unix users."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "346f74507f56",
       "title": "Admission Webhooks: Validating, Mutating, and the Failure Policy That Can Take Your Cluster Down",
       "url": "https://dev.to/aloknecessary/admission-webhooks-validating-mutating-and-the-failure-policy-that-can-take-your-cluster-down-ene",
@@ -682,7 +681,7 @@
       "publishedAt": "2026-12-28T06:23:06.000Z",
       "summary": "A GPU pod dies and the first question everyone asks is whether the GPU ran out of memory. Half the...",
       "excerpt": "A GPU pod dies and the first question everyone asks is whether the GPU ran out of memory. Half the...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "devops-cloud"
       ],
@@ -719,30 +718,6 @@
       "tldr": [
         "AI crawlers accounted for 80% of traffic, causing nightly 100% CPU spikes.",
         "A customized Nginx configuration successfully resolved the resource exhaustion."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9851a7104f25",
-      "title": "Writing curl Commands: Methods, Headers, JSON Bodies, Auth and the Flags You Need",
-      "url": "https://dev.to/pulkitgovrani/writing-curl-commands-methods-headers-json-bodies-auth-and-the-flags-you-need-5emh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T03:30:00.000Z",
-      "summary": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
-      "excerpt": "curl is the fastest way to poke an API, reproduce a bug report, or share a request with a teammate....",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Mastering curl commands is essential for efficiently testing APIs and debugging network requests.",
-      "tldr": [
-        "Curl remains the fastest tool for poking APIs and reproducing bugs.",
-        "Proper usage requires understanding methods, headers, JSON bodies, and auth flags."
       ],
       "aiEnriched": true
     }
