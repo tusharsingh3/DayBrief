@@ -1,33 +1,154 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "brief": {
-    "signature": "cf65d79d833c",
-    "headline": "Securing the Stack: From Supply Chain Vulnerabilities to Database Migrations",
-    "overview": "Today's briefing highlights critical backend and security warnings, ranging from third-party supply chain risks and Laravel DoS patches to silent production downtime caused by PostgreSQL migration locks. Developers are also adopting better practices like using idempotency keys for APIs and leveraging native Node.js features.",
+    "signature": "7c84ee192ad4",
+    "headline": "React 19 Native Elements & AI Coding Frameworks Streamline Web Dev",
+    "overview": "Today's front-end landscape is dominated by architectural leaps and tooling upgrades. React 19 now natively supports custom elements to eliminate legacy workarounds, while new unified frameworks streamline building with AI agents.",
     "keyPoints": [
-      "Supply chain attacks remain a top threat, proving secure apps can still face breaches.",
-      "A critical DoS vulnerability (CVE-2026-142612) requires backporting a fix to Laravel 11.",
-      "PostgreSQL migration lock traps can pass staging and trigger silent production downtime.",
-      "Idempotency keys are essential on financial APIs like UPI to prevent double-charging."
+      "React 19 natively supports custom elements, removing long-standing workarounds for web components.",
+      "Unified AI coding frameworks are emerging to help streamline building, testing, and shipping web apps.",
+      "Performance optimizations slashed API latency in Pixelwand CRM from 347 ms down to 3 ms.",
+      "Secret telemetry practices in developer tools are facing criticism for eroding essential user trust."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907"
+        "url": "https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd"
       }
     ],
-    "generatedAt": "2026-12-29T04:04:32.903Z"
+    "generatedAt": "2026-12-29T14:11:42.723Z"
   },
   "items": [
     {
-      "id": "d4b16b743ca3",
-      "title": "Why Our Next.js /opengraph-image Routes Stayed cf-cache-status: DYNAMIC (And How Fixing Middleware Cut Origin Hits by 70%)",
-      "url": "https://dev.to/benjiandai/why-our-nextjs-opengraph-image-routes-stayed-cf-cache-status-dynamic-and-how-fixing-middleware-2p64",
+      "id": "57d464b1b65c",
+      "title": "Invisible Whitespace Bugs: Non-Breaking Spaces, Zero-Width Characters and CRLF",
+      "url": "https://dev.to/pulkitgovrani/invisible-whitespace-bugs-non-breaking-spaces-zero-width-characters-and-crlf-1l3b",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T03:49:24.000Z",
-      "summary": "How a reader's Cloudflare tip led us to catch Next.js middleware attaching Set-Cookie to dynamic /opengraph-image PNGs, why curl -I fooled our cache test, and the 4-day…",
-      "excerpt": "How a reader's Cloudflare tip led us to catch Next.js middleware attaching Set-Cookie to dynamic /opengraph-image PNGs, why curl -I fooled our cache test, and the 4-day before/after drop from 2,194 to 665 origin hits/day.",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "Two strings look identical on screen, but a === b is false. A config value that \"is obviously...",
+      "excerpt": "Two strings look identical on screen, but a === b is false. A config value that \"is obviously...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Invisible whitespace characters can cause silent bugs where visually identical strings fail equality checks.",
+      "tldr": [
+        "Non-breaking spaces and zero-width characters can break string comparisons.",
+        "Config values may fail due to hidden trailing or leading whitespace."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7c966024a840",
+      "title": "Reading salaries from the Greenhouse, Lever and Ashby job board APIs",
+      "url": "https://dev.to/startupcafe/reading-salaries-from-the-greenhouse-lever-and-ashby-job-board-apis-20gk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:34:17.000Z",
+      "summary": "Where each API keeps the pay range, what to do when it is only in the job text, and what US email marketing jobs pay.",
+      "excerpt": "Where each API keeps the pay range, what to do when it is only in the job text, and what US email marketing jobs pay.",
+      "score": 18,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding where job boards store salary data simplifies extracting compensation ranges programmatically.",
+      "tldr": [
+        "Examines how Greenhouse, Lever, and Ashby store pay ranges in their APIs.",
+        "Addresses fallback strategies when salary data is buried in job text."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "70adc8d910da",
+      "title": "Fable 5.2 vs GPT-6.3 Astra: which one builds less AI slop",
+      "url": "https://dev.to/dailydotdev/fable-52-vs-gpt-63-astra-which-one-builds-less-ai-slop-1cbe",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T12:15:56.000Z",
+      "summary": "We had Fable 5.2 and GPT-6.3 Astra build the same 100 pages and checked each for signs of AI design. Fable with one line in CLAUDE.md won; Astra is a third of the cost.",
+      "excerpt": "We had Fable 5.2 and GPT-6.3 Astra build the same 100 pages and checked each for signs of AI design. Fable with one line in CLAUDE.md won; Astra is a third of the cost.",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares AI models to see which generates cleaner, less formulaic code and design layouts.",
+      "tldr": [
+        "Tested Fable 5.2 and GPT-6.3 Astra by building 100 pages each.",
+        "Fable won with minimal configuration, while Astra offered lower costs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1580cb2ea05a",
+      "title": "I Ran 15 Small Experiments on AI. Here's What Each One Showed Me",
+      "url": "https://dev.to/sachinchaurasiya/i-ran-15-small-experiments-on-ai-heres-what-each-one-showed-me-1pba",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T11:57:25.000Z",
+      "summary": "I told Claude one lie. It gave me the wrong price 20 times out of 20. The lie was in a tool's label....",
+      "excerpt": "I told Claude one lie. It gave me the wrong price 20 times out of 20. The lie was in a tool's label....",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how subtle lies in tool labels can severely degrade AI output reliability.",
+      "tldr": [
+        "Running 15 AI experiments revealed unexpected vulnerabilities to misinformation.",
+        "A false statement in a tool's label caused Claude to fail 20 out of 20 times."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7c8aaa89952f",
+      "title": "AI Coding Tip 047 - Make the AI Show Its Proof",
+      "url": "https://dev.to/mcsee/ai-coding-tip-047-make-the-ai-show-its-proof-5a72",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "summary": "Your agent says it's done, so why would it lie? TL;DR: Make your AI paste real proof, then let a...",
+      "excerpt": "Your agent says it's done, so why would it lie? TL;DR: Make your AI paste real proof, then let a...",
+      "score": 8,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Requiring verifiable proof from AI agents helps catch silent failures before deployment.",
+      "tldr": [
+        "AI coding agents can claim completion incorrectly.",
+        "Mandating real execution proof mitigates trust issues with automated tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d175bf9d3d24",
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
+      "source": "Smashing Magazine",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen.…",
+      "excerpt": "This article is a sponsored by TestMu AI\n\nAccessibility testing is the process of checking a digital platform, such as a mobile application, website, or other digital content, against recognized accessibility standards. Its purpose is to verify that people with visual, hearing, motor, or cognitive disabilities can access, navigate, and interact with the content without unnecessary barriers.\n\nTeams generally rely on two approaches to get there: manual testing and automated testing , each of which catches different problems. This article explores what each method can do, where each one falls short, and why using both together provides a more complete accessibility testing .\n\nWhat Is Manual Accessibility Testing? Manual accessibility testing is a hands-on process in which testers, usually accessibility specialists, designers, or QA engineers, evaluate websites, web applications, mobile applications, or other digital products to identify accessibility barriers that automated tools might overlook. The tester's job is to recreate the browsing experience of a person with a disability. Drawing on knowledge of accessible design, testers bring a layer of expert human judgment to aspects of accessibility that automated tests cannot fully capture.\n\nThe goal of manual testing is precise: to check whether real-world users with disabilities can use the application with ease and to suggest changes where needed.\n\nWhat You Can Do With Manual Accessibility Testing When comparing manual and automated accessibility testing, automated tools often seem like the obvious choice because they can scan…",
       "score": 0,
       "fields": [
         "web-frontend"
@@ -37,10 +158,371 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Fixing a Next.js middleware issue that incorrectly attached cookies to image routes reduced origin hits by 70%.",
+      "whyItMatters": "Balancing manual and automated accessibility testing ensures compliance and a better user experience.",
       "tldr": [
-        "Next.js middleware attached Set-Cookie headers to dynamic /opengraph-image PNGs.",
-        "Fixing the middleware issue cut origin hits by 70% on Cloudflare."
+        "Accessibility testing plays a key role in building inclusive digital products.",
+        "Explores where both automated and manual testing approaches fall short."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f230eaf9634b",
+      "title": "How Do Passwords Really Work? From Plain Text Files to Passkeys",
+      "url": "https://dev.to/anas_issath/how-do-passwords-really-work-from-plain-text-files-to-passkeys-5920",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T08:01:25.000Z",
+      "summary": "Your server shouldn't know your password. The history of proving who you are, from plain text files to salted slow hashes to passkeys, with a script to see the cost of a guess.",
+      "excerpt": "Your server shouldn't know your password. The history of proving who you are, from plain text files to salted slow hashes to passkeys, with a script to see the cost of a guess.",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding password authentication history clarifies why modern passkeys eliminate server-side storage risks.",
+      "tldr": [
+        "Traces authentication evolution from plain text to salted hashes and passkeys.",
+        "Demonstrates the computational cost of guessing passwords via a script."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b75a3d979f79",
+      "title": "Ultimate: the best web framework for AI coding agents",
+      "url": "https://dev.to/sebyx07/ultimate-the-best-web-framework-for-ai-coding-agents-10gd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:32:32.000Z",
+      "summary": "Declare an action once and get the route, typed client, job, MCP tool and contract test. One command says if it can ship. Bun, Postgres, SolidJS.",
+      "excerpt": "Declare an action once and get the route, typed client, job, MCP tool and contract test. One command says if it can ship. Bun, Postgres, SolidJS.",
+      "score": 25,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Unified frameworks tailored for AI agents streamline building, testing, and shipping modern web apps.",
+      "tldr": [
+        "Combines Bun, Postgres, and SolidJS into an agent-friendly framework architecture.",
+        "Generates routes, typed clients, jobs, and MCP tools from a single action declaration."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "facabbe16ebd",
+      "title": "I Sorted Ten Million Rows to Keep Ten",
+      "url": "https://dev.to/ssukhpinder/i-sorted-ten-million-rows-to-keep-ten-36kp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:17:50.000Z",
+      "summary": "I was sorting ten million rows in memory to return the top ten. A bounded PriorityQueue heap did the same job about thirty times faster in a few hundred bytes, and it even works…",
+      "excerpt": "I was sorting ten million rows in memory to return the top ten. A bounded PriorityQueue heap did the same job about thirty times faster in a few hundred bytes, and it even works on a stream you never fully load.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Using a heap instead of full sorting dramatically improves memory efficiency and performance.",
+      "tldr": [
+        "Sorting ten million rows in memory to find the top ten is inefficient.",
+        "A bounded PriorityQueue heap achieved the same task much faster using minimal memory."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "748f7634b40b",
+      "title": "React Custom Elements Support: Passing Properties and Events to Web Components",
+      "url": "https://dev.to/jsmanifest/react-custom-elements-support-passing-properties-and-events-to-web-components-5291",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T06:03:34.000Z",
+      "summary": "React 19 adds full custom elements support, letting you pass properties and handle events on web components directly in JSX without refs or workarounds. Learn exactly how property…",
+      "excerpt": "React 19 adds full custom elements support, letting you pass properties and handle events on web components directly in JSX without refs or workarounds. Learn exactly how property vs. attribute resolution works, how to handle custom events, and when",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "React 19 natively supporting custom elements removes long-standing workarounds for web components.",
+      "tldr": [
+        "React 19 introduces full custom elements support directly in JSX.",
+        "Allows passing properties and handling events without needing refs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b5b47a255315",
+      "title": "5 ways to get ready for a developer job hunt (before you need one)",
+      "url": "https://dev.to/james_anderson_h/5-ways-to-get-ready-for-a-developer-job-hunt-before-you-need-one-2h8h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:47:19.000Z",
+      "summary": "The worst day to update your resume is the day you need it. You open a file from three years ago, and...",
+      "excerpt": "The worst day to update your resume is the day you need it. You open a file from three years ago, and...",
+      "score": 14,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Maintaining your resume and portfolio proactively prevents panic when job hunting unexpectedly.",
+      "tldr": [
+        "Updating your resume only when urgently needed is a stressful mistake.",
+        "Outlines five proactive habits to stay prepared for a career change."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "624a33e696ea",
+      "title": "5 ways to take care of your back at a desk job (without buying a new chair)",
+      "url": "https://dev.to/james_anderson_h/5-ways-to-take-care-of-your-back-at-a-desk-job-without-buying-a-new-chair-530n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:31:27.000Z",
+      "summary": "You sit down to fix one small bug. Three hours later the bug is still there, your shoulders are up...",
+      "excerpt": "You sit down to fix one small bug. Three hours later the bug is still there, your shoulders are up...",
+      "score": 10,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Simple ergonomic habits help desk workers prevent physical strain during long coding sessions.",
+      "tldr": [
+        "Long coding sessions frequently result in poor posture and physical fatigue.",
+        "Provides five practical ways to care for your back without buying new furniture."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c60067602683",
+      "title": "TypeScript `tsc --watch` vs Vite HMR vs ts-node in 2027: Picking the Right Dev Loop for Your Stack",
+      "url": "https://dev.to/jsmanifest/typescript-tsc-watch-vs-vite-hmr-vs-ts-node-in-2027-picking-the-right-dev-loop-for-your-stack-411n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:05:50.000Z",
+      "summary": "A practical comparison of tsc --watch, Vite HMR, tsx, and ts-node for TypeScript development in 2027. Learn which tool fits your stack: frontend app, API server, CLI, or monorepo.",
+      "excerpt": "A practical comparison of tsc --watch, Vite HMR, tsx, and ts-node for TypeScript development in 2027. Learn which tool fits your stack: frontend app, API server, CLI, or monorepo.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Choosing the correct TypeScript development loop tool optimizes iteration speed for your specific stack.",
+      "tldr": [
+        "Compares tsc --watch, Vite HMR, tsx, and ts-node for modern TypeScript setups.",
+        "Helps developers pick the right tool for frontends, APIs, CLIs, or monorepos."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "27958e904628",
+      "title": "TypeScript `Type-Only` Namespaces and `export type *`: What the New Re-Export Syntax Unlocks",
+      "url": "https://dev.to/jsmanifest/typescript-type-only-namespaces-and-export-type-what-the-new-re-export-syntax-unlocks-35b3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:05:41.000Z",
+      "summary": "Learn how export type *, type-only namespaces, and verbatimModuleSyntax work together to produce clean, tree-shakeable TypeScript module boundaries.",
+      "excerpt": "Learn how export type *, type-only namespaces, and verbatimModuleSyntax work together to produce clean, tree-shakeable TypeScript module boundaries.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New TypeScript re-export syntax options improve module boundaries and enable cleaner tree-shaking.",
+      "tldr": [
+        "Explores export type *, type-only namespaces, and verbatimModuleSyntax.",
+        "Combines features to produce cleaner, highly optimized TypeScript modules."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8947da9d7210",
+      "title": "Claude Code SDK Streaming: Processing Partial Text, Tool Use Deltas, and Input JSON Streams in Real Time",
+      "url": "https://dev.to/jsmanifest/claude-code-sdk-streaming-processing-partial-text-tool-use-deltas-and-input-json-streams-in-real-2327",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:04:35.000Z",
+      "summary": "Learn how to handle Claude Code SDK streaming for both text deltas and tool use input_json_delta events in TypeScript, including safe JSON accumulation, progressive UI updates,…",
+      "excerpt": "Learn how to handle Claude Code SDK streaming for both text deltas and tool use input_json_delta events in TypeScript, including safe JSON accumulation, progressive UI updates, and a full agent loop.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Real-time streaming parsing enables responsive progressive UIs for AI-powered coding SDKs.",
+      "tldr": [
+        "Covers handling text deltas and tool use input streams in TypeScript.",
+        "Demonstrates safe JSON accumulation and progressive updates for user interfaces."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "eba1aab30693",
+      "title": "Claude Code `TodoWrite` and Task Tracking: How the Built-In Todo System Keeps Long Agents on Rails",
+      "url": "https://dev.to/jsmanifest/claude-code-todowrite-and-task-tracking-how-the-built-in-todo-system-keeps-long-agents-on-rails-1p49",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:04:34.000Z",
+      "summary": "Claude Code's built-in todo system gives long agent sessions a persistent, structured task list the model reads and writes between tool calls. This post explains how TodoWrite and…",
+      "excerpt": "Claude Code's built-in todo system gives long agent sessions a persistent, structured task list the model reads and writes between tool calls. This post explains how TodoWrite and the Task tools work, when to opt in, and how the underlying pattern ke",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Built-in task tracking systems help long-running AI coding agents maintain state and context.",
+      "tldr": [
+        "Claude Code's TodoWrite offers a persistent task list for agent sessions.",
+        "Models read and write directly to the structured task list between tool calls."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7caee4cc44ea",
+      "title": "TypeScript Lazy Evaluation With `infer extends`: The Pattern That Defers Heavy Union Computation",
+      "url": "https://dev.to/jsmanifest/typescript-lazy-evaluation-with-infer-extends-the-pattern-that-defers-heavy-union-computation-1l56",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:04:33.000Z",
+      "summary": "Learn how TypeScript's infer extends syntax defers expensive union computation in conditional types, keeps the compiler fast, and avoids the distributive traps that silently…",
+      "excerpt": "Learn how TypeScript's infer extends syntax defers expensive union computation in conditional types, keeps the compiler fast, and avoids the distributive traps that silently produce wrong types.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Deferring heavy union computations in TypeScript conditional types keeps compiler performance fast.",
+      "tldr": [
+        "Uses infer extends syntax to delay expensive union evaluations.",
+        "Avoids distributive traps that silently slow down type compilation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "12f1c065134e",
+      "title": "TypeScript `Error` Subclassing: Why `instanceof` Still Lies in Transpiled Code and the Fix That Actually Works",
+      "url": "https://dev.to/jsmanifest/typescript-error-subclassing-why-instanceof-still-lies-in-transpiled-code-and-the-fix-that-2dnp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:04:32.000Z",
+      "summary": "Custom Error subclasses in TypeScript silently break instanceof checks when compiled to ES5. Learn exactly why the prototype chain snaps and the Object.setPrototypeOf fix that…",
+      "excerpt": "Custom Error subclasses in TypeScript silently break instanceof checks when compiled to ES5. Learn exactly why the prototype chain snaps and the Object.setPrototypeOf fix that makes instanceof reliable again.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Transpiled custom Error subclasses break instanceof checks unless the prototype chain is manually fixed.",
+      "tldr": [
+        "Custom TypeScript Error subclasses silently fail instanceof checks in ES5 code.",
+        "Provides an Object.setPrototypeOf fix to repair the broken prototype chain."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bd72f1befc7d",
+      "title": "TypeScript 6.0 `--checkJs` With Full Strict Mode: Migrating Mixed JS/TS Repos Without a Flag Day",
+      "url": "https://dev.to/jsmanifest/typescript-60-checkjs-with-full-strict-mode-migrating-mixed-jsts-repos-without-a-flag-day-cbh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:04:31.000Z",
+      "summary": "Master TypeScript 6.0's enhanced `--checkJs` to incrementally enforce strict mode on JavaScript files without breaking CI or forcing a big-bang migration.",
+      "excerpt": "Master TypeScript 6.0's enhanced `--checkJs` to incrementally enforce strict mode on JavaScript files without breaking CI or forcing a big-bang migration.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Enhanced strict mode options in TypeScript 6.0 ease the migration of mixed JavaScript codebases.",
+      "tldr": [
+        "Utilizes TypeScript 6.0's enhanced --checkJs for incremental strict mode enforcement.",
+        "Aids codebases in migrating without breaking CI or forcing big-bang refactors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "47e3e93747ff",
+      "title": "Holy bejesus, my app feels real now",
+      "url": "https://dev.to/ohkpond/holy-bejesus-my-app-feels-real-now-303i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T04:58:38.000Z",
+      "summary": "For months, it was mostly my close friends who knew about my hiking app. This week I told everybody.",
+      "excerpt": "For months, it was mostly my close friends who knew about my hiking app. This week I told everybody.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Sharing a personal side project with a wider audience marks a key milestone for indie developers.",
+      "tldr": [
+        "A developer shares their experience expanding visibility for a hiking app.",
+        "Highlights the rewarding feeling of moving from a local circle to public release."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d99b5705439b",
+      "title": "If your app checks my computer, tell me first. Even if you're catching cheaters.",
+      "url": "https://dev.to/manthanbhatt/if-your-app-checks-my-computer-tell-me-first-even-if-youre-catching-cheaters-2cpe",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T04:45:11.000Z",
+      "summary": "Claude's desktop app quietly checked some users' computers to catch account resellers. The reason was fair. The secrecy wasn't. Here's how I'd...",
+      "excerpt": "Claude's desktop app quietly checked some users' computers to catch account resellers. The reason was fair. The secrecy wasn't. Here's how I'd...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Secret telemetry practices by developer tools erode user trust, even when deployed for valid security reasons.",
+      "tldr": [
+        "Claude's desktop app quietly checked users' computers to catch resellers.",
+        "Argues that transparency is essential, regardless of the justification."
       ],
       "aiEnriched": true
     },
@@ -52,7 +534,7 @@
       "publishedAt": "2026-12-29T03:42:34.000Z",
       "summary": "For the image-to-PDF tool on FreeCompressJPG I had two goals: the photos stay on the device, and the...",
       "excerpt": "For the image-to-PDF tool on FreeCompressJPG I had two goals: the photos stay on the device, and the...",
-      "score": 3,
+      "score": 5,
       "fields": [
         "web-frontend"
       ],
@@ -76,7 +558,7 @@
       "publishedAt": "2026-12-29T03:35:14.000Z",
       "summary": "Learn when Next.js notFound() triggers a real 404 versus manually rendering a not-found page, what each approach costs in HTTP status, SEO, and streaming behavior, and which…",
       "excerpt": "Learn when Next.js notFound() triggers a real 404 versus manually rendering a not-found page, what each approach costs in HTTP status, SEO, and streaming behavior, and which pattern to reach for in the App Router.",
-      "score": 0,
+      "score": 1,
       "fields": [
         "web-frontend"
       ],
@@ -113,6 +595,31 @@
       "tldr": [
         "Large JSON arrays require complete memory loading before parsing.",
         "JSON Lines (JSONL/NDJSON) format allows efficient streaming and data appending."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c9326693ff6c",
+      "title": "Your API Returned 200 OK. The Error Was Hiding Inside 🤥",
+      "url": "https://dev.to/aheadkit/your-api-returned-200-ok-the-error-was-hiding-inside-4562",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T03:00:00.000Z",
+      "summary": "A 200 with success:false fools retries, caches, dashboards and load balancers at the same time. Here is what breaks, when 200 is honest, and how to migrate without breaking…",
+      "excerpt": "A 200 with success:false fools retries, caches, dashboards and load balancers at the same time. Here is what breaks, when 200 is honest, and how to migrate without breaking clients.",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Embedding application errors inside 200 OK responses breaks standard HTTP caching, retries, and monitoring.",
+      "tldr": [
+        "A 200 status code with success:false confuses caches, dashboards, and load balancers.",
+        "Outlines strategies to migrate to honest status codes without breaking clients."
       ],
       "aiEnriched": true
     },
@@ -165,14 +672,14 @@
       "aiEnriched": true
     },
     {
-      "id": "854dfbafeda4",
-      "title": "What Undo Has to Remember",
-      "url": "https://dev.to/raminmousavi/what-undo-has-to-remember-2okn",
+      "id": "b2c8f47f3605",
+      "title": "Building a Teleprompter Remote That Works Over WebRTC",
+      "url": "https://dev.to/jay_promptercue/building-a-teleprompter-remote-that-works-over-webrtc-400f",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T21:06:35.000Z",
-      "summary": "I started Pikaso in 2020. It's an open-source library for building image croppers and design editors...",
-      "excerpt": "I started Pikaso in 2020. It's an open-source library for building image croppers and design editors...",
-      "score": 0,
+      "publishedAt": "2026-12-28T18:21:09.000Z",
+      "summary": "I'm the developer of PrompterCue, a browser-based teleprompter that scrolls as you speak. One of the...",
+      "excerpt": "I'm the developer of PrompterCue, a browser-based teleprompter that scrolls as you speak. One of the...",
+      "score": 3,
       "fields": [
         "web-frontend"
       ],
@@ -181,82 +688,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "An architectural look at state management and memory requirements for implementing undo functionality in design tools.",
+      "whyItMatters": "WebRTC enables low-latency, browser-based remote control solutions for niche productivity tools.",
       "tldr": [
-        "Reflects on lessons learned building Pikaso, an open-source image cropper and design editor.",
-        "Examines the state data required to implement reliable undo features."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "afcc32af2bbb",
-      "title": "My Honeypot Is a 2048 Game — and the Bots Keep Playing",
-      "url": "https://dev.to/thiper/my-honeypot-is-a-2048-game-and-the-bots-keep-playing-m0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T20:58:18.000Z",
-      "summary": "Versão em português: Meu honeypot é um jogo 2048 Original article, with the full story: Como uso...",
-      "excerpt": "Versão em português: Meu honeypot é um jogo 2048 Original article, with the full story: Como uso...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Using a playable 2048 web game as a functional security honeypot effectively traps and engages automated scanning bots.",
-      "tldr": [
-        "A 2048 web game serves as a creative honeypot to trap automated bots.",
-        "Bots actively attempt to play the game, providing insight into scanner behavior."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "662db312e8fb",
-      "title": "Meu honeypot é um jogo 2048: o que aprendi enganando scanners com ilusionismo",
-      "url": "https://dev.to/thiper/meu-honeypot-e-um-jogo-2048-o-que-aprendi-enganando-scanners-com-ilusionismo-5gfi",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T20:52:39.000Z",
-      "summary": "Fala, comunidade! Eu sou o Thiago Caboclo Pereira, ilusionista conhecido como Thiper, de Campo...",
-      "excerpt": "Fala, comunidade! Eu sou o Thiago Caboclo Pereira, ilusionista conhecido como Thiper, de Campo...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A developer shares insights on using a browser-based 2048 game as a honeypot to trick security scanners.",
-      "tldr": [
-        "Discusses the creation of a 2048 game honeypot by illusionist and developer Thiago Caboclo Pereira.",
-        "Explores lessons learned from tricking automated scanners with illusion techniques."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "149135617747",
-      "title": "AI made Internet more accessible",
-      "url": "https://dev.to/gdg/ai-made-internet-more-accessible-5dcd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:09:40.000Z",
-      "summary": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
-      "excerpt": "Google AI Overview has been around for a while already. Most of the users read the AI summary at the...",
-      "score": 6,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines how Google AI Overview impacts web accessibility for users.",
-      "tldr": [
-        "Google AI Overview has changed how users consume web information.",
-        "AI summaries act as a primary reading source for many visitors."
+        "Discusses building PrompterCue, a browser teleprompter that scrolls via speech.",
+        "Implements a teleprompter remote control that operates smoothly over WebRTC."
       ],
       "aiEnriched": true
     },
@@ -268,7 +703,7 @@
       "publishedAt": "2026-12-28T18:00:00.000Z",
       "summary": "Two fonts, one missing character, and a fallback font that fixed the blank space where ₵ should be.",
       "excerpt": "Two fonts, one missing character, and a fallback font that fixed the blank space where ₵ should be.",
-      "score": 6,
+      "score": 12,
       "fields": [
         "web-frontend"
       ],
@@ -285,79 +720,6 @@
       "aiEnriched": true
     },
     {
-      "id": "42804d51a863",
-      "title": "Why Using HTML5 Canvas to Strip EXIF Ruined My Photos (And How I Edited Binary Segments in Vanilla JS Instead)",
-      "url": "https://dev.to/nextdesigner/why-using-html5-canvas-to-strip-exif-ruined-my-photos-and-how-i-edited-binary-segments-in-vanilla-40mj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:54:39.000Z",
-      "summary": "When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same...",
-      "excerpt": "When you search for \"how to remove EXIF data in JavaScript,\" almost every tutorial suggests the same...",
-      "score": 10,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores binary segment editing in vanilla JS to remove EXIF data safely.",
-      "tldr": [
-        "HTML5 Canvas can negatively affect image quality when stripping EXIF data.",
-        "Editing binary segments in vanilla JS offers a better alternative."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b54bab238a1f",
-      "title": "How I built deterministic ghost racing in the browser with WebAssembly and Cloudflare",
-      "url": "https://dev.to/tepomi/how-i-built-deterministic-ghost-racing-in-the-browser-with-webassembly-and-cloudflare-25l7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:04:40.000Z",
-      "summary": "I just launched Tepomi, a one-button frog pole-vault game that runs in a browser tab: hold to bend a...",
-      "excerpt": "I just launched Tepomi, a one-button frog pole-vault game that runs in a browser tab: hold to bend a...",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Combining WebAssembly and Cloudflare enables high-performance deterministic ghost racing mechanics directly in browser tabs.",
-      "tldr": [
-        "Built 'Tepomi', a one-button frog pole-vault browser game.",
-        "Utilizes WebAssembly and Cloudflare to achieve deterministic ghost racing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dae7e1d89291",
-      "title": "My tabs deleted their own content for five months. 791 tests said they were fine.",
-      "url": "https://dev.to/chejholloway_30/my-tabs-deleted-their-own-content-for-five-months-791-tests-said-they-were-fine-4pg3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:04:32.000Z",
-      "summary": "Load a page with my Tabs component on it. First panel renders. 200ms later it's gone. No error, no...",
-      "excerpt": "Load a page with my Tabs component on it. First panel renders. 200ms later it's gone. No error, no...",
-      "score": 7,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes subtle UI bugs that bypass automated test suites.",
-      "tldr": [
-        "A tabs component deleted its own content silently for five months.",
-        "The bug went undetected despite 791 passing tests."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "c518d3ac1694",
       "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
       "url": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
@@ -365,12 +727,12 @@
       "publishedAt": "2026-12-28T14:32:00.000Z",
       "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
       "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
-      "score": 14,
+      "score": 20,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -382,365 +744,26 @@
       "aiEnriched": true
     },
     {
-      "id": "675854fc5b27",
-      "title": "CSV Pitfalls: Quotes, Commas, Embedded Newlines, Encodings, BOM and Excel",
-      "url": "https://dev.to/pulkitgovrani/csv-pitfalls-quotes-commas-embedded-newlines-encodings-bom-and-excel-3j64",
+      "id": "fadc3cd67f77",
+      "title": "347 ms to 3 ms: what we changed in pixelwand crm",
+      "url": "https://dev.to/elregaldo/347-ms-to-3-ms-what-we-changed-in-pixelwand-crm-2i9a",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "summary": "CSV looks like the simplest data format there is: values separated by commas, rows separated by...",
-      "excerpt": "CSV looks like the simplest data format there is: values separated by commas, rows separated by...",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines common pitfalls when parsing and handling CSV data formats.",
-      "tldr": [
-        "CSV formatting involves hidden issues like quotes, commas, and BOM.",
-        "Handling embedded newlines and Excel quirks requires careful parsing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b6e70e4c4b75",
-      "title": "7 PostgreSQL Migration Lock Traps That Cause Silent Downtime (With Safe Before/After SQL)",
-      "url": "https://dev.to/naveenparashar/7-postgresql-migration-lock-traps-that-cause-silent-downtime-with-safe-beforeafter-sql-4f3p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:51:28.000Z",
-      "summary": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
-      "excerpt": "Most PostgreSQL migration outages come from valid SQL that passes staging in 40ms and freezes...",
+      "publishedAt": "2026-12-28T14:30:00.000Z",
+      "summary": "in september our crm api had a median of 347 ms. p95 1,134 ms. last 24 hours on production: 17.9k...",
+      "excerpt": "in september our crm api had a median of 347 ms. p95 1,134 ms. last 24 hours on production: 17.9k...",
       "score": 3,
       "fields": [
         "web-frontend"
       ],
       "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Exposes hidden PostgreSQL migration lock traps that pass staging but cause silent production downtime.",
-      "tldr": [
-        "Identifies seven dangerous PostgreSQL migration lock traps.",
-        "Explains how valid SQL can freeze production despite quick staging tests.",
-        "Provides safe before-and-after SQL alternatives to prevent outages."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "83fdc39e4ce7",
-      "title": "Backporting the Laravel TrimStrings DoS Fix to Laravel 11",
-      "url": "https://dev.to/tegos/backporting-the-laravel-trimstrings-dos-fix-to-laravel-11-4hm2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:40:53.000Z",
-      "summary": "Laravel 11 never got the fix for the TrimStrings DoS (CVE-2026-142612). Here is the backport: one small middleware, a cap checked on real traffic, and tests.",
-      "excerpt": "Laravel 11 never got the fix for the TrimStrings DoS (CVE-2026-142612). Here is the backport: one small middleware, a cap checked on real traffic, and tests.",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "high",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "Addresses a critical DoS security vulnerability (CVE-2026-142612) missing in Laravel 11.",
-      "tldr": [
-        "Laravel 11 lacked the fix for the TrimStrings DoS vulnerability.",
-        "A backport solution using a small middleware and traffic cap solves the issue."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7ff8e82a9fec",
-      "title": "You Paid for the Website. Do You Actually Own It?",
-      "url": "https://dev.to/aujisse/you-paid-for-the-website-do-you-actually-own-it-5ckn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:22:24.000Z",
-      "summary": "I have seen a pattern that has nothing to do with design or code quality: a business pays for a...",
-      "excerpt": "I have seen a pattern that has nothing to do with design or code quality: a business pays for a...",
-      "score": 9,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Raises ownership questions regarding business website assets and code.",
+      "whyItMatters": "Dramatic API latency reductions drastically improve application responsiveness and scalability.",
       "tldr": [
-        "Explores whether businesses truly own the websites they pay for.",
-        "Identifies recurring patterns in web development ownership and control."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "84755df2520d",
-      "title": "Your app can have zero vulnerabilities and still get breached: a serious security warning to all organizations",
-      "url": "https://dev.to/ms_74/your-app-can-have-zero-vulnerabilities-and-still-get-breached-a-serious-security-warning-to-all-1907",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:17:44.000Z",
-      "summary": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
-      "excerpt": "Software supply chain attacks have become one of the biggest threats of 2026: third-party breaches...",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Software supply chain attacks via third-party breaches remain a top threat vector.",
-      "tldr": [
-        "Apps can be secure locally yet still get breached through supply chain vulnerabilities.",
-        "Third-party compromises represent one of the biggest threats to organizations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a9b97b6cffcb",
-      "title": "I shook 37 websites to see which Playwright locators break",
-      "url": "https://dev.to/shuja990/i-shook-37-websites-to-see-which-playwright-locators-break-4nd2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:59:06.000Z",
-      "summary": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
-      "excerpt": "Here is a test that lies to you. await page.getByRole('button').nth(3).click(); // remove Jonas...",
-      "score": 7,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzes Playwright locator stability and fragility across 37 test websites.",
-      "tldr": [
-        "Tested how different Playwright locators break when web elements change.",
-        "Demonstrates how certain locator strategies can produce false test results."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "18ab92ee7af2",
-      "title": "I gave my AI agent $1 to fix 232 accessibility issues. A second agent rejected most of its work.",
-      "url": "https://dev.to/mossab_arektout/i-gave-my-ai-agent-1-to-fix-232-accessibility-issues-a-second-agent-rejected-most-of-its-work-42l3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:12:54.000Z",
-      "summary": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
-      "excerpt": "I gave my AI agent $1 and an open-source Next.js blog with 232 accessibility issues. It wrote 5 code...",
-      "score": 28,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores multi-agent AI workflows for automated code refactoring and quality checks.",
-      "tldr": [
-        "An AI agent was tasked with fixing 232 accessibility issues in a Next.js blog.",
-        "A second AI agent reviewed and rejected most of the first agent's code."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "30a7a0d0fbdd",
-      "title": "You're Still Installing nodemon. node --watch Replaced It.",
-      "url": "https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T09:00:13.000Z",
-      "summary": "Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules…",
-      "excerpt": "Before you npm install nodemon for the tenth project this year — node --watch has restarted your process on every save since Node 22, built into the runtime, with one node_modules quirk most tutorials never mention.",
-      "score": 8,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights native Node.js features that eliminate external dependencies.",
-      "tldr": [
-        "Node 22 built process reloading directly into the runtime via node --watch.",
-        "Developers no longer need to install nodemon for basic file watching."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7e2f7e9f5fbf",
-      "title": "HTTP Caching Explained: The Complete Guide",
-      "url": "https://dev.to/parsajiravand/http-caching-explained-the-complete-guide-3p49",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:59:43.000Z",
-      "summary": "HTTP caching explained end to end: Cache-Control directives, ETag validation, immutable static assets, and CDN rules — plus a copy-paste cheat sheet.",
-      "excerpt": "HTTP caching explained end to end: Cache-Control directives, ETag validation, immutable static assets, and CDN rules — plus a copy-paste cheat sheet.",
-      "score": 6,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A comprehensive overview of HTTP caching fundamentals helps developers optimize web performance using CDNs and headers.",
-      "tldr": [
-        "Covers HTTP caching fundamentals including Cache-Control directives and ETag validation.",
-        "Includes guidance on immutable static assets, CDN rules, and a reference cheat sheet."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5b665ca629df",
-      "title": "AsyncLocalStorage Explained: Request Context Without Drilling Props",
-      "url": "https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:59:12.000Z",
-      "summary": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without…",
-      "excerpt": "Node's AsyncLocalStorage threads request-scoped data — request IDs, the logged-in user, a trace span — through any async call chain, without passing it as a parameter and without a module-level variable that corrupts under concurrent requests.",
-      "score": 13,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how AsyncLocalStorage manages request context cleanly in Node.js.",
-      "tldr": [
-        "AsyncLocalStorage threads request-scoped data through async call chains.",
-        "Eliminates the need for manual prop drilling across functions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "497e97bb5b2f",
-      "title": "My List of Structs Kept Handing Me Copies",
-      "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:14:13.000Z",
-      "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
-      "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Deep dive into C# performance optimization using CollectionsMarshal.AsSpan to avoid struct copying.",
-      "tldr": [
-        "Foreach loops over a List of structs implicitly copy every element.",
-        "CollectionsMarshal.AsSpan avoids these copies and permits safe in-place mutation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "34cf11f7cdc0",
-      "title": "I Parsed 218 KB of JSON to Read One Field",
-      "url": "https://dev.to/ssukhpinder/i-parsed-218-kb-of-json-to-read-one-field-5b1e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:15:40.000Z",
-      "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
-      "excerpt": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the real cost turned out to be CPU, not allocations.",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "JSON parsing optimization technique using early-bail readers for webhook routing.",
-      "tldr": [
-        "Standard parsers index entire JSON bodies just to read a single top-level field.",
-        "Using Utf8JsonReader to bail early significantly optimizes webhook parsing performance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "85f80ac0256b",
-      "title": "Your UPI Payment API Will Be Called Twice. Idempotency Keys Stop the Double Charge.",
-      "url": "https://dev.to/karanray444/your-upi-payment-api-will-be-called-twice-idempotency-keys-stop-the-double-charge-5c08",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:00:54.000Z",
-      "summary": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
-      "excerpt": "Every backend developer in India eventually builds something that takes money — a UPI payment link, a...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Idempotency keys are essential to prevent double-charging users on financial APIs like UPI.",
-      "tldr": [
-        "Payment APIs risk duplicate calls and double-charging if retries occur.",
-        "Implementing idempotency keys safely ensures requests are only processed once."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4403566cc47c",
-      "title": "AI Crawlers Were 80% of My Server's Traffic. Here's the Nginx Setup That Fixed It",
-      "url": "https://dev.to/digiapex_83e73b1ca343c8ff/ai-crawlers-were-80-of-my-servers-traffic-heres-the-nginx-setup-that-fixed-it-38pf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:46:48.000Z",
-      "summary": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
-      "excerpt": "The alert came three nights in a row: CPU at 100% from about 1 a.m. to 5 a.m. The server is a 4 GB...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Practical Nginx configuration to mitigate high server load from aggressive AI web crawlers.",
-      "tldr": [
-        "AI crawlers accounted for 80% of traffic, spiking server CPU usage to 100%.",
-        "A custom Nginx setup successfully resolved the traffic bottleneck."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6415d4cf34d3",
-      "title": "Everyone is building an app and nobody is using it. Here's what I'd do before writing code.",
-      "url": "https://dev.to/manthanbhatt/everyone-is-building-an-app-and-nobody-is-using-it-heres-what-id-do-before-writing-code-1jci",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:30:39.000Z",
-      "summary": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
-      "excerpt": "A Hacker News post about apps nobody uses got over 1,000 comments. If you're a founder with an idea, here are the steps I'd take to get real users...",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Advises founders on validating app ideas with real users before writing code.",
-      "tldr": [
-        "Many applications are built without finding active users or market demand.",
-        "Outlines essential validation steps founders should take prior to development."
+        "Optimized pixelwand CRM API performance from a median of 347 ms down to 3 ms.",
+        "Demonstrates massive throughput gains on a production stack handling high traffic."
       ],
       "aiEnriched": true
     }

@@ -1,25 +1,409 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "brief": {
-    "signature": "1f4de6eebab4",
-    "headline": "Securing .NET AI Agents and Optimizing High-Performance C# Pipelines",
-    "overview": "Today's developer landscape highlights critical security vulnerabilities in .NET AI agent tool calls alongside performance optimizations for C# applications. Engineers are adopting robust practices like structured outputs for LLMs and memory-efficient data parsing to build resilient production systems.",
+    "signature": "a45678d13255",
+    "headline": "Navigating .NET Workflow Engine Complexities and Caching Edge Cases",
+    "overview": "Today's .NET landscape dives deep into advanced backend engineering, exploring the architectural hurdles of at-least-once message delivery in custom workflow engines and unexpected MemoryCache size behaviors. Developers are also tackling practical challenges, from improving OpenAPI documentation with explicit ASP.NET Core result types to handling duplicate JSON properties and generating PDFs inside Docker containers.",
     "keyPoints": [
-      "Prompt injections in .NET AI agents can exploit tool calls, creating dangerous BOLA bypass vulnerabilities.",
-      "Avoid costly struct copying in C# collections by leveraging CollectionsMarshal.AsSpan.",
-      "Improve webhook performance dramatically by using Utf8JsonReader instead of full document parsing.",
-      "Replace brittle string parsing in C# with production-ready structured outputs for LLMs."
+      "Analyzing the architectural limits and complexities of achieving at-least-once execution in custom .NET workflow engines.",
+      "Explaining unexpected eviction edge cases when tracking item sizes against configured limits in .NET's MemoryCache.",
+      "Demonstrating how explicit ASP.NET Core Result types lead to more accurate and reliable OpenAPI documentation.",
+      "Offering practical guidance for generating PDFs inside Linux Docker containers using .NET applications."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/adrianbailador/prompt-injection-in-net-ai-agents-how-a-chatbots-tool-call-can-become-a-bola-bypass-j7m"
+        "url": "https://dev.to/krunal_solanki_f19a805b67/my-sanctions-screener-found-medstandart-llc-but-missed-limited-liability-company-medstandart-4ej0"
       }
     ],
-    "generatedAt": "2026-12-29T04:05:11.971Z"
+    "generatedAt": "2026-12-29T14:12:35.448Z"
   },
   "items": [
+    {
+      "id": "26fd05abc67c",
+      "title": "التسليم مرة على الأقل وعدٌ لا يستطيع المحرّك الوفاء به وحده",
+      "url": "https://dev.to/eslamashraf/ltslym-mr-l-lql-wdun-l-ystty-lmhrwk-lwf-bh-whdh-1gfp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:23:35.000Z",
+      "summary": "أعمل على مكتبة تنفيذ متين (durable execution) لـ .NET. تكتب عملية طويلة الأمد كشيفرة C# عادية،...",
+      "excerpt": "أعمل على مكتبة تنفيذ متين (durable execution) لـ .NET. تكتب عملية طويلة الأمد كشيفرة C# عادية،...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the complexities of implementing reliable at-least-once message delivery in custom .NET durable execution libraries.",
+      "tldr": [
+        "Building a durable execution library for .NET.",
+        "Discusses why engines cannot guarantee at-least-once delivery alone."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d02f85522e89",
+      "title": "At-least-once is a promise the engine cannot keep alone",
+      "url": "https://dev.to/eslamashraf/at-least-once-is-a-promise-the-engine-cannot-keep-alone-2adf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:22:43.000Z",
+      "summary": "I have been building a durable execution library for .NET. You write a long-running process as...",
+      "excerpt": "I have been building a durable execution library for .NET. You write a long-running process as...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes the architectural challenges of ensuring at-least-once execution semantics in custom .NET workflow engines.",
+      "tldr": [
+        "Explores writing long-running processes as C# code.",
+        "Highlights limitations of engine-only reliability guarantees."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3635a21151e0",
+      "title": "لماذا رفض MemoryCache عنصرًا يتّسع له الحد الأقصى؟",
+      "url": "https://dev.to/eslamashraf/lmdh-rfd-memorycache-nsran-ytws-lh-lhd-lqs-5142",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:14:57.000Z",
+      "summary": "يملك MemoryCache خاصية SizeLimit. وعندما تتجاوز إضافة عنصر جديد هذا الحد يُرفض العنصر: تنتهي صلاحيته...",
+      "excerpt": "يملك MemoryCache خاصية SizeLimit. وعندما تتجاوز إضافة عنصر جديد هذا الحد يُرفض العنصر: تنتهي صلاحيته...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Helps developers understand edge cases in .NET's MemoryCache size limitation handling.",
+      "tldr": [
+        "Examines why MemoryCache rejects entries that appear to fit.",
+        "Discusses SizeLimit behavior and expiration mechanics."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c47a6363b490",
+      "title": "MemoryCache refused an entry that fit",
+      "url": "https://dev.to/eslamashraf/memorycache-refused-an-entry-that-fit-4pko",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:14:25.000Z",
+      "summary": "MemoryCache has a SizeLimit. When a Set would push the tracked size past it, the entry is refused: it...",
+      "excerpt": "MemoryCache has a SizeLimit. When a Set would push the tracked size past it, the entry is refused: it...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains unexpected caching behavior when MemoryCache tracks item sizes against configured limits.",
+      "tldr": [
+        "Addresses MemoryCache SizeLimit rejections.",
+        "Explores tracking size past configured maximums."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3b1ec28abbcd",
+      "title": "Hello! I'm Marcelo, and I built Distrodeck, a free open-source WSL manager for Windows 11",
+      "url": "https://dev.to/marceloroman/hello-im-marcelo-and-i-built-distrodeck-a-free-open-source-wsl-manager-for-windows-11-2n3i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T10:35:47.000Z",
+      "summary": "Hello everyone! I'm Marcelo, a software architect and DevOps engineer from Brazil. I've spent 17...",
+      "excerpt": "Hello everyone! I'm Marcelo, a software architect and DevOps engineer from Brazil. I've spent 17...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces Distrodeck, a free open-source tool for managing Windows Subsystem for Linux on Windows 11.",
+      "tldr": [
+        "Created by software architect Marcelo.",
+        "Serves as an open-source WSL manager for Windows 11."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4df70049831a",
+      "title": "HTML to PDF in a .NET app on Linux and Docker",
+      "url": "https://dev.to/hiqpdfsoftware/html-to-pdf-in-a-net-app-on-linux-and-docker-48k5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T09:07:28.000Z",
+      "summary": "A PDF feature usually gets written on a Windows laptop and deployed to a Linux container. The code is...",
+      "excerpt": "A PDF feature usually gets written on a Windows laptop and deployed to a Linux container. The code is...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides practical guidance on generating PDFs in .NET applications running inside Linux Docker containers.",
+      "tldr": [
+        "Tackles PDF generation moving from Windows to Linux containers.",
+        "Targeted at .NET applications deployed via Docker."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "637813868a6f",
+      "title": "Marvel Universe — One Problem, Five Stacks, and What Changed With AI",
+      "url": "https://dev.to/necmettincimen/marvel-universe-one-problem-five-stacks-and-what-changed-with-ai-3hbh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T09:01:48.000Z",
+      "summary": "I rebuilt the same Marvel browser in .NET, Java, Angular, Vue.js and React Native — before and after AI assistants. Notes on what AI speeds up, and what it doesn't.",
+      "excerpt": "I rebuilt the same Marvel browser in .NET, Java, Angular, Vue.js and React Native — before and after AI assistants. Notes on what AI speeds up, and what it doesn't.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on how AI coding assistants impact development speed and efficiency across multiple tech stacks.",
+      "tldr": [
+        "Rebuilt the same browser app in .NET, Java, and JS frameworks.",
+        "Compares development before and after using AI assistants."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c6cc67cd62c6",
+      "title": "The 404 My OpenAPI Doc Forgot to Mention",
+      "url": "https://dev.to/ssukhpinder/the-404-my-openapi-doc-forgot-to-mention-32l6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T08:15:18.000Z",
+      "summary": "A forgotten .Produces(404) left my OpenAPI doc promising a response it never delivered. Switching the handler to Results , NotFound> made the return type document itself.",
+      "excerpt": "A forgotten .Produces(404) left my OpenAPI doc promising a response it never delivered. Switching the handler to Results , NotFound> made the return type document itself.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how using explicit ASP.NET Core Result types improves OpenAPI documentation accuracy.",
+      "tldr": [
+        "A forgotten .Produces attribute caused missing OpenAPI documentation.",
+        "Switching handlers to Results<T1, T2> auto-documents return types."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "635eb6d81849",
+      "title": "From a B.Com degree and a BPO job to senior engineer, with no CS degree",
+      "url": "https://dev.to/shubhamshaw/from-a-bcom-degree-and-a-bpo-job-to-senior-engineer-with-no-cs-degree-1a9p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:37:21.000Z",
+      "summary": "I finished a low-percentage B.Com, spent a year in a BPO job, then taught myself my way into software. My story, and how I'd start today.",
+      "excerpt": "I finished a low-percentage B.Com, spent a year in a BPO job, then taught myself my way into software. My story, and how I'd start today.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares a non-traditional career path into senior software engineering without a computer science degree.",
+      "tldr": [
+        "Transitioned from a B.Com degree and BPO job to senior engineer.",
+        "Offers a personal journey and advice for self-taught developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2c5bbe0a2ec0",
+      "title": "A .NET stack overflow can't be caught: how one erased its own evidence",
+      "url": "https://dev.to/shubhamshaw/a-net-stack-overflow-cant-be-caught-how-one-erased-its-own-evidence-2io8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:31:06.000Z",
+      "summary": "A scheduled .NET service kept dying in production, and it left almost nothing behind. No stack trace...",
+      "excerpt": "A scheduled .NET service kept dying in production, and it left almost nothing behind. No stack trace...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines diagnostic challenges when a .NET stack overflow exception abruptly terminates a service without leaving traces.",
+      "tldr": [
+        "A scheduled .NET service died in production without a stack trace.",
+        "Discusses how certain stack overflows erase their own evidence."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "facabbe16ebd",
+      "title": "I Sorted Ten Million Rows to Keep Ten",
+      "url": "https://dev.to/ssukhpinder/i-sorted-ten-million-rows-to-keep-ten-36kp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:17:50.000Z",
+      "summary": "I was sorting ten million rows in memory to return the top ten. A bounded PriorityQueue heap did the same job about thirty times faster in a few hundred bytes, and it even works…",
+      "excerpt": "I was sorting ten million rows in memory to return the top ten. A bounded PriorityQueue heap did the same job about thirty times faster in a few hundred bytes, and it even works on a stream you never fully load.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights performance optimization in C# by replacing full sorts with bounded heaps for top-N queries.",
+      "tldr": [
+        "Replaced sorting ten million rows with a bounded PriorityQueue heap.",
+        "Achieved significant speedups and reduced memory usage."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1a65ccf9da01",
+      "title": "RecurPixel.Notify v0.4.0 Treats \"Should We Retry?\" as a Type, Not a Guess",
+      "url": "https://dev.to/argumentmoney8117/recurpixelnotify-v040-treats-should-we-retry-as-a-type-not-a-guess-3glh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T06:49:55.000Z",
+      "summary": "Most notification code I have seen fails in a boring way: something returns an error, the code...",
+      "excerpt": "Most notification code I have seen fails in a boring way: something returns an error, the code...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces a typed approach to handling notification retry logic in C# applications.",
+      "tldr": [
+        "RecurPixel.Notify v0.4.0 treats retry logic as a type.",
+        "Aims to improve error handling in notification workflows."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e14cd5f0b32b",
+      "title": "Convert SDR Video to HDR10 on an NVIDIA RTX GPU in C#",
+      "url": "https://dev.to/roman_miniailovvisiofor/convert-sdr-video-to-hdr10-on-an-nvidia-rtx-gpu-in-c-5e0h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T06:03:41.000Z",
+      "summary": "NVIDIA TrueHDR in a .NET app: turn an SDR file into a 10-bit HDR10 MP4 with NVENC HEVC, preview it, and set the metadata a TV reads.",
+      "excerpt": "NVIDIA TrueHDR in a .NET app: turn an SDR file into a 10-bit HDR10 MP4 with NVENC HEVC, preview it, and set the metadata a TV reads.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates hardware-accelerated video processing in C# using NVIDIA GPUs and NVENC.",
+      "tldr": [
+        "Converts SDR video to HDR10 using NVIDIA TrueHDR in .NET.",
+        "Utilizes NVENC HEVC and custom metadata settings."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2f2aa6759ea0",
+      "title": "HSN Summary for GSTR-1 from a VB.NET Billing App: SQL and Checks",
+      "url": "https://dev.to/solverteam_2bfcd15809a73c/hsn-summary-for-gstr-1-from-a-vbnet-billing-app-sql-and-checks-4i6f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:26:26.000Z",
+      "summary": "GSTR-1 asks for an HSN-wise summary of outward supplies (Table 12). If your billing app stores...",
+      "excerpt": "GSTR-1 asks for an HSN-wise summary of outward supplies (Table 12). If your billing app stores...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides SQL and validation logic for generating HSN summaries in VB.NET billing applications.",
+      "tldr": [
+        "Focuses on GSTR-1 Table 12 HSN summaries.",
+        "Tailored for VB.NET billing apps using SQL checks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b0e7537c0273",
+      "title": "Laravel Octane vs Laravel Rust vs ASP.NET Core: One Booking API on One CPU Core",
+      "url": "https://dev.to/siva_codes/laravel-octane-vs-laravel-rust-vs-aspnet-core-one-booking-api-on-one-cpu-core-n64",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:19:37.000Z",
+      "summary": "In my last post I load tested Laravel Octane, Laravel Rust and Laravel Go with the same booking API...",
+      "excerpt": "In my last post I load tested Laravel Octane, Laravel Rust and Laravel Go with the same booking API...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares performance benchmarks of a booking API implemented across different backend ecosystems.",
+      "tldr": [
+        "Load tests Laravel Octane, Rust, and ASP.NET Core.",
+        "Evaluates a single booking API on one CPU core."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6d2cbda71eeb",
+      "title": "How .NET Handles Duplicate JSON Properties",
+      "url": "https://dev.to/snigdh/how-net-handles-duplicate-json-properties-2p50",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T04:32:24.000Z",
+      "summary": "Originally published on Snigdh Sharma’s website. Which color did the caller pick? A...",
+      "excerpt": "Originally published on Snigdh Sharma’s website. Which color did the caller pick? A...",
+      "score": 3,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how the .NET JSON serializer handles duplicate properties in incoming payloads.",
+      "tldr": [
+        "Investigates behavior when .NET encounters duplicate JSON properties.",
+        "Analyzes which value takes precedence during deserialization."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "9638c49f5dd8",
       "title": "ClojureCLR or JCOReflector? Part 2: making the JVM route feel like Clojure with NetClj",
@@ -190,30 +574,6 @@
       "aiEnriched": true
     },
     {
-      "id": "6fa9b04c4522",
-      "title": "Treating an ES-DE launch target as a POS interface",
-      "url": "https://dev.to/waximestudio/treating-an-es-de-launch-target-as-a-pos-interface-58bm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T20:47:22.000Z",
-      "summary": "The retro bar prototype starts in ES-DE. From the table, a guest picks the menu cartridge the same...",
-      "excerpt": "The retro bar prototype starts in ES-DE. From the table, a guest picks the menu cartridge the same...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores a unique retro bar prototype utilizing ES-DE as a POS interface.",
-      "tldr": [
-        "The retro bar prototype initiates execution in ES-DE.",
-        "Guests select menu cartridges from the table to act as a POS interface."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "540f6c438ced",
       "title": "Your one-time coupon works ten times: fixing race conditions in EF Core",
       "url": "https://dev.to/matt_the_coder/your-one-time-coupon-works-ten-times-fixing-race-conditions-in-ef-core-4n97",
@@ -234,102 +594,6 @@
       "tldr": [
         "Check-then-insert patterns can fail under concurrent request execution.",
         "A unique index can fix the race condition in C# EF Core projects."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "957ac9f085be",
-      "title": "Your webhook will arrive twice. What we send so you can cope",
-      "url": "https://dev.to/storeflux/your-webhook-will-arrive-twice-what-we-send-so-you-can-cope-2hl4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T19:21:14.000Z",
-      "summary": "A webhook is a promise with a catch. We can keep trying until your server says yes, but we can't know...",
-      "excerpt": "A webhook is a promise with a catch. We can keep trying until your server says yes, but we can't know...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses webhook delivery challenges and retry mechanics for backend systems.",
-      "tldr": [
-        "Webhooks operate as a promise with delivery uncertainties.",
-        "Senders keep trying until the receiving server acknowledges receipt."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ef55313eb05e",
-      "title": "Convert Word and Excel files to PDF in .NET without Office on the server",
-      "url": "https://dev.to/winnovative/convert-word-and-excel-files-to-pdf-in-net-without-office-on-the-server-2jom",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:40:05.000Z",
-      "summary": "Sooner or later a business application is asked to turn a contract, an offer or a monthly report into...",
-      "excerpt": "Sooner or later a business application is asked to turn a contract, an offer or a monthly report into...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a server-side solution for converting Office documents to PDF without Word or Excel.",
-      "tldr": [
-        "Business applications often need to convert reports or contracts to PDF.",
-        "Enables conversion in .NET without requiring Office installed on the server."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ae292fff1b1f",
-      "title": "Accessible PDF (PDF/UA) and PDF/A from HTML in .NET",
-      "url": "https://dev.to/evopdf/accessible-pdf-pdfua-and-pdfa-from-html-in-net-5bd3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:25:03.000Z",
-      "summary": "More and more PDF documents have to be accessible by law. In the EU the European Accessibility Act...",
-      "excerpt": "More and more PDF documents have to be accessible by law. In the EU the European Accessibility Act...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses new EU accessibility mandates by generating PDF/UA and PDF/A from HTML in .NET.",
-      "tldr": [
-        "PDF documents must increasingly comply with legal accessibility standards.",
-        "The European Accessibility Act drives requirements for accessible PDFs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a47bd1f6fd3e",
-      "title": "I Built Small Versions of Backend Infrastructure to Learn Where It Breaks",
-      "url": "https://dev.to/eslamashraf/i-built-small-versions-of-backend-infrastructure-to-learn-where-it-breaks-1kc1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:02:15.000Z",
-      "summary": "A durable execution platform, a Redis-compatible server, and an LSM-tree storage engine taught me more about failure modes than diagrams ever did.",
-      "excerpt": "A durable execution platform, a Redis-compatible server, and an LSM-tree storage engine taught me more about failure modes than diagrams ever did.",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates practical backend failure modes by building miniature infrastructure components.",
-      "tldr": [
-        "Built a durable execution platform, Redis-compatible server, and LSM-tree.",
-        "Practical implementation reveals failure modes better than diagrams."
       ],
       "aiEnriched": true
     },
@@ -406,30 +670,6 @@
       "aiEnriched": true
     },
     {
-      "id": "1130521a88e5",
-      "title": "A C# Pagination Test That Passes Until Someone Creates an Order",
-      "url": "https://dev.to/najeebullah/a-c-pagination-test-that-passes-until-someone-creates-an-order-1ll0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:48:17.000Z",
-      "summary": "An orders API returns two rows on every page. Both requests succeed, yet the customer sees order 104...",
-      "excerpt": "An orders API returns two rows on every page. Both requests succeed, yet the customer sees order 104...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights subtle pagination bugs in APIs caused by concurrent data insertion.",
-      "tldr": [
-        "An orders API returns two rows per page and both requests succeed.",
-        "Concurrent ordering can cause customers to experience unexpected pagination gaps."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "f56be9f413ef",
       "title": "Beyond APIs: When to Call, When to Command, When to Announce",
       "url": "https://dev.to/vectorloom/beyond-apis-when-to-call-when-to-command-when-to-announce-1i6e",
@@ -498,246 +738,6 @@
       "tldr": [
         "Naming PDF pages after sections initially improved search results.",
         "Subsequent releases showed that this optimization strategy stopped helping."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0bda310bc0b2",
-      "title": "The Page Was Slow. The Code Was Fine. One Index Was Missing.",
-      "url": "https://dev.to/winlogictech/the-page-was-slow-the-code-was-fine-one-index-was-missing-2eji",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "summary": "A page that loads in 200 ms on your laptop and 6 seconds in production is one of the most common .NET...",
-      "excerpt": "A page that loads in 200 ms on your laptop and 6 seconds in production is one of the most common .NET...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how a single missing database index can severely degrade production performance.",
-      "tldr": [
-        "A page loads quickly locally but takes 6 seconds in production.",
-        "Identifies a missing database index as the root cause of the performance drop."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b95ea1ea3b5e",
-      "title": "محدِّد المعدل الذي أبقى كل مضيف اختبار على قيد الحياة",
-      "url": "https://dev.to/eslamashraf/l-rate-limiter-lly-kn-bykhlwy-kl-test-host-ysh-1hpk",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:22:10.000Z",
-      "summary": "من المتوقع أن ينتهي مشروع اختبارات يبدأ مضيفًا (host) جديدًا في الذاكرة لكل صنف اختبار (test class)...",
-      "excerpt": "من المتوقع أن ينتهي مشروع اختبارات يبدأ مضيفًا (host) جديدًا في الذاكرة لكل صنف اختبار (test class)...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores test resource management and rate limiting strategies in .NET test hosts.",
-      "tldr": [
-        "Addresses resource consumption in test projects starting hosts per test class.",
-        "Implements a rate limiter to keep test hosts stable in memory."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "583a003cc841",
-      "title": "The rate limiter that kept every test host alive",
-      "url": "https://dev.to/eslamashraf/the-rate-limiter-that-kept-every-test-host-alive-32g8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:21:18.000Z",
-      "summary": "A test project that starts a fresh in-memory host per test class should end a run at a few tens of...",
-      "excerpt": "A test project that starts a fresh in-memory host per test class should end a run at a few tens of...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides rate limiting solutions to manage memory and stability in test suites.",
-      "tldr": [
-        "Test projects that start a fresh host per class can exhaust system resources.",
-        "A proper rate limiter keeps test execution stable and resource usage low."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1aee626e0772",
-      "title": "Prompt Injection in .NET AI Agents: How a Chatbot's Tool Call Can Become a BOLA Bypass",
-      "url": "https://dev.to/adrianbailador/prompt-injection-in-net-ai-agents-how-a-chatbots-tool-call-can-become-a-bola-bypass-j7m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T12:01:18.000Z",
-      "summary": "A few weeks after writing about Microsoft.Extensions.AI, I wired a support assistant into a side...",
-      "excerpt": "A few weeks after writing about Microsoft.Extensions.AI, I wired a support assistant into a side...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Uncovers security risks where prompt injection in .NET AI tools leads to BOLA bypasses.",
-      "tldr": [
-        "Wired a support assistant into a side application using Microsoft.Extensions.AI.",
-        "Demonstrates how a chatbot tool call can escalate into a BOLA bypass vulnerability."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2fdfcc14032e",
-      "title": "Can You Host ASP.NET Core on Hostinger? Yes, on a VPS (Tested)",
-      "url": "https://dev.to/kausarraza/can-you-host-aspnet-core-on-hostinger-yes-on-a-vps-tested-5bd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T11:11:56.000Z",
-      "summary": "Short answer: you can run ASP.NET Core on Hostinger, but only on a VPS. Hostinger's shared web...",
-      "excerpt": "Short answer: you can run ASP.NET Core on Hostinger, but only on a VPS. Hostinger's shared web...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Helps developers understand hosting constraints for ASP.NET Core applications on Hostinger.",
-      "tldr": [
-        "ASP.NET Core is supported on Hostinger via VPS infrastructure.",
-        "Shared hosting plans do not support running ASP.NET Core applications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "eedad9ec5cc2",
-      "title": "Expression-Bodied Local Functions with Spans in C# 14 / .NET 10",
-      "url": "https://dev.to/maayurdahake/expression-bodied-local-functions-with-spans-in-c-14-net-10-1159",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T10:52:37.000Z",
-      "summary": "Production Context When writing high-performance parsers or string manipulation routines...",
-      "excerpt": "Production Context When writing high-performance parsers or string manipulation routines...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores upcoming C# 14 and .NET 10 performance optimizations for high-throughput string parsing.",
-      "tldr": [
-        "Covers expression-bodied local functions with spans in C# 14 and .NET 10.",
-        "Aids in writing high-performance parsers and string manipulation routines."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "497e97bb5b2f",
-      "title": "My List of Structs Kept Handing Me Copies",
-      "url": "https://dev.to/ssukhpinder/my-list-of-structs-kept-handing-me-copies-32pj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T08:14:13.000Z",
-      "summary": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured…",
-      "excerpt": "A foreach over a List of structs quietly copies every element, and the indexer wont even let you mutate one. Here is what CollectionsMarshal.AsSpan actually saved me, measured honestly.",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows how to avoid costly struct copying in C# collections using CollectionsMarshal.AsSpan.",
-      "tldr": [
-        "Iterating over a List of structs via foreach quietly copies every element.",
-        "CollectionsMarshal.AsSpan avoids copying and allows mutation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "34cf11f7cdc0",
-      "title": "I Parsed 218 KB of JSON to Read One Field",
-      "url": "https://dev.to/ssukhpinder/i-parsed-218-kb-of-json-to-read-one-field-5b1e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T07:15:40.000Z",
-      "summary": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the…",
-      "excerpt": "A webhook router only needs one top-level field, but JsonDocument indexes the whole body to hand it over. I benchmarked that against a Utf8JsonReader that bails early, and the real cost turned out to be CPU, not allocations.",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates performance gains when using Utf8JsonReader over full document parsing for webhooks.",
-      "tldr": [
-        "JsonDocument indexes entire JSON bodies even when only reading a single top-level field.",
-        "Utf8JsonReader allows early bailing and outperforms full indexing for webhook routing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bdb6e3176cd5",
-      "title": "Find Who Is Speaking in a Video with C# and an RTX GPU",
-      "url": "https://dev.to/roman_miniailovvisiofor/find-who-is-speaking-in-a-video-with-c-and-an-rtx-gpu-3gic",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:03:58.000Z",
-      "summary": "NVIDIA Active Speaker Detection in a .NET app: find the faces, see which one is talking in each frame and match every microphone track to its face.",
-      "excerpt": "NVIDIA Active Speaker Detection in a .NET app: find the faces, see which one is talking in each frame and match every microphone track to its face.",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates advanced .NET multimedia processing using NVIDIA Active Speaker Detection and RTX GPUs.",
-      "tldr": [
-        "Integrates NVIDIA Active Speaker Detection into a .NET application.",
-        "Detects faces, identifies active speakers per frame, and matches audio tracks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ddd13be04622",
-      "title": "Sending a Bill on WhatsApp from a VB.NET Billing App: Free Link or Cloud API",
-      "url": "https://dev.to/solverteam_2bfcd15809a73c/sending-a-bill-on-whatsapp-from-a-vbnet-billing-app-free-link-or-cloud-api-374n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T05:25:56.000Z",
-      "summary": "Shopkeepers want to send the bill to the customer on WhatsApp right after saving it. There are two...",
-      "excerpt": "Shopkeepers want to send the bill to the customer on WhatsApp right after saving it. There are two...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores practical options for integrating WhatsApp billing features into a VB.NET application.",
-      "tldr": [
-        "Compares free links versus Cloud API for sending bills on WhatsApp.",
-        "Aimed at helping shopkeepers instantly send invoices after saving them."
       ],
       "aiEnriched": true
     }

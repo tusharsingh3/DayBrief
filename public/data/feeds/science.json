@@ -1,33 +1,285 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "brief": {
-    "signature": "b860787e2ede",
-    "headline": "Extreme Weather Meets Breakthroughs in Quantum Physics and Biotech",
-    "overview": "As the US Northeast braces for a powerful nor'easter, scientists are unveiling groundbreaking discoveries across multiple disciplines. From quantum material anomalies and JWST stellar insights to gut bacteria DNA-recording technology and new cancer treatment boosters, today's science briefs redefine the boundaries of tech and biology.",
+    "signature": "10fcc092e03f",
+    "headline": "Breakthroughs in AI, Quantum Physics, and Material Science Shape Today's Science Brief",
+    "overview": "Today's scientific landscape features major leaps across disciplines, from machine learning tackling ecological threats to groundbreaking discoveries in quantum materials and nanotechnology. Meanwhile, new biomedical insights highlight the health benefits of selenium and vitamin D, and novel simulations offer fresh pathways to detect dark matter.",
     "keyPoints": [
-      "Major US northeast cities are bracing for flooding ahead of a powerful incoming nor'easter storm.",
-      "Physicists discovered that collective electron interactions can reverse magnetic responses in quantum materials.",
-      "New biotech allows gut bacteria to directly record dietary and environmental changes into their DNA.",
-      "JWST infrared detection of carbon-based molecules is offering fresh insights into the life cycle of stars."
+      "New machine-learning frameworks significantly improve early prediction accuracy for destructive grasshopper plagues.",
+      "Physicists showed how collective electron interactions can reverse magnetic responses in quantum materials.",
+      "Researchers synthesized a previously thought impossible nickel-based Prussian blue analog with metal sites at every junction.",
+      "UK Biobank data analysis suggests vitamin D could reduce cancer deaths by up to 13% for certain individuals."
     ],
     "sources": [
       {
-        "name": "BBC Science",
-        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
-      },
-      {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
+        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
       },
       {
         "name": "ScienceDaily",
         "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
       }
     ],
-    "generatedAt": "2026-12-28T21:50:11.194Z"
+    "generatedAt": "2026-12-29T14:14:56.865Z"
   },
   "items": [
+    {
+      "id": "bb2357c98803",
+      "title": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
+      "url": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T14:00:03.000Z",
+      "summary": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons…",
+      "excerpt": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals and turning them into building materials that stand the test of time. These include egg whites, milk casein and even fresh animal blood.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "dc35d8b7f006",
+      "title": "The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast",
+      "url": "https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T14:00:01.000Z",
+      "summary": "In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted…",
+      "excerpt": "In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted food amounts to some 4.2 million Christmas dinners.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7709d0a7efe3",
+      "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
+      "url": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T13:50:01.000Z",
+      "summary": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
+      "excerpt": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2990604188bd",
+      "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
+      "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T13:40:02.000Z",
+      "summary": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional.…",
+      "excerpt": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked eye: At the molecular level, scientists can determine what a fossil herbivore ate. All you need are teeth that a museum curator is willing to let you turn into powder (oh, and lots of expensive scientific instruments).",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "bab35d23c022",
+      "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+      "url": "https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T13:20:02.000Z",
+      "summary": "Christmas means many things to many people, but to me it means the rare time of year when I glaze, bake and consume an unreasonable amount of ham. Personally, it's just not…",
+      "excerpt": "Christmas means many things to many people, but to me it means the rare time of year when I glaze, bake and consume an unreasonable amount of ham. Personally, it's just not Christmas without a glazed ham.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "eafa6ea3208d",
+      "title": "Alien rings could be brighter than their own planets",
+      "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T13:00:06.000Z",
+      "summary": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet…",
+      "excerpt": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a plethora of scientific opportunities. These include using HWO to identify exomoons and exorings, as discussed in two studies published in July 2024 and May 2026, titled \"Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses\" and \"Exomoons and Exorings with the Habitable Worlds Observatory. II. Finding 'Endor' with Lunar Eclipses,\" respectively.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5e1944e7a9fd",
+      "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment reveals",
+      "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T13:00:01.000Z",
+      "summary": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on…",
+      "excerpt": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on aquatic habitats has so far proved very challenging.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "595448dd4944",
+      "title": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
+      "url": "https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T12:40:04.000Z",
+      "summary": "Jatropha curcas is a monoecious, woody perennial plant in the Euphorbiaceae family. It has potential as an energy crop, but excessive vegetative growth, few inflorescences and a…",
+      "excerpt": "Jatropha curcas is a monoecious, woody perennial plant in the Euphorbiaceae family. It has potential as an energy crop, but excessive vegetative growth, few inflorescences and a low proportion of female flowers limit its seed yield. Although microRNA 156 (miR156) is known as a key age-dependent regulator of seed development and plant architecture in annual and perennial plants such as wheat and cotton, its regulatory function in Jatropha curcas had remained unclear.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "96ae1f0aee57",
+      "title": "Survey highlights how loneliness varies across groups of college students",
+      "url": "https://phys.org/news/2026-12-survey-highlights-loneliness-varies-groups.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T12:20:03.000Z",
+      "summary": "Loneliness has been linked to various physical and mental health problems. The World Health Organization (WHO) estimates that around 16% of the global population experiences…",
+      "excerpt": "Loneliness has been linked to various physical and mental health problems. The World Health Organization (WHO) estimates that around 16% of the global population experiences loneliness. The Department of Psychology at Lingnan University has conducted a cross-cultural study of loneliness among university students in the Chinese Mainland, the Hong Kong SAR, the Netherlands, and the US.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ac47e9c391c3",
+      "title": "A common language for children of concern",
+      "url": "https://phys.org/news/2026-12-common-language-children.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T12:00:01.000Z",
+      "summary": "It takes a village to raise a child, but does everyone in that village speak the same language? Different professionals may spot different signs that a child needs help, yet…",
+      "excerpt": "It takes a village to raise a child, but does everyone in that village speak the same language? Different professionals may spot different signs that a child needs help, yet struggle to communicate their concerns.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1fd9afdc0104",
+      "title": "Layered superconductor withstands extreme magnetic fields",
+      "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T11:40:01.000Z",
+      "summary": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly…",
+      "excerpt": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many technologies, ranging from medical devices to quantum computers, particle accelerators, fusion reactors and photonic circuits.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1f627572c218",
+      "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
+      "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T10:00:03.000Z",
+      "summary": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have…",
+      "excerpt": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "643c74c98ba3",
+      "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+      "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T10:00:01.000Z",
+      "summary": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa…",
+      "excerpt": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a new article published in Frontiers in Science.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "6580847e7d98",
+      "title": "Wildlife shelter to honour farmer",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-29T08:11:52.000Z",
+      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "excerpt": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3afd557ce499",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-29T07:06:39.000Z",
+      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "excerpt": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "6e673dcc453d",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-29T06:58:34.000Z",
+      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "excerpt": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "8b954607eb80",
       "title": "AI models boost early warning of grasshopper plagues",
@@ -440,199 +692,6 @@
       "aiEnriched": true
     },
     {
-      "id": "260d584c20af",
-      "title": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
-      "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T18:40:01.000Z",
-      "summary": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the…",
-      "excerpt": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through the analysis of dental wear in two fossil populations of vervet monkeys (cf. Chlorocebus) from the Middle Awash region of Ethiopia, highlighting the potential of combining different dental analytical techniques to reconstruct the ecology of fossil species.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Dental wear analysis provides fresh insights into the feeding behaviors of Pleistocene primates in Ethiopia.",
-      "tldr": [
-        "An international study was led by CENIEH to examine fossil dental wear.",
-        "The findings offer new insights into Pleistocene primate feeding behaviors in Ethiopia."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "216820b9c5e5",
-      "title": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
-      "url": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T18:20:04.000Z",
-      "summary": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial…",
-      "excerpt": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial transfer RNAs (tRNAs) of budding yeast. The study, published in Nature Communications, shows that these modifications change selectively in response to limited metabolite supply and heat stress.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A complete tRNA modification atlas maps stress responses within yeast mitochondria.",
-      "tldr": [
-        "Researchers mapped a complete atlas of chemical modifications in mitochondrial tRNA.",
-        "The findings highlight stress responses within yeast mitochondria."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f3e11350243b",
-      "title": "Open global sound library captures the buzz of 53 mosquito species",
-      "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T18:20:01.000Z",
-      "summary": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors,…",
-      "excerpt": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used to detect mosquitoes and identify their species. These technologies can use either photos (of whole mosquitoes or their wings) or, interestingly, sounds. However, AI models require large data libraries for training and validation.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An open global sound library captures acoustic data from 53 mosquito species to help monitor vectors.",
-      "tldr": [
-        "Mosquito-borne diseases place a heavy burden on human and animal health.",
-        "An open sound library has captured the distinct buzz of 53 mosquito species."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b60ef01555e7",
-      "title": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
-      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T18:00:06.000Z",
-      "summary": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to…",
-      "excerpt": "A Chapman University researcher is helping advance our understanding of the chemistry of the universe after using observations from NASA's James Webb Space Telescope (JWST) to identify evidence of a class of carbon-based molecules not previously detected in space at infrared wavelengths.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "JWST infrared detection of carbon-based molecules offers fresh insights into stellar life cycles.",
-      "tldr": [
-        "Observations from NASA's James Webb Space Telescope aided chemical analysis.",
-        "Researchers achieved the first infrared detection of a specific class of carbon-based molecules."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "26fc75b32186",
-      "title": "Some house paints can release airborne 'forever chemicals,' small study finds",
-      "url": "https://phys.org/news/2026-12-house-airborne-chemicals-small.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T18:00:04.000Z",
-      "summary": "Volatile organic compounds (VOCs) evaporate into the air from drying paint, even when it's labeled \"low VOC\" or \"zero VOC.\" Some house paints contain PFAS and other fluorinated…",
-      "excerpt": "Volatile organic compounds (VOCs) evaporate into the air from drying paint, even when it's labeled \"low VOC\" or \"zero VOC.\" Some house paints contain PFAS and other fluorinated compounds because these substances can help create smooth or glossy finishes. \"Considering how widely paints are used in indoor environments, we became interested in investigating whether these materials could release fluorinated compounds into the air during the drying process,\" says Emanuela Gionfriddo, the corresponding author of a study published in Environmental Science & Technology.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "A small study reveals that some house paints can release airborne PFAS and forever chemicals.",
-      "tldr": [
-        "Volatile organic compounds evaporate from drying paint even when labeled low-VOC.",
-        "Some house paints contain PFAS and other fluorinated compounds that become airborne."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2aa8129ebe72",
-      "title": "Researchers visualize for the first time how essential cellular machinery recovers after stalling",
-      "url": "https://phys.org/news/2026-12-visualize-essential-cellular-machinery-recovers.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T17:40:06.000Z",
-      "summary": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is…",
-      "excerpt": "Researchers from the Margarita Salas Center for Biological Research (CIB-CSIC) have, for the first time, reconstructed step by step and at high resolution how an enzyme that is essential for proper cell function, known as RNA polymerase III, recovers when it becomes stalled during the process of transcribing the genetic information contained in DNA. The study has been published in the journal Nature Communications.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "High-resolution visualization reveals how stalled essential cellular machinery recovers step by step.",
-      "tldr": [
-        "Researchers reconstructed how a stalled essential cellular enzyme recovers.",
-        "The step-by-step recovery process was captured at high resolution."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bebabc89f7b5",
-      "title": "Membrane-insertable peptide: A tool for manipulating plasma membrane lipid asymmetry",
-      "url": "https://phys.org/news/2026-12-membrane-insertable-peptide-tool-plasma.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T17:20:03.000Z",
-      "summary": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized…",
-      "excerpt": "The eukaryotic cell membrane is not a simple, uniform double-layered structure enclosing the cell's contents. Instead, it is a highly dynamic, asymmetric structure characterized by the distinct molecular composition of its inner and outer layers. The outer layer is rich in phosphatidylcholine (PC) and sphingolipids, while the cytoplasm-facing inner layer has more phosphatidylserine (PS) and phosphatidylethanolamine. This membrane phospholipid asymmetry is essential for cellular functions like signal transduction and vesicle formation and is actively maintained by lipid transporters such as flippases.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Membrane-insertable peptides offer a new tool for manipulating plasma membrane lipid asymmetry.",
-      "tldr": [
-        "Eukaryotic cell membranes feature dynamic, asymmetric lipid structures.",
-        "A membrane-insertable peptide acts as a tool to manipulate this lipid asymmetry."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3689645162da",
-      "title": "New study reveals how reoviruses hijack host autophagy to dismantle antiviral stress granules",
-      "url": "https://phys.org/news/2026-12-reveals-reoviruses-hijack-host-autophagy.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T17:13:00.000Z",
-      "summary": "Viral infections and host antiviral immunity are locked in a continuous and complex battle. How viruses deploy diverse strategies to evade host antiviral defenses is a fundamental…",
-      "excerpt": "Viral infections and host antiviral immunity are locked in a continuous and complex battle. How viruses deploy diverse strategies to evade host antiviral defenses is a fundamental question in virology. Stress granules (SGs) are dynamic cytoplasmic assemblies composed of RNA, translation initiation factors and various RNA-binding proteins, and recent studies have highlighted their important roles in host antiviral immunity. However, how reoviruses regulate SGs—and how SGs in turn shape viral infection—remains poorly understood.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New research shows how reoviruses hijack host autophagy to dismantle antiviral stress granules.",
-      "tldr": [
-        "Viruses and host antiviral immunity are locked in a continuous battle.",
-        "Reoviruses hijack host autophagy mechanisms to dismantle antiviral stress granules."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "2b09a374e3b4",
       "title": "How just 20 minutes of meditation could help you make fewer mistakes",
       "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
@@ -657,54 +716,6 @@
       "aiEnriched": true
     },
     {
-      "id": "7c8f4e26503d",
-      "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
-      "url": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T17:00:05.000Z",
-      "summary": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed,…",
-      "excerpt": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A systematic review of 60 studies on scaffold-free 3D biological constructs found that almost half did not quantitatively analyze all the imaging data they collected, and only 37% quantitatively connected image-derived features with mechanical measurements.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Linking imaging data of lab-grown 3D tissues with mechanical properties unlocks unused research insights.",
-      "tldr": [
-        "Studies on lab-grown 3D biological tissues often leave imaging data unanalyzed.",
-        "Researchers successfully linked this imaging data with tissue mechanical properties."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1ec12e32fc7c",
-      "title": "New technology enables gut bacteria to record environmental changes in their DNA",
-      "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T17:00:03.000Z",
-      "summary": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA,…",
-      "excerpt": "A KAIST-led research team has developed a technology that enables gut bacteria to record their responses to dietary components and changes over time directly in their DNA, allowing researchers to track bacterial responses and evolution over time. In experiments with mice, the researchers successfully reconstructed past events in the gut using fecal samples alone. The technology could open new avenues for research into personalized nutrition and the early signs of disease. The study, led by Professor Sung Sun Yim from the Graduate School of Engineering Biology, in collaboration with Professor Harris H. Wang's team at Columbia University, was published in the journal Nature Chemical Biology on Dec. 10, 2026.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New technology enables gut bacteria to record dietary and environmental changes directly into their DNA.",
-      "tldr": [
-        "A KAIST-led team developed a novel bacterial recording technology.",
-        "Gut bacteria can record responses to dietary components directly in their DNA over time."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "610a3842738a",
       "title": "Strange distortions in cosmic light could unmask dark matter",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
@@ -725,78 +736,6 @@
       "tldr": [
         "Astrophysicists developed new simulations regarding wave-like dark matter.",
         "The models show hidden fingerprints left in light from distant cosmic objects."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b74304c56331",
-      "title": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
-      "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T16:40:01.000Z",
-      "summary": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of…",
-      "excerpt": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS) has developed a gas adsorption crystallography method through three-dimensional electron diffraction (3D ED). The method enables the atomic-scale structural evolution of zeolites to be resolved at different gas pressures. By revealing the host–guest interactions underlying zeolite adsorption, this study provides a new strategy for understanding adsorption mechanisms and structure-performance relationships. This study was published in Science on Dec. 17.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Researchers mapped the gas adsorption evolution of flexible zeolites using 3D electron diffraction.",
-      "tldr": [
-        "DICP researchers studied flexible zeolites using 3D electron diffraction.",
-        "The work reveals gas adsorption evolution in these materials."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "184a01840270",
-      "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
-      "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T16:20:04.000Z",
-      "summary": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and…",
-      "excerpt": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA receptor respond rapidly to GABA. The study involved Ehime University, Kindai University and Heinrich Heine University Düsseldorf and was published in Nature Communications.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Lipids in cell membranes regulate inhibitory receptors that control nerve cell activity.",
-      "tldr": [
-        "GABA helps keep nerve cell activity in check as an inhibitory chemical.",
-        "A specific cell membrane lipid speeds up the receptor that quiets nerve cells."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "45f64e770382",
-      "title": "Researchers identify protein switch in early human embryonic development",
-      "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T16:00:01.000Z",
-      "summary": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first…",
-      "excerpt": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few embryos could develop beyond the eight-cell stage. The study, published in Developmental Cell on Dec. 24, was led by Professor Guo Fan from the Institute of Zoology of the Chinese Academy of Sciences, in collaboration with Professors Liang Dan and Cao Yunxia from the First Affiliated Hospital of Anhui Medical University.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Scientists identified the KLF17 protein switch critical for early human embryonic development.",
-      "tldr": [
-        "Protein KLF17 helps human embryos activate essential development genes.",
-        "Reducing KLF17 levels disrupted early embryonic development stages."
       ],
       "aiEnriched": true
     },
@@ -870,54 +809,6 @@
       "tldr": [
         "The 'fireball' meteor shower runs until January 12, 2027.",
         "Peak viewing is expected between January 3 and 4."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5a4af2500231",
-      "title": "A common eye health supplement could supercharge cancer treatments",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T10:42:26.000Z",
-      "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer…",
-      "excerpt": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The eye health supplement zeaxanthin may enhance the immune system's ability to fight cancer.",
-      "tldr": [
-        "Zeaxanthin is a natural nutrient commonly used to protect eyesight.",
-        "Early experiments show it could supercharge cancer treatments."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ee7c27b3d6a3",
-      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T09:53:23.000Z",
-      "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern…",
-      "excerpt": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discovery of a rare 140,000-year-old Denisovan forearm bone reveals new human relative traits.",
-      "tldr": [
-        "Scientists found the first known Denisovan forearm bone in Southwest China.",
-        "The fossil shows a blend of Neanderthal-like and modern traits."
       ],
       "aiEnriched": true
     }

@@ -1,29 +1,727 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "brief": {
-    "signature": "258bd3442d73",
-    "headline": "Regulatory Pressure Mounts as Mobile Platforms Face New Security and Supply Shifts",
-    "overview": "EU regulators have cracked down on addictive design with a hefty fine against TikTok, while major legal and supply chain developments shake up the Apple ecosystem. At the same time, new tools from OpenAI and WhatsApp are expanding mobile prototyping and post-quantum privacy capabilities.",
+    "signature": "808138eb92e2",
+    "headline": "Mobile Security Tightens as Exploit Risks, Heavy Fines, and Fee Shifts Hit Devs",
+    "overview": "Mobile ecosystems are facing a major security and regulatory shakeup as Japanese banks block unpatched iPhones over exploit kits, the EU penalizes TikTok over addictive design, and developers grapple with new compliance penalties and Google Play fee changes. Meanwhile, hardware supply chains shift as the DoD removes a potential Apple memory supplier from its blocklist.",
     "keyPoints": [
-      "The EU slapped TikTok with a €1.91 billion fine targeting addictive features like infinite scroll.",
-      "The DoD removed a potential Apple RAM supplier from its military blocklist, altering supply dynamics.",
-      "OpenAI now allows users to prototype live iPhone apps directly inside ChatGPT on mobile.",
-      "WhatsApp is rolling out advanced post-quantum encryption to secure iPhone user chats."
+      "Japanese banks are blocking unpatched older iPhones following the spread of criminal iOS exploit kits.",
+      "The EU slapped TikTok with a €1.91 billion fine over addictive infinite scroll features.",
+      "The DoD removed CXMT, a potential Apple memory supplier, from its military blocklist.",
+      "WhatsApp is rolling out post-quantum encryption to bolster security for iPhone users."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/brenoalvim/the-eu-fined-tiktok-eu191-billion-over-infinite-scroll-i-built-a-browser-extension-and-an-android-309f"
+        "url": "https://dev.to/chinng_inta/spyware-grade-ios-exploit-kits-went-criminal-and-japans-banks-started-cutting-off-old-iphones-23k1"
       },
       {
         "name": "9to5Mac",
         "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist"
       }
     ],
-    "generatedAt": "2026-12-29T04:05:27.374Z"
+    "generatedAt": "2026-12-29T14:13:33.233Z"
   },
   "items": [
+    {
+      "id": "27d13cd8cf51",
+      "title": "Three new iPhones will launch early next year, here’s what’s coming",
+      "url": "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-29T14:10:09.000Z",
+      "summary": "Apple launched the iPhone 18 Pro, Pro Max, and iPhone Duo this fall, but three more new iPhone models are set to debut in early 2027. Here’s what’s coming. more…",
+      "excerpt": "Apple launched the iPhone 18 Pro, Pro Max, and iPhone Duo this fall, but three more new iPhone models are set to debut in early 2027. Here’s what’s coming.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Apple is planning to launch three additional iPhone models early next year following its fall releases.",
+      "tldr": [
+        "Apple launched iPhone 18 Pro, Pro Max, and Duo this fall.",
+        "Three more iPhone models are set to debut in early 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "457fe4f8ad6b",
+      "title": "How Much Is an App Worth? The Multiples Buyers and Brokers Publish, Side by Side",
+      "url": "https://dev.to/appsupa/how-much-is-an-app-worth-the-multiples-buyers-and-brokers-publish-side-by-side-4gl4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "How much is an app worth? A small app that makes money usually sells for a multiple of its profit:...",
+      "excerpt": "How much is an app worth? A small app that makes money usually sells for a multiple of its profit:...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding how profitable apps are valued can help developers and brokers navigate acquisition multiples.",
+      "tldr": [
+        "App valuation depends on profitability multiples.",
+        "Small revenue-generating apps sell for specific profit multiples."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1eb413ab5682",
+      "title": "Paywall case study: cost per payer fell from $92.95 to $20.91",
+      "url": "https://dev.to/aamirjankhan/paywall-case-study-cost-per-payer-fell-from-9295-to-2091-7jj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "Originally published on e2eapp.com. A PDF scanner app was buying about 4,300 installs a day and...",
+      "excerpt": "Originally published on e2eapp.com. A PDF scanner app was buying about 4,300 installs a day and...",
+      "score": 2,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A case study details how a PDF scanner app drastically reduced its cost per payer.",
+      "tldr": [
+        "A PDF scanner app bought about 4,300 installs a day.",
+        "The cost per payer fell significantly from $92.95 to $20.91."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "10437125759d",
+      "title": "User testing tools you can buy without a subscription, compared (December 2026)",
+      "url": "https://dev.to/founder_can/user-testing-tools-you-can-buy-without-a-subscription-compared-december-2026-4i85",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "If you want five people to try your app once, a yearly research plan makes no sense. Four services...",
+      "excerpt": "If you want five people to try your app once, a yearly research plan makes no sense. Four services...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Developers can choose from various non-subscription user testing tools for one-off app feedback.",
+      "tldr": [
+        "Yearly research plans are unnecessary for quick one-off testing.",
+        "Four services offer subscription-free user testing options."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cb544076e3b3",
+      "title": "A 22-metre hitbox and 1.9x per region: king-coin hunting math in a Korean one-throw flight app",
+      "url": "https://dev.to/chobonggi3/a-22-metre-hitbox-and-19x-per-region-king-coin-hunting-math-in-a-korean-one-throw-flight-app-514e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:48:57.000Z",
+      "summary": "A 22-metre hitbox and 1.9x per region: king-coin hunting math in a Korean one-throw flight...",
+      "excerpt": "A 22-metre hitbox and 1.9x per region: king-coin hunting math in a Korean one-throw flight...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An analysis breaks down the specific math behind coin hunting in a Korean flight app.",
+      "tldr": [
+        "Examining hitbox mechanics and region multipliers in a flight app.",
+        "Highlights king-coin hunting math from a Korean arcade title."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7d53d89fbf52",
+      "title": "The speed cap hidden in one line of JavaScript: 300 x (1 + pow) x (1 + 2 x dive)",
+      "url": "https://dev.to/chobonggi3/the-speed-cap-hidden-in-one-line-of-javascript-300-x-1-pow-x-1-2-x-dive-2eok",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:47:27.000Z",
+      "summary": "The speed cap hidden in one line of JavaScript: 300 x (1 + pow) x (1 + 2 x dive) This is...",
+      "excerpt": "The speed cap hidden in one line of JavaScript: 300 x (1 + pow) x (1 + 2 x dive) This is...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A single line of JavaScript governs the speed cap calculation in a game mechanics script.",
+      "tldr": [
+        "A hidden speed cap formula uses power and dive variables.",
+        "Written in a single line of JavaScript code."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "506276cab6dd",
+      "title": "After 4 Years of Mobile App Dev at Zomato, I Replaced Manual Charles Proxy Debugging With an AI Agent (Open Source)",
+      "url": "https://dev.to/robs12134/after-4-years-of-mobile-app-dev-at-zomato-i-replaced-manual-charles-proxy-debugging-with-an-ai-393d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:40:44.000Z",
+      "summary": "I have been an app developer at Zomato for the last 4 years. If you ship Android or iOS apps in...",
+      "excerpt": "I have been an app developer at Zomato for the last 4 years. If you ship Android or iOS apps in...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Zomato mobile developers can replace manual proxy debugging with an open-source AI agent.",
+      "tldr": [
+        "Built after four years of mobile app dev at Zomato.",
+        "Replaces manual Charles Proxy debugging with an open-source AI agent."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a97c26cd1175",
+      "title": "Five tabs, 60 upgrades, 99.35% of the cost: how a Korean one-throw flight app paces its late-tab prices",
+      "url": "https://dev.to/chobonggi3/five-tabs-60-upgrades-9935-of-the-cost-how-a-korean-one-throw-flight-app-paces-its-late-tab-1099",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:22:23.000Z",
+      "summary": "Five tabs, 60 upgrades, 99.35% of the cost: how a Korean one-throw flight app paces its...",
+      "excerpt": "Five tabs, 60 upgrades, 99.35% of the cost: how a Korean one-throw flight app paces its...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "This breakdown explores how a Korean flight app structures late-game tab pricing and upgrades.",
+      "tldr": [
+        "Features five tabs and 60 total upgrades.",
+        "Explains the economic pacing of late-tab prices in a one-throw flight app."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ba6d4039bb52",
+      "title": "One line of JavaScript decides your next star: floor(sqrt(d/1000) 3) in a Korean one-throw flight app",
+      "url": "https://dev.to/chobonggi3/one-line-of-javascript-decides-your-next-star-floorsqrtd1000x3-in-a-korean-one-throw-flight-37kh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T13:21:07.000Z",
+      "summary": "One line of JavaScript decides your next star: floor(sqrt(d/1000)×3) in a Korean one-throw...",
+      "excerpt": "One line of JavaScript decides your next star: floor(sqrt(d/1000)×3) in a Korean one-throw...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A JavaScript formula determines star progression based on distance metrics in a game app.",
+      "tldr": [
+        "A single line of JavaScript calculates the next star reward.",
+        "Utilizes a square root function based on distance metrics."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5adcb952670c",
+      "title": "\"Spyware-Grade iOS Exploit Kits Went Criminal — and Japan's Banks Started Cutting Off Old iPhones\"",
+      "url": "https://dev.to/chinng_inta/spyware-grade-ios-exploit-kits-went-criminal-and-japans-banks-started-cutting-off-old-iphones-23k1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T12:58:52.000Z",
+      "summary": "\"Two leaked iOS exploit kits, Coruna and DarkSword, can infect an unpatched iPhone just by displaying an ad. In December 2026, Japanese banks and payment apps began cutting off…",
+      "excerpt": "\"Two leaked iOS exploit kits, Coruna and DarkSword, can infect an unpatched iPhone just by displaying an ad. In December 2026, Japanese banks and payment apps began cutting off old iOS versions — at four different cutoffs. Apple's own release history explains why.\"",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Spreading iOS exploit kits forced Japanese banks to block unpatched older iPhones due to ad-based infection risks.",
+      "tldr": [
+        "Coruna and DarkSword exploit kits can infect unpatched iPhones via ads.",
+        "Japanese banks and payment apps began cutting off older iPhones."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4277910cbaba",
+      "title": "Why React Native Location Tracking Stops in the Background (and How to Fix It)",
+      "url": "https://dev.to/dhaval_prajapti/why-react-native-location-tracking-stops-in-the-background-and-how-to-fix-it-23cm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T12:53:47.000Z",
+      "summary": "A driver taps Start delivery, opens a maps app and locks the phone. On the dispatcher’s screen, the...",
+      "excerpt": "A driver taps Start delivery, opens a maps app and locks the phone. On the dispatcher’s screen, the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fixing background location tracking issues in React Native ensures reliable dispatch updates when phones are locked.",
+      "tldr": [
+        "Driver location updates can fail when phones are locked during delivery.",
+        "Explores why React Native location tracking stops and how to fix it."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7f6e53c50e2b",
+      "title": "Who says music artwork has to be static? An Android MediaSession experiment",
+      "url": "https://dev.to/oleg_dudar_eymro/who-says-music-artwork-has-to-be-static-an-android-mediasession-experiment-4pio",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T12:51:00.000Z",
+      "summary": "While working on EYMRO, we got curious about what Android’s built-in media card can actually do. We...",
+      "excerpt": "While working on EYMRO, we got curious about what Android’s built-in media card can actually do. We...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An Android MediaSession experiment pushes beyond static music artwork designs.",
+      "tldr": [
+        "Explores dynamic capabilities of Android's built-in media card.",
+        "Conducted during work on the EYMRO project."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a9123ad42ff0",
+      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
+      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the…",
+      "excerpt": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple .\n\nIn this episode of Apple @ Work, Allen Houchins , CIO at Fleet , joins the show to talk about Fleet 5. We talk about generating configuration profiles from plain language with a 10-second, 95% accuracy bar, the new native MCP server, and much more.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fleet 5 is integrating AI deeply into its platform alongside CIO Allen Houchins.",
+      "tldr": [
+        "Featured on the Apple @ Work podcast.",
+        "Discusses Fleet 5 going all in on AI with CIO Allen Houchins."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6ef08394ee4d",
+      "title": "One icon button, done right: mobile accessibility in React Native, SwiftUI and Compose",
+      "url": "https://dev.to/webforaccess/one-icon-button-done-right-mobile-accessibility-in-react-native-swiftui-and-compose-1bof",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T09:58:32.000Z",
+      "summary": "An icon button is the smallest thing in your app that can lock someone out. If it has no label, a...",
+      "excerpt": "An icon button is the smallest thing in your app that can lock someone out. If it has no label, a...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proper icon button labeling ensures mobile accessibility across React Native, SwiftUI, and Compose frameworks.",
+      "tldr": [
+        "Unlabeled icon buttons can lock users out of an app.",
+        "Covers mobile accessibility implementation in React Native, SwiftUI, and Compose."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "727ef6f33821",
+      "title": "I built a Flutter app that turns a solar forecast into a washing machine timer",
+      "url": "https://dev.to/gala_apps/i-built-a-flutter-app-that-turns-a-solar-forecast-into-a-washing-machine-timer-28lh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T09:13:14.000Z",
+      "summary": "Most washing machines have a delay timer. Many homes with solar panels have a sunny window around the...",
+      "excerpt": "Most washing machines have a delay timer. Many homes with solar panels have a sunny window around the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A custom Flutter app links household solar forecasts to washing machine delay timers.",
+      "tldr": [
+        "Leverages sunny windows in homes with solar panels.",
+        "Built with Flutter to time washing machine cycles automatically."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "68f3a5935f69",
+      "title": "Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's ImageCompressorPlugin, read from bytecode",
+      "url": "https://dev.to/chobonggi3/three-classes-of-its-own-in-a-10113-class-dex-photo-size-reducer-102s-imagecompressorplugin-31f6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T08:49:11.000Z",
+      "summary": "Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's...",
+      "excerpt": "Three classes of its own in a 10,113-class dex: Photo Size Reducer 1.0.2's...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Bytecode analysis reveals specific compression plugins hidden inside app dex files.",
+      "tldr": [
+        "Examined Photo Size Reducer's ImageCompressorPlugin from bytecode.",
+        "Identified unique classes within a 10,113-class dex file."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "02752d2dfb7c",
+      "title": "44 lines of AppDelegate, 24 of SceneDelegate, two Korean usage strings: Simple Mirror's iOS shell",
+      "url": "https://dev.to/chobonggi3/44-lines-of-appdelegate-24-of-scenedelegate-two-korean-usage-strings-simple-mirrors-ios-shell-1a7p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T08:46:42.000Z",
+      "summary": "44 lines of AppDelegate, 24 of SceneDelegate, two Korean usage strings: Simple Mirror's iOS...",
+      "excerpt": "44 lines of AppDelegate, 24 of SceneDelegate, two Korean usage strings: Simple Mirror's iOS...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A technical breakdown examines the iOS shell architecture of Simple Mirror.",
+      "tldr": [
+        "Analyzes lines of code in AppDelegate and SceneDelegate.",
+        "Includes Korean usage strings within the app shell structure."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "14abb16da8a6",
+      "title": "Why most habits quietly die by day ten — and the app I built to stop that",
+      "url": "https://dev.to/projekt/why-most-habits-quietly-die-by-day-ten-and-the-app-i-built-to-stop-that-1lcc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:49:22.000Z",
+      "summary": "A new year is about to start, and with it a wave of resolutions. Most of them will quietly die in the...",
+      "excerpt": "A new year is about to start, and with it a wave of resolutions. Most of them will quietly die in the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A newly built app aims to counter the high failure rate of personal habit resolutions.",
+      "tldr": [
+        "Most new year resolutions fail by day ten.",
+        "An app was built specifically to prevent habit abandonment."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "01170e329be3",
+      "title": "Curly quotes print as ? or â€™ in your PDF? They're in Helvetica, but not where Unicode puts them",
+      "url": "https://dev.to/onibaku/curly-quotes-print-as-or-aeu-in-your-pdf-theyre-in-helvetica-but-not-where-unicode-puts-them-3i1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:46:47.000Z",
+      "summary": "Phone keyboards type curly apostrophes, and a hand-written PDF can turn them into ? or â€™. Why WinAnsiEncoding does that, with a fix you can run.",
+      "excerpt": "Phone keyboards type curly apostrophes, and a hand-written PDF can turn them into ? or â€™. Why WinAnsiEncoding does that, with a fix you can run.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "PDF rendering issues with curly quotes stem from Helvetica encoding mismatches in Unicode.",
+      "tldr": [
+        "Phone keyboards type curly apostrophes that can break in PDFs.",
+        "Explains WinAnsiEncoding behavior and provides a fix."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e106656e5497",
+      "title": "Deploying Rugged Android Scanners with MDM and WMS: Field Notes from Real Warehouse Rollouts",
+      "url": "https://dev.to/zhi_c/deploying-rugged-android-scanners-with-mdm-and-wms-field-notes-from-real-warehouse-rollouts-k9f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:30:05.000Z",
+      "summary": "Subtitle: Practical lessons on GMS enrollment, scan-intent architecture, Wi-Fi roaming, and battery...",
+      "excerpt": "Subtitle: Practical lessons on GMS enrollment, scan-intent architecture, Wi-Fi roaming, and battery...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Field notes outline best practices for deploying rugged Android scanners using MDM and WMS.",
+      "tldr": [
+        "Covers practical lessons on GMS enrollment and Wi-Fi roaming.",
+        "Focuses on real warehouse rollouts for rugged Android devices."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a83f5285333a",
+      "title": "Shipping an APK next to your Play Store closed test: two signing keys, two problems",
+      "url": "https://dev.to/hiren_hj12/shipping-an-apk-next-to-your-play-store-closed-test-two-signing-keys-two-problems-4ipb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:08:18.000Z",
+      "summary": "Google Play asks new personal developer accounts to run a closed test with 12 testers for 14 days...",
+      "excerpt": "Google Play asks new personal developer accounts to run a closed test with 12 testers for 14 days...",
+      "score": 3,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google Play closed testing requirements present signing key and APK distribution challenges for developers.",
+      "tldr": [
+        "Google Play requires personal accounts to run a 14-day closed test with 12 testers.",
+        "Shipping a side APK alongside tests creates dual signing key issues."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9cc903c9a67f",
+      "title": "Why I Check the Version Number Before I Check the Game",
+      "url": "https://dev.to/essakhan/why-i-check-the-version-number-before-i-check-the-game-2hkg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T07:00:15.000Z",
+      "summary": "I test Android games on a budget phone in Pakistan, and the first thing I have learned is that the...",
+      "excerpt": "I test Android games on a budget phone in Pakistan, and the first thing I have learned is that the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Checking app version numbers first helps mobile game testers on budget devices.",
+      "tldr": [
+        "Tests Android games on a budget phone in Pakistan.",
+        "Prioritizes checking version numbers before evaluating gameplay."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7fe54ef78686",
+      "title": "Upload key vs app signing key on Google Play: which is which, and what to do if you lose one",
+      "url": "https://dev.to/appsupa/upload-key-vs-app-signing-key-on-google-play-which-is-which-and-what-to-do-if-you-lose-one-4ckg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T06:53:00.000Z",
+      "summary": "Two things go wrong with Android signing all the time. Someone loses a keystore and thinks the app is...",
+      "excerpt": "Two things go wrong with Android signing all the time. Someone loses a keystore and thinks the app is...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Differentiating between upload and app signing keys on Google Play prevents critical keystore loss mistakes.",
+      "tldr": [
+        "Explains the difference between upload and app signing keys on Google Play.",
+        "Offers guidance on what to do if a keystore is lost."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3a3ada86015a",
+      "title": "CRA penalties and market surveillance: fines, who enforces, and what triggers an inspection",
+      "url": "https://dev.to/shipmark/cra-penalties-and-market-surveillance-fines-who-enforces-and-what-triggers-an-inspection-3435",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T06:52:50.000Z",
+      "summary": "CRA fines for app publishers: the three Article 64 tiers (EUR 15m or 2.5%), who enforces, what triggers an inspection (Art. 52–60), and what the sources do not say.",
+      "excerpt": "CRA fines for app publishers: the three Article 64 tiers (EUR 15m or 2.5%), who enforces, what triggers an inspection (Art. 52–60), and what the sources do not say.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Cyber Resilience Act (CRA) enforcement outlines severe penalties and inspection triggers for app publishers.",
+      "tldr": [
+        "Details CRA fine tiers under Article 64 up to EUR 15m or 2.5%.",
+        "Outlines who enforces penalties and what triggers inspections."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1331ac5b0eab",
+      "title": "Building Qiwam: Why Arabic-First Apps Need More Than Translation",
+      "url": "https://dev.to/mazenabbas/building-qiwam-why-arabic-first-apps-need-more-than-translation-1p8g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T06:38:12.000Z",
+      "summary": "When I started working on Qiwam, I wanted to build a health and fitness app that I would actually...",
+      "excerpt": "When I started working on Qiwam, I wanted to build a health and fitness app that I would actually...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Building Arabic-first health apps requires native cultural and linguistic design beyond literal translation.",
+      "tldr": [
+        "Development of the Qiwam health and fitness app.",
+        "Highlights why Arabic-first apps require deeper localization than simple translation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f6cdec8d3287",
+      "title": "How to Build Account Deletion for a Mobile App Backend (UK GDPR Friendly)",
+      "url": "https://dev.to/himanshu_lavaniya_64d72bf/how-to-build-account-deletion-for-a-mobile-app-backend-uk-gdpr-friendly-12g0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:35:30.000Z",
+      "summary": "Apple and Google both expect apps that let people create an account to also let them delete it from...",
+      "excerpt": "Apple and Google both expect apps that let people create an account to also let them delete it from...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides developers in implementing UK GDPR-compliant account deletion required by Apple and Google.",
+      "tldr": [
+        "Apple and Google require account deletion features for apps with user accounts.",
+        "This guide explains how to build a backend supporting UK GDPR requirements."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8316dbe35c71",
+      "title": "Korea's Dec 31 Google Play 10% Fee: Doing the Real Math",
+      "url": "https://dev.to/younkyum/koreas-dec-31-google-play-10-fee-doing-the-real-math-22m2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T05:06:33.000Z",
+      "summary": "On December 31, 2026, Google Play's updated fee and Billing Choice rules take effect in South Korea....",
+      "excerpt": "On December 31, 2026, Google Play's updated fee and Billing Choice rules take effect in South Korea....",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes the financial impact of Google Play's upcoming fee changes in South Korea.",
+      "tldr": [
+        "Google Play's updated fee and Billing Choice rules start December 31, 2026.",
+        "The change introduces a 10% fee structure in South Korea."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "10d758671b29",
+      "title": "Fynzo, a personal finance app for Android with a focus on privacy",
+      "url": "https://dev.to/lowdevco/fynzo-a-personal-finance-app-for-android-with-a-focus-on-privacy-59fb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T04:42:29.000Z",
+      "summary": "I built Fynzo to make it easier to manage personal finances. I wanted to open one app and see where...",
+      "excerpt": "I built Fynzo to make it easier to manage personal finances. I wanted to open one app and see where...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces a new privacy-focused personal finance app built for Android users.",
+      "tldr": [
+        "Fynzo is a newly developed personal finance app for Android.",
+        "The app is designed with a primary focus on user privacy."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b3d431f395b5",
+      "title": "Why My iOS Keyboard Dropped Letters During Fast Two-Thumb Typing (and What Broke Next)",
+      "url": "https://dev.to/robert_053e1d7054bda7d838/why-my-ios-keyboard-dropped-letters-during-fast-two-thumb-typing-and-what-broke-next-f97",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T04:14:12.000Z",
+      "summary": "My first iOS keyboard prototype worked fine when I typed with one finger. Then I tried replying to a...",
+      "excerpt": "My first iOS keyboard prototype worked fine when I typed with one finger. Then I tried replying to a...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores technical challenges and performance bugs when building custom iOS keyboards.",
+      "tldr": [
+        "An iOS keyboard prototype dropped letters during fast two-thumb typing.",
+        "The article breaks down what caused the typing failure and subsequent issues."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "099e8cfc96ef",
       "title": "The EU fined TikTok €1.91 billion over infinite scroll. I built a browser extension and an Android app to get out of the feed",
@@ -49,222 +747,6 @@
       "aiEnriched": true
     },
     {
-      "id": "4a9155f75e3a",
-      "title": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK holds",
-      "url": "https://dev.to/chobonggi3/a-636-mb-dex-527-entries-zero-so-files-what-else-the-102-photo-size-reducer-apk-holds-87j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T03:21:47.000Z",
-      "summary": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK...",
-      "excerpt": "A 6.36 MB dex, 527 entries, zero .so files: what else the 1.0.2 Photo Size Reducer APK...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Technical teardowns of APK structures offer developers practical insights into app optimization and packaging.",
-      "tldr": [
-        "Analyzed the internal components of the 1.0.2 Photo Size Reducer APK.",
-        "Found a 6.36 MB dex file with 527 entries and zero .so files."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6e8eb33ed75a",
-      "title": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle, measured",
-      "url": "https://dev.to/chobonggi3/four-camera-attempts-one-css-brightness-filter-simple-mirrors-12-mb-ios-web-bundle-measured-196m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T03:19:41.000Z",
-      "summary": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle,...",
-      "excerpt": "Four camera attempts, one CSS brightness filter: Simple Mirror's 1.2 MB iOS web bundle,...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzing lightweight web bundles helps developers optimize performance and resource usage on iOS apps.",
-      "tldr": [
-        "Examined Simple Mirror's 1.2 MB iOS web bundle.",
-        "The app utilizes four camera attempts and a single CSS brightness filter."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2ae428144187",
-      "title": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store page",
-      "url": "https://dev.to/chobonggi3/one-app-51-play-locales-two-ui-languages-measuring-photo-size-reducers-store-page-1d5g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T02:41:15.000Z",
-      "summary": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store...",
-      "excerpt": "One app, 51 Play locales, two UI languages: measuring Photo Size Reducer's store...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Localization analysis helps developers understand multi-language support and market reach in the Play Store.",
-      "tldr": [
-        "Examined the store page setup for Photo Size Reducer.",
-        "The app supports 51 Play locales across two UI languages."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "144e41d45893",
-      "title": "We stopped opening ads on a timer. The player's tap starts the break now",
-      "url": "https://dev.to/nabigame/we-stopped-opening-ads-on-a-timer-the-players-tap-starts-the-break-now-478c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T02:26:43.000Z",
-      "summary": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
-      "excerpt": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Changing ad delivery mechanisms improves user experience and engagement in mobile games.",
-      "tldr": [
-        "NabiGame stopped opening ads on a timer in Crazy Free Kick.",
-        "Ad breaks now initiate directly from player taps."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "410a3ca6efd8",
-      "title": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's 184-line AdMob composable",
-      "url": "https://dev.to/chobonggi3/an-8-second-banner-clock-a-30-second-retry-and-four-states-reading-simple-mirrors-184-line-admob-1nl4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T01:59:58.000Z",
-      "summary": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's...",
-      "excerpt": "An 8-second banner clock, a 30-second retry and four states: reading Simple Mirror's...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Deep dives into AdMob implementations provide technical guidance for handling ad states in mobile apps.",
-      "tldr": [
-        "Analyzed Simple Mirror's 184-line AdMob composable code.",
-        "Features an 8-second banner clock, 30-second retry, and four states."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0d5ea174dcce",
-      "title": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web bundle contains",
-      "url": "https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T01:57:32.000Z",
-      "summary": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web...",
-      "excerpt": "1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Inspecting web bundle payloads sheds light on the footprint of modern translation and photo features.",
-      "tldr": [
-        "Analyzed the web bundle contents of Photo Read.",
-        "Found over 1.2 million bytes of main JavaScript handling photo and translation tasks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5f6cb1882377",
-      "title": "Mirror mode and the audio clock: flipping video, skeleton and beat markers together on a phone",
-      "url": "https://dev.to/mirrostep/mirror-mode-and-the-audio-clock-flipping-video-skeleton-and-beat-markers-together-on-a-phone-4045",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T00:46:16.000Z",
-      "summary": "Three layers that must move together Mirror mode sounds like a checkbox. In a dance...",
-      "excerpt": "Three layers that must move together Mirror mode sounds like a checkbox. In a dance...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Synchronizing complex visual and audio layers is crucial for creating smooth multimedia mobile experiences.",
-      "tldr": [
-        "Explored synchronizing video mirror mode, skeleton tracking, and beat markers.",
-        "Required multiple layers to move together seamlessly on a mobile device."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e8e80f0d187d",
-      "title": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project actually ships (read from source)",
-      "url": "https://dev.to/chobonggi3/two-permissions-nine-packages-one-130-mb-web-bundle-what-simple-mirrors-android-project-55bg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T23:45:15.000Z",
-      "summary": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project...",
-      "excerpt": "Two permissions, nine packages, one 1.30 MB web bundle: what Simple Mirror's Android project...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Source code reviews of simple Android projects reveal exact permission and package configurations.",
-      "tldr": [
-        "Examined the actual source of Simple Mirror's Android project.",
-        "Ships with two permissions, nine packages, and a 1.30 MB web bundle."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "daaff6dd1d8e",
-      "title": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native plugin (read from the 1.0.2 APK)",
-      "url": "https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T23:42:46.000Z",
-      "summary": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native...",
-      "excerpt": "A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understanding native plugin communication helps developers optimize hybrid mobile application architectures.",
-      "tldr": [
-        "Looked inside the 1.0.2 APK of Photo Size Reducer.",
-        "Identified a 957,968-byte JS bundle communicating with its native plugin."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "2b13c1caf71e",
       "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
       "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist",
@@ -285,54 +767,6 @@
       "tldr": [
         "The Department of Defense removed CXMT from its Chinese military company blocklist.",
         "The decision could impact Apple's future RAM supply chain."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "67e7bc5ce571",
-      "title": "What each price band buys in Pakistan: medians from 845 phones",
-      "url": "https://dev.to/shamstechpk/what-each-price-band-buys-in-pakistan-medians-from-845-phones-4cb1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T22:09:10.000Z",
-      "summary": "I run SpecsDekh, a phone price and specs site for Pakistan. Every phone on it has a spec sheet, and...",
-      "excerpt": "I run SpecsDekh, a phone price and specs site for Pakistan. Every phone on it has a spec sheet, and...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Regional pricing and specification medians provide valuable market insights for emerging mobile economies.",
-      "tldr": [
-        "Analyzed specification and pricing medians from 845 phones in Pakistan.",
-        "Data compiled via the regional phone spec site SpecsDekh."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b172c57ca311",
-      "title": "Your landing page has no reviews. Your app store page does.",
-      "url": "https://dev.to/idansalman/your-landing-page-has-no-reviews-your-app-store-page-does-lb5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T22:05:45.000Z",
-      "summary": "Every indie app landing page I review has the same hole: screenshots, features, pricing — and zero...",
-      "excerpt": "Every indie app landing page I review has the same hole: screenshots, features, pricing — and zero...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Leveraging existing app store social proof can significantly improve the conversion rate of indie landing pages.",
-      "tldr": [
-        "Many indie app landing pages omit reviews despite having them on app stores.",
-        "Integrating store reviews can bridge the gap in landing page conversions."
       ],
       "aiEnriched": true
     },
@@ -409,30 +843,6 @@
       "aiEnriched": true
     },
     {
-      "id": "ffc9fc8425a3",
-      "title": "Google Play's 12 testers for 14 days rule: what it asks for and how to get through it",
-      "url": "https://dev.to/van_santana_persie/google-plays-12-testers-for-14-days-rule-what-it-asks-for-and-how-to-get-through-it-4ooa",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T19:09:55.000Z",
-      "summary": "If you opened a personal Google Play developer account after November 13, 2023, you cannot publish...",
-      "excerpt": "If you opened a personal Google Play developer account after November 13, 2023, you cannot publish...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Navigate Google Play's 12 testers for 14 days rule for new developer accounts.",
-      "tldr": [
-        "Applies to personal developer accounts opened after November 13, 2023.",
-        "Explains requirements and how to successfully clear the publishing hurdle."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "08682fe14f54",
       "title": "Using my Mac to research family history",
       "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac",
@@ -482,30 +892,6 @@
       "aiEnriched": true
     },
     {
-      "id": "2528053d16b5",
-      "title": "I Replaced Gym Spreadsheets With a Voice-First AI Gym Bro in 11 Languages (NextSet v1.1.0)",
-      "url": "https://dev.to/sranswal/i-replaced-gym-spreadsheets-with-a-voice-first-ai-gym-bro-in-11-languages-nextset-v110-2f1d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:33:28.000Z",
-      "summary": "Your brain is wired for code reviews and PRs - not remembering your gym PRs. We just shipped NextSet...",
-      "excerpt": "Your brain is wired for code reviews and PRs - not remembering your gym PRs. We just shipped NextSet...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "NextSet v1.1.0 introduces a voice-first AI gym assistant supporting 11 languages.",
-      "tldr": [
-        "Replaces gym spreadsheets with voice-controlled workout tracking.",
-        "Built to help users easily log and remember their gym personal records."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "f4c3b0ff6a88",
       "title": "WhatsApp is bringing post-quantum protection to iPhone users",
       "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users",
@@ -550,78 +936,6 @@
       "tldr": [
         "Highlights top picks from the robust MagSafe ecosystem.",
         "Aimed at users who recently unwrapped a new iPhone."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9f2e7cd257f3",
-      "title": "Primero presiona 1: el consentimiento va antes de la transcripción en una llamada",
-      "url": "https://dev.to/verbonde/primero-presiona-1-el-consentimiento-va-antes-de-la-transcripcion-en-una-llamada-4e3n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:40:26.000Z",
-      "summary": "Las llamadas entrantes y salientes necesitaron dos controles de consentimiento distintos. Dónde va cada uno, y un detalle de tiempo en el que es fácil equivocarse.",
-      "excerpt": "Las llamadas entrantes y salientes necesitaron dos controles de consentimiento distintos. Dónde va cada uno, y un detalle de tiempo en el que es fácil equivocarse.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ensure call transcription complies with regulations by placing consent before recording.",
-      "tldr": [
-        "Incoming and outgoing calls require distinct consent controls.",
-        "Highlights timing details to avoid compliance mistakes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bb1eb119aef8",
-      "title": "D'abord, appuyez sur 1 : placer le consentement avant la transcription d'un appel",
-      "url": "https://dev.to/verbonde/dabord-appuyez-sur-1-placer-le-consentement-avant-la-transcription-dun-appel-4eld",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:40:26.000Z",
-      "summary": "Les appels entrants et sortants ont demandé deux contrôles de consentement différents. Où se place chacun, et un détail de minutage facile à rater.",
-      "excerpt": "Les appels entrants et sortants ont demandé deux contrôles de consentement différents. Où se place chacun, et un détail de minutage facile à rater.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Properly sequence user consent before transcribing phone calls to stay compliant.",
-      "tldr": [
-        "Les appels nécessitent deux contrôles de consentement distincts.",
-        "Détaille le minutage précis à respecter pour éviter les erreurs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6eadadee196f",
-      "title": "Press 1 first: putting consent before speech-to-text on a phone call",
-      "url": "https://dev.to/verbonde/press-1-first-putting-consent-before-speech-to-text-on-a-phone-call-2gde",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:40:13.000Z",
-      "summary": "Incoming and outgoing calls needed two different consent gates. Here is where each one sits, and a timing detail that is easy to get wrong.",
-      "excerpt": "Incoming and outgoing calls needed two different consent gates. Here is where each one sits, and a timing detail that is easy to get wrong.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Properly sequence user consent before transcribing phone calls to stay compliant.",
-      "tldr": [
-        "Incoming and outgoing calls need two different consent gates.",
-        "Breaks down crucial timing details that are easy to get wrong."
       ],
       "aiEnriched": true
     },
@@ -698,30 +1012,6 @@
       "aiEnriched": true
     },
     {
-      "id": "255adb68d91b",
-      "title": "Reading one folder from another app on Android, without the storage permission",
-      "url": "https://dev.to/pxdraftstudio/reading-one-folder-from-another-app-on-android-without-the-storage-permission-6en",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:45:38.000Z",
-      "summary": "Disclosure: I make Savlo, the app this code comes from. An AI assistant wrote this post from the...",
-      "excerpt": "Disclosure: I make Savlo, the app this code comes from. An AI assistant wrote this post from the...",
-      "score": 2,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn how an Android app reads folders from other apps without storage permissions.",
-      "tldr": [
-        "Shares code-level insights from the Savlo app development.",
-        "Explores alternative folder-reading methods on Android."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "fd29f10ad44c",
       "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
       "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case",
@@ -753,7 +1043,7 @@
       "publishedAt": "2026-12-28T15:42:01.000Z",
       "summary": "AdvenShare is an app for off-road racing and overland teams. People press Record at the edge of a...",
       "excerpt": "AdvenShare is an app for off-road racing and overland teams. People press Record at the edge of a...",
-      "score": 1,
+      "score": 4,
       "fields": [
         "mobile"
       ],
@@ -790,271 +1080,6 @@
       "tldr": [
         "AirPods Pro 3 and AirPods 5 were top holiday gifts.",
         "Tips help new owners make the most of their devices."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f86aa84d8618",
-      "title": "Build a Five-Task Mobile Agent Test You Can Run on Any Phone",
-      "url": "https://dev.to/agentobserver/build-a-five-task-mobile-agent-test-you-can-run-on-any-phone-2ne4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T15:03:22.000Z",
-      "summary": "This is a test plan. All trip details, prompts and illustrative outcomes are simulated. No phone or...",
-      "excerpt": "This is a test plan. All trip details, prompts and illustrative outcomes are simulated. No phone or...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn how to construct a five-task test plan to evaluate mobile agents on any phone.",
-      "tldr": [
-        "Provides a simulated test framework for mobile agents.",
-        "Includes trip details, prompts, and expected outcomes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3a7a078cc732",
-      "title": "Hand Out a Link, Approve Your Beta Testers Later",
-      "url": "https://dev.to/codenameone/hand-out-a-link-approve-your-beta-testers-later-2m88",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:01:39.000Z",
-      "summary": "Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link.…",
-      "excerpt": "Recruiting beta testers for TestFlight and Google Play means collecting email addresses by hand and typing them into two consoles. Codename One now gives every app a signup link. Testers fill in a short form, you approve them when you have a minute,",
-      "score": 5,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Codename One simplifies beta tester recruitment by providing a single universal signup link.",
-      "tldr": [
-        "Eliminates manually collecting emails for TestFlight and Google Play.",
-        "Streamlines beta approvals via automated app signup links."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2dbba62a7b69",
-      "title": "How to Analyze App Store Reviews (Yours and Your Competitors') for Free",
-      "url": "https://dev.to/appsupa/how-to-analyze-app-store-reviews-yours-and-your-competitors-for-free-5573",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:00:00.000Z",
-      "summary": "To analyze App Store reviews, pick 3-5 apps that do the job you care about, read their 1-3 star...",
-      "excerpt": "To analyze App Store reviews, pick 3-5 apps that do the job you care about, read their 1-3 star...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn how to extract product insights by analyzing competitor App Store reviews for free.",
-      "tldr": [
-        "Focuses on reviewing 1 to 3 star ratings of 3-5 apps.",
-        "A budget-friendly way to conduct market research."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0a453f03025",
-      "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
-      "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-28T13:58:41.000Z",
-      "summary": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger…",
-      "excerpt": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Early hardware leaks offer a preview of potential design shifts for future iPhone Pro models.",
-      "tldr": [
-        "A new leak shares details about upcoming iPhone 20 Pro models.",
-        "Rumors indicate the devices will feature larger displays or components."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "91d4db2b8862",
-      "title": "2-4 Week Mobile MVP Playbook: Scope, Build, and Ship Fast",
-      "url": "https://dev.to/puneetpalarneja/2-4-week-mobile-mvp-playbook-scope-build-and-ship-fast-3kbf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:32:19.000Z",
-      "summary": "Scope, build, and launch a mobile MVP in 2-4 weeks: ruthless feature scoping, architecture for speed, and getting to TestFlight fast.",
-      "excerpt": "Scope, build, and launch a mobile MVP in 2-4 weeks: ruthless feature scoping, architecture for speed, and getting to TestFlight fast.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A structured guide helps developers scope, build, and ship a mobile MVP in just weeks.",
-      "tldr": [
-        "Focuses on ruthless feature scoping and rapid architecture.",
-        "Aims to get mobile MVPs onto TestFlight quickly."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "400986fa517a",
-      "title": "Why Apple rejects your privacy policy (Guideline 5.1.1) and a checklist to pass",
-      "url": "https://dev.to/iamkahanikaar/why-apple-rejects-your-privacy-policy-guideline-511-and-a-checklist-to-pass-28np",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:30:04.000Z",
-      "summary": "Your build passes review, except for one line in the rejection: Guideline 5.1.1 - Legal - Privacy -...",
-      "excerpt": "Your build passes review, except for one line in the rejection: Guideline 5.1.1 - Legal - Privacy -...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Navigating privacy policy guidelines prevents costly submission rejections during the Apple review process.",
-      "tldr": [
-        "Explored common reasons for Apple rejecting apps under Guideline 5.1.1.",
-        "Provided a checklist to help developers pass privacy policy reviews."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "03d848059df5",
-      "title": "Two Mistakes I Shipped, Two I Caught Just in Time: 4 Things to Check Before You Release an iOS App",
-      "url": "https://dev.to/mork_studio/two-mistakes-i-shipped-two-i-caught-just-in-time-4-things-to-check-before-you-release-an-ios-app-43gf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T13:08:19.000Z",
-      "summary": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
-      "excerpt": "I'm not an engineer. I build apps with a team of AI agents, and this post was written with AI...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Highlights key pre-release checks for iOS app development through AI-assisted workflows.",
-      "tldr": [
-        "Shares lessons from shipping and catching mistakes before release.",
-        "Built using AI agents and tools."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b06fa7fcc55e",
-      "title": "Offline-first for a whole family: how we sync calendars, lists and chores in Haven",
-      "url": "https://dev.to/gohaven/offline-first-for-a-whole-family-how-we-sync-calendars-lists-and-chores-in-haven-4ndh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:27:09.000Z",
-      "summary": "A family app has an unusual sync problem. The data is small, but it's edited by several people on...",
-      "excerpt": "A family app has an unusual sync problem. The data is small, but it's edited by several people on...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explore offline-first synchronization strategies for multi-user family shared apps.",
-      "tldr": [
-        "Solves small-data multi-user sync problems for family calendars and lists",
-        "Maintains offline-first capabilities across multiple devices"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "94ea7ed521f1",
-      "title": "How to Fix “setState() called after dispose()” in Flutter",
-      "url": "https://dev.to/ramya_jaganathan/how-to-fix-setstate-called-after-dispose-in-flutter-1778",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T06:10:54.000Z",
-      "summary": "Have you ever encountered this error while developing a Flutter application? setState() called...",
-      "excerpt": "Have you ever encountered this error while developing a Flutter application? setState() called...",
-      "score": 1,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fix the common Flutter runtime error involving state updates after widget disposal.",
-      "tldr": [
-        "Provides solutions for the 'setState() called after dispose()' error",
-        "Improves state management stability in Flutter applications"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4160614bc521",
-      "title": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full brightness range (read from source)",
-      "url": "https://dev.to/chobonggi3/a-mirror-app-with-four-controls-280-ms-double-tap-12-px-tap-slop-and-280-px-for-the-full-2l7j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:22:49.000Z",
-      "summary": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
-      "excerpt": "A mirror app with four controls: 280 ms double-tap, 12 px tap slop and 280 px for the full...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examine precise touch controls and UI metrics implemented in a minimal mobile mirror app.",
-      "tldr": [
-        "Breaks down 280 ms double-tap and 12 px tap slop configurations",
-        "Details brightness range implementation from source code"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "88cf3fb1b26f",
-      "title": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say (measured)",
-      "url": "https://dev.to/chobonggi3/half-the-amount-fields-are-empty-what-26722-ingredient-lines-in-a-recipe-app-actually-say-52lk",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T04:19:16.000Z",
-      "summary": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
-      "excerpt": "Half the amount fields are empty: what 26,722 ingredient lines in a recipe app actually say...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Review data insights from over 26,000 ingredient lines in a mobile recipe database.",
-      "tldr": [
-        "Analyzes data patterns across 26,722 recipe ingredient lines",
-        "Measures completeness and formatting trends in mobile cooking apps"
       ],
       "aiEnriched": true
     }

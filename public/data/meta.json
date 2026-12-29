@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,16 +7,16 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 524,
-  "criticalCount": 24,
-  "highCount": 106,
-  "aiEnrichedCount": 524,
+  "totalItems": 510,
+  "criticalCount": 25,
+  "highCount": 103,
+  "aiEnrichedCount": 466,
   "fields": [
     {
       "id": "ai-ml",
       "label": "AI & ML",
       "group": "Engineering",
-      "count": 33,
+      "count": 35,
       "sources": [
         {
           "name": "Hacker News",
@@ -26,7 +26,7 @@
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 28
+          "count": 30
         },
         {
           "name": "TechCrunch AI",
@@ -44,7 +44,7 @@
       "id": "web-frontend",
       "label": "Web & Frontend",
       "group": "Engineering",
-      "count": 30,
+      "count": 31,
       "sources": [
         {
           "name": "Hacker News",
@@ -59,12 +59,12 @@
         {
           "name": "Smashing Magazine",
           "ok": true,
-          "count": 0
+          "count": 1
         },
         {
           "name": "CSS-Tricks",
-          "ok": false,
-          "error": "HTTP 415"
+          "ok": true,
+          "count": 0
         }
       ]
     },
@@ -72,7 +72,7 @@
       "id": "backend-apis",
       "label": "Backend & APIs",
       "group": "Engineering",
-      "count": 47,
+      "count": 48,
       "sources": [
         {
           "name": "Hacker News",
@@ -87,7 +87,7 @@
         {
           "name": "Lobsters",
           "ok": true,
-          "count": 17
+          "count": 18
         }
       ]
     },
@@ -95,7 +95,7 @@
       "id": "databases",
       "label": "Databases & SQL",
       "group": "Engineering",
-      "count": 33,
+      "count": 37,
       "sources": [
         {
           "name": "Hacker News",
@@ -110,7 +110,7 @@
         {
           "name": "Planet PostgreSQL",
           "ok": true,
-          "count": 3
+          "count": 7
         }
       ]
     },
@@ -141,7 +141,7 @@
       "id": "devops-cloud",
       "label": "DevOps & Cloud",
       "group": "Engineering",
-      "count": 29,
+      "count": 30,
       "sources": [
         {
           "name": "Hacker News",
@@ -151,7 +151,7 @@
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 29
+          "count": 30
         },
         {
           "name": "Cloudflare Blog",
@@ -164,7 +164,7 @@
       "id": "security",
       "label": "Security",
       "group": "Engineering",
-      "count": 17,
+      "count": 27,
       "sources": [
         {
           "name": "Hacker News",
@@ -174,12 +174,12 @@
         {
           "name": "BleepingComputer",
           "ok": true,
-          "count": 8
+          "count": 10
         },
         {
           "name": "The Hacker News",
           "ok": true,
-          "count": 9
+          "count": 17
         }
       ]
     },
@@ -187,7 +187,7 @@
       "id": "mobile",
       "label": "Mobile",
       "group": "Engineering",
-      "count": 43,
+      "count": 44,
       "sources": [
         {
           "name": "Hacker News",
@@ -202,7 +202,7 @@
         {
           "name": "9to5Mac",
           "ok": true,
-          "count": 13
+          "count": 14
         }
       ]
     },
@@ -238,17 +238,17 @@
         {
           "name": "TechCrunch",
           "ok": true,
-          "count": 9
+          "count": 8
         },
         {
           "name": "The Verge",
           "ok": true,
-          "count": 8
+          "count": 10
         },
         {
           "name": "Ars Technica",
           "ok": true,
-          "count": 7
+          "count": 6
         }
       ]
     },
@@ -256,17 +256,17 @@
       "id": "finance",
       "label": "Finance & Markets",
       "group": "Business",
-      "count": 35,
+      "count": 38,
       "sources": [
         {
           "name": "BBC Business",
           "ok": true,
-          "count": 4
+          "count": 3
         },
         {
           "name": "CNBC Top News",
           "ok": true,
-          "count": 23
+          "count": 25
         },
         {
           "name": "MarketWatch",
@@ -279,12 +279,12 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 44,
+      "count": 49,
       "sources": [
         {
           "name": "BBC World",
           "ok": true,
-          "count": 9
+          "count": 14
         },
         {
           "name": "NPR World",
@@ -302,17 +302,17 @@
       "id": "science",
       "label": "Science",
       "group": "World",
-      "count": 37,
+      "count": 38,
       "sources": [
         {
           "name": "BBC Science",
           "ok": true,
-          "count": 1
+          "count": 6
         },
         {
           "name": "ScienceDaily",
           "ok": true,
-          "count": 6
+          "count": 4
         },
         {
           "name": "Phys.org",
@@ -325,22 +325,22 @@
       "id": "healthcare",
       "label": "Healthcare",
       "group": "Life",
-      "count": 17,
+      "count": 8,
       "sources": [
         {
           "name": "BBC Health",
           "ok": true,
-          "count": 8
+          "count": 2
         },
         {
           "name": "NPR Health",
           "ok": true,
-          "count": 4
+          "count": 2
         },
         {
           "name": "STAT News",
           "ok": true,
-          "count": 5
+          "count": 4
         }
       ]
     },
@@ -384,17 +384,17 @@
       "id": "sports",
       "label": "Sports",
       "group": "Life",
-      "count": 59,
+      "count": 25,
       "sources": [
         {
           "name": "BBC Sport",
           "ok": true,
-          "count": 29
+          "count": 26
         },
         {
           "name": "ESPN Top",
           "ok": true,
-          "count": 34
+          "count": 0
         }
       ]
     }

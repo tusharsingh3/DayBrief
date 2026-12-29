@@ -1,29 +1,398 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "brief": {
-    "signature": "50e05e9ea789",
-    "headline": "Global Security Crisis: Zero-Days, Enterprise Breaches, and Supply Chain Attacks",
-    "overview": "Critical zero-day exploits are forcing urgent offline measures for platforms like HaloPSA and mailcow, while major data breaches hit Japan's My Number Portal and Blackboard's global LMS. Meanwhile, software supply chains face intense pressure from backdoored PyPI releases to malicious npm packages.",
+    "signature": "fb0fd4913782",
+    "headline": "Global Security Crisis: Active Zero-Days and Infrastructure Breaches Strike",
+    "overview": "Critical zero-day exploits and ransomware-style attacks are hammering enterprise infrastructure, forcing emergency offline measures for platforms like HaloPSA and Ansible Galaxy. Meanwhile, severe vulnerabilities spanning Laravel, PaperCut, and Linux kernels are actively targeted in the wild.",
     "keyPoints": [
-      "Active zero-day attacks force self-hosted HaloPSA users offline, alongside critical SOGo flaws exposing mailcow servers.",
-      "Data breaches impact Japan's My Number Portal for 300,000 citizens and cause a global Blackboard LMS outage.",
-      "Malicious versions of the AdalFlow Python library on PyPI distribute persistent credential-stealing malware.",
-      "Mistral AI discloses a security breach affecting early November sandboxes, urging users to rotate credentials."
+      "CISA warns of active exploitation targeting SonicWall, Movable Type, and Rocket Software flaws.",
+      "HaloPSA urges self-hosted users to take servers offline immediately amid active zero-day attacks.",
+      "Red Hat takes Ansible Galaxy offline following a security breach, mirroring Blackboard's global LMS outage.",
+      "Japan suspends online services after a government portal breach exposes sensitive data for 300,000 citizens."
     ],
     "sources": [
       {
         "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
       },
       {
         "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
       }
     ],
-    "generatedAt": "2026-12-29T04:05:17.784Z"
+    "generatedAt": "2026-12-29T14:13:03.865Z"
   },
   "items": [
+    {
+      "id": "bed8313f9c32",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:46:39.000Z",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security…",
+      "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A Linux kernel flaw bypasses IPv6 firewall restrictions to reach blocked services.",
+      "tldr": [
+        "Discovered by Ikotas Labs researchers in the Linux kernel.",
+        "Allows public IPv6 internet traffic to reach firewall-blocked SSH services."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "eae6832c990f",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:31:15.000Z",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The…",
+      "excerpt": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "A critical remote code execution vulnerability affects the Laravel Livewire framework.",
+      "tldr": [
+        "Patches released for a critical security flaw in Laravel Livewire.",
+        "Could allow unauthenticated attackers to achieve remote code execution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d9ccec841de6",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T12:28:42.000Z",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "excerpt": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Red Hat took Ansible Galaxy offline following a reported security breach.",
+      "tldr": [
+        "Red Hat suspended Ansible Galaxy operations.",
+        "Investigation initiated following a security breach reported by Lava."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4370c708615b",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:15:11.000Z",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking…",
+      "excerpt": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Defensive frameworks are needed as attackers adopt agentic AI for automated intrusions.",
+      "tldr": [
+        "Offensive AI agents automate entire intrusion campaigns.",
+        "Discusses defensive measures against goal-oriented software attacks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5c20871dabb9",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T12:03:05.000Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA…",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "CISA warns that multiple software flaws are actively being exploited in the wild.",
+      "tldr": [
+        "CISA added three security flaws to its known exploited vulnerabilities catalog.",
+        "Affected software includes Movable Type, SonicWall, and Rocket Software."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ee10ddfb3ede",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T10:56:50.000Z",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "excerpt": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Microsoft Defender fails to block malicious sites on iPhones running iOS 27.",
+      "tldr": [
+        "Microsoft reported an issue affecting iPhone users on iOS 27.",
+        "IT-blocked malicious websites remain accessible despite Web Protection."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "be4d448567e8",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T09:16:32.000Z",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and…",
+      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "CISA confirms active attacks utilizing a SonicWall authentication bypass vulnerability.",
+      "tldr": [
+        "The US cybersecurity agency confirmed active exploitation of a SonicWall flaw.",
+        "Involves a recently patched authentication bypass vulnerability."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4b54d97be563",
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T08:14:58.000Z",
+      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "excerpt": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Citrix urges credential rotation following a cloud service breach on Christmas Eve.",
+      "tldr": [
+        "Attackers breached the Citrix Endpoint Management cloud service.",
+        "Sensitive data including credentials and API keys were stolen."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "10b019e7896d",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T07:50:25.000Z",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability,…",
+      "excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A maximum-severity ByteDance UI-TARS flaw is under active exploitation in npm packages.",
+      "tldr": [
+        "A CVSS 10.0 vulnerability impacts ByteDance's UI-TARS AI agent.",
+        "The flaw remains unpatched in three npm packages and is actively exploited."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e81137fbc70d",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T04:18:04.000Z",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.…",
+      "excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "HaloPSA servers face limited active exploitation of the Halo2Shell vulnerability.",
+      "tldr": [
+        "Halo confirmed exploitation of Halo2Shell on self-hosted servers.",
+        "A critical security flaw impacts the HaloPSA platform."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c9f91b395dcc",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T04:07:44.000Z",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build…",
+      "excerpt": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.\n\nThe developers left the key in place on",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Lantern VPN breach exposed Android signing keys used for app downloads.",
+      "tldr": [
+        "Lantern's December breach exposed an Android app signing key.",
+        "Direct APK downloads still utilize the compromised key."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "94b0dd7a8d64",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:48:40.000Z",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on…",
+      "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.\n\nThe service stores secrets that",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Citrix urges credential rotation after a breach of its Endpoint Management cloud.",
+      "tldr": [
+        "Attackers broke into Citrix Endpoint Management last Thursday.",
+        "Customer data was copied, prompting urgent credential rotation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fe77d07c53a1",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:36:54.000Z",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing…",
+      "excerpt": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "PaperCut ships urgent patches after attackers chained four vulnerabilities for RCE.",
+      "tldr": [
+        "PaperCut released updates for NG and MF print management software.",
+        "Attackers chained four vulnerabilities to run remote code on internet-facing servers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fc5254121ab1",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:18:00.000Z",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries…",
+      "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Explores how autonomous AI agents execute self-directed attacks against targets.",
+      "tldr": [
+        "Attackers use goal-oriented AI to automate exploit campaigns.",
+        "AI agents can automatically retry and rewrite exploits against exposed services."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b6e534469736",
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T03:17:05.000Z",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal…",
+      "excerpt": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ansible Galaxy was breached to host code targeting users' GitHub OAuth tokens.",
+      "tldr": [
+        "Attackers compromised the Ansible Galaxy public registry.",
+        "Uploaded collections were designed to steal GitHub OAuth tokens."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "02f577df0603",
       "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
@@ -125,7 +494,7 @@
     },
     {
       "id": "7eaa7eb58abd",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "source": "The Hacker News",
       "publishedAt": "2026-12-28T17:00:39.000Z",
@@ -154,8 +523,8 @@
       "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "source": "The Hacker News",
       "publishedAt": "2026-12-28T16:27:40.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI)…",
-      "excerpt": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\n\nThe activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider…",
+      "excerpt": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.\n\nThe activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes.\n\n\"One reached a company's",
       "score": 0,
       "fields": [
         "security"
@@ -314,135 +683,6 @@
       "tldr": [
         "Microsoft is turning off SMTP basic auth for Exchange Online by default.",
         "The change is scheduled to take effect in late January 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bc9a940b67d7",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T13:28:56.000Z",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "excerpt": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Microsoft Teams now allows administrators to customize and block file extensions associated with security threats.",
-      "tldr": [
-        "Admins can now modify blocked file extensions in Microsoft Teams.",
-        "The feature helps companies meet specific internal security requirements."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "70c82b26d1d0",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T12:23:41.000Z",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "excerpt": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "Springer Nature took systems offline following a cyberattack detected on Christmas Eve.",
-      "tldr": [
-        "Springer Nature detected a cyberattack on Christmas Eve.",
-        "Some systems and digital platforms were taken offline for investigation."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "The Verge",
-          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
-        }
-      ]
-    },
-    {
-      "id": "ebbd21dbb85f",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T05:46:55.000Z",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx…",
-      "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.\n\nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A critical Cacti flaw allows unauthenticated attackers to create admin accounts on specific Nginx setups.",
-      "tldr": [
-        "A flaw in Cacti lets unauthenticated users create admin accounts.",
-        "The issue specifically impacts certain Nginx configurations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b8ecf05da1d9",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T04:34:56.000Z",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes…",
-      "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.\n\nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An intruder breached Mistral AI's Vibe sandboxes, potentially exposing customer code and secrets.",
-      "tldr": [
-        "Mistral AI notified customers of an unauthorized intrusion in early November.",
-        "The breach affected a limited number of Vibe sandboxes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "28c1c0e3862a",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T04:16:20.000Z",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and…",
-      "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.\n\nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.\n\nThe vulnerability, tracked as",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "A critical Apache ActiveMQ vulnerability enables unauthenticated remote code execution via WebSockets.",
-      "tldr": [
-        "Apache ActiveMQ Classic contains a critical unauthenticated RCE flaw.",
-        "The vulnerability impacts brokers with WebSocket connectors enabled."
       ],
       "aiEnriched": true
     }

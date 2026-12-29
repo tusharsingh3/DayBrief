@@ -1,168 +1,120 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-29T04:04:14.546Z",
+  "updatedAt": "2026-12-29T14:11:15.378Z",
   "brief": {
-    "signature": "7d9377c5527c",
-    "headline": "Extreme Weather Defining 2026 as Conservation Fights Back",
-    "overview": "Global climate devastation marks 2026 with unprecedented heat, fires, and floods, severely impacting everything from UK wildlife to international ecosystems. Yet, resilience is emerging through US environmental victories, innovative urban conservation strategies, and green job proposals.",
+    "signature": "35738880af3d",
+    "headline": "Climate Brief: Nordic Air Success, Legal Battles for Nature, and Battery Waste Warnings",
+    "overview": "While Nordic capitals set the gold standard for clean urban air and Ukraine expands its renewable energy capacity, mounting environmental pressures highlight global challenges. A new UN report warns of toxic battery waste from our throwaway culture, alongside growing legal pushes to criminalize ecocide internationally.",
     "keyPoints": [
-      "Unprecedented extreme weather events, deadly heat, and floods have caused widespread global devastation throughout 2026.",
-      "Severe drought and extreme conditions have taken a heavy toll on native UK wildlife populations this year.",
-      "Key US environmental victories successfully defied federal rollbacks to protect crucial conservation areas.",
-      "Proposed UK climate service initiatives aim to create green jobs while tackling youth unemployment."
+      "Copenhagen, Stockholm, and Helsinki lead Europe by drastically cutting deadly urban air pollution.",
+      "Lawyer Philippe Sands is pushing to establish ecocide as the fifth international crime.",
+      "Ukraine is on track in 2026 to add enough wind and solar capacity to power nearly 2m homes.",
+      "A new UN report warns that the world is struggling with an unprecedented boom in toxic battery waste."
     ],
     "sources": [
       {
         "name": "The Guardian Environment",
-        "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026"
+        "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki"
       }
     ],
-    "generatedAt": "2026-12-29T04:06:35.345Z"
+    "generatedAt": "2026-12-29T14:15:29.407Z"
   },
   "items": [
     {
-      "id": "504b0ca31597",
-      "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+      "id": "c20203384b27",
+      "title": "‘It’s easy to take clean air for granted here’: how three Nordic capitals became the envy of Europe",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/nordic-capitals-clean-air-copenhagen-stockholm-helsinki",
       "source": "The Guardian Environment",
-      "publishedAt": "2026-12-28T13:00:22.000Z",
-      "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists…",
-      "excerpt": "Researchers and activists have secured important victories despite a president set on removing protections\n\nDespite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels.\n\nWhile the Trump administration has continued to roll back a range of environmental protections – including removing safeguards for national forests and opening wildlife habitats, logging and mining , repealing the government’s authority to limit climate-heating pollution – conservationists, lawmakers and researchers have also made significant progress in protecting ecosystems in 2026, on land and at sea.",
+      "publishedAt": "2026-12-29T13:06:39.000Z",
+      "summary": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in ‘freshening up’ It is a form of death that exacts a far…",
+      "excerpt": "With air pollution killing about 300,000 EU residents every year, Copenhagen, Stockholm and Helsinki are leading the way in ‘freshening up’\n\nIt is a form of death that exacts a far greater toll in reality than those we fear in our imaginations. Every year, tiny particles and toxic gases kill about 300,000 people in the EU – a figure more than 10 times greater than deaths from car crashes, 100 times greater than murders and tens of thousands of times greater than terrorist attacks.\n\nBut three Nordic capitals have “freshened up”, leaving residents of other cities envious. Copenhagen, Greater Stockholm and Greater Helsinki are the only major European cities to comply with EU pollution limits that come into effect in 2030, according to an analysis of 40 such cities last month. What did they get right? And what lessons do they hold for more polluted cities?",
       "score": 0,
       "fields": [
         "climate"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights key environmental victories in the US amid political challenges to conservation protections.",
-      "tldr": [
-        "Researchers and activists secured important environmental victories.",
-        "Successes occurred despite political efforts to remove protections."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "4e3fe6005b68",
-      "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+      "id": "5e9c7bb4479c",
+      "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+      "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
       "source": "The Guardian Environment",
-      "publishedAt": "2026-12-28T13:00:21.000Z",
-      "summary": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed…",
-      "excerpt": "Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits that may allow other species to succeed\n\nAt Swayambhunath, an ancient Buddhist complex perched on a hill west of Kathmandu, mindfulness comes with a side order of monkeys. Hundreds of rhesus macaques, a species of old world monkey, peer out from behind stupas, feast on temple offerings of rice and swing from prayer flags. The primates are so notorious that Swayambhunath is often better known among tourists as Monkey Temple.\n\nThe ubiquity of rhesus macaques ( Macaca mulatta ) extends far beyond Nepal. No other primate – besides us – boasts such a sweeping geography. The macaques can be found across a remarkable range of habitats in Asia, from tropical forests to ice-capped mountain ranges reaching heights of more than 4,000 metres (13,000ft), from semi-desert to humid swamps. They call some of the continent’s largest metropolises home , stealing through cities on power lines like tightrope walkers. Widely accepted as a fixture of the environment, people often fail to appreciate the monkeys’ unusual success in a world remade by humans.",
+      "publishedAt": "2026-12-29T13:00:52.000Z",
+      "summary": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer…",
+      "excerpt": "Working on the successful genocide case against Myanmar renewed the lawyer’s belief in the power of international law. Now, he says, calls to protect the environment can no longer be ignored\n\nIt was a simple “thank you” sign held up by a group of children that gave the British lawyer Philippe Sands a timely reminder that international law, under assault from the highest levels of world leadership, can provide hope.\n\nThat sign arrived on his mobile phone from the Rohingya refugee camps of Bangladesh in 2020 – an early gesture of gratitude to the team Sands was part of for taking on the case that ultimately saw Myanmar found guilty of committing genocide against the minority group in 2017 .",
       "score": 0,
       "fields": [
         "climate"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understanding how rhesus macaques adapt to human environments offers clues on which traits help species survive amidst urbanization.",
-      "tldr": [
-        "Most global primate populations are currently in decline.",
-        "Rhesus macaques have uniquely adapted to life alongside humans."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "35654073ee8c",
-      "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+      "id": "45d5d96e829c",
+      "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
       "source": "The Guardian Environment",
-      "publishedAt": "2026-12-28T12:00:20.000Z",
-      "summary": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI When Nina Stubbington left school at 16 she feared she would never be…",
-      "excerpt": "Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI\n\nWhen Nina Stubbington left school at 16 she feared she would never be able to hold down a job – especially one she loved. Suffering from chronic fatigue syndrome, she was unable to complete her A-levels and was unsure how her life would pan out. “It was quite a difficult time,” says Stubbington, now 24.\n\nLiving at home in Bournemouth, she was one of almost 1 million young people in the UK not in education, employment or training (Neets).",
+      "publishedAt": "2026-12-29T12:41:20.000Z",
+      "summary": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates say For the first time in modern history, a family of barn owls…",
+      "excerpt": "Owls have caused some US birders to behave unethically in pursuit of the perfect picture to post online, advocates say\n\nFor the first time in modern history, a family of barn owls took up residence in Manhattan in October, exciting avid birdwatchers, known as birders, and non-birders alike. The nest, located in a water tower on the Upper West Side , drew crowds – often holding up cameras or phones to capture it.\n\nSocial media pages dedicated to birdwatching in New York City, including the New York Birders Facebook group and Manhattan Bird Alert on X , were flooded with photos of the barn owls.",
       "score": 0,
       "fields": [
         "climate"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Proposes a UK climate service to create green jobs and address youth unemployment.",
-      "tldr": [
-        "Ministers are urged to back a new UK climate and nature service.",
-        "The scheme aims to tackle the climate crisis and provide AI-proof jobs for youth."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "1e003f5ca31f",
-      "title": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
+      "id": "bae43cbc4ba5",
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
       "source": "The Guardian Environment",
-      "publishedAt": "2026-12-28T10:29:28.000Z",
-      "summary": "In today’s newsletter: how our sporting stadiums have the capacity to generate clean energy, provide jobs and boost public health “We are a nation of venues,” according to Paul…",
-      "excerpt": "In today’s newsletter: how our sporting stadiums have the capacity to generate clean energy, provide jobs and boost public health\n\n“We are a nation of venues,” according to Paul van Zyl, the social impact entrepreneur who recently brought together leaders across sport, business and local communities at Villa Park.\n\nThe challenge was to rethink how sports stadiums are used every day, not only on match days. There is an opportunity to go beyond the construction of ever more impressive buildings towards a bigger goal of fostering thriving communities around them.",
+      "publishedAt": "2026-12-29T06:00:42.000Z",
+      "summary": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes Ukraine is on track to connect more renewable energy capacity in 2026 than in…",
+      "excerpt": "Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes\n\nUkraine is on track to connect more renewable energy capacity in 2026 than in any year since Russia’s full-scale invasion almost five years ago, according to industry figures.\n\nThe war-torn country is expected to add enough new wind and solar projects to power the equivalent of almost 2m Ukrainian homes this year as it races to replace the energy infrastructure destroyed by Russian strikes.",
       "score": 0,
       "fields": [
         "climate"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores how local sporting venues and stadiums can generate clean energy and boost health.",
-      "tldr": [
-        "Sporting stadiums have the capacity to generate clean energy.",
-        "Utilizing these venues can also provide local jobs and improve public health."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "893f210d41dd",
-      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "id": "7f8f4bdef0c0",
+      "title": "It’s been a warm December, and the garden is changed | Nigel Brown",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/country-diary-its-been-a-warm-december-and-the-garden-is-changed",
       "source": "The Guardian Environment",
-      "publishedAt": "2026-12-28T09:56:40.000Z",
-      "summary": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe After the world’s hottest summer since records…",
-      "excerpt": "People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe\n\nAfter the world’s hottest summer since records began in 1850, the death toll from extreme weather in 2026 is already in the high tens of thousands. That is a conservative estimate and is certain to rise much higher.\n\nAs scientists predict 2027 will be even hotter, the Guardian looks back at a year of droughts, fires and floods as a reminder that unless the world takes urgent action to cut emissions, this disastrous year will be one of the best of the rest of our lives.",
+      "publishedAt": "2026-12-29T05:30:40.000Z",
+      "summary": "Ynys Môn (Anglesey): Primroses and snowdrops are emerging, and I record an unlikely visitor in my moth trap If you are lucky enough to have a garden, take a close look – it might…",
+      "excerpt": "Ynys Môn (Anglesey): Primroses and snowdrops are emerging, and I record an unlikely visitor in my moth trap\n\nIf you are lucky enough to have a garden, take a close look – it might not be as dormant as you think, in part due to the mildness of the month. So far here on Ynys Môn, the mean daily maximum temperature for December is running at 11.5C, higher than most recent years and plenty warm enough to excite enzymes and drive plant, animal and fungal metabolism.\n\nIn our garden over the last week there has been an arousal of primrose and cowslip, their crinkly‑crisp leaf rosettes lengthening daily, like little lettuces. And without fanfare, well‑trodden ways to the garden shed are now arrestingly patterned with celandine leaves variously blotched with purple. Annual plants such as cleavers ( Galium aparine ) are germinating everywhere, some even flowering, such as annual mercury ( Mercurialis&nbsp;annua ) in our daughter’s garden in Wiltshire.",
       "score": 0,
       "fields": [
         "climate"
       ],
-      "priority": "critical",
+      "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights global devastation from unprecedented extreme weather events in 2026.",
-      "tldr": [
-        "Communities worldwide faced fatal extreme weather and fires driven by climate change.",
-        "The events followed what has been recorded as the hottest summer yet."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "1785f038f44f",
-      "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+      "id": "61ac8c44a5a4",
+      "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
       "source": "The Guardian Environment",
-      "publishedAt": "2026-12-28T06:00:13.000Z",
-      "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of…",
-      "excerpt": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news\n\nIt was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons .\n\nBut the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland.",
+      "publishedAt": "2026-12-29T05:00:41.000Z",
+      "summary": "UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteries Rachel Speakman was filling up her car near her home in Widnes when…",
+      "excerpt": "UN report says the world is struggling to cope with the consequences of an ‘unprecedented boom’ in batteries\n\nRachel Speakman was filling up her car near her home in Widnes when she saw it. “A massive plume of thick, black smoke started filling the sky, and I could just smell burning,” she said. “We didn’t know if it was a house on fire, or where it was coming from. It was terrifying.”\n\nIt was the second time in less than a year that a battery had caused a fire at the recycling centre near Speakman’s home in the UK; a major incident was declared, and Cheshire fire and rescue service later said the blaze had most likely been started by a damaged lithium-ion battery from a disposable vape.",
       "score": 0,
       "fields": [
         "climate"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details the severe impacts of extreme weather and drought on UK wildlife in 2026.",
-      "tldr": [
-        "A new report details how heat and storms devastated wildlife across England, Wales, and Northern Ireland.",
-        "Despite the damage, the year also brought thrilling wildlife sightings in parks and gardens."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     }
   ]
 }
