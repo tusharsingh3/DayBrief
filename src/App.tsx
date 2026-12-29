@@ -2,7 +2,10 @@ import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'rea
 import {
   Bookmark,
   Check,
+  CheckCheck,
   Download,
+  EyeOff,
+  Keyboard,
   Layers,
   Link2,
   MessageSquare,
@@ -10,11 +13,14 @@ import {
   Plus,
   Search,
   Sun,
+  VolumeX,
   X,
 } from 'lucide-react';
 import { ArticleModal } from './components/ArticleModal';
 import { BriefCard, type BriefOption } from './components/BriefCard';
 import { FieldPickerModal } from './components/FieldPickerModal';
+import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
+import { MuteModal } from './components/MuteModal';
 import { PriorityBadge } from './components/PriorityBadge';
 import { SourceHealthModal } from './components/SourceHealthModal';
 import { SponsorCard, type SponsorItem } from './components/SponsorCard';
@@ -30,6 +36,8 @@ const STORAGE_READ = 'daybrief:read';
 const STORAGE_SAVED = 'daybrief:saved';
 const STORAGE_CUSTOM_FEEDS = 'daybrief:customFeeds';
 const STORAGE_THEME = 'daybrief:theme';
+const STORAGE_MUTED_SOURCES = 'daybrief:mutedSources';
+const STORAGE_MUTED_KEYWORDS = 'daybrief:mutedKeywords';
 
 function getInitialFields(meta: MetaData): string[] {
   const valid = new Set(meta.fields.map((f) => f.id));
@@ -56,11 +64,20 @@ export function App() {
   const [search, setSearch] = useState('');
   const [sort, setSort] = useState<SortMode>('latest');
   const [highOnly, setHighOnly] = useState(false);
+  const [unreadOnly, setUnreadOnly] = useState(false);
   const [savedOnly, setSavedOnly] = useState(false);
   const [focusedIndex, setFocusedIndex] = useState<number>(-1);
   const [openArticleId, setOpenArticleId] = useState<string | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [healthOpen, setHealthOpen] = useState(false);
+  const [shortcutsOpen, setShortcutsOpen] = useState(false);
+  const [muteOpen, setMuteOpen] = useState(false);
+  const [mutedSources, setMutedSources] = useState<string[]>(() =>
+    loadJsonStorage<string[]>(STORAGE_MUTED_SOURCES, [])
+  );
+  const [mutedKeywords, setMutedKeywords] = useState<string[]>(() =>
+    loadJsonStorage<string[]>(STORAGE_MUTED_KEYWORDS, [])
+  );
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [readIds, setReadIds] = useState<string[]>(() => loadJsonStorage<string[]>(STORAGE_READ, []));
@@ -78,6 +95,15 @@ export function App() {
   });
 
   const itemRefs = useRef<Array<HTMLLIElement | null>>([]);
+  const searchInputRef = useRef<HTMLInputElement | null>(null);
+
+  useEffect(() => {
+    saveJsonStorage(STORAGE_MUTED_SOURCES, mutedSources);
+  }, [mutedSources]);
+
+  useEffect(() => {
+    saveJsonStorage(STORAGE_MUTED_KEYWORDS, mutedKeywords);
+  }, [mutedKeywords]);
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark);
@@ -255,8 +281,22 @@ export function App() {
     }
 
     let list = [...deduped.values()];
+    if (mutedSources.length > 0) {
+      const mutedSet = new Set(mutedSources.map((s) => s.toLowerCase()));
+      list = list.filter((a) => !mutedSet.has(a.source.toLowerCase()));
+    }
+    if (mutedKeywords.length > 0) {
+      const kws = mutedKeywords.map((k) => k.toLowerCase());
+      list = list.filter((a) => {
+        const hay = `${a.title} ${a.summary} ${a.source}`.toLowerCase();
+        return !kws.some((kw) => hay.includes(kw));
+      });
+    }
     if (highOnly) {
       list = list.filter((a) => a.priority === 'critical' || a.priority === 'high');
+    }
+    if (unreadOnly) {
+      list = list.filter((a) => !readSet.has(a.id));
     }
 
     const q = search.trim().toLowerCase();
@@ -294,8 +334,19 @@ export function App() {
     search,
     sort,
     highOnly,
+    unreadOnly,
+    readSet,
+    mutedSources,
+    mutedKeywords,
     meta?.windowHours,
   ]);
+
+  const unreadCount = useMemo(
+    () => articles.filter((a) => !readSet.has(a.id)).length,
+    [articles, readSet]
+  );
+
+  const muteCount = mutedSources.length + mutedKeywords.length;
 
   const openIndex = useMemo(
     () => (openArticleId ? articles.findIndex((a) => a.id === openArticleId) : -1),
@@ -324,6 +375,63 @@ export function App() {
     });
   }, []);
 
+  const markAllRead = useCallback(() => {
+    if (articles.length === 0) return;
+    setReadIds((prev) => {
+      const merged = new Set(prev);
+      for (const a of articles) merged.add(a.id);
+      const next = [...merged].slice(-1000);
+      saveJsonStorage(STORAGE_READ, next);
+      return next;
+    });
+  }, [articles]);
+
+  const muteSource = useCallback((source: string) => {
+    setMutedSources((prev) =>
+      prev.some((s) => s.toLowerCase() === source.toLowerCase()) ? prev : [...prev, source]
+    );
+  }, []);
+
+  const exportOpml = () => {
+    const esc = (s: string) =>
+      s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const fieldOutlines = selectedFields.map((id) => {
+      const label = fieldMap.get(id) ?? id;
+      const htmlUrl = `${window.location.origin}/?fields=${encodeURIComponent(id)}`;
+      return `      <outline text="${esc(label)}" title="${esc(label)}" type="link" htmlUrl="${esc(htmlUrl)}" />`;
+    });
+    const customOutlines = customFeeds.map(
+      (u) => `      <outline text="${esc(u)}" title="${esc(u)}" type="rss" xmlUrl="${esc(u)}" />`
+    );
+    const opml = [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      '<opml version="2.0">',
+      '  <head>',
+      `    <title>DayBrief Subscriptions (${new Date().toISOString().slice(0, 10)})</title>`,
+      '  </head>',
+      '  <body>',
+      '    <outline text="DayBrief Fields" title="DayBrief Fields">',
+      ...fieldOutlines,
+      '    </outline>',
+      ...(customOutlines.length > 0
+        ? [
+            '    <outline text="Custom RSS Feeds" title="Custom RSS Feeds">',
+            ...customOutlines,
+            '    </outline>',
+          ]
+        : []),
+      '  </body>',
+      '</opml>',
+    ].join('\n');
+    const blob = new Blob([opml], { type: 'text/x-opml+xml;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'daybrief-feeds.opml';
+    link.click();
+    URL.revokeObjectURL(url);
+  };
+
   const exportSavedMarkdown = () => {
     const lines = [
       `# DayBrief Saved Stories (${new Date().toLocaleDateString()})`,
@@ -342,10 +450,30 @@ export function App() {
   };
 
   useEffect(() => {
-    if (openArticle || pickerOpen || healthOpen) return;
+    if (openArticle || pickerOpen || healthOpen || shortcutsOpen || muteOpen) return;
     const onKey = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
+        if (e.key === 'Escape') (e.target as HTMLElement).blur();
+        return;
+      }
+
+      if (e.key === '?') {
+        e.preventDefault();
+        setShortcutsOpen(true);
+        return;
+      }
+      if (e.key === '/') {
+        e.preventDefault();
+        searchInputRef.current?.focus();
+        return;
+      }
+      if (e.key.toLowerCase() === 'u') {
+        e.preventDefault();
+        setUnreadOnly((v) => !v);
+        return;
+      }
+
       if (articles.length === 0) return;
 
       if (e.key === 'j') {
@@ -375,7 +503,7 @@ export function App() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [articles, focusedIndex, openArticle, pickerOpen, healthOpen, markRead, toggleSave]);
+  }, [articles, focusedIndex, openArticle, pickerOpen, healthOpen, shortcutsOpen, muteOpen, markRead, toggleSave]);
 
   const copyLink = async (id: string, url: string) => {
     try {
@@ -454,10 +582,11 @@ export function App() {
             <div className="relative hidden sm:block">
               <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-stone-400" />
               <input
+                ref={searchInputRef}
                 type="search"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Filter…"
+                placeholder="Filter… (/)"
                 className="w-36 rounded-lg border border-stone-200 bg-white py-1.5 pr-2.5 pl-8 text-xs transition outline-none focus:w-48 focus:border-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:focus:border-stone-600"
               />
             </div>
@@ -592,6 +721,44 @@ export function App() {
 
           {!savedOnly && (
             <div className="flex shrink-0 items-center gap-1.5">
+              <button
+                type="button"
+                onClick={() => setUnreadOnly((v) => !v)}
+                className={`rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                  unreadOnly
+                    ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                    : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                }`}
+                title="Show only unread stories (u)"
+              >
+                Unread{unreadCount > 0 ? ` (${unreadCount})` : ''}
+              </button>
+
+              {unreadCount > 0 && (
+                <button
+                  type="button"
+                  onClick={markAllRead}
+                  className="hidden items-center gap-1 rounded-lg border border-stone-200 bg-white px-2 py-1 text-xs font-medium text-stone-500 transition hover:text-stone-900 sm:inline-flex dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100"
+                  title="Mark all visible stories as read"
+                >
+                  <CheckCheck className="h-3.5 w-3.5" />
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={() => setMuteOpen(true)}
+                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                  muteCount > 0
+                    ? 'border-stone-400 bg-stone-200/70 text-stone-900 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-100'
+                    : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                }`}
+                title="Muted sources and keywords"
+              >
+                <VolumeX className="h-3.5 w-3.5" />
+                {muteCount > 0 && <span className="tabular-nums">{muteCount}</span>}
+              </button>
+
               <button
                 type="button"
                 onClick={() => setHighOnly((v) => !v)}
@@ -776,6 +943,16 @@ export function App() {
                     <div className="ml-auto flex items-center gap-2">
                       <button
                         type="button"
+                        onClick={() => muteSource(item.source)}
+                        className="inline-flex items-center gap-1 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300"
+                        aria-label={`Mute ${item.source}`}
+                        title={`Mute source: ${item.source}`}
+                      >
+                        <EyeOff className="h-3.5 w-3.5" />
+                      </button>
+
+                      <button
+                        type="button"
                         onClick={() => toggleSave(item)}
                         className={`inline-flex items-center gap-1 transition ${
                           isSaved
@@ -817,7 +994,24 @@ export function App() {
             {articles.length} stories · {selectedFields.length} fields · Rolling {meta?.windowHours ?? 24}h
           </span>
           <div className="flex items-center gap-3">
-            <span className="hidden sm:inline">j/k move · Enter read · s save · m read</span>
+            <button
+              type="button"
+              onClick={exportOpml}
+              className="inline-flex items-center gap-1 underline decoration-stone-300 underline-offset-2 transition hover:text-stone-700 dark:decoration-stone-700 dark:hover:text-stone-300"
+              title="Export selected fields & custom RSS feeds as OPML"
+            >
+              <Download className="h-3 w-3" />
+              OPML
+            </button>
+            <button
+              type="button"
+              onClick={() => setShortcutsOpen(true)}
+              className="hidden items-center gap-1 underline decoration-stone-300 underline-offset-2 transition hover:text-stone-700 sm:inline-flex dark:decoration-stone-700 dark:hover:text-stone-300"
+              title="Keyboard shortcuts (?)"
+            >
+              <Keyboard className="h-3 w-3" />
+              Shortcuts (?)
+            </button>
             {sourceHealth.total > 0 && (
               <button
                 type="button"
@@ -846,6 +1040,29 @@ export function App() {
         open={healthOpen}
         meta={meta}
         onClose={() => setHealthOpen(false)}
+      />
+
+      <KeyboardShortcutsModal
+        open={shortcutsOpen}
+        onClose={() => setShortcutsOpen(false)}
+      />
+
+      <MuteModal
+        open={muteOpen}
+        mutedSources={mutedSources}
+        mutedKeywords={mutedKeywords}
+        onUnmuteSource={(src) => setMutedSources((prev) => prev.filter((s) => s !== src))}
+        onAddKeyword={(kw) =>
+          setMutedKeywords((prev) =>
+            prev.some((k) => k.toLowerCase() === kw.toLowerCase()) ? prev : [...prev, kw]
+          )
+        }
+        onRemoveKeyword={(kw) => setMutedKeywords((prev) => prev.filter((k) => k !== kw))}
+        onClearAll={() => {
+          setMutedSources([]);
+          setMutedKeywords([]);
+        }}
+        onClose={() => setMuteOpen(false)}
       />
 
       <ArticleModal
