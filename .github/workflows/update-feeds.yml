@@ -5,8 +5,13 @@ on:
     - cron: '0 */2 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   fetch:
@@ -20,14 +25,32 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
-      - name: Commit updated feeds
+      - name: Open and auto-merge feed update PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if [ -n "$(git status --porcelain public/data)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add public/data
-            git commit -m "chore: refresh 24h feeds"
-            git push
-          else
+          if [ -z "$(git status --porcelain public/data)" ]; then
             echo "No feed changes."
+            exit 0
           fi
+
+          BRANCH="chore/refresh-feeds"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add public/data
+          git commit -m "chore: refresh 24h feeds"
+          git push --force origin "$BRANCH"
+
+          PR_URL=$(gh pr list --head "$BRANCH" --state open --json url -q '.[0].url')
+          if [ -z "$PR_URL" ]; then
+            PR_URL=$(gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore: refresh 24h feeds" \
+              --body "Automated 24h feed refresh from GitHub Actions.")
+          fi
+
+          gh pr merge "$PR_URL" --auto --squash --delete-branch \
+            || gh pr merge "$PR_URL" --squash --delete-branch \
+            || (sleep 5 && gh pr merge "$PR_URL" --squash --delete-branch)

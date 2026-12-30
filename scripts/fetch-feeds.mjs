@@ -396,13 +396,14 @@ async function generateFieldBrief(fieldLabel, items, existingBrief) {
   };
 }
 
-async function loadExistingEnrichment(fieldId) {
+async function loadExistingEnrichment(fieldId, cutoffMs) {
   const cache = new Map();
   let existingBrief = null;
   try {
     const raw = await readFile(path.join(FEEDS_DIR, `${fieldId}.json`), 'utf8');
     const parsed = JSON.parse(raw);
-    if (parsed.brief && parsed.brief.overview) {
+    const briefTs = parsed.brief?.generatedAt ? Date.parse(parsed.brief.generatedAt) : NaN;
+    if (parsed.brief && parsed.brief.overview && Number.isFinite(briefTs) && briefTs >= cutoffMs) {
       existingBrief = parsed.brief;
     }
     for (const item of parsed.items ?? []) {
@@ -544,7 +545,7 @@ async function main() {
 
   for (const field of config.fields) {
     const rawItems = fieldItemsMap.get(field.id) ?? [];
-    const { cache: existingCache, existingBrief } = await loadExistingEnrichment(field.id);
+    const { cache: existingCache, existingBrief } = await loadExistingEnrichment(field.id, cutoffMs);
 
     const items = rawItems.map((item) => {
       const tok = titleTokens(item.title);
@@ -615,8 +616,8 @@ async function main() {
       if (item.aiEnriched) aiEnrichedTotal++;
     }
 
-    let brief = existingBrief;
-    if (GEMINI_API_KEY) {
+    let brief = items.length >= 2 ? existingBrief : null;
+    if (GEMINI_API_KEY && items.length >= 2) {
       try {
         brief = await generateFieldBrief(field.label, items, existingBrief);
       } catch (err) {

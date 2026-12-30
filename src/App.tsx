@@ -3,6 +3,7 @@ import {
   Bookmark,
   Check,
   CheckCheck,
+  Clock,
   Download,
   EyeOff,
   Keyboard,
@@ -221,6 +222,29 @@ export function App() {
     };
   }, [meta]);
 
+  const { cutoff, isStaleSnapshot } = useMemo(() => {
+    const windowMs = (meta?.windowHours ?? 24) * 3600 * 1000;
+    const nowMs = Date.now();
+    const updatedAtMs = meta?.updatedAt ? Date.parse(meta.updatedAt) : NaN;
+    const stale = Number.isFinite(updatedAtMs) && nowMs - updatedAtMs >= windowMs;
+    const anchorMs = stale ? updatedAtMs : nowMs;
+    return {
+      cutoff: anchorMs - windowMs,
+      isStaleSnapshot: stale,
+    };
+  }, [meta?.updatedAt, meta?.windowHours]);
+
+  const fieldsWithStories = useMemo(() => {
+    const set = new Set<string>();
+    for (const fieldId of selectedFields) {
+      const list = feeds[fieldId] ?? [];
+      if (list.some((item) => Date.parse(item.publishedAt) >= cutoff)) {
+        set.add(fieldId);
+      }
+    }
+    return set;
+  }, [selectedFields, feeds, cutoff]);
+
   const articles = useMemo(() => {
     if (savedOnly) {
       let savedList = [...savedArticles];
@@ -236,7 +260,6 @@ export function App() {
       return savedList;
     }
 
-    const cutoff = Date.now() - (meta?.windowHours ?? 24) * 3600 * 1000;
     const deduped = new Map<string, Article>();
 
     const includeCustom =
@@ -338,7 +361,7 @@ export function App() {
     readSet,
     mutedSources,
     mutedKeywords,
-    meta?.windowHours,
+    cutoff,
   ]);
 
   const unreadCount = useMemo(
@@ -532,21 +555,27 @@ export function App() {
 
   const briefOptions = useMemo<BriefOption[]>(() => {
     if (savedOnly) return [];
+    const isFreshBrief = (id: string, b?: FieldBrief): b is FieldBrief => {
+      if (!b || !fieldsWithStories.has(id)) return false;
+      const genMs = Date.parse(b.generatedAt);
+      return Number.isFinite(genMs) && genMs >= cutoff;
+    };
+
     if (activeFilterField !== 'all' && activeFilterField !== 'custom') {
       const b = briefs[activeFilterField];
-      return b
+      return isFreshBrief(activeFilterField, b)
         ? [{ id: activeFilterField, label: fieldMap.get(activeFilterField) ?? activeFilterField, brief: b }]
         : [];
     }
     const list: BriefOption[] = [];
     for (const id of selectedFields) {
       const b = briefs[id];
-      if (b) {
+      if (isFreshBrief(id, b)) {
         list.push({ id, label: fieldMap.get(id) ?? id, brief: b });
       }
     }
     return list;
-  }, [savedOnly, activeFilterField, selectedFields, briefs, fieldMap]);
+  }, [savedOnly, activeFilterField, selectedFields, briefs, fieldMap, fieldsWithStories, cutoff]);
 
   const activeSponsor = useMemo(() => {
     if (savedOnly) return null;
@@ -811,7 +840,19 @@ export function App() {
           </div>
         )}
 
-        {briefOptions.length > 0 && !loading && <BriefCard options={briefOptions} />}
+        {isStaleSnapshot && meta?.updatedAt && !savedOnly && !loading && (
+          <div className="mb-4 flex items-center gap-2 rounded-xl border border-amber-200/90 bg-amber-50/80 px-3.5 py-2.5 text-xs text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
+            <Clock className="h-3.5 w-3.5 shrink-0 text-amber-600 dark:text-amber-400" />
+            <span>
+              Feed updates are delayed (last updated {formatRelativeTime(meta.updatedAt)}). Showing the latest
+              available {meta.windowHours}h snapshot.
+            </span>
+          </div>
+        )}
+
+        {briefOptions.length > 0 && !loading && (
+          <BriefCard options={briefOptions} isStale={isStaleSnapshot} />
+        )}
 
         {loading && !savedOnly ? (
           <div className="divide-y divide-stone-200/70 dark:divide-stone-800/70">
@@ -991,7 +1032,8 @@ export function App() {
 
         <footer className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 py-6 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-600">
           <span>
-            {articles.length} stories · {selectedFields.length} fields · Rolling {meta?.windowHours ?? 24}h
+            {articles.length} stories · {selectedFields.length} fields ·{' '}
+            {isStaleSnapshot ? `Snapshot ${meta?.windowHours ?? 24}h` : `Rolling ${meta?.windowHours ?? 24}h`}
           </span>
           <div className="flex items-center gap-3">
             <button
