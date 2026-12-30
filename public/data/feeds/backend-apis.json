@@ -1,15 +1,15 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "28d87c3a30f0",
-    "headline": "Critical Linux Kernel & glibc Flaws Dominate Security Landscape",
-    "overview": "Backend engineers face urgent patching cycles today following disclosures of a severe remote Linux TCP memory corruption flaw and a glibc privilege escalation bug. Alongside these infrastructure threats, architectural best practices took center stage, highlighting mandatory idempotency patterns for payment systems, secure multi-tenant SaaS data isolation, and defenses against AI-generated security misconfigurations.",
+    "signature": "198723da2ea8",
+    "headline": "Critical Linux TCP Vulnerability and IPv6 Rate-Limiting Flaws Surface",
+    "overview": "Backend infrastructure faces severe security tests today, marked by a critical remote kernel memory corruption flaw in the Linux TCP stack and widespread IPv6 handling errors in rate limiters. Alongside these core system vulnerabilities, developers are rethinking API design, gateway defenses for AI models, and database performance metrics.",
     "keyPoints": [
-      "CVE-2026-157840 'ConfusedTCP' exposes Linux kernels v3.6 through v7.4 to remote memory corruption.",
-      "A newly disclosed glibc vulnerability introduces critical local privilege escalation risks.",
-      "Payment and SaaS architectures require strict idempotency and zero-leak patterns to prevent duplicate charges and data exposure.",
-      "AI coding assistants continue to introduce Supabase RLS misconfigurations, demanding localized pre-launch audits."
+      "CVE-2026-157840 exposes a severe remote kernel memory corruption vulnerability in the Linux TCP stack.",
+      "Tests reveal that 4 out of 10 popular backend rate limiters mistakenly treat every IPv6 address as a new client.",
+      "A newly disclosed glibc bug exposes a critical local privilege escalation flaw in core system libraries.",
+      "New gateway-level defense strategies target prompt injection vulnerabilities at the AI model layer."
     ],
     "sources": [
       {
@@ -18,12 +18,109 @@
       },
       {
         "name": "Dev.to",
-        "url": "https://dev.to/weichen31490/why-payment-systems-need-idempotency-5l8"
+        "url": "https://dev.to/sheharyar_malik/i-tested-10-rate-limiters-on-ipv6-4-count-every-address-as-a-new-client-6g0"
       }
     ],
-    "generatedAt": "2026-12-30T16:06:47.761Z"
+    "generatedAt": "2026-12-30T18:51:36.983Z"
   },
   "items": [
+    {
+      "id": "4e2affa13841",
+      "title": "The route was right there and never ran: a catch-all that shadowed a webhook",
+      "url": "https://dev.to/ericgitangu/the-route-was-right-there-and-never-ran-a-catch-all-that-shadowed-a-webhook-ifa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:40:35.000Z",
+      "summary": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a...",
+      "excerpt": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a subtle routing bug in a mobility and fintech backend platform.",
+      "tldr": [
+        "Discusses a catch-all route shadowing a webhook.",
+        "Shared as a backend design note from a mobility platform."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "16f56bddf66b",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-30T17:33:10.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Analyzes a sophisticated zero-click security exploit involving iMessage.",
+      "tldr": [
+        "Provides a deep dive into an NSO zero-click iMessage exploit from 2021.",
+        "Examines historical mobile security vulnerabilities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7562a1b27523",
+      "title": "PgBouncer Handed One Advisory Lock to 16 Workers at Once",
+      "url": "https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:06:29.000Z",
+      "summary": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
+      "excerpt": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
+      "score": 2,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines a critical concurrency flaw involving PostgreSQL advisory locks and PgBouncer.",
+      "tldr": [
+        "PgBouncer incorrectly handed a single PostgreSQL advisory lock to 16 workers.",
+        "Underscores challenges in concurrent job processing."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4695114bbf61",
+      "title": "I Tested 10 Rate Limiters on IPv6. 4 Count Every Address as a New Client",
+      "url": "https://dev.to/sheharyar_malik/i-tested-10-rate-limiters-on-ipv6-4-count-every-address-as-a-new-client-6g0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:24:49.000Z",
+      "summary": "Same rule for all 10: 5 requests a minute per client. Then 20 requests from one IPv6 network. Four let every request through.",
+      "excerpt": "Same rule for all 10: 5 requests a minute per client. Then 20 requests from one IPv6 network. Four let every request through.",
+      "score": 8,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes significant IPv6 handling flaws across popular backend rate limiters.",
+      "tldr": [
+        "Tested 10 rate limiters with 20 requests from a single IPv6 network.",
+        "Four rate limiters failed by counting every address as a new client."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "0ffa2bee4e8b",
       "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
@@ -176,7 +273,7 @@
       "publishedAt": "2026-12-30T13:42:04.000Z",
       "summary": "Building a BNPL Platform: From Architecture to Production — Part 05 Creating an installment schedule...",
       "excerpt": "Building a BNPL Platform: From Architecture to Production — Part 05 Creating an installment schedule...",
-      "score": 2,
+      "score": 8,
       "fields": [
         "backend-apis"
       ],
@@ -266,6 +363,30 @@
       "aiEnriched": true
     },
     {
+      "id": "3ae1c4680803",
+      "title": "Making axum SSE streams resume after a reconnect with Last-Event-ID",
+      "url": "https://dev.to/importstatic/making-axum-sse-streams-resume-after-a-reconnect-with-last-event-id-1g4g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:44:45.000Z",
+      "summary": "Originally published on ImportStatic. When a browser's EventSource reconnects, it sends the id of...",
+      "excerpt": "Originally published on ImportStatic. When a browser's EventSource reconnects, it sends the id of...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves real-time web applications by enabling resilient SSE stream reconnections.",
+      "tldr": [
+        "Explores making axum SSE streams resume after a reconnect.",
+        "Utilizes the Last-Event-ID header sent by browsers."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "926278bbfa22",
       "title": "Per location low stock alerts need memory, so keep the last quantity and alert state for each variant and location in .NET",
       "url": "https://dev.to/tayyab_hafiz_dev_0/per-location-low-stock-alerts-need-memory-so-keep-the-last-quantity-and-alert-state-for-each-fba",
@@ -286,6 +407,30 @@
       "tldr": [
         "Low stock alerts require tracking quantities and alert states per variant and location.",
         "Outlines a .NET implementation strategy for state management."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "81873d406d2b",
+      "title": "Where Does My File Go? A WoWSQL Storage Build Log in TypeScript and Python",
+      "url": "https://dev.to/wowsql/where-does-my-file-go-a-wowsql-storage-build-log-in-typescript-and-python-174k",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:21:24.000Z",
+      "summary": "I'm Saravana, founder of WoWSQL Technologies Private Limited in Thoothukudi, Tamil Nadu. We build...",
+      "excerpt": "I'm Saravana, founder of WoWSQL Technologies Private Limited in Thoothukudi, Tamil Nadu. We build...",
+      "score": 1,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers practical insights into custom storage engine design using TypeScript and Python.",
+      "tldr": [
+        "Shares a storage build log for WoWSQL.",
+        "Written by the founder detailing multi-language backend development."
       ],
       "aiEnriched": true
     },
@@ -362,13 +507,13 @@
       "aiEnriched": true
     },
     {
-      "id": "c8d22a03a14f",
-      "title": "كيف يعمل PostgreSQL من الداخل: العمليات والصفحات والـ WAL و MVCC",
-      "url": "https://dev.to/abdeldjalilchougui/kyf-yml-postgresql-mn-ldkhl-lmlyt-wlsfht-wl-wal-w-mvcc-5c65",
+      "id": "0ce4541bbeea",
+      "title": "Retry, Timeout and Bulkhead: Three Patterns for Calls That Fail",
+      "url": "https://dev.to/abdeldjalilchougui/retry-timeout-and-bulkhead-three-patterns-for-calls-that-fail-3nh8",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:06:05.000Z",
-      "summary": "جولة داخل PostgreSQL لما تنفّذ استعلامًا: العمليات، shared buffers، الـ planner، الـ WAL، الـ MVCC و VACUUM.",
-      "excerpt": "جولة داخل PostgreSQL لما تنفّذ استعلامًا: العمليات، shared buffers، الـ planner، الـ WAL، الـ MVCC و VACUUM.",
+      "publishedAt": "2026-12-30T12:04:04.000Z",
+      "summary": "Timeouts cap how long a call can hurt you, retries recover from brief glitches, and bulkheads keep one slow dependency from using up all your resource",
+      "excerpt": "Timeouts cap how long a call can hurt you, retries recover from brief glitches, and bulkheads keep one slow dependency from using up all your resource",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -378,34 +523,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Provides an Arabic-language deep dive into PostgreSQL internal architecture and execution processes.",
+      "whyItMatters": "Outlines foundational resilience patterns for robust distributed system design.",
       "tldr": [
-        "Explains internal PostgreSQL operations when executing a query.",
-        "Covers shared buffers, the query planner, WAL, MVCC, and VACUUM."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0c8852b0c4d",
-      "title": "Bookmark This: The Second Deploy Checklist for Vibe Coders",
-      "url": "https://dev.to/kburym/bookmark-this-the-second-deploy-checklist-for-vibe-coders-5hk8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:05:43.000Z",
-      "summary": "The first deploy is about getting it online. The second is where you break something that already...",
-      "excerpt": "The first deploy is about getting it online. The second is where you break something that already...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guides developers on avoiding common post-deployment pitfalls during application updates.",
-      "tldr": [
-        "Focuses on the critical second deploy phase after getting an application online.",
-        "Aimed at helping developers avoid breaking existing functionality during updates."
+        "Covers three patterns for handling failing calls: Retry, Timeout, and Bulkhead.",
+        "Explains how they prevent cascading failures and resource exhaustion."
       ],
       "aiEnriched": true
     },
@@ -441,7 +562,7 @@
       "publishedAt": "2026-12-30T12:02:20.000Z",
       "summary": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
       "excerpt": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
-      "score": 0,
+      "score": 5,
       "fields": [
         "backend-apis"
       ],
@@ -478,30 +599,6 @@
       "tldr": [
         "Personal narrative recounting the receipt of a reward check from Donald Knuth.",
         "Highlights a notable tradition in computer science error reporting."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d4366136783b",
-      "title": "5 Supabase RLS Mistakes AI Coding Tools Still Make in 2026 (And How to Audit Them Locally Before Launch)",
-      "url": "https://dev.to/mapleleaf0578/5-supabase-rls-mistakes-ai-coding-tools-still-make-in-2026-and-how-to-audit-them-locally-before-pi5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:59:05.000Z",
-      "summary": "AI coding tools like Lovable, Cursor, and Bolt let solo founders ship a working Supabase app in a...",
-      "excerpt": "AI coding tools like Lovable, Cursor, and Bolt let solo founders ship a working Supabase app in a...",
-      "score": 4,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies recurring security misconfigurations introduced by AI coding assistants in Supabase apps.",
-      "tldr": [
-        "Highlights five common Supabase Row Level Security mistakes made by AI tools in 2026.",
-        "Provides guidance on how solo founders can audit policies locally before launch."
       ],
       "aiEnriched": true
     },
@@ -698,13 +795,13 @@
     },
     {
       "id": "105135704969",
-      "title": "Prompt Injection at the Gateway Layer: Request Normalization, Policy Enforcement, and the Trust Boundary Problem",
+      "title": "Stopping Prompt Injection at the Model Gateway",
       "url": "https://dev.to/neeraj_singhi_golang/prompt-injection-at-the-gateway-layer-request-normalization-policy-enforcement-and-the-trust-2cjc",
       "source": "Dev.to",
       "publishedAt": "2026-12-30T04:26:46.000Z",
-      "summary": "How to enforce prompt security at the model gateway: input normalization, injection detection, policy routing, and the trust boundary failures that bypass them.",
-      "excerpt": "How to enforce prompt security at the model gateway: input normalization, injection detection, policy routing, and the trust boundary failures that bypass them.",
-      "score": 2,
+      "summary": "Prompt injection is a backend security problem disguised as an AI problem. The attack surface is a...",
+      "excerpt": "Prompt injection is a backend security problem disguised as an AI problem. The attack surface is a...",
+      "score": 6,
       "fields": [
         "backend-apis"
       ],
@@ -842,8 +939,8 @@
       "url": "https://dev.to/startupcafe/designing-a-comment-replies-system-with-infinite-nesting-in-mongodb-for-axion-2io1",
       "source": "Dev.to",
       "publishedAt": "2026-12-29T23:05:56.000Z",
-      "summary": "(Quick note: I accidentally deleted the original post, so I reposted it here 😅) Heyyya guys! 👋🏼 I...",
-      "excerpt": "(Quick note: I accidentally deleted the original post, so I reposted it here 😅) Heyyya guys! 👋🏼 I...",
+      "summary": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
+      "excerpt": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
       "score": 22,
       "fields": [
         "backend-apis"
@@ -1035,7 +1132,7 @@
       "publishedAt": "2026-12-29T19:17:00.000Z",
       "summary": "Hey guys! 🤗 I'm back, and today let's have a really good debate: should I make one single route for...",
       "excerpt": "Hey guys! 🤗 I'm back, and today let's have a really good debate: should I make one single route for...",
-      "score": 21,
+      "score": 27,
       "fields": [
         "backend-apis"
       ],
@@ -1048,148 +1145,6 @@
       "tldr": [
         "Debates whether to use a single route or separate endpoints for likes.",
         "Focuses on an implementation plan for Axion using shared logic."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1b459262b0c6",
-      "title": "A refund you can't prove is not a refund: failing closed on a gateway reply, and a retry that won't pay twice",
-      "url": "https://dev.to/ericgitangu/a-refund-you-cant-prove-is-not-a-refund-failing-closed-on-a-gateway-reply-and-a-retry-that-wont-35fj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:36:56.000Z",
-      "summary": "I work on the backend of a mobility/fintech platform. This is a design note about refunding a card...",
-      "excerpt": "I work on the backend of a mobility/fintech platform. This is a design note about refunding a card...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines critical fault-tolerance strategies for financial transaction gateways.",
-      "tldr": [
-        "Discusses failing closed on a gateway reply for payment refunds.",
-        "Ensures retries do not result in double payouts in fintech systems."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "771642836bef",
-      "title": "Nice Plaintext Formats",
-      "url": "https://aartaka.me/plaintext-formats.html",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T17:08:16.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses readability and structure in plain text formats.",
-      "tldr": [
-        "Explores design patterns for nice plaintext formats."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f5a7e982cfaf",
-      "title": "niri v26.12 released",
-      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T17:00:23.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Highlights software releases in the desktop environment ecosystem.",
-      "tldr": [
-        "Version niri v26.12 has been officially released."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "004b3518dca8",
-      "title": "How Quake 3 changed my life",
-      "url": "https://microfox.dev/blog/12-09-btx",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T16:55:25.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflects on the lasting personal and professional impact of classic gaming engines.",
-      "tldr": [
-        "Personal reflection on how Quake 3 influenced the author."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b2c7656f9405",
-      "title": "Why Payment Systems Need Idempotency",
-      "url": "https://dev.to/weichen31490/why-payment-systems-need-idempotency-5l8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T16:43:42.000Z",
-      "summary": "Building a BNPL Platform: From Architecture to Production — Part 04 Imagine a customer paying a $500...",
-      "excerpt": "Building a BNPL Platform: From Architecture to Production — Part 04 Imagine a customer paying a $500...",
-      "score": 8,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Establishes mandatory architectural patterns to prevent duplicate charges in payment systems.",
-      "tldr": [
-        "Explores why payment systems and BNPL platforms need idempotency.",
-        "Covers architectural patterns for production financial systems."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "79025fbee7e4",
-      "title": "How to Build a Multi-Tenant SaaS Architecture That Does Not Leak Customer Data",
-      "url": "https://dev.to/devico-solutions/how-to-build-a-multi-tenant-saas-architecture-that-does-not-leak-customer-data-mfj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T16:24:00.000Z",
-      "summary": "Picture a leak that passes an RLS review. Every table has a policy. The app role isn't the table...",
-      "excerpt": "Picture a leak that passes an RLS review. Every table has a policy. The app role isn't the table...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details secure architectural patterns to prevent data leakage in multi-tenant SaaS apps.",
-      "tldr": [
-        "Addresses security gaps where Row Level Security (RLS) policies might fail.",
-        "Outlines how to build a multi-tenant SaaS architecture that prevents data leaks."
       ],
       "aiEnriched": true
     }

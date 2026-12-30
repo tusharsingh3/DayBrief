@@ -1,29 +1,101 @@
 {
   "fieldId": "space",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "9ffd87d34deb",
-    "headline": "Reflecting on 2026's Cosmic Milestones: Telescopes, Artemis II, and Sci-Fi Culture",
-    "overview": "As 2026 draws to a close, the space community is celebrating a monumental year defined by unprecedented telescope discoveries, historic missions like Artemis II, and vibrant sci-fi entertainment. From stunning visual retrospectives to operational updates, humanity's reach into the cosmos continues to capture our collective imagination both in reality and fiction.",
+    "signature": "e201cb0af06c",
+    "headline": "Reflecting on 2026's Greatest Space Milestones and Cosmic Views",
+    "overview": "As 2026 comes to a close, we celebrate an unforgettable year of spaceflight, telescope breakthroughs, and stunning orbital photography. From Artemis II and major fleet achievements to striking Earth imagery, today's brief looks back at the moments that defined space exploration.",
     "keyPoints": [
-      "NASA's telescope fleet, spanning Hubble, Roman, and Webb, delivered major astronomical breakthroughs throughout 2026.",
-      "Spaceflight milestones in 2026 ranged from the Artemis II mission to deep-space observations toward Mars.",
-      "Netflix dropped a fierce season 2 trailer for '3 Body Problem' alongside a robust lineup of top space sci-fi games.",
-      "NASA marked the year-end countdown with unique satellite imagery and the stunning APOD Geminids meteor photo."
+      "Recapping 2026's top spaceflight milestones, spanning Artemis II to deep-space missions and major telescope achievements.",
+      "NASA imagery highlights a snowy Chicago and Houston's human spaceflight hub as part of year-end features.",
+      "Historical anniversaries recall the first Earth curvature photo in 1930 and Captain Cook's 1777 solar eclipse observation.",
+      "Pop culture and gaming round out the year with new trailers and top-ranked space sci-fi releases for 2026."
     ],
     "sources": [
       {
         "name": "Space.com",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
       },
       {
         "name": "NASA Breaking",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year"
+        "url": "https://www.nasa.gov/image-article/snowy-chicago"
       }
     ],
-    "generatedAt": "2026-12-30T16:11:46.379Z"
+    "generatedAt": "2026-12-30T18:53:23.304Z"
   },
   "items": [
+    {
+      "id": "91fbb12746dd",
+      "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026",
+      "source": "Space.com",
+      "publishedAt": "2026-12-30T16:44:32.000Z",
+      "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
+      "excerpt": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken.\n\nThis photo was taken by Lieutenant Colonel Albert William Stevens, who was an officer in the U.S. Army Air Corps and an aerial photographer. He also happened to be a balloonist, and he once broke a world record for a high-altitude balloon flight . Stevens took this photo while flying in a balloon over South Dakota.\n\nHe used infrared-sensitive film that worked well for long-distance aerial shots in which the subject was obscured by things like haze. The mountains he was photographing were more than 300 miles away, and he couldn't see them with his own eyes. But his camera was sensitive enough!\n\nThe first photo of the curvature of the Earth as seen on Dec. 30, 1930 by US Army Air Corps Lieutenant Colonel Albert William Stevens. (Image credit: The National Geographic Society) Why it mattered\n\nThe photo captured by Stevens was the first visual proof , that our planet is, in fact, round.\n\nOf course, the fact Earth was an orb was known long before this photo was taken. Ever since the ancient Greeks performed calculations, was humanity aware of the shape of our planet. But for those unwilling or unable to do the math, Stevens' image illustrated the point.\n\nSince then, billions of photographs and years of film and video footage have been taken of Earth from space, from suborbital altitudes all the way to beyond the moon by humans then as far out as Saturn by robotic probes. All of them show the true shape of our home.\n\nOn Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by Lieutenant Colonel Albert…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "This historical anniversary marks the first time a photograph captured the Earth's curvature.",
+      "tldr": [
+        "Captured on December 30, 1930, by a US Army Air Corps balloonist.",
+        "It marked the first-ever photographic evidence of Earth's curvature."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3de29ea289f7",
+      "title": "Snowy Chicago",
+      "url": "https://www.nasa.gov/image-article/snowy-chicago",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-30T16:33:12.000Z",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it…",
+      "excerpt": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground.\n\nKeep up with space station activity on the International Space Station blog.\n\nImage credit: CSA/Joshua Kutryk",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "This ISS photograph highlights a wintry landscape surrounding Chicago along Lake Michigan.",
+      "tldr": [
+        "The photo was taken from the International Space Station on Dec. 16, 2026.",
+        "It shows a snowy Chicago along the southern shoreline of Lake Michigan."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "098dd86d7666",
+      "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
+      "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
+      "source": "Space.com",
+      "publishedAt": "2026-12-30T16:12:32.000Z",
+      "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space…",
+      "excerpt": "Houston, Texas is in view in this photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station. (Image credit: NASA/Anil Menon) \"Space City\" as seen during a spacewalk.\n\nNASA astronaut Anil Menon shared this photo of Houston, Texas that he took during the second of three spacewalks to restore the cooling system for the International Space Station on Dec. 27, 2026.\n\n\"Passing over Houston. Josh spotted his house, Heather, and new born,\" wrote Menon on social media referring to his crewmate and spacewalk partner Joshua Kutryk with the Canadian Space Agency (CSA).\n\nKutryk's wife Heather gave birth to their third child, a daughter, in November. He was the fourth person in history to be off the planet when their baby was born.\n\nWhy is it incredible?\n\nWhen we think about spaceflight, we often associate it with long distances traveled. At the time this photo was taken, though, Menon and Kutryk were only about 250 miles (402 km) from their homes in Houston, almost the same distance as Houston is to Dallas.\n\nBeyond that, the photo captures the home base for every career U.S. astronaut since the Gemini program 65 years ago and the place every NASA astronaut since then has named first when radioing Mission Control (e.g. \"Houston, we've had a problem\" and \"Houston, Tranquility Base here, the Eagle has landed).\n\nHouston has the nickname \"Space City\" and here it is in view from space, during a spacewalk outside a space station.",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "This space photograph highlights Houston, Texas, the hub of U.S. human spaceflight.",
+      "tldr": [
+        "Houston, Texas, is captured from space during a spacewalk.",
+        "The photo was taken outside the International Space Station on Dec. 27, 2026."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b67dd4417c2b",
       "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",

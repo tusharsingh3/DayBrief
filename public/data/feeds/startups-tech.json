@@ -1,17 +1,21 @@
 {
   "fieldId": "startups-tech",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "bbcd8a77115b",
-    "headline": "FBI Probes Google AI Breach as Meta Faces Scrutiny Over Internal Warnings",
-    "overview": "Tech security takes center stage today as the FBI investigates a major code theft targeting Google's Gemini models, while leaked internal warnings reveal a stark contrast to Meta's public AI optimism. Simultaneously, major regulatory and safety shifts loom as Snapchat introduces teen time limits and courts crack down on prediction markets.",
+    "signature": "e05b272eb181",
+    "headline": "Cyber Incidents, AI Scrutiny, and New Regulatory Strains Hit Tech",
+    "overview": "Today's briefing highlights escalating cybersecurity crises, including an FBI investigation into a major Google Gemini code breach. Meanwhile, regulators and lawmakers are cracking down on prediction markets while tech giants face internal discord and new safety mandates.",
     "keyPoints": [
-      "The FBI is actively investigating a critical cyberattack and code theft targeting Google's Gemini AI models.",
-      "Meta's internal warnings sharply contrast with its public optimism, with its AI chief predicting a post-work society.",
-      "Snapchat agreed to child safety settlements introducing a mandatory 90-minute daily time limit for teens.",
-      "Courts continue to reject prediction markets' claims that sports event contracts are distinct from gambling."
+      "The FBI is investigating a major cyberattack and code theft targeting Google's Gemini AI models.",
+      "President Trump signed legislation expanding CFTC bans to prohibit prediction market gambling on war and death.",
+      "Snapchat agreed to a child safety settlement introducing a 90-minute daily time limit and feed controls for teens.",
+      "Meta's private warnings about AI diverge starkly from its public optimism, as executives predict a post-work society."
     ],
     "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026"
+      },
       {
         "name": "The Verge",
         "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
@@ -19,15 +23,109 @@
       {
         "name": "Ars Technica",
         "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do"
-      },
-      {
-        "name": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
       }
     ],
-    "generatedAt": "2026-12-30T16:09:10.509Z"
+    "generatedAt": "2026-12-30T18:52:41.385Z"
   },
   "items": [
+    {
+      "id": "0819fac89f6c",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigates whether prediction market Kalshi gives unfair advantages to certain players over retail users.",
+      "tldr": [
+        "Kalshi claims its platform offers everyone a fair shake.",
+        "A Wall Street Journal investigation suggests some players hold a big edge."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bc25b8d46514",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T18:25:25.000Z",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission…",
+      "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the Death Bets Act (S.4035) codifies these specific restrictions and adds new language that widens the restriction to cover any contract that \"at the time of listing, is reasonably expected to resolve principally based on a death of an individual.\"\n\nThe move comes just weeks after a soldie …\n\nRead the full story at The Verge.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "New legislation expands CFTC bans to prohibit prediction market gambling on war and death.",
+      "tldr": [
+        "The White House announced the president signed a new prediction market ban.",
+        "The legislation widens restrictions on specific CFTC-regulated contracts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6fa5a4bed364",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T17:05:00.000Z",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of…",
+      "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "critical",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "Highlights the most damaging cyberattacks and security incidents impacting federal agencies and infrastructure.",
+      "tldr": [
+        "Covers massive incidents like the DOGE data breach.",
+        "Details compromises of critical infrastructure and federal agencies."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c4d1c78129db",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
+      "source": "TechCrunch",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Geothermal energy made significant strides and is positioned to impact the power grid by 2027.",
+      "tldr": [
+        "Geothermal power achieved major advancements over the past year.",
+        "The sector is set up to begin reshaping the power grid in 2027."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "3dfcfe52c967",
       "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
@@ -89,8 +187,9 @@
         "startups-tech"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Snapchat agrees to teen safety settlements introducing daily time limits and feed controls.",
@@ -98,7 +197,14 @@
         "Snapchat implements a 90-minute daily teen limit.",
         "Includes nighttime restrictions and algorithmic feed controls."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "e2dd71b0bdfb",
@@ -140,27 +246,22 @@
       "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
-        "3 sources",
+        "2 sources",
         "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "The Hacker News",
-          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-        },
-        {
-          "source": "CNBC Top News",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        }
       ],
       "whyItMatters": "The FBI is investigating a major cyberattack and code theft targeting Google's Gemini AI models.",
       "tldr": [
         "FBI investigates cyberattack against Google.",
         "Hackers stole code from two recently released Gemini AI models."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        }
+      ]
     },
     {
       "id": "cefe7bf109d6",
@@ -471,78 +572,6 @@
       "tldr": [
         "Steve Jurvetson and Maryanna Saenko generated huge returns via SpaceX.",
         "New investors are eager to join Future Ventures."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0c5099981d85",
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-29T18:10:01.000Z",
-      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
-      "excerpt": "Egg drop competitions are a staple of physics classes . Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height. It's not an easy feat; most of the dropped eggs break.\n\nFuture competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China. According to a new paper published in the journal Advanced Functional Materials, soaking the hydrogel into an ordinary sponge protected an egg dropped from an impressive height of 13 meters (nearly 42 feet). Check it out:\n\nCredit: Zhuoyuan Lin et al., 2026\n\nCredit: Zhuoyuan Lin et al., 2026\n\nFrom a physics standpoint, hydrogel is a non-Newtonian fluid, in this case of the shear-thickening variety . Ketchup, for instance, is also a shear-thickening non-Newtonian fluid, which is one reason smacking the bottom of the bottle doesn’t make the ketchup come out any faster—the application of force increases its viscosity. By contrast, non-drip paint exhibits a “shear-thinning” effect, brushing on easily but becoming more viscous once it’s on the wall. A 2023 study on oobleck (a popular water-and-corn starch mixture used in science demonstrations) found that the friction between particles was critical to the liquid-to-solid transition, identifying a tipping point when the friction reached a certain level and the viscosity abruptly increased.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A hydrogel-soaked sponge successfully protects eggs from a 13-meter drop.",
-      "tldr": [
-        "Tests show eggs surviving a 13-meter fall.",
-        "Protection relies on a sponge soaked in hydrogel."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "82d1f36800bd",
-      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T16:30:00.000Z",
-      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through…",
-      "excerpt": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2 , have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy . Other colors are also on sale for $10 more at Amazon , Best Buy , and Target , matching their Black Friday price.\n\nBeats Powerbeats Pro 2\n\n$249 $179.95 at Amazon\n\n$249 $169.99 at Best Buy\n\n$249.99 $179.99 at Target\n\nUnlike most wireless earbuds, the Powerbeats Pro 2 can pull double duty as a fitness tracker of sorts. Their built-in heart rate sensors let you monitor your heart rate using apps like Peloton, Runna, Open, and Nike Run Club, while Apple Fitness Plus subscribers can also track estimated calories burned. Apple’s latest AirPods Pro offer similar functionality, but the Beats are more platform-agnostic, with support for quick pairing and customizable controls on Android as well as Apple-specific perks like hands-free Siri, Find My support, and automatic device switching.\n\nThe earbuds are comfortable and secure, too. In her review, my colleague Victoria Song found their flexible ear hooks comfortable even when wearing glasses, and the buds stayed put during runs and burpees alike. They also come with five ear tip sizes, offer IPX4 sweat and water resistance, and feature physical controls that are easy to operate with sweaty hands.\n\nAs for sound, the Pro 2 deliver thumping bass, and Song credited the earbuds (and Kendrick Lamar) with helping her hit personal weight-lifting records. Their effective noise cancellation…",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Beats Powerbeats Pro 2 drop to a new low price with an $80 discount.",
-      "tldr": [
-        "Beats Powerbeats Pro 2 hit a new low price.",
-        "Discount offers $80 off popular fitness earbuds."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "41573f55bd7d",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T16:17:00.000Z",
-      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over…",
-      "excerpt": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Nuclear startups upscale small modular reactors to test cost advantages.",
-      "tldr": [
-        "Nuclear startups are supersizing small modular reactors.",
-        "Cost advantages over traditional approaches remain uncertain."
       ],
       "aiEnriched": true
     }

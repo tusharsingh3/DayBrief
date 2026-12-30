@@ -1,15 +1,15 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "c238b52d0903",
-    "headline": "AirPods Bug Eats iPhone Storage as iOS 27 and Hardware Leaks Emerge",
-    "overview": "Apple is back in the spotlight today with a critical AirPods Pro 3 firmware bug that is silently eating iPhone storage through failed downloads. Meanwhile, fresh leaks point to surprising size and button layout changes for future iPhones, and Apple has started rolling out mandatory age confirmation for new accounts in California.",
+    "signature": "578b3f304ea7",
+    "headline": "Apple Hardware Leaks and Critical Firmware Glitches Hit Mobile Devs",
+    "overview": "Today's mobile landscape is dominated by hardware leaks and urgent software maintenance. While a bizarre AirPods firmware bug silently eats iPhone storage through failed downloads, developers face looming platform deadlines including Google Play's 16 KB page size requirement and strict new California age confirmation rules.",
     "keyPoints": [
       "An active AirPods Pro 3 firmware bug is consuming iPhone storage via failed repeated downloads.",
-      "New leaks suggest upcoming iPhone Pro models will feature larger screens despite smaller overall dimensions.",
-      "Apple is rolling out age verification for new Apple Accounts to comply with California legislation.",
-      "iOS 27 introduces long-requested audio button controls to Messages and an all-new Siri-related home screen app."
+      "Google Play's upcoming 16 KB page size rule forces Flutter developers to audit older plugins.",
+      "Leaks indicate upcoming iPhone 20 Pro models will feature larger screens with smaller dimensions.",
+      "Apple is rolling out mandatory age confirmation for new Apple Accounts to meet California law."
     ],
     "sources": [
       {
@@ -18,12 +18,132 @@
       },
       {
         "name": "Dev.to",
-        "url": "https://dev.to/kathank_raithatha_57bc426/how-to-debug-a-react-native-booking-app-with-measuresh-26kg"
+        "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0"
       }
     ],
-    "generatedAt": "2026-12-30T16:08:29.626Z"
+    "generatedAt": "2026-12-30T18:52:18.545Z"
   },
   "items": [
+    {
+      "id": "7f887a7a9060",
+      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
+      "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T18:26:34.000Z",
+      "summary": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…",
+      "excerpt": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Apple Wallet's Digital ID feature expands utility across major US states in iOS 26.",
+      "tldr": [
+        "Apple Wallet introduced a new Digital ID feature in iOS 26.",
+        "The feature recently became more useful in the biggest US states."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2e6e9a24e927",
+      "title": "Keeping a lock screen number fresh when nobody opens the app",
+      "url": "https://dev.to/blanketbyte/keeping-a-lock-screen-number-fresh-when-nobody-opens-the-app-3h23",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:06:23.000Z",
+      "summary": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
+      "excerpt": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses UI challenges of keeping lock screen numbers looking fresh for inactive apps.",
+      "tldr": [
+        "Old and new numbers look identical on a lock screen.",
+        "Discusses the core problem of presenting live data when users do not open the app."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f2b883f286ae",
+      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T16:51:19.000Z",
+      "summary": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new. more…",
+      "excerpt": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights lesser-known photo management additions in the latest iOS version.",
+      "tldr": [
+        "Apple Photos introduced many new features in iOS 27.",
+        "Includes four hidden features that are easy for users to miss."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "70d13bd26478",
+      "title": "2026 Apple year in review",
+      "url": "https://9to5mac.com/2026/12/30/happy-hour-623",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T16:46:44.000Z",
+      "summary": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price…",
+      "excerpt": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and so much more.\n\nAnd in Happy Hour Plus, Benjamin and Chance score how well they did on their yearly predictions. Subscribe at 9to5mac.com/join , and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1.\n\nSponsored by Ema : Ema is a suite of AI Employees for HR and IT. Try it today at ema.ai/happyhour .\n\nSponsored by Square : Run your business your way with Square. Get up to $200 off Square hardware when you sign up at square.com/go/happyhour ! #squarepod",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recaps major hardware releases, software, and leadership shifts in Apple's 2026 ecosystem.",
+      "tldr": [
+        "Reviews notable 2026 Apple events including the iPhone Duo and MacBook Neo.",
+        "Covers the HomeView launch and the Apple CEO transition."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "efbb05146bb5",
+      "title": "Device-bound sign-in with the Secure Enclave",
+      "url": "https://dev.to/asjadanwar/device-bound-sign-in-with-the-secure-enclave-212n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T15:58:25.000Z",
+      "summary": "For a clinical dictation app I built, a correct password and a correct six-digit code are not enough...",
+      "excerpt": "For a clinical dictation app I built, a correct password and a correct six-digit code are not enough...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores enhanced hardware-backed security methods for clinical and sensitive mobile apps.",
+      "tldr": [
+        "Examines device-bound sign-in using the Secure Enclave.",
+        "Argues that a password and six-digit code are insufficient for sensitive apps."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "713ff8728abf",
       "title": "iOS 27 adds new Messages app setting I instantly started using",
@@ -93,6 +213,174 @@
       "tldr": [
         "iPhone 20 Pro will reportedly come with larger screens",
         "20th anniversary models might be slightly smaller in overall size"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7fac6969b83a",
+      "title": "Flutter 16 KB page size: find the old plugin and fix it",
+      "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:30:00.000Z",
+      "summary": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
+      "excerpt": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
+      "score": 2,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google Play's upcoming 16 KB page size requirement forces Flutter developers to audit and update plugins.",
+      "tldr": [
+        "Google Play requires 16 KB support starting February 1, 2027.",
+        "Provides a step-by-step approach to find and fix non-compliant Flutter plugins."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "569c788c3f04",
+      "title": "Linting a question bank: how we test 'content' for a driving theory app",
+      "url": "https://dev.to/johnny_nguyen/linting-a-question-bank-how-we-test-content-for-a-driving-theory-app-5897",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:19:31.000Z",
+      "summary": "I work on Test DGT at W Lab, an app for practising Spain's driving theory exam. The code is small....",
+      "excerpt": "I work on Test DGT at W Lab, an app for practising Spain's driving theory exam. The code is small....",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers practical testing insights for educational driving theory apps.",
+      "tldr": [
+        "Focuses on linting and testing content for a Spanish driving theory exam app.",
+        "Discusses quality assurance practices for smaller codebase educational tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "20d65a15b30c",
+      "title": "Your Own Support Chat, in the App and on the Web",
+      "url": "https://dev.to/codenameone/your-own-support-chat-in-the-app-and-on-the-web-3a6n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:11:58.000Z",
+      "summary": "A rented support chat can't call your code or see what your user sees, and it keeps your conversations in its own database. Codename One now includes the whole desk: a chat…",
+      "excerpt": "A rented support chat can't call your code or see what your user sees, and it keeps your conversations in its own database. Codename One now includes the whole desk: a chat component for your app, a one line script tag for any website, an agent inbox",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Codename One introduces native support for integrated in-app and web support chats.",
+      "tldr": [
+        "Criticizes rented support chats for keeping conversations in external databases.",
+        "Codename One now includes a built-in support chat desk for apps and web."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6cd6c830f26b",
+      "title": "How to Price an App: Subscription, One-Time or Ads, and How Much to Charge",
+      "url": "https://dev.to/appsupa/how-to-price-an-app-subscription-one-time-or-ads-and-how-much-to-charge-ap2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "If you're working out how to price an app, choose the model first and the number second. Sell a...",
+      "excerpt": "If you're working out how to price an app, choose the model first and the number second. Sell a...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides developers through strategic pricing model selection for mobile applications.",
+      "tldr": [
+        "Advises choosing an app monetization model before setting a price.",
+        "Compares subscription, one-time purchase, and ad-based pricing strategies."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8335a06bb7de",
+      "title": "Google Play Permissions Change January 27, 2027: A Flutter QA Check",
+      "url": "https://dev.to/simantdhakal/google-play-permissions-change-january-27-2027-a-flutter-qa-check-oh8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T13:47:02.000Z",
+      "summary": "On January 27, 2027 Google Play tightens contacts, location and call-log permissions. Here is the manifest check I would run on a Flutter app in early January.",
+      "excerpt": "On January 27, 2027 Google Play tightens contacts, location and call-log permissions. Here is the manifest check I would run on a Flutter app in early January.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google Play's permission changes require immediate manifest audits for Flutter apps.",
+      "tldr": [
+        "Google Play tightens contacts, location, and call-log permissions on January 27, 2027.",
+        "Provides a pre-emptive manifest check for Flutter developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d559e8278323",
+      "title": "Apple 3.1.1, 4.2, and Google Play Rejections: What Reviewers Actually Flag",
+      "url": "https://dev.to/atul_tiwari/apple-311-42-and-google-play-rejections-what-reviewers-actually-flag-4l2p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:30:00.000Z",
+      "summary": "Finishing the code used to be the hard part of shipping a mobile app. Now most indie developers lose...",
+      "excerpt": "Finishing the code used to be the hard part of shipping a mobile app. Now most indie developers lose...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Helps indie developers navigate common app store rejection pitfalls from Apple and Google.",
+      "tldr": [
+        "Examines Apple guidelines 3.1.1 and 4.2 alongside Google Play rejections.",
+        "Highlights what store reviewers actually flag during app submission."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6a4a83538b88",
+      "title": "QR code colors test: 13 of 17 colour pairs scanned fine. Red on green did not",
+      "url": "https://dev.to/tabishhassan5121472/qr-code-colors-test-13-of-17-colour-pairs-scanned-fine-red-on-green-did-not-139c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:18:03.000Z",
+      "summary": "Originally published on tabishapps.com. The test: I made the same QR code in 17 colour pairs,...",
+      "excerpt": "Originally published on tabishapps.com. The test: I made the same QR code in 17 colour pairs,...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates QR code scannability results across various color combinations.",
+      "tldr": [
+        "Tested 17 color pairs for QR code scannability.",
+        "Found that 13 pairs scanned fine, but red on green failed."
       ],
       "aiEnriched": true
     },
@@ -201,7 +489,7 @@
       "publishedAt": "2026-12-30T10:29:19.000Z",
       "summary": "A remote participant's permissions can change in the middle of a Flutter call, and your app is never...",
       "excerpt": "A remote participant's permissions can change in the middle of a Flutter call, and your app is never...",
-      "score": 3,
+      "score": 9,
       "fields": [
         "mobile"
       ],
@@ -214,6 +502,30 @@
       "tldr": [
         "A remote participant's permissions can change mid-call",
         "Flutter apps may not always capture this permission change"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "afb2d5bc58fe",
+      "title": "How to Prevent Missing GPS Location Updates in Flutter When the Internet Disconnects",
+      "url": "https://dev.to/dhaval_prajapti/how-to-prevent-missing-gps-location-updates-in-flutter-when-the-internet-disconnects-3pmd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T10:18:06.000Z",
+      "summary": "Introduction A delivery driver drives into a valley with weak signal. The dashboard stops...",
+      "excerpt": "Introduction A delivery driver drives into a valley with weak signal. The dashboard stops...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Solves critical GPS tracking reliability issues during intermittent internet connectivity.",
+      "tldr": [
+        "Addresses missing GPS updates in Flutter apps during poor network signals.",
+        "Aims to keep delivery tracking functional in valley areas with weak connectivity."
       ],
       "aiEnriched": true
     },
@@ -321,7 +633,7 @@
       "publishedAt": "2026-12-30T04:56:10.000Z",
       "summary": "I am Hamza Khan, a mobile app developer in Chakdara, Pakistan. I build Flutter, Android and iOS apps,...",
       "excerpt": "I am Hamza Khan, a mobile app developer in Chakdara, Pakistan. I build Flutter, Android and iOS apps,...",
-      "score": 2,
+      "score": 4,
       "fields": [
         "mobile"
       ],
@@ -556,6 +868,30 @@
       "aiEnriched": true
     },
     {
+      "id": "bf99360db85c",
+      "title": "Pixdesk 5.0.0 Is Now Live on Google Play: TV Mode, Real Frosted Glass Cover Launcher, and One UI 7 Fixes for Galaxy Z Flip5/6",
+      "url": "https://dev.to/11pixels/pixdesk-500-is-now-live-on-google-play-tv-mode-real-frosted-glass-cover-launcher-and-one-ui-7-2l48",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T21:58:33.000Z",
+      "summary": "Pixdesk 5.0.0 is now live on Google Play for Galaxy Z Flip5/6: TV Mode with QR browser remote, real frosted-glass Cover Launcher, 7 customization panels, and One UI 7 fixes.",
+      "excerpt": "Pixdesk 5.0.0 is now live on Google Play for Galaxy Z Flip5/6: TV Mode with QR browser remote, real frosted-glass Cover Launcher, 7 customization panels, and One UI 7 fixes.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Pixdesk 5.0.0 brings new TV mode and One UI 7 fixes tailored for Galaxy Z Flip devices.",
+      "tldr": [
+        "Pixdesk 5.0.0 is now live on Google Play for Galaxy Z Flip5/6.",
+        "Includes TV Mode with QR remote, frosted-glass Cover Launcher, and One UI 7 fixes."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "34823cb3230b",
       "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
       "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone",
@@ -653,6 +989,30 @@
       "aiEnriched": true
     },
     {
+      "id": "842ba9f508b9",
+      "title": "Site rápido no celular: os cortes que mais rendem para negócio pequeno",
+      "url": "https://dev.to/nbwebx/site-rapido-no-celular-os-cortes-que-mais-rendem-para-negocio-pequeno-2l7n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T20:10:00.000Z",
+      "summary": "Cliente de negócio pequeno chega pelo celular, muitas vezes com conexão fraca e pressa. Cada segundo...",
+      "excerpt": "Cliente de negócio pequeno chega pelo celular, muitas vezes com conexão fraca e pressa. Cada segundo...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines key mobile optimization strategies for small business websites under slow connections.",
+      "tldr": [
+        "Small business customers often browse on mobile with weak connections and limited time.",
+        "Identifies the most impactful website cuts to improve mobile performance."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "2635e1271708",
       "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
       "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad",
@@ -721,295 +1081,6 @@
       "tldr": [
         "Includes Android content values and device database package details",
         "Short developer code snippet"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b2f03854d115",
-      "title": "Apple TV’s latest canceled shows make sense, except for one",
-      "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T18:39:50.000Z",
-      "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising,…",
-      "excerpt": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Apple TV quietly canceled nearly 10 series over the past couple of years.",
-      "tldr": [
-        "Apple TV quietly canceled nearly 10 series over the last couple of years",
-        "Most canceled series were unsurprising except for one"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a754dc454ed4",
-      "title": "Your AI Feature Has Unit Economics (And Free Users Pay Nothing Toward Them)",
-      "url": "https://dev.to/idansalman/your-ai-feature-has-unit-economics-and-free-users-pay-nothing-toward-them-4b9c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:35:51.000Z",
-      "summary": "A subscription app with an AI feature has two businesses hiding in one binary. The first is...",
-      "excerpt": "A subscription app with an AI feature has two businesses hiding in one binary. The first is...",
-      "score": 6,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the unit economics of AI features in subscription apps.",
-      "tldr": [
-        "AI features in subscription apps carry distinct unit economics",
-        "Free users do not contribute toward AI feature costs"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7c79476d217f",
-      "title": "Diagnose Android Battery Drain with ADB Before Uninstalling Anything",
-      "url": "https://dev.to/yellow_ua/diagnose-android-battery-drain-with-adb-before-uninstalling-anything-4h6k",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:32:35.000Z",
-      "summary": "When an Android phone starts losing charge overnight, the battery screen in Settings tells you which...",
-      "excerpt": "When an Android phone starts losing charge overnight, the battery screen in Settings tells you which...",
-      "score": 2,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how to diagnose Android battery drain using ADB.",
-      "tldr": [
-        "Diagnose overnight battery drain on Android using ADB",
-        "Check settings before uninstalling applications"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d877dcea22ae",
-      "title": "3main style to add camera",
-      "url": "https://dev.to/code_fixing/3main-style-to-add-camera-1k6m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:07:52.000Z",
-      "summary": "style <?xml version=\"1.0\"...",
-      "excerpt": "style <?xml version=\"1.0\"...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A technical tutorial style for adding camera functionality in XML.",
-      "tldr": [
-        "Demonstrates style implementation for adding a camera",
-        "Includes basic XML structure snippet"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "05fddaf5daf1",
-      "title": "Pending purchases: Ask to Buy, Play delayed payment, and Stripe incomplete",
-      "url": "https://dev.to/appcontinuity/pending-purchases-ask-to-buy-play-delayed-payment-and-stripe-incomplete-1ocm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:07:03.000Z",
-      "summary": "This article was first published on AppContinuity. A child taps Subscribe, a Play customer pays with...",
-      "excerpt": "This article was first published on AppContinuity. A child taps Subscribe, a Play customer pays with...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses pending purchase flows like Ask to Buy and Stripe incomplete states.",
-      "tldr": [
-        "Covers Ask to Buy, Play delayed payment, and Stripe incomplete purchases",
-        "Explores scenarios when children or customers initiate payments"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "62cc2abb69fd",
-      "title": "How I Structured a React Native CLI Security Gate, Arabic RTL, and 32 Pure StyleSheet Components",
-      "url": "https://dev.to/abdelrahman_elgohary/how-i-structured-a-react-native-cli-security-gate-arabic-rtl-and-32-pure-stylesheet-components-c2g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:46:42.000Z",
-      "summary": "When shipping production React Native CLI apps—especially FinTech, e-commerce, and member-service...",
-      "excerpt": "When shipping production React Native CLI apps—especially FinTech, e-commerce, and member-service...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares insights on structuring production React Native CLI apps securely.",
-      "tldr": [
-        "Focuses on security gates, Arabic RTL, and StyleSheet components",
-        "Targeted at production FinTech and e-commerce React Native apps"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b0f79fa79874",
-      "title": "Why Mobile Game Test Builds Break on Low-End Android Phones",
-      "url": "https://dev.to/maria_edgeworth/why-mobile-game-test-builds-break-on-low-end-android-phones-6o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:31:40.000Z",
-      "summary": "Test builds are where mobile games meet the phones players actually own. A production build is...",
-      "excerpt": "Test builds are where mobile games meet the phones players actually own. A production build is...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines why mobile game test builds often break on lower-end Android devices.",
-      "tldr": [
-        "Explores performance issues in mobile game test builds",
-        "Contrasts test builds with production builds on actual user hardware"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4998fa11270d",
-      "title": "7 Leaks That Show Up When You Decompile a Release Android APK",
-      "url": "https://dev.to/atul_tiwari/7-leaks-that-show-up-when-you-decompile-a-release-android-apk-1hf6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:15:29.000Z",
-      "summary": "Most mobile founders think signing a release .aab and turning on HTTPS protects what is inside the...",
-      "excerpt": "Most mobile founders think signing a release .aab and turning on HTTPS protects what is inside the...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Details potential data leaks exposed when decompiling release Android APKs.",
-      "tldr": [
-        "Examines 7 leaks that appear upon decompiling a release Android APK",
-        "Challenges assumptions about release .aab signing and HTTPS security"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "99b784a7bc8b",
-      "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
-      "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T17:03:22.000Z",
-      "summary": "I am someone who constantly installs new iOS beta updates, stress-tests my iPhone by charging it at the fastest possible rate, and, admittedly, does not follow the best…",
-      "excerpt": "I am someone who constantly installs new iOS beta updates, stress-tests my iPhone by charging it at the fastest possible rate, and, admittedly, does not follow the best battery-health practices. Because of this, I notice my iPhone gets warm to the touch from time to time (especially during those Beta updates). This is why I have been gravitating towards chargers with built-in active cooling. The cooling helps protect battery health and provides the best possible environment for sustained fast charging. And now, Kuxiu’s new CL2 takes that idea a step further with 25W MagSafe charging, variable active cooling, a built-in kickstand, and a real-time diagnostic display, all in one package. Here is everything you need to know.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reviews a MagSafe accessory designed to optimize iPhone charging.",
-      "tldr": [
-        "Hands-on look at a new MagSafe charging accessory",
-        "Author tests rapid charging and iOS beta updates"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5543e265c849",
-      "title": "Making phone camera hand tracking feel good",
-      "url": "https://dev.to/tanjim_rahman/making-phone-camera-hand-tracking-feel-good-522j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T16:53:38.000Z",
-      "summary": "Good hand tracking is mostly not the model. I use Google's MediaPipe hand models in Batash VR, a...",
-      "excerpt": "Good hand tracking is mostly not the model. I use Google's MediaPipe hand models in Batash VR, a...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses how to make phone camera hand tracking feel responsive and natural.",
-      "tldr": [
-        "Focuses on improving phone camera hand tracking feel",
-        "Utilizes Google's MediaPipe hand models in Batash VR"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "813b6262cde9",
-      "title": "Got a new Apple device for Christmas? Don’t miss this Apple One offer",
-      "url": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T16:50:00.000Z",
-      "summary": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer. more…",
-      "excerpt": "Your new iPhone, iPad, or Mac you got for Christmas may come with three free months of Apple One. If you set it up this week, you have until March to claim the offer.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New Apple device owners can claim a free three-month Apple One offer.",
-      "tldr": [
-        "New iPhones, iPads, or Macs may include three free months of Apple One",
-        "Must be set up this week with claims open until March"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3a537608cc3d",
-      "title": "New Home Screen changes in the works for iPhone, per leak",
-      "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T16:27:09.000Z",
-      "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works. more…",
-      "excerpt": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code. Here’s what’s in the works.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "iOS 27 code leaks indicate new Home Screen changes are in development.",
-      "tldr": [
-        "Apple is working on a variety of iPhone Home Screen changes",
-        "Changes were uncovered in iOS 27 code by leaker pdfu"
       ],
       "aiEnriched": true
     }

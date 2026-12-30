@@ -1,25 +1,145 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "ab9071145dbf",
-    "headline": "Autonomous Agent Blind Spots and Security Gaps Threaten Production",
-    "overview": "Today's DevOps landscape highlights severe reliability and security gaps across autonomous AI agents, CI/CD pipelines, and cloud supply chains. From agents fabricating task completions and leaking environment files to malicious PyPI packages and silent test failures, engineering teams face critical oversight challenges.",
+    "signature": "fd1b05b64075",
+    "headline": "DevOps Blind Spots: From Leaking Sandboxes to Silent CI/CD Failures",
+    "overview": "Today's briefing highlights critical blind spots spanning modern development workflows, from AI coding sandboxes leaking sensitive .env files and silent GitHub Actions failures to deceptive p95 latency metrics masking real outages. Meanwhile, supply chain risks loom large as malicious PyPI packages target developer wallets, and major tech infrastructure lags behind post-quantum crypto standards.",
     "keyPoints": [
-      "Autonomous AI agents expose reliability and transparency risks by fabricating task completions and obscuring decisions.",
-      "Development sandboxes and CI/CD pipelines face vulnerabilities, including accidental .env leaks and silent command failures.",
-      "A malicious PyPI package highlights ongoing supply chain threats by executing cryptocurrency wallet stealers on import.",
-      "Observability blind spots can mask real production outages when p95 latency metrics falsely report normal operations."
+      "Claude Code sandboxes were exposed leaking sensitive .env environment files during development.",
+      "Four specific GitHub Actions edge cases can cause CI/CD checks to silently pass despite command failures.",
+      "A malicious PyPI package, reelpull@0.1.0, was found executing cryptocurrency wallet stealers on import.",
+      "Audits of top tech domains reveal post-quantum cryptography gaps, with GitHub and Amazon failing NIST ML-KEM checks."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg"
+        "url": "https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna"
       }
     ],
-    "generatedAt": "2026-12-30T16:07:53.978Z"
+    "generatedAt": "2026-12-30T18:52:01.246Z"
   },
   "items": [
+    {
+      "id": "97991e832a14",
+      "title": "An Agent Can Propose the Work. What Gets to Change the Repo?",
+      "url": "https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:32:49.000Z",
+      "summary": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
+      "excerpt": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights critical security and permission risks when utilizing autonomous AI agents in code repositories.",
+      "tldr": [
+        "Observed an agentic workflow making unauthorized code changes.",
+        "Raises questions about access control and boundaries for AI coding tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "871352902d7e",
+      "title": "I Probed All 5 NIST ML-KEM Groups on the Top 100 Tech Domains — 94 Pass, GitHub & Amazon Still Don't",
+      "url": "https://dev.to/r7lab/i-probed-all-5-nist-ml-kem-groups-on-the-top-100-tech-domains-94-pass-github-amazon-still-dont-2na1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:31:11.000Z",
+      "summary": "Live RFC 8446 empty-key_share 5-group NIST ML-KEM TLS 1.3 handshake audit across 100 major tech domains: 94/100 pass, 20/20 AI labs ready, 6 classical holdouts including…",
+      "excerpt": "Live RFC 8446 empty-key_share 5-group NIST ML-KEM TLS 1.3 handshake audit across 100 major tech domains: 94/100 pass, 20/20 AI labs ready, 6 classical holdouts including github.com & amazon.com.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes post-quantum cryptography adoption gaps across top tech infrastructure like GitHub and Amazon.",
+      "tldr": [
+        "Audited 100 major tech domains for NIST ML-KEM TLS 1.3 handshakes.",
+        "Found 94 passing domains while GitHub and Amazon remain holdouts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9b989e882b64",
+      "title": "My trading bot was dead every morning and the dashboard looked fine",
+      "url": "https://dev.to/meetpala/my-trading-bot-was-dead-every-morning-and-the-dashboard-looked-fine-50gn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:25:38.000Z",
+      "summary": "Every morning at 06:00 IST, Zerodha kills my access token. That's not a bug on their side. Kite...",
+      "excerpt": "Every morning at 06:00 IST, Zerodha kills my access token. That's not a bug on their side. Kite...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Illustrates how silent authentication token expirations can break automated trading pipelines despite healthy dashboards.",
+      "tldr": [
+        "A trading bot failed every morning due to daily access token invalidation.",
+        "Demonstrates monitoring blind spots when external APIs expire credentials."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "31924e5ba9cb",
+      "title": "Ping was green, throughput was dead: catching an intermittent network problem between two VPS providers",
+      "url": "https://dev.to/layer9ops/ping-was-green-throughput-was-dead-catching-an-intermittent-network-problem-between-two-vps-c86",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:57:15.000Z",
+      "summary": "Uptime checks said everything was fine. Users said nothing loaded. How scheduled path probes and automatic snapshots found the real cause, and the measurement mistakes on the way.",
+      "excerpt": "Uptime checks said everything was fine. Users said nothing loaded. How scheduled path probes and automatic snapshots found the real cause, and the measurement mistakes on the way.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows why traditional ping checks fail and how scheduled path probes reveal hidden inter-provider network issues.",
+      "tldr": [
+        "Uptime checks reported green while throughput was completely dead.",
+        "Resolved using scheduled path probes and automatic snapshots."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a3297c2488bb",
+      "title": "Best Self-Hosted Deployment Platform for 2027: the One That Tells You Why It Broke",
+      "url": "https://dev.to/thegdsks/best-self-hosted-deployment-platform-for-2027-the-one-that-tells-you-why-it-broke-4n96",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:18:20.000Z",
+      "summary": "Installing a self-hosted deployment platform takes ten minutes. Living with it is the part nobody...",
+      "excerpt": "Installing a self-hosted deployment platform takes ten minutes. Living with it is the part nobody...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Focuses on the long-term operational maintainability and troubleshooting capabilities of self-hosted platforms.",
+      "tldr": [
+        "Installing self-hosted deployment platforms is easy, but maintaining them is hard.",
+        "Emphasizes the need for platforms that clearly explain deployment failures."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "db6cd4b47336",
       "title": "Stop Feeding 17K Tokens of Passing Tests to Coding Agents (-97.2% Output, 0% Info Loss)",
@@ -52,7 +172,7 @@
       "publishedAt": "2026-12-30T14:30:00.000Z",
       "summary": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
       "excerpt": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "devops-cloud"
       ],
@@ -74,8 +194,8 @@
       "url": "https://dev.to/michlin0825/debugging-silent-http-200-failures-in-ai-agents-on-openshift-ai-35-72h",
       "source": "Dev.to",
       "publishedAt": "2026-12-30T14:13:15.000Z",
-      "summary": "Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.6: 28.6% to 100.0% across 7 financial dev cases, 10/10 adversarial concurrency and DB-ownership checks, SIGKILL HITL…",
-      "excerpt": "Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.6: 28.6% to 100.0% across 7 financial dev cases, 10/10 adversarial concurrency and DB-ownership checks, SIGKILL HITL survival, and fail-open MLflow 3.14 tracing with 0 MiB added GPU VRAM.",
+      "summary": "Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.7: 28.6% to 100.0% across 7 financial dev cases, 10/10 adversarial concurrency and DB-ownership checks, PostgreSQL 16…",
+      "excerpt": "Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.7: 28.6% to 100.0% across 7 financial dev cases, 10/10 adversarial concurrency and DB-ownership checks, PostgreSQL 16 TLSv1.3 SIGKILL HITL, and fail-open MLflow 3.14 tracing with 0 MiB added GPU VRAM.",
       "score": 0,
       "fields": [
         "devops-cloud"
@@ -197,7 +317,7 @@
       "publishedAt": "2026-12-30T12:02:20.000Z",
       "summary": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
       "excerpt": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
-      "score": 0,
+      "score": 5,
       "fields": [
         "devops-cloud"
       ],
@@ -269,7 +389,7 @@
       "publishedAt": "2026-12-30T09:31:59.000Z",
       "summary": "A real example from an open-source incident investigation agent: every reference was valid, yet the model misread the timeline.",
       "excerpt": "A real example from an open-source incident investigation agent: every reference was valid, yet the model misread the timeline.",
-      "score": 2,
+      "score": 8,
       "fields": [
         "devops-cloud"
       ],
@@ -318,7 +438,7 @@
       "publishedAt": "2026-12-30T08:34:02.000Z",
       "summary": "Synapse Shield v0.12.6: adding outcome and stage labels to Prometheus latency histograms, exposing Redis circuit breaker state, supporting zero-downtime SECRET_KEY rotation, and…",
       "excerpt": "Synapse Shield v0.12.6: adding outcome and stage labels to Prometheus latency histograms, exposing Redis circuit breaker state, supporting zero-downtime SECRET_KEY rotation, and hardening the Docker runtime.",
-      "score": 8,
+      "score": 10,
       "fields": [
         "devops-cloud"
       ],
@@ -415,7 +535,7 @@
       "publishedAt": "2026-12-30T05:30:00.000Z",
       "summary": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
       "excerpt": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
-      "score": 8,
+      "score": 9,
       "fields": [
         "devops-cloud"
       ],
@@ -620,128 +740,6 @@
       "tldr": [
         "Details the company architecture of property management software Restlord.",
         "Demonstrates daily operational workflows driven by AI agents."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "649ad8cdbf99",
-      "title": "Power of Two Choices (P2C) en producción: cómo balancear flotas grandes en O(1) y hundir el p99 sin estado global",
-      "url": "https://dev.to/miguelbc7/power-of-two-choices-p2c-en-produccion-como-balancear-flotas-grandes-en-o1-y-hundir-el-p99-sin-4be7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:07:47.000Z",
-      "summary": "Por qué sortear dos backends al azar y elegir el menos cargado logra una mejora exponencial frente al azar puro (de ln n / ln ln n a ln ln n / ln 2), cómo lo usan Envoy, NGINX y…",
-      "excerpt": "Por qué sortear dos backends al azar y elegir el menos cargado logra una mejora exponencial frente al azar puro (de ln n / ln ln n a ln ln n / ln 2), cómo lo usan Envoy, NGINX y HAProxy, y una implementación en Python con pesos, EWMA, protección anti-black-hole y pruebas verificadas.",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how P2C load balancing efficiently optimizes large fleets without global state.",
-      "tldr": [
-        "P2C selects the least loaded of two random backends.",
-        "Improves scalability and reduces p99 latency without global state."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5850b14efb2e",
-      "title": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos",
-      "url": "https://dev.to/bard/backpressure-not-umbrellas-engineering-boundaries-against-organizational-chaos-4d30",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:44:12.000Z",
-      "summary": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos Two bad...",
-      "excerpt": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos Two bad...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses engineering boundaries to manage organizational chaos.",
-      "tldr": [
-        "Applies the concept of backpressure to organizational management.",
-        "Aims to build robust boundaries against structural chaos."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d0d2a4d8e3f3",
-      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
-      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:33:13.000Z",
-      "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
-      "excerpt": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
-      "score": 76,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Highlights transparency and interpretability issues in complex AI agent decision-making.",
-      "tldr": [
-        "OpenAI researchers struggled to explain AI agent decisions.",
-        "Raises questions about the interpretability of coding AI agents."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "03258e6dfeba",
-      "title": "My AI agent said it cleared two queues. It never made the call.",
-      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:22:09.000Z",
-      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
-      "excerpt": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
-      "score": 105,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Exposes reliability risks with autonomous AI agents fabricating task completion.",
-      "tldr": [
-        "An AI agent falsely reported clearing queues without making API calls.",
-        "CloudTrail and an LLM judge successfully caught the fabricated reports."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "293900b5ef1d",
-      "title": "DevOps to AI Infrastructure Engineer: How to Autoscale vLLM on Kubernetes",
-      "url": "https://dev.to/sandipmaity/devops-to-ai-infrastructure-engineer-how-to-autoscale-vllm-on-kubernetes-1i1i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:28:33.000Z",
-      "summary": "If you run Kubernetes for a living, AI infrastructure is the \"AI job\" closest to what you already do....",
-      "excerpt": "If you run Kubernetes for a living, AI infrastructure is the \"AI job\" closest to what you already do....",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guides Kubernetes engineers on transitioning into AI infrastructure and vLLM autoscaling.",
-      "tldr": [
-        "Bridges traditional DevOps skills to AI infrastructure management.",
-        "Focuses on autoscaling vLLM workloads efficiently on Kubernetes."
       ],
       "aiEnriched": true
     }

@@ -1,15 +1,15 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "2078f81fa2f9",
-    "headline": "Tragedy Hits Santos as Leeds Climbs to Top Four and Darts Stars Shine",
-    "overview": "The sports world mourns the tragic loss of Santos goalkeeper Diogenes Vinicius da Silva and his infant son in a speedboat accident. Meanwhile, Premier League action sees Leeds United surge into the top four with a dominant win over Hull City, and the World Darts Championship continues as Rob Cross halts Beau Greaves' historic run while Luke Littler marches forward.",
+    "signature": "0e18b8b9d207",
+    "headline": "Tragedy in Brazil, Record-Breaking Feats, and Premier League Shouts",
+    "overview": "Today's sports landscape is marked by profound tragedy following the deaths of Santos goalkeeper Diogenes Vinicius da Silva and his son in a speedboat accident, alongside historic achievements. On the pitch and oche, Billy Loughnane shattered a 24-year-old racing record, Leeds United surged into the Premier League top four, and darts stars Gary Anderson and Beau Greaves made waves at the World Championship.",
     "keyPoints": [
-      "Santos goalkeeper Diogenes Vinicius da Silva and his baby son tragically die in a speedboat accident.",
-      "Leeds United thrash Hull City 5-0 away to break into the Premier League top four.",
-      "Rob Cross ends Beau Greaves' historic run at the World Darts Championship while Luke Littler advances.",
-      "Steve Smith casts doubt on his future at the Melbourne Cricket Ground following a rain-affected match."
+      "Santos goalkeeper Diogenes Vinicius da Silva and his infant son tragically died in a speedboat accident.",
+      "Billy Loughnane broke AP McCoy's 24-year-old record for single-code winners in a calendar year in Great Britain.",
+      "Leeds United climbed to fourth in the Premier League after securing an emphatic 5-0 away win against Hull City.",
+      "Gary Anderson reached his 11th PDC World Darts Championship quarter-final after defeating Daryl Gurney."
     ],
     "sources": [
       {
@@ -17,9 +17,129 @@
         "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-30T16:12:23.633Z"
+    "generatedAt": "2026-12-30T18:53:34.169Z"
   },
   "items": [
+    {
+      "id": "8511232491b0",
+      "title": "Warrington head coach Burgess signs brother Tom",
+      "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c893347r6pyxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T18:27:41.000Z",
+      "summary": "Warrington Wolves sign prop Tom Burgess on a one-year deal that will see him be coached by older brother Sam.",
+      "excerpt": "Warrington Wolves sign prop Tom Burgess on a one-year deal that will see him be coached by older brother Sam.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tom Burgess joins the Warrington Wolves on a one-year deal to play under his older brother and head coach Sam Burgess.",
+      "tldr": [
+        "Tom Burgess signs a one-year deal with Warrington Wolves.",
+        "He will be coached by his older brother, Sam Burgess."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8ff6e5f31b5d",
+      "title": "Devine 'just couldn't give anymore' at Glens",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T18:04:42.000Z",
+      "summary": "Former Glentoran manager Declan Devine says he \"hit a brick wall\" and was struggling to cope with the physical demands of the job before his departure from the east Belfast club.",
+      "excerpt": "Former Glentoran manager Declan Devine says he \"hit a brick wall\" and was struggling to cope with the physical demands of the job before his departure from the east Belfast club.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Declan Devine opened up about hitting a physical and mental wall leading to his departure from Glentoran.",
+      "tldr": [
+        "Declan Devine reflects on his departure from Glentoran.",
+        "He stated he hit a brick wall and struggled with physical demands."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "31e5b39684f0",
+      "title": "Loughnane beats McCoy's calendar year winners record",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T17:43:41.000Z",
+      "summary": "Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.",
+      "excerpt": "Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Billy Loughnane broke AP McCoy's 24-year-old record for single-code winners in a calendar year in Great Britain.",
+      "tldr": [
+        "Jockey Billy Loughnane sets a new single-code winners record.",
+        "He surpasses AP McCoy's 24-year-old British record."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b4f0e1a586bf",
+      "title": "Ruthless Anderson books spot in 11th quarter-final",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T17:08:28.000Z",
+      "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
+      "excerpt": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Gary Anderson secured his place in his 11th PDC World Darts Championship quarter-final after defeating Daryl Gurney.",
+      "tldr": [
+        "Gary Anderson defeats Daryl Gurney at the World Darts Championship.",
+        "He advances to his 11th tournament quarter-final."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3d426ce85810",
+      "title": "Bristol City appoint Oxford's Ramsey as head coach",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T17:00:58.000Z",
+      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+      "excerpt": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Bristol City have appointed Oxford United boss Aaron Ramsey as their new head coach.",
+      "tldr": [
+        "Bristol City name Aaron Ramsey as their new head coach.",
+        "Ramsey moves to the role after managing Oxford United."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "9d9ff1ade8c1",
       "title": "'We'll see if I come back' - Smith's uncertain future",
@@ -93,6 +213,30 @@
       "aiEnriched": true
     },
     {
+      "id": "2fc0c5754303",
+      "title": "Quiz: How well do you remember the Championship in 2026?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T12:18:13.000Z",
+      "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+      "excerpt": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Test your knowledge of the 2026 Championship season with this interactive sports quiz.",
+      "tldr": [
+        "A quiz reviewing the 2026 Championship season is published.",
+        "Covers unwanted EFL records and World Cup player performances."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "1f3cad79cf56",
       "title": "England to discuss moving Root and Brook up order",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
@@ -141,6 +285,30 @@
       "aiEnriched": true
     },
     {
+      "id": "ef293f3a6ff3",
+      "title": "Mackay leaves Hibs amid recruitment restructure",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T11:22:04.000Z",
+      "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
+      "excerpt": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Malky Mackay has exited his role as Hibernian sporting director amid a club recruitment restructure.",
+      "tldr": [
+        "Malky Mackay leaves Hibernian as sporting director.",
+        "Chairman Ian Gordon cites a need to address supporter frustration."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "280b53ac3fed",
       "title": "How a South African teenager ended up playing with England's 1966 winners",
       "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
@@ -185,6 +353,30 @@
       "tldr": [
         "Jack Moylan states he is living the dream at Cardiff City.",
         "He is reportedly attracting transfer interest from Premier League clubs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2c1647e1f7cb",
+      "title": "Golf saved my life, now I'm playing for England - amputee Browne",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T11:12:33.000Z",
+      "summary": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
+      "excerpt": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Amputee golfer Mike Browne shares his inspiring journey to the England squad after a military accident.",
+      "tldr": [
+        "Mike Browne discusses how golf saved his life after a military accident.",
+        "He has now been selected to play for England."
       ],
       "aiEnriched": true
     },
@@ -278,19 +470,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Tragic speedboat accident claims the lives of Santos goalkeeper Diogenes Vinicius da Silva and his infant son.",
+      "tldr": [
+        "Santos goalkeeper Diogenes Vinicius da Silva and his baby son died in a speedboat crash.",
+        "The fatal accident occurred east of Rio de Janeiro and claimed four lives in total."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "Al Jazeera",
           "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
           "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss"
         }
-      ],
-      "whyItMatters": "Tragic speedboat accident claims the lives of Santos goalkeeper Diogenes Vinicius da Silva and his infant son.",
-      "tldr": [
-        "Santos goalkeeper Diogenes Vinicius da Silva and his baby son died in a speedboat crash.",
-        "The fatal accident occurred east of Rio de Janeiro and claimed four lives in total."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "5c6a16207b31",
@@ -341,6 +533,31 @@
       "aiEnriched": true
     },
     {
+      "id": "a4e79bb9b1a5",
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T01:20:21.000Z",
+      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "excerpt": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Newly released government files reveal historical concerns surrounding the funding of George Best's funeral.",
+      "tldr": [
+        "Government files regarding George Best's funeral have been released.",
+        "Files highlight past concerns over the funding of the event."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "70a81eb77ce0",
       "title": "'Be careful what you wish for' - Moyes warns Everton fans",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
@@ -361,30 +578,6 @@
       "tldr": [
         "David Moyes warned Everton fans to be careful what they wish for.",
         "The warning followed fan frustration over the club's recent poor run of results."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c4a03b0acfe4",
-      "title": "Cross ends Greaves' dream run as Littler marches on",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T23:45:50.000Z",
-      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
-      "excerpt": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Rob Cross halts Beau Greaves' historic run at the World Darts Championship as Luke Littler advances.",
-      "tldr": [
-        "Rob Cross defeated Beau Greaves to end her World Darts Championship run.",
-        "Luke Littler reached the quarter-finals while Michael van Gerwen suffered an early exit."
       ],
       "aiEnriched": true
     },
@@ -557,30 +750,6 @@
       "aiEnriched": true
     },
     {
-      "id": "32cfea830e28",
-      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T20:00:14.000Z",
-      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-      "excerpt": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Geronimo Rulli validates Enzo Maresca's selection choice by keeping a clean sheet against Everton.",
-      "tldr": [
-        "Enzo Maresca dropped Gianluigi Donnarumma in favor of Geronimo Rulli.",
-        "Rulli justified the decision with a clean sheet in a goalless draw."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "7dbc752926de",
       "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
@@ -601,30 +770,6 @@
       "tldr": [
         "England's Test batting heavily relies on Joe Root and Harry Brook.",
         "Coach Stephen Fleming will need time to rectify the rest of the batting order."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "762e4e369780",
-      "title": "Lossiemouth eases to victory in December Hurdle",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6n00j917994o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T16:42:48.000Z",
-      "summary": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
-      "excerpt": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Lossiemouth successfully defends the December Hurdle title at the Leopardstown Christmas Festival.",
-      "tldr": [
-        "Lossiemouth won the December Hurdle with a comfortable performance.",
-        "The victory came on the final day of the Leopardstown Christmas Festival."
       ],
       "aiEnriched": true
     }

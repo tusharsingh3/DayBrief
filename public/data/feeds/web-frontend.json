@@ -1,25 +1,97 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "17700a58f423",
-    "headline": "Web & Frontend Brief: Client-Side Muscle and AI Agent Architecture",
-    "overview": "Developers are pushing heavy compute directly to the browser with zero-cost static exports, WebGPU, and WASM, while refining AI architectures. From zero-upload utility suites to handling tricky billing idempotency and MCP image servers, the engineering focus is shifting toward client-side independence and robust AI integration.",
+    "signature": "6401aa79071a",
+    "headline": "Zero-Cost Browser Tools & Rust-Powered 3D Assets Trend in Web Dev",
+    "overview": "Developers are pushing client-side boundaries today, leveraging Next.js static exports, WebGPU, and WASM to build robust, zero-dollar browser tools that run entirely offline. Meanwhile, backend and systems engineering highlights range from troubleshooting Nginx 504 timeouts to avoiding subtle idempotency traps when re-importing autonomous AI agents.",
     "keyPoints": [
-      "Developers are deploying massive suites of browser-local image and utility tools using Next.js static exports, WebGPU, and WASM for zero-cost, offline-first processing.",
-      "New architecture guides for 2027 emphasize starting React projects from scratch with proper compiler setups and specific AI agent rules.",
-      "Engineering teams share critical production bugs encountered while building Model Context Protocol (MCP) servers and managing agent billing idempotency.",
-      "Fresh perspectives explore the architecture of factual LLM chat apps and why standard chatbots tend to excessively agree with user prompts."
+      "Next.js static export combined with WebGPU and WASM enables powerful, offline-first image tools at zero hosting cost.",
+      "A zero-dependency Rust generator successfully streamlines the creation of modular 3D assets.",
+      "Developers exploring MCP servers and autonomous agents are uncovering critical edge cases in billing idempotency.",
+      "Troubleshooting Nginx 504 gateway errors demands looking past basic proxy timeout configuration adjustments."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0"
+        "url": "https://dev.to/ansujkm/how-i-built-43-browser-local-image-tools-at-0mo-nextjs-static-export-webgpuwasm-17hc"
       }
     ],
-    "generatedAt": "2026-12-30T16:06:01.294Z"
+    "generatedAt": "2026-12-30T18:51:27.169Z"
   },
   "items": [
+    {
+      "id": "c311bf33e069",
+      "title": "From a Smartphone to Google Gemini 4 Sprints: My 2026 Journey & 2027 Goals",
+      "url": "https://dev.to/saklain_khan_b775cd44ca3b/from-a-smartphone-to-google-gemini-4-sprints-my-2026-journey-2027-goals-5gk9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:45:46.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I don't own a...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I don't own a...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A personal reflection on AI tool usage and development goals for the coming years.",
+      "tldr": [
+        "Written as a submission for the DEV New Year Challenge focusing on 2027 goals.",
+        "Explores experiences using a smartphone alongside Google Gemini 4 sprints."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "56b70a564e6c",
+      "title": "Detecting design token drift in CI before a pull request merges",
+      "url": "https://dev.to/alexandersstudi/detecting-design-token-drift-in-ci-before-a-pull-request-merges-248",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:30:39.000Z",
+      "summary": "I was looking at a failed GitHub Actions run on Monday morning. A frontend developer had pushed a...",
+      "excerpt": "I was looking at a failed GitHub Actions run on Monday morning. A frontend developer had pushed a...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Catching design token drift early in CI prevents UI inconsistencies before code merges.",
+      "tldr": [
+        "Addresses failed GitHub Actions runs caused by frontend design changes.",
+        "Focuses on automated detection of design token drift during pull requests."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6451c3acbe94",
+      "title": "Fewer Bytes, Same Essence: Image Optimization with Cloudinary and Astro",
+      "url": "https://dev.to/ezequie1sc/fewer-bytes-same-essence-image-optimization-with-cloudinary-and-astro-23fk",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:22:04.000Z",
+      "summary": "What 40 images and 186 experimental samples taught me about visual fidelity, responsive delivery, and web performance with Cloudinary and Astro.",
+      "excerpt": "What 40 images and 186 experimental samples taught me about visual fidelity, responsive delivery, and web performance with Cloudinary and Astro.",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Optimizing images using Cloudinary and Astro improves web performance and visual fidelity.",
+      "tldr": [
+        "Evaluates performance insights gathered from 40 images and 186 experimental samples.",
+        "Demonstrates responsive delivery techniques for modern web applications."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "6cbb0434172a",
       "title": "What 670 Real Edge Audits Across 392 Live Websites Taught Me (Before Launching on Product Hunt)",
@@ -34,7 +106,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Edge auditing provides valuable pre-launch insights for website performance and conversion.",
+      "tldr": [
+        "Analyzed data across 670 real edge audits on 392 live websites.",
+        "Utilized a zero-login edge auditing tool for GEO and Conversion X-Ray checks."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "bc6f71c038ba",
@@ -44,61 +124,45 @@
       "publishedAt": "2026-12-30T15:34:22.000Z",
       "summary": "On a wallpaper site, the page can easily fight the picture. Put a pink sunset and a snowy night on...",
       "excerpt": "On a wallpaper site, the page can easily fight the picture. Put a pink sunset and a snowy night on...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Dynamic color extraction helps background interfaces complement featured images seamlessly.",
+      "tldr": [
+        "Solves visual clashes between web page styling and background images.",
+        "Extracted adaptive color schemes directly from picture content."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "b4ca4d52d505",
-      "title": "Post-quantum encryption for founders: what it is and what to do about your site (Part 1)",
-      "url": "https://dev.to/manthanbhatt/post-quantum-encryption-for-founders-what-it-is-and-what-to-do-about-your-site-part-1-5550",
+      "id": "ad6b5c6eec96",
+      "title": "How I Built a Zero-Dependency Rust glTF 2.0 (.glb) Generator for 60 Modular 3D Assets",
+      "url": "https://dev.to/ihyaabrar/how-i-built-a-zero-dependency-rust-gltf-20-glb-generator-for-60-modular-3d-assets-1bfe",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:31:21.000Z",
-      "summary": "Browsers already switched on post-quantum encryption. What it means for your product, why \"harvest now, decrypt later\" matters, and the short list...",
-      "excerpt": "Browsers already switched on post-quantum encryption. What it means for your product, why \"harvest now, decrypt later\" matters, and the short list...",
-      "score": 2,
+      "publishedAt": "2026-12-30T15:32:56.000Z",
+      "summary": "I needed a consistent set of modular office and indie dev studio 3D assets (2.0m grid snap, 2.8m wall...",
+      "excerpt": "I needed a consistent set of modular office and indie dev studio 3D assets (2.0m grid snap, 2.8m wall...",
+      "score": 9,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "ab797553105e",
-      "title": "Packing a 13,594-Node, 48k-Edge Engineering Standards Citation Graph into 416 KB of Static JSON",
-      "url": "https://dev.to/chinarailgrid/packing-a-13594-node-48k-edge-engineering-standards-citation-graph-into-416-kb-of-static-json-1748",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:07:29.000Z",
-      "summary": "How we built a zero-login client-side citation graph explorer for 5,013 Chinese railway and high-voltage grid standards using integer-indexed JSON tuples, 3-column SVG…",
-      "excerpt": "How we built a zero-login client-side citation graph explorer for 5,013 Chinese railway and high-voltage grid standards using integer-indexed JSON tuples, 3-column SVG ego-networks, and a Figshare Data Descriptor DOI.",
-      "score": 0,
-      "fields": [
-        "web-frontend"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "a969561d5f89",
-      "title": "Why We Split ClickHouse and Postgres 17 for Web, AI Crawler, and Revenue Analytics",
-      "url": "https://dev.to/michael_wang/why-we-split-clickhouse-and-postgres-17-for-web-ai-crawler-and-revenue-analytics-208p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:05:52.000Z",
-      "summary": "Two bugs forced a clean architectural line in our analytics backend. A ¥1,000 JPY test order showed...",
-      "excerpt": "Two bugs forced a clean architectural line in our analytics backend. A ¥1,000 JPY test order showed...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
+      "whyItMatters": "A zero-dependency Rust generator streamlines the creation of modular 3D assets.",
+      "tldr": [
+        "Built a custom glTF 2.0 (.glb) generator in Rust with zero dependencies.",
+        "Designed to handle 60 modular office and studio assets on a 2.0m grid."
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "aiEnriched": true
     },
     {
       "id": "f857379c2724",
@@ -114,7 +178,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A reflective look back at how software engineering practices evolved throughout the past year.",
+      "tldr": [
+        "Chronicles changes and trends observed in software engineering during 2026.",
+        "Reflects on shifting developer workflows and modern tooling interactions."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "736e56c33a70",
@@ -130,7 +202,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding Meta's API documentation helps developers utilize Trial Reels effectively.",
+      "tldr": [
+        "Explores Instagram's Trial Reels feature designed for testing content performance.",
+        "Examines publishing documentation regarding visibility to strangers versus followers."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "cd289ad4d95c",
@@ -146,7 +226,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proper implementation of prefers-reduced-motion ensures accessible CSS keyframe animations.",
+      "tldr": [
+        "Contrasts CSS transitions with continuous keyframe animation loops.",
+        "Provides practical implementation guidelines incorporating accessibility considerations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "22f9f30eb3fa",
@@ -156,29 +244,21 @@
       "publishedAt": "2026-12-30T13:33:15.000Z",
       "summary": "Real diffs from auditing Wireseal on Cloudflare Workers + Neon Hyperdrive: postgres.js Date binds, SSE receipt races, JSON redaction, and Durable Object cooldown drift.",
       "excerpt": "Real diffs from auditing Wireseal on Cloudflare Workers + Neon Hyperdrive: postgres.js Date binds, SSE receipt races, JSON redaction, and Durable Object cooldown drift.",
-      "score": 0,
+      "score": 1,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "0b0c65a2c21b",
-      "title": "50 Images, 5 Formats: 14.44 MB Became 1.71 MB 🖼️",
-      "url": "https://dev.to/aheadkit/50-images-5-formats-1444-mb-became-171-mb-1l0d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:30:00.000Z",
-      "summary": "I re-encoded 50 real cover images as PNG, JPEG and WebP and measured the totals, the encode time, and where the comparison breaks down.",
-      "excerpt": "I re-encoded 50 real cover images as PNG, JPEG and WebP and measured the totals, the encode time, and where the comparison breaks down.",
-      "score": 0,
-      "fields": [
-        "web-frontend"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Real-world debugging insights improve reliability in Cloudflare Workers and database integrations.",
+      "tldr": [
+        "Examines bugs found during audits of Wireseal on Cloudflare Workers and Neon Hyperdrive.",
+        "Covers specific issues like postgres.js Date binds, SSE races, and JSON redaction."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c5464896a228",
@@ -188,29 +268,21 @@
       "publishedAt": "2026-12-30T13:29:04.000Z",
       "summary": "Every time I needed to compress an image, merge a PDF or format some JSON, I landed on a site that...",
       "excerpt": "Every time I needed to compress an image, merge a PDF or format some JSON, I landed on a site that...",
-      "score": 5,
+      "score": 6,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "31343055bae9",
-      "title": "I built a free catalog of 154,000+ DJ sets with synced tracklists, OKLCH cover theming, and a 31-lane Shazam pipeline on a single VPS",
-      "url": "https://dev.to/alex_henderson/i-built-a-free-catalog-of-154000-dj-sets-with-synced-tracklists-oklch-cover-theming-and-a-401g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:21:48.000Z",
-      "summary": "If you listen to long DJ sets on YouTube or SoundCloud — house, techno, afro house, melodic, drum...",
-      "excerpt": "If you listen to long DJ sets on YouTube or SoundCloud — house, techno, afro house, melodic, drum...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Client-side browser tools protect user privacy by operating completely offline without file uploads.",
+      "tldr": [
+        "Offers a collection of 640 open-source browser tools for tasks like image compression and JSON formatting.",
+        "Guarantees data privacy by ensuring files are never uploaded to a server."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "ef8c394685cb",
@@ -226,23 +298,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "45c5e5cf817f",
-      "title": "How I Built a Zero-Signup Cozy Room for Two on Cloudflare Durable Objects (with Zero MP3 Hosting)",
-      "url": "https://dev.to/pikecode/how-i-built-a-zero-signup-cozy-room-for-two-on-cloudflare-durable-objects-with-zero-mp3-hosting-1kjj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:07:23.000Z",
-      "summary": "Most apps for couples or close long-distance friends fail at the exact same two moments: Before...",
-      "excerpt": "Most apps for couples or close long-distance friends fail at the exact same two moments: Before...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Automated code audits catch technical SEO indexing bugs that standard browser checks miss.",
+      "tldr": [
+        "Identifies four specific Next.js and Astro indexing bugs overlooked in local environments.",
+        "Highlights limitations of relying solely on basic DevTools checklists for technical SEO."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c38a58e07355",
@@ -259,24 +323,15 @@
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
-    },
-    {
-      "id": "d7e7fd2c8de0",
-      "title": "How to Export a Video Library in 2026: The Exit Test for Mux, Cloudflare Stream, api.video, Bunny, AWS and Cloudinary",
-      "url": "https://dev.to/prajituric/how-to-export-a-video-library-in-2026-the-exit-test-for-mux-cloudflare-stream-apivideo-bunny-13ac",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:58:37.000Z",
-      "summary": "The short answer: before you choose a video API, check what you get back when you leave. Three of the...",
-      "excerpt": "The short answer: before you choose a video API, check what you get back when you leave. Three of the...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
+        "high-impact keyword",
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Interactive rendering techniques can enhance simple 2D user creations into 3D grid assets.",
+      "tldr": [
+        "Rebuilt a custom logo maker called Nuqty around glowing pixel rendering.",
+        "Transforms 2D grid drawings into standalone 3D visualizations."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "c5c2cfa419d2",
@@ -286,15 +341,46 @@
       "publishedAt": "2026-12-30T10:31:31.000Z",
       "summary": "I was building a social media platform with a special algorithm that gives new voices and communities...",
       "excerpt": "I was building a social media platform with a special algorithm that gives new voices and communities...",
-      "score": 150,
+      "score": 156,
       "fields": [
         "web-frontend"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 5,
       "priorityReasons": [
-        "trending"
-      ]
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Building a community-focused social platform offers valuable lessons in custom recommendation algorithms.",
+      "tldr": [
+        "Shares ongoing progress updates on Day 37 of developing the CrowdWide social platform.",
+        "Focuses on algorithmic designs meant to highlight new voices and emerging communities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "573fd5119163",
+      "title": "Parsing Unreal Engine 5 GVAS Saves in the Browser & Taming 1,250-Pin Leaflet Maps",
+      "url": "https://dev.to/dawnwalkerwiki/parsing-unreal-engine-5-gvas-saves-in-the-browser-taming-1250-pin-leaflet-maps-345n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T10:18:49.000Z",
+      "summary": "Building browser tools for a modern Unreal Engine 5 RPG runs into two stubborn engineering problems...",
+      "excerpt": "Building browser tools for a modern Unreal Engine 5 RPG runs into two stubborn engineering problems...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Client-side parsers and optimized map rendering solve heavy performance hurdles in browser RPGs.",
+      "tldr": [
+        "Tackles parsing Unreal Engine 5 GVAS save files directly inside the browser.",
+        "Addresses performance challenges when rendering complex 1,250-pin Leaflet maps."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "f2da5eb867eb",
@@ -310,7 +396,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides an updated blueprint for structuring React applications and configuring AI tooling in 2027.",
+      "tldr": [
+        "Outlines proper starter selection and compiler behavior for React in 2027.",
+        "Includes AGENTS.md rule configurations for AI assistants and a practical cheat sheet."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "1d3e8e0999a6",
@@ -320,13 +414,21 @@
       "publishedAt": "2026-12-30T08:58:59.000Z",
       "summary": "The hardest part of turning a blog post into a quiz was deciding what not to ask An...",
       "excerpt": "The hardest part of turning a blog post into a quiz was deciding what not to ask An...",
-      "score": 26,
+      "score": 28,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Automating quiz generation from written text highlights the core difficulty of curating meaningful questions.",
+      "tldr": [
+        "Explores the process of turning long-form blog posts into automated review quizzes.",
+        "Highlights the primary challenge of deciding which key points to omit or include."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "264408fb01aa",
@@ -342,7 +444,39 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Practical strategies can help maintain newly formed personal habits long after the initial start date.",
+      "tldr": [
+        "Addresses common pitfalls of New Year resolutions that fade by February.",
+        "Proposes five actionable approaches to sustain habit formation throughout the year."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0ebdfad9f332",
+      "title": "How I Built a Zero-Upload PDF Bank Statement Converter with pdf.js, Tesseract.js, and Integer-Cents Reconciliation",
+      "url": "https://dev.to/laurenyan/how-i-built-a-zero-upload-pdf-bank-statement-converter-with-pdfjs-tesseractjs-and-integer-cents-33ag",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T08:27:48.000Z",
+      "summary": "Every tax season and mortgage application brings the same frustration: banks only let you download...",
+      "excerpt": "Every tax season and mortgage application brings the same frustration: banks only let you download...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Local PDF and OCR processing simplifies financial document conversion while maintaining privacy.",
+      "tldr": [
+        "Combines pdf.js and Tesseract.js to convert bank statements without file uploads.",
+        "Implements integer-cents reconciliation to ensure financial data accuracy."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "585b7f7219b5",
@@ -352,13 +486,21 @@
       "publishedAt": "2026-12-30T08:13:25.000Z",
       "summary": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side…",
       "excerpt": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side effects to prove it.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "C# 14's null-conditional assignment simplifies conditional logic by skipping right-hand execution on null receivers.",
+      "tldr": [
+        "Explores C# 14's new null-conditional assignment operator features.",
+        "Demonstrates how it collapses multi-sided null checks into a single streamlined expression."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "89ea34e94a43",
@@ -368,13 +510,45 @@
       "publishedAt": "2026-12-30T06:23:07.000Z",
       "summary": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
       "excerpt": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
-      "score": 7,
+      "score": 8,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifying common failure points helps developers build more robust Model Context Protocol (MCP) servers.",
+      "tldr": [
+        "Details six specific bugs encountered while developing an image-returning MCP server.",
+        "Drawn from the development experience of the Aesty closet and outfit-building app."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1f979506b505",
+      "title": "nginx 504 after raising proxy_read_timeout: 4 reasons",
+      "url": "https://dev.to/deepboda/nginx-504-after-raising-proxyreadtimeout-4-reasons-3an1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T05:30:00.000Z",
+      "summary": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
+      "excerpt": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
+      "score": 9,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Troubleshooting Nginx timeout errors requires looking beyond simple proxy timeout configuration changes.",
+      "tldr": [
+        "Examines why raising proxy_read_timeout can still result in premature 504 gateway errors.",
+        "Utilizes execution duration and error log entries to pinpoint the root cause."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "54f8332a953b",
@@ -390,7 +564,39 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tracking software package maintainers helps users understand the health and backing of critical Linux tools.",
+      "tldr": [
+        "Discusses recent maintenance changes for Linux man pages following funding shortages.",
+        "Presents a small script and five-question framework to identify package maintainers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a85b0ad617fe",
+      "title": "How FoodFactsMaker calculates heavy cream nutrition facts across four label formats",
+      "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-calculates-heavy-cream-nutrition-facts-across-four-label-formats-3pl3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T04:01:01.000Z",
+      "summary": "I'm the developer of FoodFactsMaker, a browser-based tool that turns a recipe (ingredients plus...",
+      "excerpt": "I'm the developer of FoodFactsMaker, a browser-based tool that turns a recipe (ingredients plus...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Automated nutrition calculation tools must adapt dynamically to various food label formatting standards.",
+      "tldr": [
+        "Focuses on how FoodFactsMaker handles heavy cream nutritional computations.",
+        "Adapts ingredient and recipe inputs across four distinct label formats."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "bf1f6946aa0f",
@@ -406,7 +612,39 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Properly managing JWT time claims and clock skew prevents unexpected user logouts and session expiration issues.",
+      "tldr": [
+        "Breaks down standard JSON Web Token time claims including exp, iat, and nbf.",
+        "Explains how clock skew impacts token validation and causes premature early expiry."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1891595c7dcf",
+      "title": "Building a BaZi Calendar Engine with VSOP87B Solar Terms and Historical IANA DST Cutoffs",
+      "url": "https://dev.to/weiguo/building-a-bazi-calendar-engine-with-vsop87b-solar-terms-and-historical-iana-dst-cutoffs-34ge",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T01:12:06.000Z",
+      "summary": "If you have ever tried to parse birth dates for Chinese Four Pillars (BaZi) or Korean Saju, you...",
+      "excerpt": "If you have ever tried to parse birth dates for Chinese Four Pillars (BaZi) or Korean Saju, you...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides technical depth on handling complex astrological calendars with precise solar terms.",
+      "tldr": [
+        "Covers parsing birth dates for Chinese BaZi and Korean Saju.",
+        "Uses VSOP87B Solar Terms and historical IANA DST cutoffs."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "2332c6ab10c6",
@@ -422,7 +660,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers architectural strategies for building reliable, hallucination-resistant LLM chat applications.",
+      "tldr": [
+        "Addresses common architectural pitfalls in standard LLM chat apps.",
+        "Focuses on preventing models from making things up."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "4a4b6539e303",
@@ -436,9 +682,17 @@
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 1,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates cost-effective web development using Next.js static export, WebGPU, and WASM.",
+      "tldr": [
+        "Built 43 browser-local image tools running at zero dollars per month.",
+        "Leverages Next.js static export alongside WebGPU and WASM."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "804f49bad6f0",
@@ -454,7 +708,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights subtle edge cases in billing idempotency when re-importing autonomous agents.",
+      "tldr": [
+        "Explores a scenario where idempotent billing still double-charged API calls.",
+        "Occurred during the re-importing process of an agent."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "233794017c1b",
@@ -470,39 +732,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "31fe8ef21dc3",
-      "title": "How We Keep an All-in-One Go + Wails Desktop IDE Fast (Without Electron Bloat)",
-      "url": "https://dev.to/adomnia/how-we-keep-an-all-in-one-go-wails-desktop-ide-fast-without-electron-bloat-3c92",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:50:38.000Z",
-      "summary": "The concrete startup, memory, LSP, and workspace-loading optimizations we built into adOmnia—an...",
-      "excerpt": "The concrete startup, memory, LSP, and workspace-loading optimizations we built into adOmnia—an...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "33fee5588a57",
-      "title": "Why AI chatbots agree with you and what actually helps you decide",
-      "url": "https://dev.to/itssumitagarwal/why-ai-chatbots-agree-with-you-and-what-actually-helps-you-decide-56l0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:23:16.000Z",
-      "summary": "Ask a standard chatbot whether to take a trip, quit a role, or buy something expensive, and it will...",
-      "excerpt": "Ask a standard chatbot whether to take a trip, quit a role, or buy something expensive, and it will...",
-      "score": 5,
-      "fields": [
-        "web-frontend"
+      "whyItMatters": "Showcases creative frontend development through an interactive, scroll-driven portfolio design.",
+      "tldr": [
+        "Features a portfolio designed as an interactive train ride.",
+        "Scroll actions drive the train across a calm sea at painting scenery."
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "aiEnriched": true
     }
   ]
 }
