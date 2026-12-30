@@ -1,15 +1,15 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "9751e3fe7c6a",
-    "headline": ".NET 11 Breaking Changes and High-Performance C# Tooling Take Center Stage",
-    "overview": "Today's .NET landscape highlights critical breaking behavioral shifts in .NET 11 alongside advanced architectural guides for AI integration, massive PDF handling, and memory optimization. Developers also gain practical insights into robust dependency injection patterns and crash-safe storage engines.",
+    "signature": "7fec60ff80e3",
+    "headline": ".NET 11 Breaks Decimals, C# 14 Lands Null-Conditional Assignment",
+    "overview": "Today's .NET developments bring crucial runtime warnings for upcoming versions alongside advanced architectural guidance. Developers must prepare for breaking behavioral changes in .NET 11 decimals and master new C# 14 syntax while navigating modern AI integration strategies.",
     "keyPoints": [
-      ".NET 11 introduces breaking behavioral changes to decimal casting and Math.Round operations.",
-      "OpenNetPDF emerges as a specialized .NET solution for handling massive 500 MB PDF files.",
-      "Developers are cautioned against capturing scoped services inside singletons within DI containers.",
-      "LiveClaude v2.3.18 launches a C# supervisor to manage multiple AI coding agents with native TUIs."
+      ".NET 11 introduces breaking behavioral changes for decimal casting and Math.Round operations.",
+      "C# 14 adds the null-conditional assignment operator, altering execution flow.",
+      "Developers can now evaluate function tools, MCP, and Skills for .NET AI features.",
+      "LiveClaude v2.3.18 launches a C# supervisor for managing multiple AI coding agents."
     ],
     "sources": [
       {
@@ -17,9 +17,57 @@
         "url": "https://dev.to/rinat_kozin/psa-in-net-11-decimal123-is-no-longer-123-and-mathround-rounds-differently-57pa"
       }
     ],
-    "generatedAt": "2026-12-30T16:07:32.112Z"
+    "generatedAt": "2026-12-30T18:51:42.788Z"
   },
   "items": [
+    {
+      "id": "3b045a0d298c",
+      "title": "Building Ripple Windows: An Open Source Windows Cleanup and Tuning Utility with Review-Before-Apply",
+      "url": "https://dev.to/arpanpramanik/building-ripple-windows-an-open-source-windows-cleanup-and-tuning-utility-with-review-before-apply-1e7h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:51:18.000Z",
+      "summary": "Most Windows cleanup and \"debloater\" scripts follow a fire-and-forget pattern: you run a PowerShell...",
+      "excerpt": "Most Windows cleanup and \"debloater\" scripts follow a fire-and-forget pattern: you run a PowerShell...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces an open-source Windows cleanup utility with a safer review-before-apply workflow.",
+      "tldr": [
+        "Open-source Windows cleanup and tuning utility.",
+        "Features a review-before-apply approach instead of blind execution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8d6e6a75d000",
+      "title": "The blur was working. It only looked broken.",
+      "url": "https://dev.to/protagonistlabs/the-blur-was-working-it-only-looked-broken-51fc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T15:00:02.000Z",
+      "summary": "I had an animated wallpaper and wanted my desktop icons in frosted panes over it. The one program I...",
+      "excerpt": "I had an animated wallpaper and wanted my desktop icons in frosted panes over it. The one program I...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores a visual desktop customization project involving frosted panes and animated wallpapers.",
+      "tldr": [
+        "Created frosted panes for desktop icons over an animated wallpaper.",
+        "Addressed visual perception issues regarding the blur effect."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "de87f97e698a",
       "title": "Catching duplicate C# routes and missing OPA policies without a compiler",
@@ -357,6 +405,30 @@
       "aiEnriched": true
     },
     {
+      "id": "e552b640a2ef",
+      "title": "How to Sort Data and Add Data Validation in Excel with C#: Single-Key, Multi-Key, Custom Order and Dropdown Lists",
+      "url": "https://dev.to/sironly/how-to-sort-data-and-add-data-validation-in-excel-with-c-single-key-multi-key-custom-order-and-162p",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T08:15:40.000Z",
+      "summary": "Before handing a detail sheet to a colleague, two things often get done first: sort the rows by a...",
+      "excerpt": "Before handing a detail sheet to a colleague, two things often get done first: sort the rows by a...",
+      "score": 1,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how to automate Excel data sorting and validation using C#.",
+      "tldr": [
+        "Covers single-key, multi-key, and custom order data sorting in Excel using C#.",
+        "Explains how to add data validation and dropdown lists programmatically."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "585b7f7219b5",
       "title": "The Assignment That Skipped Its Own Right-Hand Side",
       "url": "https://dev.to/ssukhpinder/the-assignment-that-skipped-its-own-right-hand-side-4bnl",
@@ -364,7 +436,7 @@
       "publishedAt": "2026-12-30T08:13:25.000Z",
       "summary": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side…",
       "excerpt": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side effects to prove it.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "dotnet"
       ],
@@ -665,78 +737,6 @@
       "tldr": [
         "Changes in .NET 11 alter how decimal casting and Math.Round behave.",
         "The exact same C# code produces different results compared to .NET 10."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9247bf8e2815",
-      "title": "The invoice was easy. What happens when the PDF is 500 MB?",
-      "url": "https://dev.to/leonibr/the-invoice-was-easy-what-happens-when-the-pdf-is-500-mb-3b76",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:46:38.000Z",
-      "summary": "I started OpenNetPDF because I wanted a .NET library for working with PDFs that get large. The case I...",
-      "excerpt": "I started OpenNetPDF because I wanted a .NET library for working with PDFs that get large. The case I...",
-      "score": 6,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Presents OpenNetPDF, a .NET library built to handle massive 500 MB PDF files.",
-      "tldr": [
-        "Created to solve memory and performance challenges with extremely large PDFs.",
-        "Addresses limitations in existing .NET PDF processing libraries."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "542146991f6e",
-      "title": "Spot the Bug: `using` an HttpClient is the wrong kind of careful",
-      "url": "https://dev.to/theconklingroup/spot-the-bug-using-an-httpclient-is-the-wrong-kind-of-careful-37fp",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:30:00.000Z",
-      "summary": "public async Task GetRates(string zip) { using var client = new HttpClient(); ...",
-      "excerpt": "public async Task GetRates(string zip) { using var client = new HttpClient(); ...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains a common C# pitfall regarding resource management and HttpClient lifecycle.",
-      "tldr": [
-        "Demonstrates why wrapping an HttpClient in a using statement is problematic.",
-        "Helps developers avoid socket exhaustion and connection pooling issues."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4e092bf71041",
-      "title": "Windows Font Icons",
-      "url": "https://dev.to/dday9/windows-font-icons-1972",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T17:01:24.000Z",
-      "summary": "I've done web development for several years, but I actually got my start developing WinForm...",
-      "excerpt": "I've done web development for several years, but I actually got my start developing WinForm...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores using Windows font icons in desktop applications.",
-      "tldr": [
-        "Discusses UI design patterns transitioning from web to WinForms development.",
-        "Focuses on implementing scalable font icons in Windows applications."
       ],
       "aiEnriched": true
     }

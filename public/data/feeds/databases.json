@@ -1,15 +1,15 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "08e71640e228",
-    "headline": "Security Gaps, Java DEX Speed, and Production DB Realities",
-    "overview": "Today's database landscape highlights critical security flaws in open-source migrations and multi-tenant isolation, alongside impressive performance feats like a 4ms Java columnar store for DEX swaps. Developers are also rethinking local environment myths and the unpredictable behaviors of MySQL query optimization.",
+    "signature": "c183ef40222f",
+    "headline": "Security Gaps in Supabase, DuckDB Scales, and Hard-Earned Postgres Lessons",
+    "overview": "Today's database landscape highlights critical security and architectural shifts, led by a stark audit showing 1 in 4 open-source Supabase apps leave tables exposed. Meanwhile, DuckDB breaks out of single-machine limits with DuckDB Scales, and developers tackle deep performance tuning from Postgres RLS to custom Java columnar engines.",
     "keyPoints": [
-      "An analysis of 568 Supabase apps shows 1 in 4 public migrations leaves a database table wide open.",
-      "Postgres Row-Level Security is urged over standard WHERE clauses for robust multi-tenant isolation.",
-      "A custom Java 21 columnar database achieves 4ms query execution for live crypto DEX swaps.",
-      "Local development environments frequently mask production performance issues, leading to unexpected slowdowns."
+      "An analysis of 568 public Supabase apps reveals that 25% leave database tables dangerously open.",
+      "DuckDB expands beyond single-machine analytics with the new distributed DuckDB Scales project.",
+      "Postgres developers share vital lessons on securing multi-tenancy with Row-Level Security.",
+      "A custom Java 21 columnar SQL database achieves blazing 4ms execution for live crypto DEX swaps."
     ],
     "sources": [
       {
@@ -17,18 +17,18 @@
         "url": "https://dev.to/zaichenko/i-applied-the-migrations-of-568-open-source-supabase-apps-1-in-4-leaves-a-table-open-3a7f"
       }
     ],
-    "generatedAt": "2026-12-30T16:07:16.533Z"
+    "generatedAt": "2026-12-30T18:51:40.393Z"
   },
   "items": [
     {
-      "id": "171863ff37e6",
-      "title": "How to fix the N+1 query problem in Python: count the queries before you optimize",
-      "url": "https://dev.to/mirangga_jakti_9a9e670a2c/how-to-fix-the-n1-query-problem-in-python-count-the-queries-before-you-optimize-l4o",
+      "id": "c2363467962d",
+      "title": "Cursor pagination in Postgres and Node.js lost 86 of my 1,000 rows",
+      "url": "https://dev.to/sumago/cursor-pagination-in-postgres-and-nodejs-lost-86-of-my-1000-rows-2b69",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:02:42.000Z",
-      "summary": "Your list endpoint was fast with 10 rows in development. With 100 rows in production, it...",
-      "excerpt": "Your list endpoint was fast with 10 rows in development. With 100 rows in production, it...",
-      "score": 0,
+      "publishedAt": "2026-12-30T18:38:46.000Z",
+      "summary": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
+      "excerpt": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
+      "score": 2,
       "fields": [
         "databases"
       ],
@@ -37,10 +37,106 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Learn how to detect and fix the N+1 query problem to improve Python application performance.",
+      "whyItMatters": "Highlights common pitfalls when implementing cursor-based pagination in Node.js and PostgreSQL.",
       "tldr": [
-        "Addresses performance degradation as production row counts increase",
-        "Focuses on counting and optimizing queries in Python list endpoints"
+        "Article explores cursor pagination issues in Postgres and Node.js.",
+        "Tests were conducted with assistance from Claude AI."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4b1bbbba31e0",
+      "title": "DuckDB Goes Distributed With DuckDB Scales",
+      "url": "https://dev.to/petascalelabs/duckdb-goes-distributed-with-duckdb-scales-1a40",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:25:07.000Z",
+      "summary": "DuckDB has been remarkably good at making a laptop behave like an analytical database. Scan a...",
+      "excerpt": "DuckDB has been remarkably good at making a laptop behave like an analytical database. Scan a...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "DuckDB expands beyond single-machine analytics with the introduction of DuckDB Scales.",
+      "tldr": [
+        "DuckDB traditionally excels at single-machine analytical workloads.",
+        "New 'DuckDB Scales' project brings distributed capabilities to DuckDB."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8cf2ba5f36b1",
+      "title": "I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.",
+      "url": "https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:06:59.000Z",
+      "summary": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
+      "excerpt": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
+      "score": 6,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares practical database optimization lessons and query reduction strategies in PostgreSQL.",
+      "tldr": [
+        "Author reduced recorded SQL executions from 2.7 million.",
+        "PostgreSQL optimization prompted deeper architectural questions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9b3d9f53d7f6",
+      "title": "Where should a PostgreSQL transaction retry stop?",
+      "url": "https://dev.to/reidmarlow/where-should-a-postgresql-transaction-retry-stop-2pjo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:03:16.000Z",
+      "summary": "A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation...",
+      "excerpt": "A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation...",
+      "score": 2,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses concurrency control and proper transaction retry boundaries in PostgreSQL-backed applications.",
+      "tldr": [
+        "Examines a PostgreSQL checkout workflow reserving the last seat.",
+        "Discusses where transaction retries should properly stop."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7562a1b27523",
+      "title": "PgBouncer Handed One Advisory Lock to 16 Workers at Once",
+      "url": "https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:06:29.000Z",
+      "summary": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
+      "excerpt": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
+      "score": 2,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes critical concurrency edge cases involving PgBouncer and PostgreSQL advisory locks.",
+      "tldr": [
+        "Advisory locks are typically used to restrict processing to one worker.",
+        "PgBouncer incorrectly handed a single advisory lock to 16 workers simultaneously."
       ],
       "aiEnriched": true
     },
@@ -52,7 +148,7 @@
       "publishedAt": "2026-12-30T16:02:08.000Z",
       "summary": "When Redis gets slow, the first question is which command is responsible. Redis has its own tools for...",
       "excerpt": "When Redis gets slow, the first question is which command is responsible. Redis has its own tools for...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "databases"
       ],
@@ -93,30 +189,6 @@
       "aiEnriched": true
     },
     {
-      "id": "2a6332cbc7a7",
-      "title": "Learn Databricks SQL - Part 11 - SEMI JOIN, ANTI JOIN and LATERAL",
-      "url": "https://dev.to/stefanko-ch/learn-databricks-sql-part-11-semi-join-anti-join-and-lateral-3jph",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:20:21.000Z",
-      "summary": "Which customers have rented a bike, and which haven't? Neither question asks for anything about the...",
-      "excerpt": "Which customers have rented a bike, and which haven't? Neither question asks for anything about the...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Master advanced join operations in Databricks SQL like SEMI, ANTI, and LATERAL joins.",
-      "tldr": [
-        "Part 11 of a tutorial series on Databricks SQL",
-        "Uses practical rental examples to explain join differences"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "ee51e81f7a63",
       "title": "Patroni + etcd on Three Machines: The Failures We Hit",
       "url": "https://dev.to/agent7jacob/patroni-etcd-on-three-machines-the-failures-we-hit-11l0",
@@ -124,7 +196,7 @@
       "publishedAt": "2026-12-30T15:05:06.000Z",
       "summary": "Three machines went live on a Tuesday, and three of the four failures we hit that day came from the network we plugged in. Here is what went wrong, what we learned, and the fixes…",
       "excerpt": "Three machines went live on a Tuesday, and three of the four failures we hit that day came from the network we plugged in. Here is what went wrong, what we learned, and the fixes we used.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "databases"
       ],
@@ -148,7 +220,7 @@
       "publishedAt": "2026-12-30T15:00:48.000Z",
       "summary": "1,168 public GitHub repos with Supabase migrations, each applied to a fresh database offline, 15 security rules on the result. 24% leave a table anyone can read and write.",
       "excerpt": "1,168 public GitHub repos with Supabase migrations, each applied to a fresh database offline, 15 security rules on the result. 24% leave a table anyone can read and write.",
-      "score": 0,
+      "score": 2,
       "fields": [
         "databases"
       ],
@@ -165,13 +237,13 @@
       "aiEnriched": true
     },
     {
-      "id": "153f8be3e5fe",
-      "title": "Dataverse Elastic Tables or Standard Tables: Consistency, Transactions and Expiry for High-Volume Data",
-      "url": "https://dev.to/i3solutions/dataverse-elastic-tables-or-standard-tables-consistency-transactions-and-expiry-for-high-volume-2bp0",
+      "id": "59414ccadb96",
+      "title": "Syncing connections, folders, queries, and settings across devices with Navidog Server",
+      "url": "https://dev.to/antocl/syncing-connections-folders-queries-and-settings-across-devices-with-navidog-server-45d7",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "summary": "Choose between Dataverse elastic and standard tables by testing what your data needs from transactions, read consistency, partitioning and row expiry.",
-      "excerpt": "Choose between Dataverse elastic and standard tables by testing what your data needs from transactions, read consistency, partitioning and row expiry.",
+      "publishedAt": "2026-12-30T14:46:50.000Z",
+      "summary": "The Navidog desktop and Android tablet client works completely offline with local storage and...",
+      "excerpt": "The Navidog desktop and Android tablet client works completely offline with local storage and...",
       "score": 0,
       "fields": [
         "databases"
@@ -181,10 +253,34 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Compare Dataverse elastic and standard tables for high-volume data architecture decisions.",
+      "whyItMatters": "Introduces multi-device sync capabilities for Navidog Server users.",
       "tldr": [
-        "Evaluates transaction support, read consistency, and partitioning",
-        "Helps choose the right table type based on workload requirements"
+        "Navidog desktop and tablet clients function offline with local storage.",
+        "New server release enables syncing connections, folders, and queries."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7d8be457cda5",
+      "title": "Faster bulk column edits and valid ENUM dropdowns in Navidog's data grid",
+      "url": "https://dev.to/antocl/faster-bulk-column-edits-and-valid-enum-dropdowns-in-navidogs-data-grid-1c9f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:45:10.000Z",
+      "summary": "Updating an entire column across a table page or filtering an ENUM status column by hand is...",
+      "excerpt": "Updating an entire column across a table page or filtering an ENUM status column by hand is...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves data grid usability with bulk column edits and ENUM filtering enhancements in Navidog.",
+      "tldr": [
+        "Adds support for faster bulk column edits across table pages.",
+        "Introduces valid ENUM dropdown filtering for status columns."
       ],
       "aiEnriched": true
     },
@@ -257,30 +353,6 @@
       "tldr": [
         "Written by the creator of a monitoring agent for small teams",
         "Investigates performance discrepancies between local and production setups"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "63eba81330cb",
-      "title": "Should I use a CHECK constraint or a domain to enforce a rule in Postgres?",
-      "url": "https://dev.to/omqkhafi/should-i-use-a-check-constraint-or-a-domain-to-enforce-a-rule-in-postgres-41bb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "summary": "Short answer. Put the rule in the database whenever data can arrive without going through your...",
-      "excerpt": "Short answer. Put the rule in the database whenever data can arrive without going through your...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guidance on choosing between CHECK constraints and domains for rule enforcement in Postgres.",
-      "tldr": [
-        "Recommends database-level rule enforcement for unverified data arrivals",
-        "Compares constraints versus domain types in PostgreSQL"
       ],
       "aiEnriched": true
     },
@@ -405,54 +477,6 @@
       "aiEnriched": true
     },
     {
-      "id": "f90ae83fdff1",
-      "title": "How I Built a Fast SSR Telegram Channel Directory on Cloudflare Workers and D1",
-      "url": "https://dev.to/tgrank/how-i-built-a-fast-ssr-telegram-channel-directory-on-cloudflare-workers-and-d1-151d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:17:16.000Z",
-      "summary": "Finding good Telegram channels is harder than it should be. Search results are full of stale invite...",
-      "excerpt": "Finding good Telegram channels is harder than it should be. Search results are full of stale invite...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn how to build a fast server-side rendered directory using Cloudflare Workers and D1.",
-      "tldr": [
-        "Targets Telegram channel discovery and search optimization",
-        "Leverages Cloudflare Workers alongside D1 database storage"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dd41d498a28c",
-      "title": "The 40-Minute Slow Report: Making an AI Investigate StarRocks/Doris Before It Suggests a Fix",
-      "url": "https://dev.to/k_vv/the-40-minute-slow-report-making-an-ai-investigate-starrocksdoris-before-it-suggests-a-fix-1if7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:55:26.000Z",
-      "summary": "Disclosure: I'm the author of Stellar, the tool described below. The drill nobody...",
-      "excerpt": "Disclosure: I'm the author of Stellar, the tool described below. The drill nobody...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improve query troubleshooting by making AI analyze StarRocks and Doris before suggesting fixes.",
-      "tldr": [
-        "Introduces Stellar, a tool for automated database investigation",
-        "Streamlines debugging workflows for complex slow-running reports"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "6321c127b942",
       "title": "Why Your 24/7 Crypto Bot Bleeds Overnight: Time-of-Day Telemetry & Order-Flow Clustering (Log #5)",
       "url": "https://dev.to/rmchel/why-your-247-crypto-bot-bleeds-overnight-time-of-day-telemetry-order-flow-clustering-log-5-3568",
@@ -532,7 +556,7 @@
       "publishedAt": "2026-12-30T04:46:25.000Z",
       "summary": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. There...",
       "excerpt": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. There...",
-      "score": 0,
+      "score": 5,
       "fields": [
         "databases"
       ],
@@ -626,8 +650,8 @@
       "url": "https://dev.to/startupcafe/designing-a-comment-replies-system-with-infinite-nesting-in-mongodb-for-axion-2io1",
       "source": "Dev.to",
       "publishedAt": "2026-12-29T23:05:56.000Z",
-      "summary": "(Quick note: I accidentally deleted the original post, so I reposted it here 😅) Heyyya guys! 👋🏼 I...",
-      "excerpt": "(Quick note: I accidentally deleted the original post, so I reposted it here 😅) Heyyya guys! 👋🏼 I...",
+      "summary": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
+      "excerpt": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
       "score": 22,
       "fields": [
         "databases"
@@ -676,7 +700,7 @@
       "publishedAt": "2026-12-29T22:25:02.000Z",
       "summary": "On October 17, I took part in an NVIDIA x Red Hat hackathon. The goal was to build a team of small...",
       "excerpt": "On October 17, I took part in an NVIDIA x Red Hat hackathon. The goal was to build a team of small...",
-      "score": 3,
+      "score": 5,
       "fields": [
         "databases"
       ],
@@ -761,54 +785,6 @@
       "tldr": [
         "Built a custom columnar SQL database for live Ethereum and Solana DEX swaps.",
         "Achieves 4ms performance using Java 21 without traditional heavy stacks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "63bafd31e8f3",
-      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text",
-      "url": "https://postgr.es/p/9K1",
-      "source": "Planet PostgreSQL",
-      "publishedAt": "2026-12-29T18:43:57.000Z",
-      "summary": "On 3rd of July 2026, Fujii Masao committed patch: Add log_statement_max_length GUC to limit logged statement text Very large statements can make server logs grow unexpectedly.…",
-      "excerpt": "On 3rd of July 2026, Fujii Masao committed patch: Add log_statement_max_length GUC to limit logged statement text Very large statements can make server logs grow unexpectedly. This is particularly painful when applications accidentally or intentionally send huge literal values and statement logging is enabled: the full statement text may be written to the log … Continue reading \"Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text\"",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Previews upcoming PostgreSQL features aimed at controlling log size from very large SQL statements.",
-      "tldr": [
-        "Fujii Masao committed a patch for PostgreSQL regarding log length control.",
-        "Introduces log_statement_max_length GUC to limit logged statement text."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d53461408cb4",
-      "title": "MySQL Has No Undo Button. The Binlog Is the Next Best Thing",
-      "url": "https://dev.to/arunav_malhotra/mysql-has-no-undo-button-the-binlog-is-the-next-best-thing-a3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T18:13:19.000Z",
-      "summary": "Most backend engineers have a version of this story: UPDATE users SET balance = 0; Enter...",
-      "excerpt": "Most backend engineers have a version of this story: UPDATE users SET balance = 0; Enter...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how MySQL binary logs can serve as a recovery mechanism after accidental destructive updates.",
-      "tldr": [
-        "Addresses accidental data loss scenarios like unconstrained updates.",
-        "Highlights the MySQL binlog as an effective alternative to an undo button."
       ],
       "aiEnriched": true
     }

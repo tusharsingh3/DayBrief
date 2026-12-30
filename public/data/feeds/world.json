@@ -1,20 +1,20 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "fea49c338907",
-    "headline": "Global Tensions Surge as US Strikes Cuba and Conflict Escalates in Ukraine and Mozambique",
-    "overview": "International tensions have reached a boiling point following a direct US military strike on a Havana naval facility, which sparked global condemnation and sharp domestic division. Meanwhile, escalating violence mars potential ceasefires in Eastern Europe and tragic violence claims dozens of lives in Mozambique.",
+    "signature": "ad836f91f320",
+    "headline": "Escalating Conflicts and Global Security Crises Define Today",
+    "overview": "Deadly strikes continue in the Russia-Ukraine war ahead of a proposed New Year ceasefire, while escalating U.S. military actions against Cuba draw international condemnation and sharp domestic divisions. Meanwhile, global security and tech fronts face severe disruption from a major Google AI code theft to deadly violence in Mozambique.",
     "keyPoints": [
-      "A direct US military strike on a Havana naval facility draws international condemnation, including from Germany and the UN.",
-      "Russian strikes hit Kyiv, damaging a kindergarten and high-rise buildings ahead of a planned ceasefire and prisoner exchange.",
-      "A Catholic bishop reports that more than 30 Christians have been brutally beheaded in Mozambique, prompting global outrage.",
-      "Google confirms that cutting-edge AI code was stolen during a sophisticated Christmas cyber-attack."
+      "Russia and Ukraine exchange deadly strikes, damaging civilian infrastructure in Kyiv ahead of a planned ceasefire.",
+      "U.S. military strikes on a Havana naval facility escalate regional tensions, drawing UN condemnation and fierce debate.",
+      "A bishop reports that over 30 Christians have been brutally beheaded in Mozambique, sparking global outrage.",
+      "Google reveals a Christmas cyber-attack resulted in the theft of its cutting-edge artificial intelligence code."
     ],
     "sources": [
       {
         "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
       },
       {
         "name": "Al Jazeera",
@@ -25,9 +25,444 @@
         "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
       }
     ],
-    "generatedAt": "2026-12-30T16:10:38.995Z"
+    "generatedAt": "2026-12-30T18:53:08.316Z"
   },
   "items": [
+    {
+      "id": "fc088c593613",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T18:49:24.000Z",
+      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "excerpt": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Potential 2028 presidential contenders Vance and Rubio must balance foreign policy crises with party expectations.",
+      "tldr": [
+        "Vance and Rubio navigate a 2028 election tightrope following a Cuba attack.",
+        "Both must balance Trump’s ambitions with a frustrated Republican base."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3347062398b1",
+      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T18:33:47.000Z",
+      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "excerpt": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+        }
+      ],
+      "whyItMatters": "A temporary New Year ceasefire offers brief relief amid an ongoing conflict marked by deadly strikes.",
+      "tldr": [
+        "Russia and Ukraine traded deadly strikes ahead of a new year ceasefire.",
+        "Ukrainians hope for a brief respite during the two-day ceasefire."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "64abe42cc1cb",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T18:09:22.000Z",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "excerpt": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe winter storms threaten public safety and disrupt major events in southern California.",
+      "tldr": [
+        "Southern California is under a flood watch due to incoming winter storms.",
+        "Excessive rain and powerful winds put New Year's parade plans at risk."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6ab29b8ffef4",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T18:02:06.000Z",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "excerpt": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "The Verge",
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        }
+      ],
+      "whyItMatters": "Snapchat's massive child safety settlement sets a major precedent for tech platform accountability.",
+      "tldr": [
+        "Snapchat owner agrees to pay up to $500m in a US child safety settlement.",
+        "The firm will introduce features like daily screen-time limits for teens."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e26d74fc19aa",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T17:50:01.000Z",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "excerpt": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Judi Dench honored Philomena Lee, whose real-life adoption search inspired an Oscar-nominated film.",
+      "tldr": [
+        "Judi Dench paid tribute to adoption rights campaigner Philomena Lee.",
+        "Lee's search for her son inspired the film Philomena."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "afc08a7ef38f",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T17:46:28.000Z",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "excerpt": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "whyItMatters": "Deadly strikes by Russia and Ukraine coincide with a planned large-scale prisoner exchange.",
+      "tldr": [
+        "Russia and Ukraine carried out deadly strikes ahead of the new year.",
+        "A large prisoner exchange between Moscow and Kyiv was also planned."
+      ],
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "42ab27308bef",
+      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T17:42:11.000Z",
+      "summary": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+      "excerpt": "The leader of the far-right Vox party has pledged its full support for the right-wing People’s Party's candidate.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Spain's political landscape shifts as the right-wing leader faces an upcoming parliamentary PM vote.",
+      "tldr": [
+        "Spain’s king nominated a right-wing leader to face a parliamentary PM vote.",
+        "The far-right Vox party pledged full support for the candidate."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2d415d5c40a6",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "source": "NPR World",
+      "publishedAt": "2026-12-30T17:31:40.000Z",
+      "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "excerpt": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Environmental recovery in Iraq's central marshes brings back displaced families and water buffalo.",
+      "tldr": [
+        "Water is returning to Iraq's central marshes after five years of drought.",
+        "Families and water buffalo have started to return to the area."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "02b45b66ecbe",
+      "title": "Car leaves path of destruction in Colorado craft store crash",
+      "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T17:22:24.000Z",
+      "summary": "Local police released footage showing the vehicle inside the damaged store.",
+      "excerpt": "Local police released footage showing the vehicle inside the damaged store.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A dangerous vehicle crash causes significant material damage inside a Colorado craft store.",
+      "tldr": [
+        "A car crashed inside a Colorado craft store, leaving a path of destruction.",
+        "Local police released surveillance footage showing the vehicle in the store."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5170d6606da2",
+      "title": "Aston Villa vs Liverpool LIVE: Premier League",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T17:15:00.000Z",
+      "summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+      "excerpt": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Live sports coverage provides fans with real-time updates of the Premier League clash.",
+      "tldr": [
+        "Follow live updates of the Premier League match between Aston Villa and Liverpool.",
+        "Coverage includes build-up, analysis, and live text commentary."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "663ca9166cfb",
+      "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "summary": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
+      "excerpt": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Global experts evaluate escalating crises and institutional stability following a turbulent year.",
+      "tldr": [
+        "Experts discuss peace, politics, and the laws of war after a year of crises.",
+        "Evaluations question if the world is becoming more unstable."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "beb192c27760",
+      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T16:57:55.000Z",
+      "summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+      "excerpt": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Disputes over US drone claims heighten diplomatic tensions between Washington and Havana.",
+      "tldr": [
+        "Cuban president dismisses US claims of a drone threat as completely ridiculous.",
+        "Experts note Washington's shared images lack major offensive capabilities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a94b4c9b6b62",
+      "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T16:51:37.000Z",
+      "summary": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+      "excerpt": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Switzerland steps in as a diplomatic intermediary to help de-escalate the worsening US-Cuba crisis.",
+      "tldr": [
+        "Switzerland offers to negotiate the US-Cuba crisis amid rising European criticism.",
+        "Switzerland has a long history of acting as a diplomatic intermediary."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d05e1ab8c165",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T16:27:31.000Z",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The head of Gucci's owner apologized for remarks about 'milking' big-spending customers.",
+      "tldr": [
+        "Kering boss apologized for saying they 'milk' big spenders.",
+        "The company stated the remarks did not reflect the discussion's spirit."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "75e9d3f3fd33",
+      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T16:23:27.000Z",
+      "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+      "excerpt": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "South Korea's regulatory block halts a massive $11b acquisition impacting the crypto market.",
+      "tldr": [
+        "South Korean regulator blocked Naver’s $11b crypto exchange purchase.",
+        "The deal would have given Naver control over stablecoin issuance and payments."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "29f7d0f631e7",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T16:12:12.000Z",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "excerpt": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Cuba's defiant stance signals deepening diplomatic and military fallout following a US shipyard strike.",
+      "tldr": [
+        "Cuban President Díaz-Canel states Cuba will not kneel before the empire.",
+        "The remarks follow a US military attack against a shipyard in Havana."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0776528c15a7",
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T15:56:32.000Z",
+      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "excerpt": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Disarmament talks between Baghdad and Kataib Hezbollah mark a step toward centralizing state authority.",
+      "tldr": [
+        "Baghdad and Kataib Hezbollah are advancing disarmament talks.",
+        "The talks signal progress in bringing militias under state control."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "18877b4eeb80",
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -94,19 +529,19 @@
         "2 sources",
         "ai"
       ],
-      "relatedSources": [
-        {
-          "source": "BBC World",
-          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
       "whyItMatters": "Russian strikes hit Kyiv, damaging a kindergarten and high-rise buildings ahead of a planned ceasefire.",
       "tldr": [
         "Russian strikes in Kyiv damaged a kindergarten and high-rise buildings.",
         "The attacks occurred ahead of a planned New Year ceasefire."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Ukrainians hope for respite ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "9f3e87d9ab2c",
@@ -129,30 +564,6 @@
       "tldr": [
         "Sudan claims Ethiopia allowed its territory to be used by rebels.",
         "Sudan stated it neutralized the group that attacked its border."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d05e1ab8c165",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T15:10:12.000Z",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The head of Gucci's owner apologized for remarks about 'milking' big-spending customers.",
-      "tldr": [
-        "Kering boss apologized for saying they 'milk' big spenders.",
-        "The company stated the remarks did not reflect the discussion's spirit."
       ],
       "aiEnriched": true
     },
@@ -372,38 +783,6 @@
       "aiEnriched": true
     },
     {
-      "id": "afc08a7ef38f",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T13:14:06.000Z",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "excerpt": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
-        }
-      ],
-      "whyItMatters": "Deadly strikes by Russia and Ukraine coincide with a planned large-scale prisoner exchange.",
-      "tldr": [
-        "Russia and Ukraine carried out deadly strikes ahead of the new year.",
-        "A large prisoner exchange between Moscow and Kyiv was also planned."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "93d1b29f6286",
       "title": "Train crashes into SUV stuck on railway tracks in New York",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
@@ -445,43 +824,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Santos goalkeeper Diogenes has died at age 25 following a speedboat accident in Brazil.",
+      "tldr": [
+        "Santos goalkeeper Diogenes died at age 25 after a speedboat accident.",
+        "He made 14 league appearances during the recent season."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "BBC Sport",
           "title": "Santos goalkeeper and baby son die in speedboat accident",
           "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
         }
-      ],
-      "whyItMatters": "Santos goalkeeper Diogenes has died at age 25 following a speedboat accident in Brazil.",
-      "tldr": [
-        "Santos goalkeeper Diogenes died at age 25 after a speedboat accident.",
-        "He made 14 league appearances during the recent season."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e26d74fc19aa",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T13:03:45.000Z",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "excerpt": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Judi Dench honored Philomena Lee, whose real-life adoption search inspired an Oscar-nominated film.",
-      "tldr": [
-        "Judi Dench paid tribute to adoption rights campaigner Philomena Lee.",
-        "Lee's search for her son inspired the film Philomena."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "c1b82246105d",
@@ -705,31 +1060,6 @@
       "aiEnriched": true
     },
     {
-      "id": "4bd7ddb8203d",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T12:01:59.000Z",
-      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "excerpt": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A severe US East Coast storm left six people dead and caused widespread power cuts.",
-      "tldr": [
-        "Six dead following a severe storm on the US East Coast",
-        "Storm caused power cuts, falling trees, and road issues",
-        "West Coast is now bracing for its own weather disruption"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "40248dc9aa9f",
       "title": "Giant hailstones pelt Argentina during severe storm",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
@@ -774,31 +1104,6 @@
       "tldr": [
         "Seyi Vibez wanted by police after a concert no-show",
         "Incident sparked a deadly crowd-related rampage in Nigeria"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3ca2d481a695",
-      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-      "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T11:51:06.000Z",
-      "summary": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
-      "excerpt": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The UAE has ordered a trial for a flydubai co-pilot accused of attempted murder and hijacking.",
-      "tldr": [
-        "UAE orders trial for flydubai co-pilot",
-        "Charged with attempted murder and hijacking",
-        "Prosecutors found promotional video intended for al-Qaeda"
       ],
       "aiEnriched": true
     },
@@ -852,30 +1157,6 @@
       "aiEnriched": true
     },
     {
-      "id": "da9fc1a42d30",
-      "title": "Fan violence halts football game in Mogadishu",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T11:33:35.000Z",
-      "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
-      "excerpt": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fan violence at a football match in Mogadishu resulted in the death of a young Somali player.",
-      "tldr": [
-        "Fan violence halted a football game in Mogadishu",
-        "Young Somali footballer Ahmed Zakariye died following the incident"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "d269b609a337",
       "title": "Resident investigated after eight killed in German building collapse",
       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
@@ -898,79 +1179,6 @@
         "Eight people killed in a German building collapse",
         "Victims include a seven-year-old girl",
         "Police reviewing footage showing a prior glow in the structure"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2c9df32c03f1",
-      "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-      "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T11:28:25.000Z",
-      "summary": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-      "excerpt": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Iraq reports progress in talks with an Iran-aligned armed group ahead of a June 30 disarmament deadline.",
-      "tldr": [
-        "Iraq reports progress in al-Zaidi's talks with Kataib Hezbollah",
-        "Group reports positive outcomes but has not yet agreed to disarm"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3acdb7c42d72",
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T10:53:25.000Z",
-      "summary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
-      "excerpt": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Bangladesh launched a major security crackdown following violence sparked by Sheikh Hasina's attempted return.",
-      "tldr": [
-        "Bangladesh launched a security crackdown targeting terrorism",
-        "Operation follows violence triggered by the former PM's failed return"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9a8a373edb20",
-      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T10:49:17.000Z",
-      "summary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-      "excerpt": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Iran warned South Korea of consequences over naval operations near the Strait of Hormuz.",
-      "tldr": [
-        "Iran issued a warning to South Korea",
-        "Tensions arise over expanded naval operations closer to Iranian shores"
       ],
       "aiEnriched": true
     },
@@ -1048,30 +1256,6 @@
       "aiEnriched": true
     },
     {
-      "id": "2337026d2805",
-      "title": "Amsterdam protesters condemn US military strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T10:15:46.000Z",
-      "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
-      "excerpt": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Protesters in Amsterdam demonstrated against recent U.S. military strikes on Cuba.",
-      "tldr": [
-        "Amsterdam citizens protested US military intervention in Cuba",
-        "Demonstrations follow recent US strikes on the island"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "dbb6a063a374",
       "title": "Historian shares what Cubans want for the island's future",
       "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
@@ -1096,30 +1280,6 @@
       "aiEnriched": true
     },
     {
-      "id": "6e6903636084",
-      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-      "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T09:16:55.000Z",
-      "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-      "excerpt": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Heavy rain and flooding at displacement sites in Gaza have affected thousands amid severe shortages.",
-      "tldr": [
-        "Flooding at 16 Gaza displacement sites affects 3,100+ people",
-        "Crews struggle with severe shortages of pumps and fuel"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "b7ed4f3e8770",
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
@@ -1140,30 +1300,6 @@
       "tldr": [
         "South Korea records no foreign adoptions for the first time in 70 years",
         "Country has sent roughly 170,000 children abroad since the 1950s"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7928b3009395",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T07:34:28.000Z",
-      "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "excerpt": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The U.S. is holding daily talks with Cuba following strikes condemned by the UN as illegal.",
-      "tldr": [
-        "Trump says US is talking to Cuba on a daily basis after strikes",
-        "UN chief Guterres criticized the attack as violating international law"
       ],
       "aiEnriched": true
     },
@@ -1240,30 +1376,6 @@
       "aiEnriched": true
     },
     {
-      "id": "a74536bf7255",
-      "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T05:02:01.000Z",
-      "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-      "excerpt": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A man in Singapore has been charged after a video of him assaulting an elderly noodle seller went viral.",
-      "tldr": [
-        "Singapore man charged with assaulting elderly stall owner",
-        "Viral video of the August incident sparked widespread public sympathy"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "a8c3ce9e139b",
       "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
       "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
@@ -1284,62 +1396,6 @@
       "tldr": [
         "Nigeria faces controversy over social media slogan 'Rig and die'",
         "Phrase aims to warn against voter fraud but can be seen as a threat"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d0ec30e46aa",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T02:07:07.000Z",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "excerpt": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "NPR World",
-          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-        }
-      ],
-      "whyItMatters": "Highlights a significant religious appointment in Mongolia that intersects with regional politics.",
-      "tldr": [
-        "An 11-year-old boy was recognized as Mongolia's top Buddhist leader.",
-        "The child was publicly named by the Dalai Lama as the Bogd lineage head."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f96bf6afa4e4",
-      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
-      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T01:33:11.000Z",
-      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "excerpt": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates diplomatic friction between the US and European allies over a UN meeting on Cuba.",
-      "tldr": [
-        "An emergency UN meeting on Cuba sparked backlash.",
-        "The discussions highlighted growing diplomatic distance between the US and European allies."
       ],
       "aiEnriched": true
     },
@@ -1416,30 +1472,6 @@
       "aiEnriched": true
     },
     {
-      "id": "457cd696cbf7",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T21:34:32.000Z",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "excerpt": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Captures the immediate psychological impact and uncertainty felt by Cuban residents after US strikes.",
-      "tldr": [
-        "US strikes on a Havana shipyard have left locals anxious and uncertain.",
-        "Cubans are expressing deep fears over what actions might follow."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "94c9a75aeedf",
       "title": "8,000-year-old cave art under threat from mining boom in Turkey",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
@@ -1460,62 +1492,6 @@
       "tldr": [
         "An 8,000-year-old cave art site is under threat from a mining boom in western Turkey.",
         "Open-cast mines also pose risks to local villagers' health."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2f7cddca6751",
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-29T17:48:33.000Z",
-      "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-      "excerpt": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Documents ongoing geological activity and a new record set by Hawaii's Kilauea volcano.",
-      "tldr": [
-        "Hawaii's Kilauea volcano erupted for the 59th time since 2024.",
-        "The eruption featured lava fountains that lasted approximately two hours."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ac12e2d2e4e5",
-      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-      "source": "NPR World",
-      "publishedAt": "2026-12-29T17:36:55.000Z",
-      "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-      "excerpt": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "BBC World",
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "whyItMatters": "Shows how religious leadership selections in Tibetan Buddhism remain politically charged between China and the Dalai Lama.",
-      "tldr": [
-        "Mongolia enthroned an 11-year-old boy as its new spiritual leader.",
-        "The decision drew criticism from China amid ongoing political disputes over Tibetan Buddhism."
       ],
       "aiEnriched": true
     }

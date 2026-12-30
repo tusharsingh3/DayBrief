@@ -1,25 +1,145 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "e60290460768",
-    "headline": "Balancing AI Automation with Human Boundaries in Product Design",
-    "overview": "Today's design and product landscape highlights the delicate balance between automation and user control. While AI expands into personal milestones and website builders, strict consumer boundaries and smarter UX choices—from contextual permission prompts to frictionless onboarding—remain essential for retaining users.",
+    "signature": "c352fb69bb86",
+    "headline": "Balancing Deep Accessibility and Consumer Boundaries in Modern Product Design",
+    "overview": "Today's design landscape highlights a shift toward radical empathy, from building sensory-calm archives for autistic users to respecting strict consumer boundaries around AI in personal milestones. At the same time, designers are refining everyday workflows by mining competitor reviews for UX flaws, delaying app permissions, and optimizing user retention.",
     "keyPoints": [
-      "OpenAI agents successfully planned a mock wedding, but consumer boundaries remain firm against AI writing personal vows.",
-      "App designers recommend asking for permissions at the exact moment of need rather than during the initial launch.",
-      "The critical screen when a streak breaks dictates whether users return or abandon the product entirely.",
-      "Product teams are advised to mine competitor reviews for UX problems before designing onboarding or paywalls."
+      "Advancing accessibility beyond basic compliance yields genuinely inclusive digital experiences like sensory-calm archives.",
+      "Consumer research reveals strict boundaries, showing real couples reject AI integration in deeply personal wedding milestones.",
+      "Delaying app permission requests until the exact moment of need significantly improves initial onboarding and reduces drop-off.",
+      "Analyzing competitor reviews before starting new designs uncovers actionable UX flaws and prevents costly missteps."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/tawfiktv/openais-agents-planned-a-wedding-real-couples-wont-let-ai-near-the-vows-5p4"
+        "url": "https://dev.to/juno_08ca200da8eaaaa4a819/beyond-wcag-building-a-sensory-calm-bilingual-history-archive-for-autistic-brains-em3"
       }
     ],
-    "generatedAt": "2026-12-30T16:08:57.208Z"
+    "generatedAt": "2026-12-30T18:52:26.623Z"
   },
   "items": [
+    {
+      "id": "5147c88976a2",
+      "title": "The Power of Empty Space",
+      "url": "https://dev.to/isabellajackson99/the-power-of-empty-space-59mc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:23:00.000Z",
+      "summary": "The Invisible Element When designing a data visualization, we often obsess over the data...",
+      "excerpt": "The Invisible Element When designing a data visualization, we often obsess over the data...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Empty space is a vital, often-overlooked element in creating effective data visualizations.",
+      "tldr": [
+        "Designers frequently obsess solely over the data itself.",
+        "Negative space plays an invisible yet crucial role in design."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5f7cfb6b43fe",
+      "title": "Beyond WCAG: Building a Sensory-Calm, Bilingual History Archive for Autistic Brains",
+      "url": "https://dev.to/juno_08ca200da8eaaaa4a819/beyond-wcag-building-a-sensory-calm-bilingual-history-archive-for-autistic-brains-em3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T17:49:33.000Z",
+      "summary": "Most web accessibility guides stop at the basics: alt text, keyboard focus rings, ARIA labels, and...",
+      "excerpt": "Most web accessibility guides stop at the basics: alt text, keyboard focus rings, ARIA labels, and...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Advancing accessibility beyond basic compliance creates genuinely inclusive digital experiences.",
+      "tldr": [
+        "Standard web guides stop at basic alt text and ARIA labels.",
+        "New approaches build sensory-calm archives for autistic users."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c77c731ed36c",
+      "title": "Rage Clicks and Dead Clicks: Find Them on Your Own Site With Plain JavaScript",
+      "url": "https://dev.to/milescalder/rage-clicks-and-dead-clicks-find-them-on-your-own-site-with-plain-javascript-3pn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:27:50.000Z",
+      "summary": "Somebody taps your \"Apply coupon\" button four times in two seconds, gives up, and leaves. Your...",
+      "excerpt": "Somebody taps your \"Apply coupon\" button four times in two seconds, gives up, and leaves. Your...",
+      "score": 5,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Detecting user frustration points like rage and dead clicks improves site usability.",
+      "tldr": [
+        "Rage clicks and dead clicks signal broken user flows.",
+        "Plain JavaScript can help track these issues on your own site."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ce774cf913d3",
+      "title": "Show the Formula: Building Transparent Calculators for a Game Marketplace",
+      "url": "https://dev.to/mujahid_abbas_5c54724fca5/show-the-formula-building-transparent-calculators-for-a-game-marketplace-2mkd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:09:28.000Z",
+      "summary": "Disclosure: I own and operate the R6 Marketplace insights website linked in this article. It is an...",
+      "excerpt": "Disclosure: I own and operate the R6 Marketplace insights website linked in this article. It is an...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Transparent pricing formulas build user trust in digital marketplaces.",
+      "tldr": [
+        "Calculators with visible formulas enhance marketplace clarity.",
+        "Transparency helps users understand underlying marketplace values."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "faa48e4c81fa",
+      "title": "Designing Milestones People Actually Notice: Lessons From a Relationship Counter",
+      "url": "https://dev.to/mujahid_abbas_5c54724fca5/designing-milestones-people-actually-notice-lessons-from-a-relationship-counter-1ggc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T16:07:09.000Z",
+      "summary": "Disclosure: I own and operate Love Counter, the website linked in this article. A relationship...",
+      "excerpt": "Disclosure: I own and operate Love Counter, the website linked in this article. A relationship...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Thoughtful milestone design drives user engagement and product retention.",
+      "tldr": [
+        "Milestones must be designed to capture actual user attention.",
+        "Insights are drawn from building a dedicated relationship counter app."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "730e1d4d38a3",
       "title": "Which website changes should an AI assistant ask about first?",
@@ -77,7 +197,7 @@
       "publishedAt": "2026-12-30T14:37:53.000Z",
       "summary": "A vertical cover image looks effortless right up until the same graphic has to survive three...",
       "excerpt": "A vertical cover image looks effortless right up until the same graphic has to survive three...",
-      "score": 3,
+      "score": 4,
       "fields": [
         "design-product"
       ],
@@ -101,7 +221,7 @@
       "publishedAt": "2026-12-30T14:00:00.000Z",
       "summary": "An exit-intent popup shows an offer at the moment a visitor is about to leave. The detection is...",
       "excerpt": "An exit-intent popup shows an offer at the moment a visitor is about to leave. The detection is...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "design-product"
       ],
@@ -162,30 +282,6 @@
       "tldr": [
         "Focuses on building reliable solar monitoring status pages.",
         "Prioritizes instant answers regarding system functionality without faking live data."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0072d68a6f8",
-      "title": "Forms That People Finish: Reducing Friction on Small Business Websites",
-      "url": "https://dev.to/mklabsdigital/forms-that-people-finish-reducing-friction-on-small-business-websites-5cpg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:01:42.000Z",
-      "summary": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
-      "excerpt": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reduces user friction to improve conversion rates on small business web forms.",
-      "tldr": [
-        "Analyzes website forms as a trade-off of user time and attention.",
-        "Aims to reduce friction and improve completion rates on small business sites."
       ],
       "aiEnriched": true
     },
@@ -334,30 +430,6 @@
       "aiEnriched": true
     },
     {
-      "id": "469ae4dae677",
-      "title": "Why Most Amazon A+ Content Fails on a 375px Phone Screen (and the Exact Spec Rules That Fix It)",
-      "url": "https://dev.to/abduraman_umerov/why-most-amazon-a-content-fails-on-a-375px-phone-screen-and-the-exact-spec-rules-that-fix-it-1ip0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T07:16:52.000Z",
-      "summary": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
-      "excerpt": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines specific mobile optimization rules to prevent layout failures on small screens.",
-      "tldr": [
-        "Analyzes why desktop-optimized Amazon A+ content fails on 375px screens.",
-        "Provides exact specification rules to fix mobile visibility issues."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "4ebf0ca6740d",
       "title": "5 UX Bugs You Can Fix in Code Before Paying for UI/UX Design Services",
       "url": "https://dev.to/dapinderveer_singh/5-ux-bugs-you-can-fix-in-code-before-paying-for-uiux-design-services-1mjl",
@@ -430,30 +502,6 @@
       "aiEnriched": true
     },
     {
-      "id": "baa5f5f6250e",
-      "title": "What changed in wallet sign-ups in December",
-      "url": "https://dev.to/nemomakes/what-changed-in-wallet-sign-ups-in-december-4jbl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:55:10.000Z",
-      "summary": "Dynamic's sign-up screen now says 620+ wallets. Didit's pricing notes got two details.",
-      "excerpt": "Dynamic's sign-up screen now says 620+ wallets. Didit's pricing notes got two details.",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tracks recent updates in crypto wallet onboarding and pricing disclosures.",
-      "tldr": [
-        "Highlights updates to Dynamic's wallet sign-up screen copy.",
-        "Notes recent pricing detail changes from Didit."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "19050f6d1ca4",
       "title": "Eliminating Center-Bias and Tie Artifacts in 5-Axis Aptitude Quizzes With Vanilla JS",
       "url": "https://dev.to/z50234/eliminating-center-bias-and-tie-artifacts-in-5-axis-aptitude-quizzes-with-vanilla-js-1i3a",
@@ -474,30 +522,6 @@
       "tldr": [
         "Addresses center-bias and tie artifacts in aptitude quizzes.",
         "Uses vanilla JavaScript to improve naive bucket-counter scoring models."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7b9a8fe4f990",
-      "title": "Building a mileage-based maintenance lookup drivers can use without an account",
-      "url": "https://dev.to/localwebnotes/building-a-mileage-based-maintenance-lookup-drivers-can-use-without-an-account-al6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T01:03:08.000Z",
-      "summary": "Most drivers do not know what is due at 60,000 miles. They know the car feels fine, or that a light...",
-      "excerpt": "Most drivers do not know what is due at 60,000 miles. They know the car feels fine, or that a light...",
-      "score": 4,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reduces barriers to vehicle maintenance by providing account-free lookup tools.",
-      "tldr": [
-        "Builds a mileage-based maintenance lookup tool for drivers.",
-        "Allows users to check required services without creating an account."
       ],
       "aiEnriched": true
     },
@@ -635,7 +659,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Delaying permission requests improves initial app onboarding and reduces drop-off.",
+      "tldr": [
+        "First app screens should focus on core value, not permissions.",
+        "Ask for permissions contextually at the exact moment of need."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a1f7bedb09e1",
@@ -651,7 +683,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Handling broken streaks carefully prevents users from abandoning habit-forming apps.",
+      "tldr": [
+        "Streaks motivate users but can feel punishing when broken.",
+        "The interface following a missed day dictates habit survival."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "033b0375ffdd",
@@ -667,7 +707,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzing competitor reviews uncovers actionable UX flaws before starting new designs.",
+      "tldr": [
+        "Mine competitor feedback before designing key screens.",
+        "Identify existing user pain points in onboarding and paywalls."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "a0a60083cb5c",
@@ -683,23 +731,15 @@
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "987200e92c34",
-      "title": "Testing product hypotheses without A/B tests: EXANTE experience",
-      "url": "https://dev.to/exante_technology/testing-product-hypotheses-without-ab-tests-exante-experience-25gf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T16:09:05.000Z",
-      "summary": "I'm Alexey, a product manager at EXANTE. We serve a specialised client base, including professional...",
-      "excerpt": "I'm Alexey, a product manager at EXANTE. We serve a specialised client base, including professional...",
-      "score": 5,
-      "fields": [
-        "design-product"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "whyItMatters": "Product build logs offer practical design and technical lessons for niche apps.",
+      "tldr": [
+        "An Android head-unit launcher built with 433 3D car models.",
+        "Explores product decisions behind a specialized commercial launcher."
+      ],
+      "aiEnriched": true
     }
   ]
 }

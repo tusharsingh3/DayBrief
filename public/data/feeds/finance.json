@@ -1,15 +1,15 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "e7710f8d9ea3",
-    "headline": "AI Security Breaches, Record Bankruptcies, and Mega Energy Deals Shake Markets",
-    "overview": "Today's financial landscape is dominated by major tech and security developments, highlighted by a Christmas cyber breach at Google that compromised Gemini AI code. Meanwhile, infrastructure spending surges with NRG Energy's $3.2 billion Texas plant deal for AI hyperscalers, even as broader economic strains push U.S. restaurant bankruptcies to record highs.",
+    "signature": "9aba40980191",
+    "headline": "AI Breaches, Energy Deals, and Record Bankruptcies Dominate Markets",
+    "overview": "Tech security and massive infrastructure spending share the spotlight today as Google discloses a major AI code theft and Oracle lines up billions for chips. Meanwhile, broader economic pressures mount with U.S. restaurant bankruptcies hitting record highs in 2026 and Treasury yields tracking toward multi-decade highs.",
     "keyPoints": [
-      "Google disclosed that hackers stole cutting-edge Gemini AI code via compromised employee credentials.",
-      "NRG Energy struck a $3.2 billion, 15-year deal to power a Texas AI hyperscaler facility.",
-      "U.S. restaurant bankruptcies hit a record high of at least 790 filings in 2026.",
-      "Reckitt agreed to pay up to $425 million to resolve over 15,000 U.S. baby formula lawsuits."
+      "Google disclosed a cyber breach involving compromised employee credentials and the theft of Gemini AI code.",
+      "U.S. restaurant bankruptcies reached a record high of at least 790 filings in 2026 amid mounting economic pressures.",
+      "NRG Energy signed a $3.2 billion, 15-year power deal to supply a Texas-based AI hyperscaler.",
+      "Oracle is securing up to $15.7 billion from Broadcom for chips to reduce its reliance on Nvidia."
     ],
     "sources": [
       {
@@ -25,15 +25,103 @@
         "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-30T16:09:44.568Z"
+    "generatedAt": "2026-12-30T18:53:00.390Z"
   },
   "items": [
     {
+      "id": "7992357fe121",
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T18:34:00.000Z",
+      "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+      "excerpt": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ab8c53c2acaa",
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T18:32:33.000Z",
+      "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "excerpt": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "579d154e21aa",
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T18:24:15.000Z",
+      "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "excerpt": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b53704957f5c",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T18:15:00.000Z",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights psychological disconnects in personal finance regarding retirement savings and earnings.",
+      "tldr": [
+        "Retirees express fear that their accumulated 401(k) funds will eventually run out.",
+        "Behavioral habits cause individuals to treat current paychecks as endless resources."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f07c92ddfa3b",
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T18:14:38.000Z",
+      "summary": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "excerpt": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "ac365e8f76b1",
-      "title": "Stocks fall as traders brace for Fed minutes: Live updates",
+      "title": "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates",
       "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T16:01:41.000Z",
+      "publishedAt": "2026-12-30T18:02:25.000Z",
       "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "excerpt": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "score": 0,
@@ -51,6 +139,281 @@
         "Dow and S&P 500 remained in the green for the period."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "5fe5716167ec",
+      "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T18:00:01.000Z",
+      "summary": "Todd Gordon examines the shift from growth to value stocks and the key factors that could determine whether the trend continues in 2027.",
+      "excerpt": "Todd Gordon examines the shift from growth to value stocks and the key factors that could determine whether the trend continues in 2027.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5bdf4abecc41",
+      "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
+      "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T17:51:39.000Z",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Markets track notable stock movements for major companies including Johnson & Johnson and Okta.",
+      "tldr": [
+        "CNBC highlighted stocks making the biggest moves on Wednesday."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a1addab6e67b",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T17:39:28.000Z",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "U.S. restaurant bankruptcies reached a record high of at least 790 filings in 2026.",
+      "tldr": [
+        "Restaurant bankruptcies hit a record high in 2026.",
+        "At least 790 filings were recorded according to BankruptcyData."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6b169c4b1250",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T17:15:00.000Z",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "excerpt": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d24c77b231cc",
+      "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+      "url": "https://www.cnbc.com/video/2026/12/30/coinbase-chief-security-officer-on-christmas-day-hacks-there-was-no-access-to-customer-accounts.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T17:09:19.000Z",
+      "summary": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
+      "excerpt": "Coinbase chief security officer Jeff Lunglhofer joins ‘Squawk on the Street’ to discuss the Christmas Day cyber exploit and its impact on the firm.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "7c32bc895674",
+      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T17:02:00.000Z",
+      "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+      "excerpt": "“I don’t like the idea of him being retired while I’m still working.”",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "bf2cd7d08246",
+      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+      "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T17:01:00.000Z",
+      "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "excerpt": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a4c41eab216a",
+      "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T16:43:50.000Z",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "excerpt": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "528fcd14aa24",
+      "title": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one.",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T16:41:00.000Z",
+      "summary": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried…",
+      "excerpt": "Federal Reserve officials adopted a more aggressive stance in December on how high they might have to raise U.S. interest rates to tame inflation, but were they even more worried than they let on?",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "7fe35834fc6c",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T16:39:00.000Z",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "excerpt": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Political tensions rise as U.S. leadership addresses the Cuban regime and UN criticism.",
+      "tldr": [
+        "Trump stated that patience with the Cuban dictatorship is not unlimited.",
+        "The UN chief condemned recent American strikes in the region."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "516b5f09ab1b",
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T16:35:48.000Z",
+      "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "excerpt": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2a2686a3cfe5",
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T16:34:00.000Z",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks…",
+      "excerpt": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d05e1ab8c165",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T16:27:31.000Z",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Kering's boss issued an apology after controversial remarks regarding high-spending shoppers.",
+      "tldr": [
+        "The Gucci owner's boss apologized after saying they 'milk' big spenders like cows.",
+        "Kering stated the comments did not reflect the spirit of the discussion."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3b014dec031a",
+      "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+      "url": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T16:18:18.000Z",
+      "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
+      "excerpt": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d6f7c320febe",
+      "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+      "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T16:04:00.000Z",
+      "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking…",
+      "excerpt": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f217052a06de",
@@ -125,30 +488,6 @@
       "aiEnriched": true
     },
     {
-      "id": "61125875392c",
-      "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
-      "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T15:33:00.000Z",
-      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-      "excerpt": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Value stocks are on track to outperform growth shares by the widest margin since 2000.",
-      "tldr": [
-        "Value stocks achieved blowout success over growth stocks in 2026.",
-        "The Russell 1000 Value Index is trouncing the Russell Growth Index."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "b994a2d4b3c9",
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -169,148 +508,6 @@
       "tldr": [
         "Alexandr Wang apologized for using a slur and calling humans 'stupid'.",
         "He stated that his leaked comments were taken out of context."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ccd40552a2b4",
-      "title": "Learn how to moneymaxx in the new year",
-      "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T15:30:00.000Z",
-      "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
-      "excerpt": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "MarketWatch introduces a financial challenge to help readers set money goals for the new year.",
-      "tldr": [
-        "The MarketWatch Money Challenge aims to guide financial success in 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d8e6677749d",
-      "title": "Microsoft AI chief warns of risks: What you need to know",
-      "url": "https://www.cnbc.com/video/2026/12/30/microsoft-ai-chief-warns-of-risks.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T15:12:34.000Z",
-      "summary": "CNBC's Kate Rooney reports on Microsoft AI chief Mustafa Suleyman's predictions for artificial intelligence in 2027.",
-      "excerpt": "CNBC's Kate Rooney reports on Microsoft AI chief Mustafa Suleyman's predictions for artificial intelligence in 2027.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Microsoft AI chief Mustafa Suleyman shares notable predictions and warnings for artificial intelligence.",
-      "tldr": [
-        "CNBC's Kate Rooney reported on Suleyman's 2027 AI predictions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d05e1ab8c165",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-30T15:10:12.000Z",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Kering's boss issued an apology after controversial remarks regarding high-spending shoppers.",
-      "tldr": [
-        "The Gucci owner's boss apologized after saying they 'milk' big spenders like cows.",
-        "Kering stated the comments did not reflect the spirit of the discussion."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a1addab6e67b",
-      "title": "Restaurant bankruptcies hit record high in 2026",
-      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T14:42:56.000Z",
-      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-      "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "U.S. restaurant bankruptcies reached a record high of at least 790 filings in 2026.",
-      "tldr": [
-        "Restaurant bankruptcies hit a record high in 2026.",
-        "At least 790 filings were recorded according to BankruptcyData."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2395f1777a1d",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T14:30:00.000Z",
-      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "MarketWatch highlights popular reader advice letters addressing retirement, social security, and disputes.",
-      "tldr": [
-        "The most popular Moneyist letter came from a Walmart worker in his 70s.",
-        "Other popular topics included Social Security and an $8,000 trip dispute."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "06519a471ef7",
-      "title": "Our top 10 things to watch in the stock market Wednesday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T14:17:33.000Z",
-      "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
-      "excerpt": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Stock futures point to minor gains following consecutive down sessions ahead of Wednesday trading.",
-      "tldr": [
-        "Futures indicate a small gain for the S&P 500 at the open.",
-        "The movement follows back-to-back down sessions."
       ],
       "aiEnriched": true
     },
@@ -386,29 +583,6 @@
       "aiEnriched": true
     },
     {
-      "id": "c8f5930ae673",
-      "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
-      "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "summary": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
-      "excerpt": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Balancing retirement savings, credit card debt, and job security requires careful financial strategy.",
-      "tldr": [
-        "Juggling retirement planning, savings, and debt can be challenging."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "786eb5964605",
       "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
       "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
@@ -452,29 +626,6 @@
       "tldr": [
         "Treasury yields moved higher on Wednesday.",
         "Investors awaited minutes from the Federal Reserve's December meeting."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5bdf4abecc41",
-      "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
-      "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T13:42:47.000Z",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Markets track notable stock movements for major companies including Johnson & Johnson and Okta.",
-      "tldr": [
-        "CNBC highlighted stocks making the biggest moves on Wednesday."
       ],
       "aiEnriched": true
     },
@@ -523,125 +674,6 @@
       "tldr": [
         "A New York federal judge stayed approvals for single-stock perpetual futures.",
         "Affected platforms include Kalshi, Coinbase Derivatives, and Bitnomial."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "abcdc15b65a8",
-      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T13:15:00.000Z",
-      "summary": "“He has given them until March 2027 to move out.”",
-      "excerpt": "“He has given them until March 2027 to move out.”",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A family property dispute arises as a brother evicts his sisters from their family home by March 2027.",
-      "tldr": [
-        "A family dispute emerged over the eviction of sisters from a family home.",
-        "The family member managing the property set a move-out deadline of March 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1b69efb2768b",
-      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T12:30:00.000Z",
-      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
-      "excerpt": "January can be a good time for investors to get healthy discounts on quality stocks",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "January tax-loss selling can create buying opportunities for investors seeking discounted quality stocks.",
-      "tldr": [
-        "January can offer healthy discounts on quality stocks beaten down by tax-loss selling."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b53704957f5c",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T12:15:00.000Z",
-      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights psychological disconnects in personal finance regarding retirement savings and earnings.",
-      "tldr": [
-        "Retirees express fear that their accumulated 401(k) funds will eventually run out.",
-        "Behavioral habits cause individuals to treat current paychecks as endless resources."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "595becdfd81a",
-      "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
-      "url": "https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T12:05:08.000Z",
-      "summary": "While the S&P 500 has recouped a chunk of its fourth-quarter losses, chart analysts around Wall Street hesitate to say this signals the all-clear for equities.",
-      "excerpt": "While the S&P 500 has recouped a chunk of its fourth-quarter losses, chart analysts around Wall Street hesitate to say this signals the all-clear for equities.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Wall Street chart analysts remain cautious despite the S&P 500 recovering some fourth-quarter losses.",
-      "tldr": [
-        "The S&P 500 recouped a chunk of its fourth-quarter losses.",
-        "Chart analysts hesitate to give the all-clear for equities."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6497ee21e8c1",
-      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
-      "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-30T12:01:00.000Z",
-      "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
-      "excerpt": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The appearance of 'death crosses' on major indexes raises questions about a year-end stock rally.",
-      "tldr": [
-        "The S&P 500 and Dow saw their first 'death crosses' since April 2025.",
-        "Wall Street evaluates whether a Santa Claus rally remains possible."
       ],
       "aiEnriched": true
     },
@@ -743,30 +775,6 @@
       "aiEnriched": true
     },
     {
-      "id": "7fe35834fc6c",
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T09:57:05.000Z",
-      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-      "excerpt": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Political tensions rise as U.S. leadership addresses the Cuban regime and UN criticism.",
-      "tldr": [
-        "Trump stated that patience with the Cuban dictatorship is not unlimited.",
-        "The UN chief condemned recent American strikes in the region."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "b8c9694ad563",
       "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
       "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
@@ -839,30 +847,6 @@
       "aiEnriched": true
     },
     {
-      "id": "0be12005835f",
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-30T04:51:27.000Z",
-      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "excerpt": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Chinese markets face severe downturn pressures despite AI sector advancements.",
-      "tldr": [
-        "Chinese stocks are heading toward their worst year since 2022.",
-        "Tech-heavy Asian indexes have been lifted primarily by AI advancements."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "647d8b7b6d2a",
       "title": "India's biggest corporate feuds that went public in 2026",
       "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
@@ -911,55 +895,6 @@
       "aiEnriched": true
     },
     {
-      "id": "40f93eed0498",
-      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T22:24:58.000Z",
-      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
-      "excerpt": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Anthropic halts its desktop data collection test following immediate user pushback.",
-      "tldr": [
-        "Anthropic ended a Claude Desktop fraud test after privacy backlash.",
-        "The test had collected device data from less than 10% of users."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dc7033dcabc9",
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T21:53:43.000Z",
-      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "excerpt": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Top frontier AI executives are summoned to testify before Congress in February.",
-      "tldr": [
-        "House Democrats called Musk, Amodei, Altman, and Zuckerberg to testify.",
-        "The hearing is scheduled for February before the House Energy and Commerce Committee."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "58d000de0c26",
       "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
       "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
@@ -1002,19 +937,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Google discloses a security breach involving employee credentials and Gemini AI code theft.",
+      "tldr": [
+        "An attacker stole code for two Gemini AI models from a testing environment.",
+        "The breach occurred after the perpetrator compromised an employee credential."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "The Verge",
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
           "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
         }
-      ],
-      "whyItMatters": "Google discloses a security breach involving employee credentials and Gemini AI code theft.",
-      "tldr": [
-        "An attacker stole code for two Gemini AI models from a testing environment.",
-        "The breach occurred after the perpetrator compromised an employee credential."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "f32d727adf54",
@@ -1037,102 +972,6 @@
       "tldr": [
         "Most lenders maintain loan limits in the thousands of dollars.",
         "Alternative options include credit unions and cash advance apps for small amounts."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ab17fde7e1eb",
-      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T18:28:32.000Z",
-      "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-      "excerpt": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The new federal Saver's Match program offers retirement incentives starting in 2027.",
-      "tldr": [
-        "Eligible workers can claim up to $1,000 via a federal retirement match.",
-        "The match can be claimed when filing 2027 tax returns in 2028."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "90c565280f4a",
-      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T17:56:37.000Z",
-      "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-      "excerpt": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Real estate leaders identify data centers as key investment targets amid market shifts.",
-      "tldr": [
-        "Blackstone real estate co-chief David Levine discussed data center strategies.",
-        "The firm is navigating data centers, entertainment real estate, and new acquisitions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "779eb66ea6d5",
-      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
-      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T16:56:12.000Z",
-      "summary": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
-      "excerpt": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Experts warn prediction market traders about hidden risks in complex wagers.",
-      "tldr": [
-        "Experts highlighted four key risks in prediction market wagers.",
-        "Traders are advised to review thin trading and unclear settlement rules."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "af428ae3a004",
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-29T16:18:28.000Z",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Poundstretcher faces imminent administration as the retailer seeks a buyer.",
-      "tldr": [
-        "Discount retailer Poundstretcher is on the brink of administration.",
-        "The firm received 10 days of breathing room from creditors to find a buyer."
       ],
       "aiEnriched": true
     }

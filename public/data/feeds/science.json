@@ -1,15 +1,15 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "brief": {
-    "signature": "a91e82ed251e",
-    "headline": "Extreme Weather Slams US Coasts While Breakthroughs Reshape Science",
-    "overview": "Severe storms and coastal flooding batter the US while scientists unveil major discoveries in subatomic physics, exocomets, and LED technology. Meanwhile, new studies highlight urgent climate threats from rapid Arctic warming to shifting soil carbon.",
+    "signature": "16d8a0333c2c",
+    "headline": "Extreme Storms Batter the US as Breakthroughs Reshape Physics and Medicine",
+    "overview": "Severe weather grips both coasts as relentless winter storms cause fatalities and threaten California with El Niño disruptions. Meanwhile, scientific frontiers advance rapidly, featuring a potential new fundamental force in physics, brain-protecting blood markers linked to exercise, and novel Alzheimer's diagnostics.",
     "keyPoints": [
-      "Severe coastal storms cause fatalities, widespread flooding, and power outages as California braces for El Niño weather.",
-      "Physicists discovered a new family of exotic particles made entirely of charm quarks, advancing subatomic research.",
-      "Astronauts successfully completed a critical spacewalk to replace a malfunctioning cooling pump on the ISS.",
-      "A new molecular antenna breakthrough overcomes key electronic barriers to revolutionize LED technology."
+      "Severe storms claim lives and trigger widespread disruptions across the US East Coast while California prepares for El Niño impacts.",
+      "Unusual nuclear recoil data sparks a compelling theory proposing a brand-new fundamental force in physics.",
+      "A simple blood test successfully catches three out of four diagnostic errors in Alzheimer's care.",
+      "New research reveals that blood factors may hold the secret to exercise's brain-protecting power against cognitive aging."
     ],
     "sources": [
       {
@@ -22,12 +22,164 @@
       },
       {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm"
       }
     ],
-    "generatedAt": "2026-12-30T16:11:14.439Z"
+    "generatedAt": "2026-12-30T18:53:20.913Z"
   },
   "items": [
+    {
+      "id": "b6a192f5dc11",
+      "title": "A simple model could explain why some plant roots grow in waves",
+      "url": "https://phys.org/news/2026-12-simple-roots.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T18:20:01.000Z",
+      "summary": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy…",
+      "excerpt": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding plant root growth patterns helps advance botany and agricultural research.",
+      "tldr": [
+        "Plant roots do not always grow straight downward.",
+        "Some roots follow wavy paths and change directions frequently."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "64abe42cc1cb",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T18:09:22.000Z",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "excerpt": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe winter storms pose immediate risks to public safety and regional events in California.",
+      "tldr": [
+        "Southern California is under a flood watch due to incoming winter storms.",
+        "The storms are expected to bring excessive rain and powerful winds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f95abfa994ed",
+      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+      "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T17:00:01.000Z",
+      "summary": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found…",
+      "excerpt": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Unusual nuclear recoil data could point toward groundbreaking new fundamental forces in physics.",
+      "tldr": [
+        "High-energy nuclear recoil has sparked a theory about a new fundamental force.",
+        "Dark matter remains a key explanation for the universe's excess gravity."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d0f79a41fe59",
+      "title": "How fights over mates may have given walruses their tusks",
+      "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T16:20:01.000Z",
+      "summary": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth…",
+      "excerpt": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fossil evidence sheds light on the evolutionary drivers behind walrus tusk development.",
+      "tldr": [
+        "Fights over mates may explain how walruses evolved their tusks.",
+        "Clues come from the 15-million-year-old fossil Neotherium mirum."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8cc3d0c2edb7",
+      "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T16:10:10.000Z",
+      "summary": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging…",
+      "excerpt": "Scientists have discovered that exercise enriches tiny circulating particles with a muscle-produced protein that helps protect memory. These particles improved memory in aging mice and prevented Alzheimer’s-related memory deficits in animal models, revealing a promising new pathway for protecting brain health.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discovering how exercise protects memory could lead to new treatments for cognitive aging.",
+      "tldr": [
+        "Exercise enriches blood particles with a memory-protecting muscle protein.",
+        "These circulating particles were shown to improve memory in aging subjects."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ca3ad27f1995",
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T15:49:22.000Z",
+      "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined…",
+      "excerpt": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "Phys.org",
+          "title": "How life could survive Mars' harsh conditions",
+          "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
+        }
+      ],
+      "whyItMatters": "This hypothesis reshapes strategies for astrobiologists searching for extant life on Mars.",
+      "tldr": [
+        "Martian life could survive just millimeters beneath the surface.",
+        "Organisms might draw water from the air and remain dormant."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "3cb0ed9e3578",
       "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
@@ -49,6 +201,30 @@
       "tldr": [
         "In a Lagos club, the music changes and a hypeman praises a customer buying champagne.",
         "Examines how traditional flattery has been turned into a business."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8cbeb30fe2b4",
+      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T15:20:12.000Z",
+      "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to…",
+      "excerpt": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Non-destructive detection of quantum device flaws can significantly improve hardware reliability.",
+      "tldr": [
+        "Tiny magnetic whirlwinds can expose hidden flaws in quantum devices.",
+        "This non-destructive method could improve quantum technology manufacturing."
       ],
       "aiEnriched": true
     },
@@ -221,6 +397,30 @@
       "aiEnriched": true
     },
     {
+      "id": "a43d9ad39ffc",
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T14:13:57.000Z",
+      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail.…",
+      "excerpt": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New data challenges widespread skepticism about the long-term success of New Year's resolutions.",
+      "tldr": [
+        "Nearly six in ten study respondents stuck to their resolutions.",
+        "Findings challenge the belief that most resolutions inevitably fail."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "8650ded09e60",
       "title": "Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon",
       "url": "https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html",
@@ -241,6 +441,30 @@
       "tldr": [
         "Soil microbes decompose organic matter and use extracellular enzymes.",
         "Smaller soil aggregates hold more microbial biomass but less necromass carbon."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a82d9704fae2",
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T13:40:21.000Z",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that…",
+      "excerpt": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Agricultural waste products could yield valuable neuroprotective compounds for brain health.",
+      "tldr": [
+        "Strawberry leaves contain high levels of antioxidant polyphenols.",
+        "These leaves may help protect brain cells against Parkinson's-linked damage."
       ],
       "aiEnriched": true
     },
@@ -389,6 +613,30 @@
       "aiEnriched": true
     },
     {
+      "id": "21d20f83d783",
+      "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T12:56:44.000Z",
+      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong.…",
+      "excerpt": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A simple blood test can dramatically reduce diagnostic errors in Alzheimer's care.",
+      "tldr": [
+        "A blood test accurately detected an Alzheimer's disease hallmark.",
+        "It corrected three out of four initial doctor misdiagnoses."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "5bff8eec188d",
       "title": "The anatomy of a simple splash of liquid",
       "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
@@ -521,8 +769,9 @@
         "science"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Examines how potential life forms could endure the harsh environmental conditions on Mars.",
@@ -530,7 +779,14 @@
         "Mars missions have detected organic compounds hinting at past or present life.",
         "The biological origin of these compounds remains unconfirmed."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "ScienceDaily",
+          "title": "Life on Mars could be hiding just millimeters beneath the surface",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+        }
+      ]
     },
     {
       "id": "cca49ff0c1c2",
@@ -601,6 +857,30 @@
       "tldr": [
         "Rising waters on the Paraguay River threaten to cut off the town of Alberdi.",
         "Residents face difficult choices about whether to stay or heed evacuation calls."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f00be4f38e90",
+      "title": "How low should your blood pressure go? Researchers make the case for going lower",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-30T11:38:12.000Z",
+      "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect.…",
+      "excerpt": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Lowering target blood pressure thresholds could prevent significantly more cardiovascular events.",
+      "tldr": [
+        "Targeting systolic blood pressure below 120 mm Hg offers preventative benefits.",
+        "Lower targets could prevent more heart attacks, strokes, and heart failure."
       ],
       "aiEnriched": true
     },
@@ -821,30 +1101,6 @@
       "aiEnriched": true
     },
     {
-      "id": "eb7e259c0b99",
-      "title": "New AI method turns rock scans into 3D models with less manual work",
-      "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T23:40:04.000Z",
-      "summary": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock…",
-      "excerpt": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A new AI technique reduces manual effort required to generate 3D models from rock core scans.",
-      "tldr": [
-        "Skoltech scientists trained a neural network for 3D rock core modeling.",
-        "The method successfully converts rock scans with less manual work."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "31d102868141",
       "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
       "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
@@ -890,102 +1146,6 @@
       "tldr": [
         "Scientists overcame a fundamental barrier in electronics.",
         "Tiny molecular antennas enable insulating nanoparticles to emit pure light."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f1f351729234",
-      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
-      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T21:40:01.000Z",
-      "summary": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field…",
-      "excerpt": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published in PNAS.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A global study shows climate warming alters soil organic carbon composition even when total stocks stay stable.",
-      "tldr": [
-        "Climate warming reshapes soil organic carbon composition globally.",
-        "Total soil organic carbon stock changes remain relatively small."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8bc017967119",
-      "title": "Why E.T. might use galactic stellar beacons to attract attention",
-      "url": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T20:00:02.000Z",
-      "summary": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been…",
-      "excerpt": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been around for decades now.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Researchers explore theoretical methods advanced civilizations might use to signal their presence via stars.",
-      "tldr": [
-        "The study examines how E.T. might use galactic stellar beacons.",
-        "Advanced civilizations could deliberately alter stars like smoke signals."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "717bc95e1e13",
-      "title": "Flooding and power outages as storms hit US coasts",
-      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-29T18:15:14.000Z",
-      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-      "excerpt": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Severe coastal storms in the US are causing widespread flooding, power outages, and travel disruptions.",
-      "tldr": [
-        "Powerful storms pelted US coasts with torrential rain.",
-        "High winds toppled trees and power lines, disrupting travel."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fdc7896ae18d",
-      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-29T16:28:00.000Z",
-      "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural…",
-      "excerpt": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Laboratory research links the popular sugar substitute erythritol to heightened stroke risk and cell damage.",
-      "tldr": [
-        "Erythritol is a widely used sugar substitute linked to brain cell damage.",
-        "New research suggests it may impair blood vessel function and increase stroke risk."
       ],
       "aiEnriched": true
     }

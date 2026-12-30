@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:05:06.898Z",
+  "updatedAt": "2026-12-30T18:50:46.802Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,10 +7,10 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 514,
-  "criticalCount": 28,
-  "highCount": 100,
-  "aiEnrichedCount": 479,
+  "totalItems": 524,
+  "criticalCount": 26,
+  "highCount": 95,
+  "aiEnrichedCount": 509,
   "fields": [
     {
       "id": "ai-ml",
@@ -72,7 +72,7 @@
       "id": "backend-apis",
       "label": "Backend & APIs",
       "group": "Engineering",
-      "count": 49,
+      "count": 47,
       "sources": [
         {
           "name": "Hacker News",
@@ -87,7 +87,7 @@
         {
           "name": "Lobsters",
           "ok": true,
-          "count": 19
+          "count": 17
         }
       ]
     },
@@ -95,7 +95,7 @@
       "id": "databases",
       "label": "Databases & SQL",
       "group": "Engineering",
-      "count": 33,
+      "count": 32,
       "sources": [
         {
           "name": "Hacker News",
@@ -110,7 +110,7 @@
         {
           "name": "Planet PostgreSQL",
           "ok": true,
-          "count": 3
+          "count": 2
         }
       ]
     },
@@ -164,7 +164,7 @@
       "id": "security",
       "label": "Security",
       "group": "Engineering",
-      "count": 18,
+      "count": 15,
       "sources": [
         {
           "name": "Hacker News",
@@ -179,7 +179,7 @@
         {
           "name": "The Hacker News",
           "ok": true,
-          "count": 9
+          "count": 6
         }
       ]
     },
@@ -187,7 +187,7 @@
       "id": "mobile",
       "label": "Mobile",
       "group": "Engineering",
-      "count": 41,
+      "count": 44,
       "sources": [
         {
           "name": "Hacker News",
@@ -197,12 +197,12 @@
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 26
+          "count": 30
         },
         {
           "name": "9to5Mac",
           "ok": true,
-          "count": 15
+          "count": 14
         }
       ]
     },
@@ -233,12 +233,12 @@
       "id": "startups-tech",
       "label": "Startups & Tech",
       "group": "Business",
-      "count": 21,
+      "count": 22,
       "sources": [
         {
           "name": "TechCrunch",
           "ok": true,
-          "count": 8
+          "count": 10
         },
         {
           "name": "The Verge",
@@ -248,7 +248,7 @@
         {
           "name": "Ars Technica",
           "ok": true,
-          "count": 4
+          "count": 3
         }
       ]
     },
@@ -256,17 +256,17 @@
       "id": "finance",
       "label": "Finance & Markets",
       "group": "Business",
-      "count": 46,
+      "count": 44,
       "sources": [
         {
           "name": "BBC Business",
           "ok": true,
-          "count": 7
+          "count": 6
         },
         {
           "name": "CNBC Top News",
           "ok": true,
-          "count": 29
+          "count": 28
         },
         {
           "name": "MarketWatch",
@@ -279,12 +279,12 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 60,
+      "count": 59,
       "sources": [
         {
           "name": "BBC World",
           "ok": true,
-          "count": 27
+          "count": 25
         },
         {
           "name": "NPR World",
@@ -302,7 +302,7 @@
       "id": "science",
       "label": "Science",
       "group": "World",
-      "count": 40,
+      "count": 46,
       "sources": [
         {
           "name": "BBC Science",
@@ -312,7 +312,7 @@
         {
           "name": "ScienceDaily",
           "ok": true,
-          "count": 3
+          "count": 9
         },
         {
           "name": "Phys.org",
@@ -366,17 +366,17 @@
       "id": "space",
       "label": "Space",
       "group": "World",
-      "count": 8,
+      "count": 11,
       "sources": [
         {
           "name": "Space.com",
           "ok": true,
-          "count": 5
+          "count": 7
         },
         {
           "name": "NASA Breaking",
           "ok": true,
-          "count": 3
+          "count": 4
         }
       ]
     },
@@ -384,12 +384,12 @@
       "id": "sports",
       "label": "Sports",
       "group": "Life",
-      "count": 25,
+      "count": 31,
       "sources": [
         {
           "name": "BBC Sport",
           "ok": true,
-          "count": 27
+          "count": 32
         },
         {
           "name": "ESPN Top",
