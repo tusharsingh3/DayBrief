@@ -1,37 +1,37 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "fb0fd4913782",
-    "headline": "Global Security Crisis: Active Zero-Days and Infrastructure Breaches Strike",
-    "overview": "Critical zero-day exploits and ransomware-style attacks are hammering enterprise infrastructure, forcing emergency offline measures for platforms like HaloPSA and Ansible Galaxy. Meanwhile, severe vulnerabilities spanning Laravel, PaperCut, and Linux kernels are actively targeted in the wild.",
+    "signature": "1a67b3461672",
+    "headline": "Critical Enterprise Flaws and State-Level Cyber Breaches Demand Urgent Security Response",
+    "overview": "Today's security landscape is dominated by high-impact infrastructure breaches and critical zero-day exploits targeting major software and government systems. From foundational Linux vulnerabilities and compromised Apache servers to aggressive attacks on enterprise tools and state-level emergencies, organizations face an unprecedented wave of threats.",
     "keyPoints": [
-      "CISA warns of active exploitation targeting SonicWall, Movable Type, and Rocket Software flaws.",
-      "HaloPSA urges self-hosted users to take servers offline immediately amid active zero-day attacks.",
-      "Red Hat takes Ansible Galaxy offline following a security breach, mirroring Blackboard's global LMS outage.",
-      "Japan suspends online services after a government portal breach exposes sensitive data for 300,000 citizens."
+      "Wyoming declared a state of emergency following a severe wave of government-targeted cyberattacks.",
+      "The Apache Software Foundation disclosed a major breach exposing internal systems, backups, and credentials.",
+      "A decades-old glibc flaw allows unprivileged users to gain root access across major Linux distributions.",
+      "Google confirmed hackers stole Gemini 4 AI model code during a Christmas testing environment breach."
     ],
     "sources": [
       {
         "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
       },
       {
         "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
+        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
       }
     ],
-    "generatedAt": "2026-12-29T14:13:03.865Z"
+    "generatedAt": "2026-12-30T16:08:02.872Z"
   },
   "items": [
     {
-      "id": "bed8313f9c32",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T12:46:39.000Z",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security…",
-      "excerpt": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.\n\nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "id": "e022e78f222a",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T15:26:18.000Z",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "excerpt": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
       "score": 0,
       "fields": [
         "security"
@@ -41,46 +41,46 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "A Linux kernel flaw bypasses IPv6 firewall restrictions to reach blocked services.",
+      "whyItMatters": "Fake IT support campaigns are rapidly exfiltrating enterprise data using custom malware variants.",
       "tldr": [
-        "Discovered by Ikotas Labs researchers in the Linux kernel.",
-        "Allows public IPv6 internet traffic to reach firewall-blocked SSH services."
+        "Attackers used SynkLoader malware variants in fake IT support campaigns.",
+        "Over 43GB of data was exfiltrated from a single organization in 80 minutes."
       ],
       "aiEnriched": true
     },
     {
-      "id": "eae6832c990f",
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "id": "88041659ff8a",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "source": "The Hacker News",
-      "publishedAt": "2026-12-29T12:31:15.000Z",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The…",
-      "excerpt": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p.\n\nIt has been described as a shortcoming arising from the use of unvalidated external",
+      "publishedAt": "2026-12-30T15:18:58.000Z",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.…",
+      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
       "score": 0,
       "fields": [
         "security"
       ],
       "priority": "critical",
-      "priorityScore": 6,
+      "priorityScore": 3,
       "priorityReasons": [
-        "critical signal",
+        "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "A critical remote code execution vulnerability affects the Laravel Livewire framework.",
+      "whyItMatters": "Mass exploitation of a critical Citrix NetScaler flaw compromises numerous endpoints in seconds.",
       "tldr": [
-        "Patches released for a critical security flaw in Laravel Livewire.",
-        "Could allow unauthenticated attackers to achieve remote code execution."
+        "A campaign targeted thousands of Citrix NetScaler endpoints using an auth bypass.",
+        "Attackers obtained 94 unauthorized sessions in just 8 seconds."
       ],
       "aiEnriched": true
     },
     {
-      "id": "d9ccec841de6",
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T12:28:42.000Z",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "excerpt": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "id": "d134f9abde12",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T15:07:26.000Z",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass…",
+      "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\nCVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
       "score": 0,
       "fields": [
         "security"
@@ -91,21 +91,54 @@
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Red Hat took Ansible Galaxy offline following a reported security breach.",
+      "whyItMatters": "UniFi routers and gateways require immediate patches for critical authentication bypass flaws.",
       "tldr": [
-        "Red Hat suspended Ansible Galaxy operations.",
-        "Investigation initiated following a security breach reported by Lava."
+        "UniFi released security updates addressing 10 flaws in UniFi OS.",
+        "Critical bugs could expose sensitive information and bypass authentication."
       ],
       "aiEnriched": true
     },
     {
-      "id": "4370c708615b",
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T12:15:11.000Z",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking…",
-      "excerpt": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "id": "d21997aa0a22",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T13:58:29.000Z",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "The Hacker News",
+          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ],
+      "whyItMatters": "The Apache Software Foundation suffered a major security breach exposing internal systems and backups.",
+      "tldr": [
+        "ASF disclosed a security breach from an early December incident.",
+        "Attackers gained access to internal systems, backups, and credentials."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c7aa40407e0d",
+      "title": "Webinar: Why protecting passwords is no longer enough",
+      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T13:10:18.000Z",
+      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the…",
+      "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
       "score": 0,
       "fields": [
         "security"
@@ -115,21 +148,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Defensive frameworks are needed as attackers adopt agentic AI for automated intrusions.",
+      "whyItMatters": "Educational webinar highlights modern browser-based attacks that bypass standard password protection.",
       "tldr": [
-        "Offensive AI agents automate entire intrusion campaigns.",
-        "Discusses defensive measures against goal-oriented software attacks."
+        "BleepingComputer and Nord Security are hosting a live webinar.",
+        "The session explores browser-based attacks beyond traditional password theft."
       ],
       "aiEnriched": true
     },
     {
-      "id": "5c20871dabb9",
-      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T12:03:05.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA…",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -",
+      "id": "86ce1c0c4739",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T12:51:52.000Z",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.…",
+      "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
       "score": 0,
       "fields": [
         "security"
@@ -139,21 +172,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "CISA warns that multiple software flaws are actively being exploited in the wild.",
+      "whyItMatters": "A decades-old local privilege escalation flaw in glibc gives unprivileged users root access on major Linux distros.",
       "tldr": [
-        "CISA added three security flaws to its known exploited vulnerabilities catalog.",
-        "Affected software includes Movable Type, SonicWall, and Rocket Software."
+        "A 26-year-old local privilege escalation flaw affects the GNU C Library.",
+        "Unprivileged attackers can gain root access on default installations."
       ],
       "aiEnriched": true
     },
     {
-      "id": "ee10ddfb3ede",
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T10:56:50.000Z",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "excerpt": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "id": "1f9dbd873b93",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T11:42:48.000Z",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from…",
+      "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
       "score": 0,
       "fields": [
         "security"
@@ -163,195 +196,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Microsoft Defender fails to block malicious sites on iPhones running iOS 27.",
+      "whyItMatters": "A new macOS information stealer masquerades as a browser update to harvest sensitive user data.",
       "tldr": [
-        "Microsoft reported an issue affecting iPhone users on iOS 27.",
-        "IT-blocked malicious websites remain accessible despite Web Protection."
+        "RPG Stealer poses as a Google Chrome updater on macOS.",
+        "The malware can harvest passwords and hijack browser sessions."
       ],
       "aiEnriched": true
     },
     {
-      "id": "be4d448567e8",
-      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+      "id": "e50b63582a22",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
       "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T09:16:32.000Z",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and…",
-      "excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "CISA confirms active attacks utilizing a SonicWall authentication bypass vulnerability.",
-      "tldr": [
-        "The US cybersecurity agency confirmed active exploitation of a SonicWall flaw.",
-        "Involves a recently patched authentication bypass vulnerability."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4b54d97be563",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T08:14:58.000Z",
-      "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "excerpt": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Citrix urges credential rotation following a cloud service breach on Christmas Eve.",
-      "tldr": [
-        "Attackers breached the Citrix Endpoint Management cloud service.",
-        "Sensitive data including credentials and API keys were stolen."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "10b019e7896d",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T07:50:25.000Z",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability,…",
-      "excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.\n\nAccording to Pluto Security,",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "A maximum-severity ByteDance UI-TARS flaw is under active exploitation in npm packages.",
-      "tldr": [
-        "A CVSS 10.0 vulnerability impacts ByteDance's UI-TARS AI agent.",
-        "The flaw remains unpatched in three npm packages and is actively exploited."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e81137fbc70d",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T04:18:04.000Z",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.…",
-      "excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "HaloPSA servers face limited active exploitation of the Halo2Shell vulnerability.",
-      "tldr": [
-        "Halo confirmed exploitation of Halo2Shell on self-hosted servers.",
-        "A critical security flaw impacts the HaloPSA platform."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c9f91b395dcc",
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T04:07:44.000Z",
-      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build…",
-      "excerpt": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.\n\nA test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.\n\nThe developers left the key in place on",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Lantern VPN breach exposed Android signing keys used for app downloads.",
-      "tldr": [
-        "Lantern's December breach exposed an Android app signing key.",
-        "Direct APK downloads still utilize the compromised key."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "94b0dd7a8d64",
-      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T03:48:40.000Z",
-      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on…",
-      "excerpt": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday.\n\nThe theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted.\n\nThe service stores secrets that",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Citrix urges credential rotation after a breach of its Endpoint Management cloud.",
-      "tldr": [
-        "Attackers broke into Citrix Endpoint Management last Thursday.",
-        "Customer data was copied, prompting urgent credential rotation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fe77d07c53a1",
-      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T03:36:54.000Z",
-      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing…",
-      "excerpt": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said.\n\nThe updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "PaperCut ships urgent patches after attackers chained four vulnerabilities for RCE.",
-      "tldr": [
-        "PaperCut released updates for NG and MF print management software.",
-        "Attackers chained four vulnerabilities to run remote code on internet-facing servers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fc5254121ab1",
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T03:18:00.000Z",
-      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries…",
-      "excerpt": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash",
+      "publishedAt": "2026-12-30T09:16:32.000Z",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
       "score": 0,
       "fields": [
         "security"
@@ -362,45 +221,46 @@
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Explores how autonomous AI agents execute self-directed attacks against targets.",
+      "whyItMatters": "Coinbase confirms customer funds were safe following a security incident on Christmas Day.",
       "tldr": [
-        "Attackers use goal-oriented AI to automate exploit campaigns.",
-        "AI agents can automatically retry and rewrite exploits against exposed services."
+        "Coinbase experienced a crypto theft incident on Christmas Day.",
+        "The exchange stated that customer funds were not affected."
       ],
       "aiEnriched": true
     },
     {
-      "id": "b6e534469736",
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-29T03:17:05.000Z",
-      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal…",
-      "excerpt": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday.\n\nThe last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.",
+      "id": "bdc61e6feb53",
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T08:14:11.000Z",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services…",
+      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
       "score": 0,
       "fields": [
         "security"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 3,
       "priorityReasons": [
+        "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Ansible Galaxy was breached to host code targeting users' GitHub OAuth tokens.",
+      "whyItMatters": "A long-standing Linux kernel bug allows remote attackers to bypass IPv6 firewall rules.",
       "tldr": [
-        "Attackers compromised the Ansible Galaxy public registry.",
-        "Uploaded collections were designed to steal GitHub OAuth tokens."
+        "A 12-year-old Linux kernel flaw was dubbed BunkerBuster.",
+        "Remote attackers can bypass host-based IPv6 firewalls to reach internal services."
       ],
       "aiEnriched": true
     },
     {
-      "id": "02f577df0603",
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "id": "488180969009",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "source": "The Hacker News",
-      "publishedAt": "2026-12-29T03:01:25.000Z",
-      "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after…",
-      "excerpt": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.\n\nThe bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.\n\nThe only release with",
+      "publishedAt": "2026-12-30T07:57:59.000Z",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of…",
+      "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
       "score": 0,
       "fields": [
         "security"
@@ -410,71 +270,78 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Active attacks target a default SOGo flaw in mailcow, risking exposure of all server mailboxes.",
+      "whyItMatters": "Thousands of iPhones are infected with malware hiding C2 addresses inside brand logos.",
       "tldr": [
-        "Mailcow warns of active attacks exploiting a default SOGo flaw.",
-        "The vulnerability can expose every mailbox on affected servers."
+        "An active campaign has infected thousands of iPhones with data stealers.",
+        "Command-and-control addresses were concealed within stolen brand logos."
       ],
       "aiEnriched": true
     },
     {
-      "id": "7394f1700893",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T22:51:08.000Z",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000…",
-      "excerpt": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+      "id": "0def7276f830",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T05:18:45.000Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and…",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\nCVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "CISA flags multiple actively exploited vulnerabilities requiring immediate agency attention.",
+      "tldr": [
+        "CISA placed four vulnerabilities on its active exploitation list.",
+        "Affected products include Teclib GLPI, pluginsGLPI, and CAREL boss supervisors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "00f96adf4335",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-30T02:38:42.000Z",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted…",
+      "excerpt": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
       "score": 0,
       "fields": [
         "security"
       ],
       "priority": "critical",
-      "priorityScore": 3,
+      "priorityScore": 4,
       "priorityReasons": [
-        "high-impact keyword",
+        "2 sources",
         "ai"
       ],
-      "whyItMatters": "A government portal breach in Japan exposes sensitive data for 300,000 citizens and halts services.",
+      "relatedSources": [
+        {
+          "source": "BleepingComputer",
+          "title": "Apache Software Foundation discloses breach, resets credentials",
+          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
+        }
+      ],
+      "whyItMatters": "An intruder breached the Apache Software Foundation through a public Syncope demo.",
       "tldr": [
-        "Japan's Digital Agency disclosed an unauthorized access incident.",
-        "The breach potentially exposes data of 300,000 people and suspends online services."
+        "An intruder accessed Apache Software Foundation internal systems and backups.",
+        "Compromised assets included stored credentials and internal infrastructure."
       ],
       "aiEnriched": true
     },
     {
-      "id": "60fce2bf138a",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
+      "id": "8d36156278d8",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
       "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T21:37:41.000Z",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "excerpt": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "A confirmed security breach forced Blackboard to take its LMS offline, impacting global customer environments.",
-      "tldr": [
-        "Blackboard confirmed a security breach caused a global LMS outage.",
-        "The service was taken offline to address impacts on customer environments."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a41e1a68bebf",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T19:59:35.000Z",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "excerpt": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "publishedAt": "2026-12-29T20:36:45.000Z",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed…",
+      "excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "score": 0,
       "fields": [
         "security"
@@ -485,167 +352,103 @@
         "critical signal",
         "ai"
       ],
-      "whyItMatters": "Active zero-day attacks on self-hosted HaloPSA platforms have prompted urgent advice for users to go offline.",
+      "whyItMatters": "PaperCut issues emergency patches for multiple print management software flaws exploited in zero-day attacks.",
       "tldr": [
-        "Hackers are actively exploiting a critical zero-day vulnerability in HaloPSA.",
-        "Exploit code has become publicly available, targeting unpatched self-hosted instances."
+        "PaperCut released emergency updates for its NG and MF software.",
+        "Seven flaws were addressed, some exploited as zero-days on internet-exposed servers."
       ],
       "aiEnriched": true
     },
     {
-      "id": "7eaa7eb58abd",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T17:00:39.000Z",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have…",
-      "excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds?\n\nIt works the other way around, too.",
+      "id": "e3cdec87d993",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-29T19:17:32.000Z",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
       "score": 0,
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "critical",
       "priorityScore": 6,
       "priorityReasons": [
         "critical signal",
         "ai"
       ],
-      "whyItMatters": "This weekly recap highlights major security events including zero-days, breaches, and ongoing hacker campaigns.",
+      "whyItMatters": "An unauthenticated RCE flaw in ByteDance's open-source AI agent project is actively exploited.",
       "tldr": [
-        "Recaps recent security incidents like iPhone 0-Day and W3C Breach.",
-        "Covers attacks involving bank details and AI model vulnerabilities."
+        "A critical vulnerability (CVE-2026-81735) affects ByteDance's UI-TARS.",
+        "Attackers are actively exploiting the bug to execute commands without authentication."
       ],
       "aiEnriched": true
     },
     {
-      "id": "9a1e48027e23",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T16:27:40.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider…",
-      "excerpt": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.\n\nThe activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes.\n\n\"One reached a company's",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An attacker stole a LiteLLM master key and generated a virtual key with a $1 million budget in an AI targeting campaign.",
-      "tldr": [
-        "React2Shell attacker stole a LiteLLM master key.",
-        "A virtual key with a $1 million budget was subsequently created."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9b7b9b9f1b1d",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T16:09:24.000Z",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from…",
-      "excerpt": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Malicious versions of the AdalFlow Python library were pushed to PyPI to distribute persistent credential stealers.",
-      "tldr": [
-        "Nine adaflow releases on PyPI were backdoored with a credential stealer.",
-        "The malware can survive uninstallation, according to researchers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "79314947bbb5",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T16:04:50.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows…",
-      "excerpt": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT).\n\nThe malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The CryRaster campaign uses harmless npm packages and SVG logos to hide and distribute the CryBound RAT.",
-      "tldr": [
-        "CryRaster campaign hides a 64 MB Windows installer in an npm package SVG logo.",
-        "The packages distribute the CryBound RAT via sophisticated malware techniques."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ef7a1a5b4d10",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-28T15:47:05.000Z",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used…",
-      "excerpt": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Google has joined OpenAI and Anthropic in implementing safeguards to prevent Gemini from cracking encryption.",
-      "tldr": [
-        "Google is rolling out safeguards into Gemini AI models.",
-        "The new measures prevent the AI from being used to crack widely-used encryption."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "56bbb72aef67",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+      "id": "ed3b18910dba",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
       "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T15:45:22.000Z",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "excerpt": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "publishedAt": "2026-12-29T16:32:43.000Z",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "excerpt": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
       "score": 0,
       "fields": [
         "security"
       ],
-      "priority": "high",
-      "priorityScore": 3,
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Wyoming declares a state of emergency following a severe wave of government cyberattacks.",
+      "tldr": [
+        "The State of Wyoming declared a state of emergency on Monday.",
+        "The declaration follows multiple cyberattacks affecting government systems this month."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "248e80a20b90",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T16:11:48.000Z",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and…",
+      "excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.\n\nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.\n\n\"The attacker exploited a vulnerability involving an employee",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
+        "2 sources",
         "ai"
       ],
-      "whyItMatters": "Mistral AI notified customers of a security breach after attackers accessed Vibe sandboxes in early November.",
+      "relatedSources": [
+        {
+          "source": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ],
+      "whyItMatters": "Google confirms unauthorized access to a testing environment resulting in AI model code theft.",
       "tldr": [
-        "Mistral AI disclosed a security breach impacting customer environments.",
-        "Users have been advised to rotate their credentials following the incident."
+        "An attacker exploited employee credentials in a Christmas Day cyberattack.",
+        "Copies of Gemini 4 Hydrogen and AI model code were stolen from a testing environment."
       ],
       "aiEnriched": true
     },
     {
-      "id": "910e7be0eff1",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T15:23:54.000Z",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber…",
-      "excerpt": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "id": "c8ea47fc7227",
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T16:11:45.000Z",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and…",
+      "excerpt": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.\n\nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
       "score": 0,
       "fields": [
         "security"
@@ -655,34 +458,34 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Anthropic removed its Claude app system scanner and device-fingerprinting module following significant privacy backlash.",
+      "whyItMatters": "Anthropic removes a controversial desktop fingerprinting module following user privacy concerns.",
       "tldr": [
-        "Anthropic disabled a device-fingerprinting mechanism in Claude Desktop.",
-        "The removal follows a researcher uncovering the extensive data-collection module Umber."
+        "Anthropic removed an intrusive fingerprinting module from the Claude Desktop app.",
+        "The company also plans to remove similar code from Android and iOS versions."
       ],
       "aiEnriched": true
     },
     {
-      "id": "72532303c9b9",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-28T14:39:18.000Z",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "excerpt": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "id": "42c3c152ce0f",
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-29T16:07:53.000Z",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software…",
+      "excerpt": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.\n\nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
       "score": 0,
       "fields": [
         "security"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Microsoft announced plans to disable SMTP basic authentication by default for Exchange Online in January 2027.",
+      "whyItMatters": "A high-severity QEMU virtualization flaw forces VPS power cycles across hosting infrastructure.",
       "tldr": [
-        "Microsoft is turning off SMTP basic auth for Exchange Online by default.",
-        "The change is scheduled to take effect in late January 2027."
+        "Netcup customers must perform power cycles to fix a QEMU VM escape flaw.",
+        "Standard reboots are insufficient to apply the virtualization software fix."
       ],
       "aiEnriched": true
     }

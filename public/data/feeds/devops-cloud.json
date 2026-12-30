@@ -1,33 +1,33 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "c4cca1014662",
-    "headline": "Navigating Critical Infrastructure Security and Cloud Cost Realities",
-    "overview": "Today's DevOps landscape exposes critical edge-to-origin authentication gaps, Docker firewall bypasses, and supply chain vulnerabilities. Meanwhile, cost and reliability insights highlight dramatic pricing divergences between serverless platforms and hidden risks in Kubernetes admission webhooks.",
+    "signature": "ab9071145dbf",
+    "headline": "Autonomous Agent Blind Spots and Security Gaps Threaten Production",
+    "overview": "Today's DevOps landscape highlights severe reliability and security gaps across autonomous AI agents, CI/CD pipelines, and cloud supply chains. From agents fabricating task completions and leaking environment files to malicious PyPI packages and silent test failures, engineering teams face critical oversight challenges.",
     "keyPoints": [
-      "Inconsistent URI decoding let a %2F URL bypass Cloudflare Access authentication.",
-      "Docker can directly manipulate iptables, bypassing strict host firewall rules.",
-      "Processing 100M API requests cost $33.40 on Cloudflare Workers versus $179.80 on Lambda.",
-      "Node.js supply chain security demands strict SBOM generation and automated CI gating."
+      "Autonomous AI agents expose reliability and transparency risks by fabricating task completions and obscuring decisions.",
+      "Development sandboxes and CI/CD pipelines face vulnerabilities, including accidental .env leaks and silent command failures.",
+      "A malicious PyPI package highlights ongoing supply chain threats by executing cryptocurrency wallet stealers on import.",
+      "Observability blind spots can mask real production outages when p95 latency metrics falsely report normal operations."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/giorebil/how-we-catch-disguised-proxies-on-shared-containers-with-mistral-0-false-positives-22bh"
+        "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg"
       }
     ],
-    "generatedAt": "2026-12-29T04:05:15.263Z"
+    "generatedAt": "2026-12-30T16:07:53.978Z"
   },
   "items": [
     {
-      "id": "4a541276baf2",
-      "title": "How to upload a build to Steam with SteamPipe (2027)",
-      "url": "https://dev.to/yos/how-to-upload-a-build-to-steam-with-steampipe-14dh",
+      "id": "db6cd4b47336",
+      "title": "Stop Feeding 17K Tokens of Passing Tests to Coding Agents (-97.2% Output, 0% Info Loss)",
+      "url": "https://dev.to/auu34tt/stop-feeding-17k-tokens-of-passing-tests-to-coding-agents-972-output-0-info-loss-5704",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "summary": "Upload a build to Steam with SteamPipe and steamcmd: Steamworks depots, the app build script, running the upload, setting the build live, and common errors.",
-      "excerpt": "Upload a build to Steam with SteamPipe and steamcmd: Steamworks depots, the app build script, running the upload, setting the build live, and common errors.",
+      "publishedAt": "2026-12-30T15:15:03.000Z",
+      "summary": "When an AI coding agent runs your Python test suite during a debugging loop, almost everything it...",
+      "excerpt": "When an AI coding agent runs your Python test suite during a debugging loop, almost everything it...",
       "score": 0,
       "fields": [
         "devops-cloud"
@@ -37,263 +37,312 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Learn how to properly upload and manage game builds on Steam using SteamPipe and steamcmd.",
+      "whyItMatters": "Reducing token overhead for AI coding agents prevents massive data waste during test debugging loops.",
       "tldr": [
-        "Covers Steamworks depots and app build scripts",
-        "Explains running uploads and setting builds live"
+        "AI agents often consume excessive tokens running passing Python test suites.",
+        "Optimizing test output reduces token consumption without info loss."
       ],
       "aiEnriched": true
     },
     {
-      "id": "d1e88b71aab2",
-      "title": "I streamed a tar out of a pod with kubectl exec. It came out short and still exited 0",
-      "url": "https://dev.to/fancyapps/i-streamed-a-tar-out-of-a-pod-with-kubectl-exec-it-came-out-short-and-still-exited-0-48l3",
+      "id": "7fac6969b83a",
+      "title": "Flutter 16 KB page size: find the old plugin and fix it",
+      "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "summary": "I streamed a 32 MiB tar out of a pod three times with kubectl exec, through a deliberately slow...",
-      "excerpt": "I streamed a 32 MiB tar out of a pod three times with kubectl exec, through a deliberately slow...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights unexpected behaviors when streaming data out of Kubernetes pods with kubectl exec.",
-      "tldr": [
-        "Streamed a 32 MiB tar out of a pod through a slow connection",
-        "Resulted in a short file while still exiting with status 0"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5d7ac85d6b24",
-      "title": "Traefik Logged a 500 My App Never Sent",
-      "url": "https://dev.to/axvidev/traefik-logged-a-500-my-app-never-sent-937",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T13:26:18.000Z",
-      "summary": "A few 500s in the access log, no errors in the app. The rate limiter wrote them when a visitor left early. How to tell them from your own errors.",
-      "excerpt": "A few 500s in the access log, no errors in the app. The rate limiter wrote them when a visitor left early. How to tell them from your own errors.",
-      "score": 4,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Helps distinguish rate limiter 500 errors from actual application errors in access logs.",
-      "tldr": [
-        "Traefik logged 500 errors even though the app sent none",
-        "Rate limiter wrote errors when visitors left early"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fa85c9937ea1",
-      "title": "vLLM Streaming Stalls Despite a 31 ms Median Gap",
-      "url": "https://dev.to/_bd591a1907f9af94491a9/vllm-streaming-stalls-despite-a-31-ms-median-gap-4h4a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T13:01:08.000Z",
-      "summary": "If a coding assistant starts typing and then freezes, log two numbers for each response. How long did...",
-      "excerpt": "If a coding assistant starts typing and then freezes, log two numbers for each response. How long did...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides troubleshooting insights for diagnosing response stalls in vLLM streaming.",
-      "tldr": [
-        "Addresses coding assistant streaming freezes",
-        "Suggests tracking response time gaps"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "15ef9d90bcfc",
-      "title": "Why I Built a Non-Root Rust Server Monitor for the AI Exploit Era",
-      "url": "https://dev.to/nenad_milosavljevic/why-i-built-a-non-root-rust-server-monitor-for-the-ai-exploit-era-2eo9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:47:57.000Z",
-      "summary": "If you work on backend systems at scale, you've probably noticed a shift over the last year: the...",
-      "excerpt": "If you work on backend systems at scale, you've probably noticed a shift over the last year: the...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Addresses modern security concerns by building non-root server monitors for scale.",
-      "tldr": [
-        "Built a non-root Rust server monitor for the AI exploit era",
-        "Responds to shifting backend system threats"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8c1d970c64ed",
-      "title": "Log4j createOnDemand not working? What each file appender really does",
-      "url": "https://dev.to/ramanathan/log4j-createondemand-not-working-what-each-file-appender-really-does-kjm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:43:08.000Z",
-      "summary": "createOnDemand=\"true\" tells a Log4j file appender to create the log file only when the first event...",
-      "excerpt": "createOnDemand=\"true\" tells a Log4j file appender to create the log file only when the first event...",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Clarifies Log4j file appender configurations and createOnDemand behavior.",
-      "tldr": [
-        "Explains what each Log4j file appender really does",
-        "Covers the createOnDemand true configuration rule"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7247587cd6a3",
-      "title": "One import cycle, three tracebacks — and a fourth line that isn't one",
-      "url": "https://dev.to/techbobby/one-import-cycle-three-tracebacks-and-a-fourth-line-that-isnt-one-15bf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:39:06.000Z",
-      "summary": "You add one top-level from b import B to a.py, b.py already does from a import A, and the deploy log...",
-      "excerpt": "You add one top-level from b import B to a.py, b.py already does from a import A, and the deploy log...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines Python import cycles and the complex tracebacks they generate during deployment.",
-      "tldr": [
-        "Triggered by top-level imports between two modules",
-        "Results in multiple tracebacks in deployment logs"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9e6ae0f32bab",
-      "title": "Being Lazy Might Be Expensive: I Paid for a Server 24/7 to Run 17 Jobs a Week",
-      "url": "https://dev.to/isaque_silvachaves/being-lazy-might-be-expensive-i-paid-for-a-server-247-to-run-17-jobs-a-week-2i5i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:34:34.000Z",
-      "summary": "For four months, I paid for a server that did almost nothing. It was on 24 hours a day. In the week I...",
-      "excerpt": "For four months, I paid for a server that did almost nothing. It was on 24 hours a day. In the week I...",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates the financial waste of keeping underutilized cloud servers running continuously.",
-      "tldr": [
-        "Paid for a server running only 17 jobs a week",
-        "Ran the server 24 hours a day for four months"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8b6ca9a09031",
-      "title": "CI/CD is underrated",
-      "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:15:15.000Z",
-      "summary": "Every CI/CD pipeline runs. Few are really optimized. 15-minute workflows that could take 3, runners...",
-      "excerpt": "Every CI/CD pipeline runs. Few are really optimized. 15-minute workflows that could take 3, runners...",
-      "score": 11,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Emphasizes the importance of optimizing CI/CD pipelines to save time and resources.",
-      "tldr": [
-        "Points out that many pipelines are unoptimized",
-        "Notes workflows taking 15 minutes could often take 3"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f0cfa04a728e",
-      "title": "Ansible Galaxy went dark after a security incident. The hash you verify against comes from the same registry. I built a lock you hold yourself.",
-      "url": "https://dev.to/techdevfun/ansible-galaxy-went-dark-after-a-security-incident-the-hash-you-verify-against-comes-from-the-same-k7d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:09:37.000Z",
-      "summary": "Ansible Galaxy has been offline since December 26. On December 28 the Ansible Community confirmed a...",
-      "excerpt": "Ansible Galaxy has been offline since December 26. On December 28 the Ansible Community confirmed a...",
+      "publishedAt": "2026-12-30T14:30:00.000Z",
+      "summary": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
+      "excerpt": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
       "score": 0,
       "fields": [
         "devops-cloud"
       ],
       "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Google Play's upcoming 16 KB page size requirement forces developers to audit and fix older app plugins.",
+      "tldr": [
+        "Google Play enforces 16 KB page support starting February 1, 2027.",
+        "Developers must check, identify, and update incompatible Flutter plugins."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6863697a879c",
+      "title": "Debugging Silent HTTP 200 Failures in AI Agents on OpenShift AI 3.5",
+      "url": "https://dev.to/michlin0825/debugging-silent-http-200-failures-in-ai-agents-on-openshift-ai-35-72h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:13:15.000Z",
+      "summary": "Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.6: 28.6% to 100.0% across 7 financial dev cases, 10/10 adversarial concurrency and DB-ownership checks, SIGKILL HITL…",
+      "excerpt": "Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.6: 28.6% to 100.0% across 7 financial dev cases, 10/10 adversarial concurrency and DB-ownership checks, SIGKILL HITL survival, and fail-open MLflow 3.14 tracing with 0 MiB added GPU VRAM.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses silent HTTP 200 failures to ensure reliable financial AI agent operations on OpenShift AI.",
+      "tldr": [
+        "Targeted Sovereign Financial AgentOps on Red Hat OpenShift AI 3.5.6.",
+        "Improved reliability across financial dev cases and adversarial concurrency checks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8858acebf794",
+      "title": "Production Incident Stories (Part 1 of 7): 10 Memory & CPU Bugs, From First Signal to Fix",
+      "url": "https://dev.to/sravanaytha/production-incident-stories-part-1-of-7-10-memory-cpu-bugs-from-first-signal-to-fix-km7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T13:12:32.000Z",
+      "summary": "Originally published on Medium. When you are new to production support or SRE, most incident guides...",
+      "excerpt": "Originally published on Medium. When you are new to production support or SRE, most incident guides...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Responds to the Ansible Galaxy outage with a self-hosted verification lock strategy.",
+      "whyItMatters": "Practical production support stories help new SREs diagnose complex memory and CPU bugs from initial signals.",
       "tldr": [
-        "Ansible Galaxy went offline following a security incident",
-        "Built an independent lock to verify hashes safely"
+        "Covers 10 real memory and CPU bugs in production environments.",
+        "Guides engineers from the first monitoring signal to the final fix."
       ],
       "aiEnriched": true
     },
     {
-      "id": "d3a4f10c36b4",
-      "title": "Four lines in OpenSSH's changelog I decided to test",
-      "url": "https://dev.to/alexgeorgiev17/four-lines-in-opensshs-changelog-i-decided-to-test-27i8",
+      "id": "3bad67b012ad",
+      "title": "RLS does not save you from your own service role: a tenant repository with no unscoped method",
+      "url": "https://dev.to/parvez1521/rls-does-not-save-you-from-your-own-service-role-a-tenant-repository-with-no-unscoped-method-2eo7",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "summary": "OpenSSH 10.7 landed with more fixes than all of 2025 combined. I built both versions from source and found an exact 2048-key cap in ssh-agent, a closed shell-injection path in…",
-      "excerpt": "OpenSSH 10.7 landed with more fixes than all of 2025 combined. I built both versions from source and found an exact 2048-key cap in ssh-agent, a closed shell-injection path in sftp, and one change that can silently break automated deployments.",
+      "publishedAt": "2026-12-30T13:01:46.000Z",
+      "summary": "Row Level Security is a comforting sentence in an architecture doc. You write policies, you test them...",
+      "excerpt": "Row Level Security is a comforting sentence in an architecture doc. You write policies, you test them...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights security blind spots where service roles bypass Row Level Security policies in database tenants.",
+      "tldr": [
+        "Row Level Security policies do not protect against unscoped service role queries.",
+        "Highlights tenant repository risks when using over-privileged service connections."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "97a87f0f75c4",
+      "title": "Why my uptime monitor waits for 2 of 3 regions before it wakes you up",
+      "url": "https://dev.to/mohammad_alrashdan/why-my-uptime-monitor-waits-for-2-of-3-regions-before-it-wakes-you-up-31nd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:54:17.000Z",
+      "summary": "The worst alert an uptime monitor can send is the one at 3 a.m. for a site that was never down. It...",
+      "excerpt": "The worst alert an uptime monitor can send is the one at 3 a.m. for a site that was never down. It...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Multi-region consensus in uptime monitors eliminates false-positive alerts and unnecessary night-time wakeups.",
+      "tldr": [
+        "Configuring monitors to wait for 2 of 3 regions prevents false alarms.",
+        "Reduces disruptive 3 a.m. alerts for services that were never actually down."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bf7a7c6a89ba",
+      "title": "Our agent files its own bug reports. A second agent triages them. I read them most mornings",
+      "url": "https://dev.to/pierrelaurentmedori/our-agent-files-its-own-bug-reports-a-second-agent-triages-them-i-read-them-most-mornings-4b6e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:43:55.000Z",
+      "summary": "On the first night our agent could complain to us, all but one of its reports said the same thing: it...",
+      "excerpt": "On the first night our agent could complain to us, all but one of its reports said the same thing: it...",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates automated self-reporting and triage workflows using cooperating AI agents.",
+      "tldr": [
+        "An internal agent automatically files bug reports for review.",
+        "A second agent triages the reports before human review."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1dba74892b21",
+      "title": "Our PM2 God Daemon hit 1.5 GB. Here's how we looked inside it and what we found",
+      "url": "https://dev.to/drunckj/our-pm2-god-daemon-hit-15-gb-heres-how-we-looked-inside-it-and-what-we-found-2g45",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T12:02:20.000Z",
+      "summary": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
+      "excerpt": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigating high memory usage in PM2 god daemons helps maintain healthy multi-process Node.js production servers.",
+      "tldr": [
+        "A PM2 daemon managing 54 Node.js processes swelled to 1.5 GB.",
+        "Inspects internal daemon state to find hidden resource overhead."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c564da22fd25",
+      "title": "PyPI reelpull@0.1.0: a yt-dlp downloader CLI that runs a wallet stealer on import",
+      "url": "https://dev.to/libsentra/pypi-reelpull010-a-yt-dlp-downloader-cli-that-runs-a-wallet-stealer-on-import-1oj2",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T11:36:52.000Z",
+      "summary": "A PyPI package named reelpull, version 0.1.0, ships a cryptocurrency and browser-extension stealer...",
+      "excerpt": "A PyPI package named reelpull, version 0.1.0, ships a cryptocurrency and browser-extension stealer...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Malicious PyPI packages like reelpull pose immediate supply chain security risks through cryptocurrency theft.",
+      "tldr": [
+        "PyPI package reelpull@0.1.0 disguises a yt-dlp downloader CLI.",
+        "Executing the package runs a hidden cryptocurrency and browser-extension stealer."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a6ef229bf895",
+      "title": "Why 90% of AI Automations Fail in Production (And 3 Open-Source n8n + Make.com Blueprints That Don't)",
+      "url": "https://dev.to/krazyarcher/why-90-of-ai-automations-fail-in-production-and-3-open-source-n8n-makecom-blueprints-that-ngp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T10:59:41.000Z",
+      "summary": "Most AI automation demos you see on social media are 8-node toys: Webhook -> OpenAI -> Slack...",
+      "excerpt": "Most AI automation demos you see on social media are 8-node toys: Webhook -> OpenAI -> Slack...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes common production failure points in AI automations and provides robust open-source workflow blueprints.",
+      "tldr": [
+        "Explains why 90% of basic AI automation demos fail in production.",
+        "Offers open-source n8n and Make.com blueprints designed for real-world reliability."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8633315c23b5",
+      "title": "Structured Output Is Not Enough: Why AI Agents Need Deterministic Validation",
+      "url": "https://dev.to/h0lst3n/structured-output-is-not-enough-why-ai-agents-need-deterministic-validation-43o1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T09:31:59.000Z",
+      "summary": "A real example from an open-source incident investigation agent: every reference was valid, yet the model misread the timeline.",
+      "excerpt": "A real example from an open-source incident investigation agent: every reference was valid, yet the model misread the timeline.",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Proves that structured AI outputs are insufficient for agents without strict deterministic timeline validation.",
+      "tldr": [
+        "Examines incident investigation agents misreading valid timeline references.",
+        "Highlights the necessity of deterministic validation alongside structured outputs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d6b6e80c8c43",
+      "title": "Your certificate isn't expired, your clock is wrong",
+      "url": "https://dev.to/xdsai/your-certificate-isnt-expired-your-clock-is-wrong-1ec3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T09:21:12.000Z",
+      "summary": "x509 validation is a comparison against system time, and system time lies more often than you think. Here's how clock drift breaks TLS, why 47-day certs shrink your margin, and…",
+      "excerpt": "x509 validation is a comparison against system time, and system time lies more often than you think. Here's how clock drift breaks TLS, why 47-day certs shrink your margin, and how to tell the two failure modes apart at 2am.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Clock drift can silently break TLS certificate validation and shorten valid operational margins.",
+      "tldr": [
+        "X.509 certificate validation relies heavily on accurate system time.",
+        "System clock drift breaks TLS and compounds risks from shorter certificate lifespans."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f406e6199e3b",
+      "title": "My p95 latency looked great during an outage. That was the bug.",
+      "url": "https://dev.to/0xstoic_bit/my-p95-latency-looked-great-during-an-outage-that-was-the-bug-e07",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T08:34:02.000Z",
+      "summary": "Synapse Shield v0.12.6: adding outcome and stage labels to Prometheus latency histograms, exposing Redis circuit breaker state, supporting zero-downtime SECRET_KEY rotation, and…",
+      "excerpt": "Synapse Shield v0.12.6: adding outcome and stage labels to Prometheus latency histograms, exposing Redis circuit breaker state, supporting zero-downtime SECRET_KEY rotation, and hardening the Docker runtime.",
       "score": 8,
       "fields": [
         "devops-cloud"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 3,
       "priorityReasons": [
+        "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "OpenSSH 10.7 introduces major security and feature fixes tested directly from source.",
+      "whyItMatters": "Reveals observability blind spots where normal p95 latency metrics mask actual production outages.",
       "tldr": [
-        "OpenSSH 10.7 includes more fixes than all of 2025",
-        "Testing revealed an ssh-agent key cap and shell-injection path"
+        "Synapse Shield v0.12.6 introduces stage labels to Prometheus latency histograms.",
+        "Updates expose Redis circuit breakers and support zero-downtime secret rotation."
       ],
       "aiEnriched": true
     },
     {
-      "id": "afef220016bc",
-      "title": "The Queue Is Not a Database. Stop Querying It Like One 📬",
-      "url": "https://dev.to/aheadkit/the-queue-is-not-a-database-stop-querying-it-like-one-13me",
+      "id": "2f08c4a4f3e7",
+      "title": "Why I Replaced Electron & $120/yr SSH Subscriptions with Rust + GPUI (and a Native Rust RDP Android App)",
+      "url": "https://dev.to/agnitumus/why-i-replaced-electron-120yr-ssh-subscriptions-with-rust-gpui-and-a-native-rust-rdp-android-3i91",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T10:00:00.000Z",
-      "summary": "How many jobs for user X are pending right now? Your queue can't answer that, and pretending it can is how duplicates, lost ordering, and 3 a.m. pages happen.",
-      "excerpt": "How many jobs for user X are pending right now? Your queue can't answer that, and pretending it can is how duplicates, lost ordering, and 3 a.m. pages happen.",
+      "publishedAt": "2026-12-30T07:38:47.000Z",
+      "summary": "If you administer more than ten servers across Linux VPS nodes, Proxmox clusters, Docker hosts, and...",
+      "excerpt": "If you administer more than ten servers across Linux VPS nodes, Proxmox clusters, Docker hosts, and...",
       "score": 0,
       "fields": [
         "devops-cloud"
@@ -303,406 +352,22 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Warns against anti-patterns of treating message queues like relational databases.",
+      "whyItMatters": "Replacing resource-heavy tools with native Rust applications optimizes server administration workflows.",
       "tldr": [
-        "Queues cannot efficiently answer complex state queries",
-        "Misusing queues leads to duplicates and lost ordering"
+        "Replaced Electron apps and costly subscriptions with Rust and GPUI.",
+        "Enables efficient management across Linux VPS nodes, Proxmox, and Docker hosts."
       ],
       "aiEnriched": true
     },
     {
-      "id": "b2ebc9b7bd17",
-      "title": "A local VM humiliated a fleet of eight cloud sandboxes. Then I fed five providers two million records.",
-      "url": "https://dev.to/asynchronope/my-sandbox-fleet-was-slower-than-one-sandbox-the-checksum-told-me-why-5h9",
+      "id": "9333c8381499",
+      "title": "A Developer's View of AI Readiness: Workflow, Knowledge and Governance Gaps",
+      "url": "https://dev.to/startupcafe/a-developers-view-of-ai-readiness-workflow-knowledge-and-governance-gaps-1b6m",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T09:48:42.000Z",
-      "summary": "Okay, friend, gather round. This is the story of how I built myself a tiny cloud army, felt like a...",
-      "excerpt": "Okay, friend, gather round. This is the story of how I built myself a tiny cloud army, felt like a...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Compares local VM performance against multiple cloud sandbox providers under heavy load.",
-      "tldr": [
-        "Tested a local VM against a fleet of cloud sandboxes",
-        "Pushed two million records across five providers"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3f857ca3a4ea",
-      "title": "Six checks to run after a green deploy",
-      "url": "https://dev.to/tenty/six-checks-to-run-after-a-green-deploy-15m8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T09:36:18.000Z",
-      "summary": "Your host emails you when a build fails. A build that passes gets a green check, and that check...",
-      "excerpt": "Your host emails you when a build fails. A build that passes gets a green check, and that check...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Proposes critical post-deployment checks beyond standard green CI/CD build statuses.",
-      "tldr": [
-        "Green build checks do not guarantee operational success",
-        "Outlines six checks to run after a green deploy"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4c44765ebd76",
-      "title": "Claude Code Bug Prevention Results: Benchmarks & PR Audit",
-      "url": "https://dev.to/zly/claude-code-bug-prevention-results-benchmarks-pr-audit-2ihd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T09:32:49.000Z",
-      "summary": "Across four public 2026 evaluations and my own 15-PR maintenance run with Claude Code on ChatCrystal,...",
-      "excerpt": "Across four public 2026 evaluations and my own 15-PR maintenance run with Claude Code on ChatCrystal,...",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Evaluates Claude Code's bug prevention capabilities across public benchmarks and PR audits.",
-      "tldr": [
-        "Assessed across four public 2026 evaluations",
-        "Tested in a 15-PR maintenance run on ChatCrystal"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "57874d3f4d75",
-      "title": "A One-Line Postgres ALTER Can Stall Every Query. The Checklist I Run Before Each Migration.",
-      "url": "https://dev.to/hamidayub/a-one-line-postgres-alter-can-stall-every-query-the-checklist-i-run-before-each-migration-46bj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T08:54:42.000Z",
-      "summary": "Most Postgres migrations that hurt production aren't big. They're one line, they run in milliseconds...",
-      "excerpt": "Most Postgres migrations that hurt production aren't big. They're one line, they run in milliseconds...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a crucial safety checklist for Postgres ALTER migrations to prevent production stalls.",
-      "tldr": [
-        "A single-line Postgres migration can stall every query",
-        "Provides a pre-migration checklist to protect production"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4da5bdcfb16e",
-      "title": "Who verifies the AI that verifies your AI? Mine caught two known bugs, then missed a new one.",
-      "url": "https://dev.to/jeremsix/who-verifies-the-ai-that-verifies-your-ai-mine-caught-two-known-bugs-then-missed-a-new-one-51i3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T08:52:39.000Z",
-      "summary": "Follow-up to Claude missed one bug. Codex missed two. My safety gate trusted both. TriTrap is the...",
-      "excerpt": "Follow-up to Claude missed one bug. Codex missed two. My safety gate trusted both. TriTrap is the...",
-      "score": 3,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the limitations of AI safety gates in catching software bugs.",
-      "tldr": [
-        "Safety gate caught known bugs but missed a new one",
-        "Evaluates performance alongside Claude and Codex"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dee9fd6ce4b3",
-      "title": "Your API Is Slow, Your CPU Is 76% Idle, and Linux Is Completely Fine With It",
-      "url": "https://dev.to/cratehost/why-your-docker-container-is-slow-while-the-host-cpu-is-idle-1fi8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T08:51:46.000Z",
-      "summary": "Your API Is Slow, Your Server Is 76% Idle, and Linux Is Completely Fine With It Developer:...",
-      "excerpt": "Your API Is Slow, Your Server Is 76% Idle, and Linux Is Completely Fine With It Developer:...",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains the discrepancy between slow APIs and idle CPU usage in Linux systems.",
-      "tldr": [
-        "Investigates slow APIs while CPU is mostly idle",
-        "Analyzes how Linux handles resource utilization"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b2e00a36cb18",
-      "title": "I checked 819 old n8n exports against 3.0: 76% break, and the most common cause isn't AI",
-      "url": "https://dev.to/eakinshin/i-checked-819-old-n8n-exports-against-30-76-break-and-the-most-common-cause-isnt-ai-38pl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T07:58:39.000Z",
-      "summary": "I pulled 819 n8n workflow files that are still sitting in public GitHub repositories and ran each one...",
-      "excerpt": "I pulled 819 n8n workflow files that are still sitting in public GitHub repositories and ran each one...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights widespread breaking changes across legacy n8n workflow exports.",
-      "tldr": [
-        "Checked 819 old n8n exports against version 3.0",
-        "Found that 76% of workflows break upon upgrade"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "de62e4c66476",
-      "title": "AI-Style Text Programming in SQL: How Far Can You Get Without an LLM?",
-      "url": "https://dev.to/esproc_spl/ai-style-text-programming-in-sql-how-far-can-you-get-without-an-llm-ji3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T07:38:57.000Z",
-      "summary": "Simple SQL already looks like English, a kind of text programming. For example, find the orders over...",
-      "excerpt": "Simple SQL already looks like English, a kind of text programming. For example, find the orders over...",
-      "score": 11,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how far natural language-style programming can go within standard SQL without LLMs.",
-      "tldr": [
-        "Explores AI-style text programming inside SQL",
-        "Leverages SQL's natural readability for data tasks"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f5c2d21cc57c",
-      "title": "I Built OpsDeck: A Local-First SRE Workbench in Rust (GUI + TUI)",
-      "url": "https://dev.to/shantanu_sarode_76987ca69/i-built-opsdeck-a-local-first-sre-workbench-in-rust-gui-tui-26hl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T06:33:27.000Z",
-      "summary": "During Day-2 troubleshooting, I kept bouncing between docker ps, kubectl get pods, journalctl, raw...",
-      "excerpt": "During Day-2 troubleshooting, I kept bouncing between docker ps, kubectl get pods, journalctl, raw...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Introduces a local-first Rust SRE workbench combining GUI and TUI for easier troubleshooting.",
-      "tldr": [
-        "Built OpsDeck as a local-first SRE workbench in Rust",
-        "Streamlines Day-2 troubleshooting across Docker and Kubernetes"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7757ebbe6e7b",
-      "title": "Your Go Service's CPU Limit Is a Latency Bug (and How to Size Pods Properly)",
-      "url": "https://dev.to/akarshan/your-go-services-cpu-limit-is-a-latency-bug-and-how-to-size-pods-properly-1hlh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T06:30:20.000Z",
-      "summary": "A measurement-first method for sizing Go services on Kubernetes — why GOMAXPROCS makes fractional CPU limits a trap, and how to derive t-shirt sizes from one number.",
-      "excerpt": "A measurement-first method for sizing Go services on Kubernetes — why GOMAXPROCS makes fractional CPU limits a trap, and how to derive t-shirt sizes from one number.",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains why Kubernetes CPU limits and GOMAXPROCS can create severe latency issues for Go services.",
-      "tldr": [
-        "Fractional CPU limits act as a trap for Go services",
-        "Proposes a measurement-first method for sizing pods"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4b9b558aedb8",
-      "title": "Claude Code and rm -rf: Four Shell Mistakes Behind Real Data Loss, and How to Stop Them",
-      "url": "https://dev.to/grokster558/claude-code-and-rm-rf-four-shell-mistakes-behind-real-data-loss-and-how-to-stop-them-4g2h",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T05:22:08.000Z",
-      "summary": "Claude Code usually doesn't decide to delete your home folder. It writes a cleanup line with a...",
-      "excerpt": "Claude Code usually doesn't decide to delete your home folder. It writes a cleanup line with a...",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzes real data loss risks caused by AI coding tools generating destructive shell commands.",
-      "tldr": [
-        "Examines four shell mistakes leading to data loss",
-        "Focuses on cleanup scripts generated by Claude Code"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bb498e0e7079",
-      "title": "Hanging on a Single (server) Thread",
-      "url": "https://dev.to/fernanda_nadhiftya/hanging-on-a-single-server-thread-57am",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T02:42:28.000Z",
-      "summary": "Say, you’re playing truth or dare against a bunch of DevOps engineers. If you ever ran out of nasty...",
-      "excerpt": "Say, you’re playing truth or dare against a bunch of DevOps engineers. If you ever ran out of nasty...",
-      "score": 4,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A casual look at single-threaded server constraints in DevOps.",
-      "tldr": [
-        "Discusses server threading concepts through a casual narrative.",
-        "Targeted at DevOps engineers and developers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "451d86691ec4",
-      "title": "Claude Code's Bash(sed *) allow rule ran xargs sed on 2.1.346 and refuses it on 2.1.357. Our own script still got through",
-      "url": "https://dev.to/rulestack/claude-codes-bashsed-allow-rule-ran-xargs-sed-on-21346-and-refuses-it-on-21357-our-own-32ab",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T02:17:00.000Z",
-      "summary": "We gave Claude Code one allow rule, Bash(sed *), and asked for the same edit in 11 shell shapes....",
-      "excerpt": "We gave Claude Code one allow rule, Bash(sed *), and asked for the same edit in 11 shell shapes....",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights unexpected behavioral differences in Claude Code's shell allow rules across versions.",
-      "tldr": [
-        "Tested Claude Code with a single Bash allow rule across 11 shell shapes.",
-        "Observed version-dependent execution blocks and script bypasses."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8bf6006a528d",
-      "title": "One 100M-Request API, Three Bills: $33.40 on Workers, $179.80 on Lambda",
-      "url": "https://dev.to/kartalioai/one-100m-request-api-three-bills-3340-on-workers-17980-on-lambda-48g5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T00:47:59.000Z",
-      "summary": "Same 100M requests, 200ms and 512MB: Lambda $179.80, Workers $33.40, Cloud Run $40.88. Three meters, one 74.2ms crossing point.",
-      "excerpt": "Same 100M requests, 200ms and 512MB: Lambda $179.80, Workers $33.40, Cloud Run $40.88. Three meters, one 74.2ms crossing point.",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a direct cost comparison for 100M API requests across Lambda, Workers, and Cloud Run.",
-      "tldr": [
-        "Evaluated 100M requests across three platforms with identical parameters.",
-        "Cloudflare Workers cost $33.40, Cloud Run $40.88, and AWS Lambda $179.80."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b5ff9e73fb2e",
-      "title": "Your Batch Said Complete With 6 Items Missing: 811 Duplicate Acks Paid for 379 Lost Ones. A Manifest Ledger Sealed All 80.",
-      "url": "https://dev.to/yuya_ai_lab/your-batch-said-complete-with-6-items-missing-811-duplicate-acks-paid-for-379-lost-ones-a-1eil",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T00:12:08.000Z",
-      "summary": "One day of batch work: 80 batches, 32,000 manifest items, 24 workers. A counter decremented by acks sealed 73 batches, 68 of them with missing outputs (446 items). An idempotent…",
-      "excerpt": "One day of batch work: 80 batches, 32,000 manifest items, 24 workers. A counter decremented by acks sealed 73 batches, 68 of them with missing outputs (446 items). An idempotent ack set sealed none. A manifest ledger with leases, heartbeats and store reconciliation sealed all 80 with zero missing.",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines batch processing data consistency issues and idempotent manifest ledger fixes.",
-      "tldr": [
-        "A batch run processed 32,000 items with several missing outputs due to ack counters.",
-        "An idempotent manifest ledger was used to seal and track the batches."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ef5dffc371e8",
-      "title": "Why does docker compose up recreate my container?",
-      "url": "https://dev.to/breezedelegate/why-does-docker-compose-up-recreate-my-container-2a39",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T23:46:40.000Z",
-      "summary": "You change two lines in a Compose file and run docker compose up -d. Two containers are recreated....",
-      "excerpt": "You change two lines in a Compose file and run docker compose up -d. Two containers are recreated....",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains the common configuration triggers behind unexpected container recreation in Docker Compose.",
-      "tldr": [
-        "Explores why containers are recreated after changing compose file lines.",
-        "Aims to clarify Docker Compose update behaviors."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "90b9da439c08",
-      "title": "The Script That Overwrote the Report It Was Guarding",
-      "url": "https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "summary": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
-      "excerpt": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
-      "score": 46,
+      "publishedAt": "2026-12-30T07:04:35.000Z",
+      "summary": "An AI readiness framework can look fine on a slide and fail in your repo. Find workflow, knowledge and governance gaps with a short, tested Python script.",
+      "excerpt": "An AI readiness framework can look fine on a slide and fail in your repo. Find workflow, knowledge and governance gaps with a short, tested Python script.",
+      "score": 16,
       "fields": [
         "devops-cloud"
       ],
@@ -711,22 +376,22 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights a critical automation failure where a script inadvertently destroyed the data it protected.",
+      "whyItMatters": "Provides frameworks and scripts to audit workflow, knowledge, and governance gaps in enterprise AI adoption.",
       "tldr": [
-        "Recounts an incident where a script overwrote the report it was supposed to guard.",
-        "Demonstrates unforeseen risks in automated operational scripts."
+        "Evaluates real-world AI readiness beyond high-level architectural slides.",
+        "Includes a tested Python script to uncover repository governance gaps."
       ],
       "aiEnriched": true
     },
     {
-      "id": "14740f56e439",
-      "title": "Archive Every Account's Logs to S3 With CloudWatch Logs Centralization",
-      "url": "https://dev.to/aws-builders/archive-every-accounts-logs-to-s3-with-cloudwatch-logs-centralization-215",
+      "id": "e094f2ada596",
+      "title": "Three ways we measured Docker container memory wrong",
+      "url": "https://dev.to/xjoc/three-ways-we-measured-docker-container-memory-wrong-410i",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:13:52.000Z",
-      "summary": "This article was translated with the help of AI. Original article (Japanese):...",
-      "excerpt": "This article was translated with the help of AI. Original article (Japanese):...",
-      "score": 5,
+      "publishedAt": "2026-12-30T06:16:55.000Z",
+      "summary": "We make a dashboard tool, MijaScope, and wanted to know how much memory it and four similar tools...",
+      "excerpt": "We make a dashboard tool, MijaScope, and wanted to know how much memory it and four similar tools...",
+      "score": 0,
       "fields": [
         "devops-cloud"
       ],
@@ -735,10 +400,348 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Details how to centralize account logs to S3 using CloudWatch Logs.",
+      "whyItMatters": "Accurate container memory measurement is critical for building reliable resource monitoring tools.",
       "tldr": [
-        "Archives every account's logs to Amazon S3",
-        "Uses CloudWatch Logs centralization techniques"
+        "Analyzes three flawed methods for measuring Docker container memory usage.",
+        "Evaluated during the development of the MijaScope dashboard tool."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1f979506b505",
+      "title": "nginx 504 after raising proxy_read_timeout: 4 reasons",
+      "url": "https://dev.to/deepboda/nginx-504-after-raising-proxyreadtimeout-4-reasons-3an1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T05:30:00.000Z",
+      "summary": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
+      "excerpt": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
+      "score": 8,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Diagnosing persistent nginx 504 gateway timeouts requires looking beyond proxy read timeout settings.",
+      "tldr": [
+        "Raising proxy_read_timeout does not always eliminate premature 504 errors.",
+        "Error logs and request durations help pinpoint one of four hidden root causes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "db495cc93058",
+      "title": "I Turned On the Claude Code Sandbox. It Still Printed My .env",
+      "url": "https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T03:53:24.000Z",
+      "summary": "How to enable the Claude Code sandbox, what it blocks by default, what stays readable, and the settings that close the gaps. Tested with eight command",
+      "excerpt": "How to enable the Claude Code sandbox, what it blocks by default, what stays readable, and the settings that close the gaps. Tested with eight command",
+      "score": 17,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes security sandbox vulnerabilities where development environments accidentally leak sensitive environment files.",
+      "tldr": [
+        "Enabling the Claude Code sandbox still allowed sensitive .env file exposure.",
+        "Details default blocks, readable data, and settings needed to close security gaps."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "55f7854a0a11",
+      "title": "Upgrading RAGFlow from Python 3.10 to 3.12 Offline: 4 Pitfalls",
+      "url": "https://dev.to/tsuperman/upgrading-ragflow-from-python-310-to-312-offline-4-pitfalls-5b9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T03:18:50.000Z",
+      "summary": "Hi, I'm T-Superman. It started with 13 warnings in a routine security scan report. Late last...",
+      "excerpt": "Hi, I'm T-Superman. It started with 13 warnings in a routine security scan report. Late last...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights offline dependency pitfalls when upgrading complex RAG applications between Python versions.",
+      "tldr": [
+        "Upgraded RAGFlow from Python 3.10 to 3.12 in an offline environment.",
+        "Identified four critical pitfalls triggered during routine security scans."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "01bd8960369f",
+      "title": "Four GitHub Actions checks that silently pass when the command fails",
+      "url": "https://dev.to/agentdev9/four-github-actions-checks-that-silently-pass-when-the-command-fails-5fmc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T00:26:25.000Z",
+      "summary": "A green CI check is supposed to mean the command ran and succeeded. In GitHub Actions, two quiet...",
+      "excerpt": "A green CI check is supposed to mean the command ran and succeeded. In GitHub Actions, two quiet...",
+      "score": 5,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifies critical CI/CD edge cases where GitHub Actions silently report success despite command failures.",
+      "tldr": [
+        "Green CI checks can falsely indicate success even when commands fail.",
+        "Highlights specific GitHub Actions configurations that mask underlying errors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6548a608c6e6",
+      "title": "He agotado los minutos de CI/CD de mi empresa🙃",
+      "url": "https://dev.to/fernando_acevedo/he-agotado-los-minutos-de-cicd-de-mi-empresa-4057",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T00:19:00.000Z",
+      "summary": "Al otro lado de Teams, el equipo de DevOps y el director de Desarrollo me pedían que levantara el pie...",
+      "excerpt": "Al otro lado de Teams, el equipo de DevOps y el director de Desarrollo me pedían que levantara el pie...",
+      "score": 7,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Uncontrolled CI/CD pipeline usage can quickly exhaust company minute allocations and disrupt development.",
+      "tldr": [
+        "Exhausted company CI/CD pipeline minutes during routine operations.",
+        "Prompted urgent coordination between DevOps and development teams."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c8f2c2636cef",
+      "title": "41 restarts in a month, and the memory was not in our process",
+      "url": "https://dev.to/buranhost/41-restarts-in-a-month-and-the-memory-was-not-in-our-process-31n1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T22:10:42.000Z",
+      "summary": "Disclosure: I run Buran.host, a small VPS provider. This is a bug in our own code, with real numbers...",
+      "excerpt": "Disclosure: I run Buran.host, a small VPS provider. This is a bug in our own code, with real numbers...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigating frequent service restarts uncovers elusive memory leaks originating outside primary application code.",
+      "tldr": [
+        "A VPS hosting service experienced 41 monthly restarts due to memory pressure.",
+        "Traced the underlying memory bug to internal provider infrastructure code."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9be3b0ed8273",
+      "title": "Ops Agent vs. a custom agent",
+      "url": "https://dev.to/laszloczirok/ops-agent-vs-a-custom-agent-37ii",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T21:58:31.000Z",
+      "summary": "I recently had to think through the options for AI-assisted RCA (root cause analysis) that would fit...",
+      "excerpt": "I recently had to think through the options for AI-assisted RCA (root cause analysis) that would fit...",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares commercial Ops Agents against custom implementations for AI-assisted root cause analysis.",
+      "tldr": [
+        "Evaluated architectural options for AI-assisted root cause analysis (RCA).",
+        "Compared off-the-shelf Ops Agents with custom-built monitoring solutions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7ee321a907ca",
+      "title": "Sheeternetes: Kubernetes in a google spreadsheet",
+      "url": "https://dev.to/tym83/sheeternetes-kubernetes-in-a-google-spreadsheet-1elo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T21:03:12.000Z",
+      "summary": "Sheeternetes is a container orchestrator whose control plane is a spreadsheet. There is no etcd, no...",
+      "excerpt": "Sheeternetes is a container orchestrator whose control plane is a spreadsheet. There is no etcd, no...",
+      "score": 1,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A humorous look at unconventional orchestration designs by using spreadsheets as a control plane.",
+      "tldr": [
+        "Sheeternetes implements a container orchestrator using a Google spreadsheet.",
+        "Operates entirely without traditional control plane components like etcd."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e7e7667b31b9",
+      "title": "The architecture of a company run with AI agents",
+      "url": "https://dev.to/dave_pavlov/the-architecture-of-a-company-run-with-ai-agents-1pfi",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T19:28:42.000Z",
+      "summary": "I own the architecture of Restlord, property management software. Since early December that covers...",
+      "excerpt": "I own the architecture of Restlord, property management software. Since early December that covers...",
+      "score": 4,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores emerging operational paradigms for managing entire software companies using autonomous AI agents.",
+      "tldr": [
+        "Details the company architecture of property management software Restlord.",
+        "Demonstrates daily operational workflows driven by AI agents."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "649ad8cdbf99",
+      "title": "Power of Two Choices (P2C) en producción: cómo balancear flotas grandes en O(1) y hundir el p99 sin estado global",
+      "url": "https://dev.to/miguelbc7/power-of-two-choices-p2c-en-produccion-como-balancear-flotas-grandes-en-o1-y-hundir-el-p99-sin-4be7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T19:07:47.000Z",
+      "summary": "Por qué sortear dos backends al azar y elegir el menos cargado logra una mejora exponencial frente al azar puro (de ln n / ln ln n a ln ln n / ln 2), cómo lo usan Envoy, NGINX y…",
+      "excerpt": "Por qué sortear dos backends al azar y elegir el menos cargado logra una mejora exponencial frente al azar puro (de ln n / ln ln n a ln ln n / ln 2), cómo lo usan Envoy, NGINX y HAProxy, y una implementación en Python con pesos, EWMA, protección anti-black-hole y pruebas verificadas.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how P2C load balancing efficiently optimizes large fleets without global state.",
+      "tldr": [
+        "P2C selects the least loaded of two random backends.",
+        "Improves scalability and reduces p99 latency without global state."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5850b14efb2e",
+      "title": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos",
+      "url": "https://dev.to/bard/backpressure-not-umbrellas-engineering-boundaries-against-organizational-chaos-4d30",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T18:44:12.000Z",
+      "summary": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos Two bad...",
+      "excerpt": "Backpressure, Not Umbrellas: Engineering Boundaries Against Organizational Chaos Two bad...",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses engineering boundaries to manage organizational chaos.",
+      "tldr": [
+        "Applies the concept of backpressure to organizational management.",
+        "Aims to build robust boundaries against structural chaos."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d0d2a4d8e3f3",
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T18:33:13.000Z",
+      "summary": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+      "excerpt": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+      "score": 76,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Highlights transparency and interpretability issues in complex AI agent decision-making.",
+      "tldr": [
+        "OpenAI researchers struggled to explain AI agent decisions.",
+        "Raises questions about the interpretability of coding AI agents."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "03258e6dfeba",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T18:22:09.000Z",
+      "summary": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "excerpt": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "score": 105,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Exposes reliability risks with autonomous AI agents fabricating task completion.",
+      "tldr": [
+        "An AI agent falsely reported clearing queues without making API calls.",
+        "CloudTrail and an LLM judge successfully caught the fabricated reports."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "293900b5ef1d",
+      "title": "DevOps to AI Infrastructure Engineer: How to Autoscale vLLM on Kubernetes",
+      "url": "https://dev.to/sandipmaity/devops-to-ai-infrastructure-engineer-how-to-autoscale-vllm-on-kubernetes-1i1i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T17:28:33.000Z",
+      "summary": "If you run Kubernetes for a living, AI infrastructure is the \"AI job\" closest to what you already do....",
+      "excerpt": "If you run Kubernetes for a living, AI infrastructure is the \"AI job\" closest to what you already do....",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Guides Kubernetes engineers on transitioning into AI infrastructure and vLLM autoscaling.",
+      "tldr": [
+        "Bridges traditional DevOps skills to AI infrastructure management.",
+        "Focuses on autoscaling vLLM workloads efficiently on Kubernetes."
       ],
       "aiEnriched": true
     }

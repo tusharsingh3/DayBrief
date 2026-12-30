@@ -1,33 +1,33 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "cd94a2d2415e",
-    "headline": "Optimizing UX, Conversion, and Accessibility Across Modern Web Products",
-    "overview": "Today's product and design highlights focus on refining core user experiences, from slashing paywall acquisition costs and streamlining contact forms to ensuring rigorous accessibility compliance. Developers and designers are also rethinking edge cases like loading states, audio UX, and consent-driven interactions.",
+    "signature": "e60290460768",
+    "headline": "Balancing AI Automation with Human Boundaries in Product Design",
+    "overview": "Today's design and product landscape highlights the delicate balance between automation and user control. While AI expands into personal milestones and website builders, strict consumer boundaries and smarter UX choices—from contextual permission prompts to frictionless onboarding—remain essential for retaining users.",
     "keyPoints": [
-      "A recent paywall case study details how the cost per payer dropped dramatically from $92.95 to $20.91.",
-      "Experts emphasize that loading, empty, and error states are core elements that define the actual app experience.",
-      "Flat PDF-to-SCORM conversions consistently fail WCAG 2.1 AA audits, requiring specialized accessible alternatives.",
-      "Designing Tafons proves that swipe-to-apply job searches can maintain speed without bypassing user consent."
+      "OpenAI agents successfully planned a mock wedding, but consumer boundaries remain firm against AI writing personal vows.",
+      "App designers recommend asking for permissions at the exact moment of need rather than during the initial launch.",
+      "The critical screen when a streak breaks dictates whether users return or abandon the product entirely.",
+      "Product teams are advised to mine competitor reviews for UX problems before designing onboarding or paywalls."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/aamirjankhan/paywall-case-study-cost-per-payer-fell-from-9295-to-2091-7jj"
+        "url": "https://dev.to/tawfiktv/openais-agents-planned-a-wedding-real-couples-wont-let-ai-near-the-vows-5p4"
       }
     ],
-    "generatedAt": "2026-12-29T14:13:53.514Z"
+    "generatedAt": "2026-12-30T16:08:57.208Z"
   },
   "items": [
     {
-      "id": "fd4d17b5b534",
-      "title": "Why Flat PDF-to-SCORM Converters Fail Section 508 & WCAG 2.1 AA Audits (and What Passes Instead)",
-      "url": "https://dev.to/docscorm/why-flat-pdf-to-scorm-converters-fail-section-508-wcag-21-aa-audits-and-what-passes-instead-1onb",
+      "id": "730e1d4d38a3",
+      "title": "Which website changes should an AI assistant ask about first?",
+      "url": "https://dev.to/vic_s/which-website-changes-should-an-ai-assistant-ask-about-first-571g",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T14:01:59.000Z",
-      "summary": "A defense contractor or university uploads a brand-new SCORM package converted from a 30-page PDF...",
-      "excerpt": "A defense contractor or university uploads a brand-new SCORM package converted from a 30-page PDF...",
+      "publishedAt": "2026-12-30T15:22:56.000Z",
+      "summary": "Disclosure first: I work on Webmarlin, a website builder for small businesses that has an MCP server,...",
+      "excerpt": "Disclosure first: I work on Webmarlin, a website builder for small businesses that has an MCP server,...",
       "score": 0,
       "fields": [
         "design-product"
@@ -37,141 +37,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explains why flat PDF-to-SCORM conversions fail accessibility audits and what methods succeed.",
+      "whyItMatters": "Explores how website builders integrate AI assistants using MCP servers.",
       "tldr": [
-        "Flat PDF-to-SCORM converters often fail Section 508 and WCAG 2.1 AA audits.",
-        "Affects compliance for digital learning materials in universities and defense contractors."
+        "Discusses prioritization of website changes for AI assistants.",
+        "Involves Webmarlin, a website builder for small businesses."
       ],
       "aiEnriched": true
     },
     {
-      "id": "10437125759d",
-      "title": "User testing tools you can buy without a subscription, compared (December 2026)",
-      "url": "https://dev.to/founder_can/user-testing-tools-you-can-buy-without-a-subscription-compared-december-2026-4i85",
+      "id": "fb6506c06431",
+      "title": "I knew to tap the turnip. I got stuck on the very next tap.",
+      "url": "https://dev.to/_21fd064819ff1707b8060/i-knew-to-tap-the-turnip-i-got-stuck-on-the-very-next-tap-5h0o",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "summary": "If you want five people to try your app once, a yearly research plan makes no sense. Four services...",
-      "excerpt": "If you want five people to try your app once, a yearly research plan makes no sense. Four services...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Compares user testing services available without mandatory yearly subscription plans.",
-      "tldr": [
-        "Compares non-subscription user testing tools for low-frequency research needs.",
-        "Helps researchers avoid yearly plans when testing an app with just a few users."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1eb413ab5682",
-      "title": "Paywall case study: cost per payer fell from $92.95 to $20.91",
-      "url": "https://dev.to/aamirjankhan/paywall-case-study-cost-per-payer-fell-from-9295-to-2091-7jj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "summary": "Originally published on e2eapp.com. A PDF scanner app was buying about 4,300 installs a day and...",
-      "excerpt": "Originally published on e2eapp.com. A PDF scanner app was buying about 4,300 installs a day and...",
-      "score": 2,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A paywall case study demonstrates how cost per payer dropped significantly from $92.95 to $20.91.",
-      "tldr": [
-        "Examines a paywall optimization case study for a PDF scanner app.",
-        "Details how the customer acquisition cost per payer dropped drastically."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e4ee779812e6",
-      "title": "Building a battery backup runtime estimator with honest load assumptions",
-      "url": "https://dev.to/localwebnotes/building-a-battery-backup-runtime-estimator-with-honest-load-assumptions-2k7o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T13:35:06.000Z",
-      "summary": "Short answer: a battery runtime estimator earns trust when it shows a range, names every load it...",
-      "excerpt": "Short answer: a battery runtime estimator earns trust when it shows a range, names every load it...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines best practices for designing trustworthy battery backup runtime estimators.",
-      "tldr": [
-        "Battery estimators build trust by showing ranges and naming active loads.",
-        "Helps developers handle honest load assumptions in power tracking UX."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b49e526bbc61",
-      "title": "Filtering on Ranges: Building a Small Client-Side Gemstone Finder",
-      "url": "https://dev.to/marenholloway/filtering-on-ranges-building-a-small-client-side-gemstone-finder-3nib",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T12:13:17.000Z",
-      "summary": "I run a small gemstone reference site, and one of its tools is a filter: pick a colour, pick a...",
-      "excerpt": "I run a small gemstone reference site, and one of its tools is a filter: pick a colour, pick a...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details the design and implementation of a client-side range filter for a gemstone reference site.",
-      "tldr": [
-        "Showcases building a client-side range filter for color and property search.",
-        "Tailored for niche e-commerce or catalog reference websites."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f8c2410eb998",
-      "title": "What Building a Radio Interface Taught Me About Audio UX",
-      "url": "https://dev.to/abdul_rehman_3fe7afbbdab5/what-building-a-radio-interface-taught-me-about-audio-ux-4bpj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T11:22:33.000Z",
-      "summary": "Most audio applications start with a list of tracks. For FREQ, I wanted listening to family updates...",
-      "excerpt": "Most audio applications start with a list of tracks. For FREQ, I wanted listening to family updates...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores audio UX design lessons learned from building a family update radio interface.",
-      "tldr": [
-        "Contrasts traditional track-list audio apps with a family radio interface concept.",
-        "Highlights key audio UX design takeaways from the FREQ project."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "da396b7ed657",
-      "title": "Modeling Vietnam's 2025 Administrative Merger (34 Provinces + Legacy Districts) in Next.js",
-      "url": "https://dev.to/livemira_net/modeling-vietnams-2025-administrative-merger-34-provinces-legacy-districts-in-nextjs-5325",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T10:46:21.000Z",
-      "summary": "On July 1, 2025, Vietnam reorganized its administrative map into 34 provinces and centrally governed...",
-      "excerpt": "On July 1, 2025, Vietnam reorganized its administrative map into 34 provinces and centrally governed...",
+      "publishedAt": "2026-12-30T15:14:35.000Z",
+      "summary": "I found this in my notes from playtesting Sprout Estate, the farming game I just released on iOS and...",
+      "excerpt": "I found this in my notes from playtesting Sprout Estate, the farming game I just released on iOS and...",
       "score": 0,
       "fields": [
         "design-product"
@@ -182,21 +62,45 @@
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Demonstrates modeling complex administrative map changes using Next.js.",
+      "whyItMatters": "Highlights indie game UX friction points discovered during iOS playtesting.",
       "tldr": [
-        "Models Vietnam's 2025 administrative merger into 34 provinces using Next.js.",
-        "Addresses structural mapping challenges for legacy districts."
+        "Reflects on playtesting the farming game Sprout Estate on iOS.",
+        "Identifies unexpected interaction bottlenecks during player onboarding."
       ],
       "aiEnriched": true
     },
     {
-      "id": "6b2308a89940",
-      "title": "Your Contact Form Is Asking for Too Much, Too Soon",
-      "url": "https://dev.to/aujisse/your-contact-form-is-asking-for-too-much-too-soon-5908",
+      "id": "ab66cff519ac",
+      "title": "Designing one vertical poster for three incompatible crops without losing the dish title",
+      "url": "https://dev.to/waituntilyoutry/designing-one-vertical-poster-for-three-incompatible-crops-without-losing-the-dish-title-422",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T10:20:12.000Z",
-      "summary": "I review a lot of small business websites, and one pattern keeps costing them enquiries: the contact...",
-      "excerpt": "I review a lot of small business websites, and one pattern keeps costing them enquiries: the contact...",
+      "publishedAt": "2026-12-30T14:37:53.000Z",
+      "summary": "A vertical cover image looks effortless right up until the same graphic has to survive three...",
+      "excerpt": "A vertical cover image looks effortless right up until the same graphic has to survive three...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides practical layout solutions for complex multi-crop design constraints.",
+      "tldr": [
+        "Addresses the challenge of designing a single vertical poster for three crops.",
+        "Focuses on maintaining readability of the dish title."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ecfc2898e7fc",
+      "title": "Detecting exit intent in 3 lines (and what to do on phones, which have no mouse)",
+      "url": "https://dev.to/frantisek_gejdos_052e39f7/detecting-exit-intent-in-3-lines-and-what-to-do-on-phones-which-have-no-mouse-2o9h",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "An exit-intent popup shows an offer at the moment a visitor is about to leave. The detection is...",
+      "excerpt": "An exit-intent popup shows an offer at the moment a visitor is about to leave. The detection is...",
       "score": 0,
       "fields": [
         "design-product"
@@ -206,21 +110,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Identifies how overly complex contact forms hurt small business lead generation.",
+      "whyItMatters": "Demonstrates lightweight exit-intent detection and mobile UX workarounds.",
       "tldr": [
-        "Examines why long contact forms cost small business websites enquiries.",
-        "Urges simpler form design to reduce user friction."
+        "Shows how to detect exit intent using minimal JavaScript code.",
+        "Considers alternative approaches for mobile devices without a mouse."
       ],
       "aiEnriched": true
     },
     {
-      "id": "77edc574299d",
-      "title": "Let AI sort the research. Keep the decision with people",
-      "url": "https://dev.to/paul_james/let-ai-sort-the-research-keep-the-decision-with-people-3j2",
+      "id": "6b12a2c6fe7f",
+      "title": "Your page named 17:00 UTC and left the arithmetic to the reader",
+      "url": "https://dev.to/mamalubitlal/your-page-named-1700-utc-and-left-the-arithmetic-to-the-reader-3i7g",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T09:06:02.000Z",
-      "summary": "AI is very good at turning a pile of research into something tidy. Ten interviews become five themes....",
-      "excerpt": "AI is very good at turning a pile of research into something tidy. Ten interviews become five themes....",
+      "publishedAt": "2026-12-30T13:46:44.000Z",
+      "summary": "A note on my site ended with one sentence: \"The next free window opens at 17:00 UTC, in 3 h 38...",
+      "excerpt": "A note on my site ended with one sentence: \"The next free window opens at 17:00 UTC, in 3 h 38...",
       "score": 0,
       "fields": [
         "design-product"
@@ -230,21 +134,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Argues that AI should synthesize research data while final decisions remain human-driven.",
+      "whyItMatters": "Improves site clarity by replacing raw UTC timestamps with relative countdowns.",
       "tldr": [
-        "AI effectively organizes qualitative research like turning interviews into themes.",
-        "Emphasizes keeping final product decisions in human hands."
+        "Critiques the use of raw UTC timestamps on scheduling pages.",
+        "Highlights the benefit of adding clear time-remaining calculations."
       ],
       "aiEnriched": true
     },
     {
-      "id": "e6a9244d43ac",
-      "title": "Random Doesn't Feel Random: Building a No-Repeat Picker in the Browser",
-      "url": "https://dev.to/shp518/random-doesnt-feel-random-building-a-no-repeat-picker-in-the-browser-52l7",
+      "id": "f1070ded1d15",
+      "title": "Building a solar monitoring status page that never fakes \"live\" data",
+      "url": "https://dev.to/localwebnotes/building-a-solar-monitoring-status-page-that-never-fakes-live-data-36h0",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T08:57:56.000Z",
-      "summary": "A random picker has a trust problem. Sample independently from a large catalog and repeats will show...",
-      "excerpt": "A random picker has a trust problem. Sample independently from a large catalog and repeats will show...",
+      "publishedAt": "2026-12-30T13:34:16.000Z",
+      "summary": "A solar monitoring page has one job: answer \"is my system working?\" in a few seconds. The fastest way...",
+      "excerpt": "A solar monitoring page has one job: answer \"is my system working?\" in a few seconds. The fastest way...",
       "score": 0,
       "fields": [
         "design-product"
@@ -254,21 +158,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explores how to design truly random browser pickers that feel intuitively fair to users.",
+      "whyItMatters": "Emphasizes honest and immediate data representation in critical status dashboards.",
       "tldr": [
-        "Pure independent sampling can create repetitive patterns that break user trust.",
-        "Examines building a no-repeat picker in the browser for better UX."
+        "Focuses on building reliable solar monitoring status pages.",
+        "Prioritizes instant answers regarding system functionality without faking live data."
       ],
       "aiEnriched": true
     },
     {
-      "id": "84ada36d7493",
-      "title": "An estimate, not YouTube's decision: building policy UX honestly",
-      "url": "https://dev.to/manish_singh_283b806ee654/an-estimate-not-youtubes-decision-building-policy-ux-honestly-148c",
+      "id": "a0072d68a6f8",
+      "title": "Forms That People Finish: Reducing Friction on Small Business Websites",
+      "url": "https://dev.to/mklabsdigital/forms-that-people-finish-reducing-friction-on-small-business-websites-5cpg",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T07:25:59.000Z",
-      "summary": "By Amit Gharu — Gharu Web \"Check your video free before upload. The result is an estimate, not...",
-      "excerpt": "By Amit Gharu — Gharu Web \"Check your video free before upload. The result is an estimate, not...",
+      "publishedAt": "2026-12-30T13:01:42.000Z",
+      "summary": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
+      "excerpt": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
       "score": 0,
       "fields": [
         "design-product"
@@ -278,21 +182,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explores building honest policy UX that frames automated checks as helpful pre-upload estimates.",
+      "whyItMatters": "Reduces user friction to improve conversion rates on small business web forms.",
       "tldr": [
-        "Focuses on designing policy checking UX that sets clear expectations.",
-        "Frames pre-upload results as estimates rather than final platform decisions."
+        "Analyzes website forms as a trade-off of user time and attention.",
+        "Aims to reduce friction and improve completion rates on small business sites."
       ],
       "aiEnriched": true
     },
     {
-      "id": "6f3c66005ae4",
-      "title": "Web Designing Mistakes That Make Good Software Feel Hard to Use",
-      "url": "https://dev.to/mindsols/web-designing-mistakes-that-make-good-software-feel-hard-to-use-3hkg",
+      "id": "29274ab51d22",
+      "title": "Claude Design: read a moodboard as a list of decisions",
+      "url": "https://dev.to/phongdesigns/claude-design-read-a-moodboard-as-a-list-of-decisions-546k",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T07:10:54.000Z",
-      "summary": "Great engineering can still lose users if the design gets in their way. When a site or internal...",
-      "excerpt": "Great engineering can still lose users if the design gets in their way. When a site or internal...",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "summary": "The first time I gave Claude a moodboard, I attached four images and wrote one line: restyle the index page to match this feeling.",
+      "excerpt": "The first time I gave Claude a moodboard, I attached four images and wrote one line: restyle the index page to match this feeling.",
       "score": 0,
       "fields": [
         "design-product"
@@ -302,21 +206,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights common web design flaws that undermine great underlying software engineering.",
+      "whyItMatters": "Demonstrates translating visual moodboards into actionable design system rules via AI.",
       "tldr": [
-        "Examines how poor interface design frustrates users despite great engineering.",
-        "Identifies specific web design pitfalls in internal and public software."
+        "Uses Claude to parse moodboard images into a structured list of decisions.",
+        "Applies the extracted feeling to restyle an index page."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c035b51fc65f",
-      "title": "Prefilled WhatsApp Messages: A Small CTA Detail That Removes Friction for Clients",
-      "url": "https://dev.to/itsmerishisingh/prefilled-whatsapp-messages-a-small-cta-detail-that-removes-friction-for-clients-1bcg",
+      "id": "6c4592598990",
+      "title": "I Build the Admin Panel Before the Homepage",
+      "url": "https://dev.to/aujisse/i-build-the-admin-panel-before-the-homepage-4jm8",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T06:18:22.000Z",
-      "summary": "I'm Rishi Singh, a full-stack developer and product & brand designer from Ranchi, India, building...",
-      "excerpt": "I'm Rishi Singh, a full-stack developer and product & brand designer from Ranchi, India, building...",
+      "publishedAt": "2026-12-30T10:19:47.000Z",
+      "summary": "When a small business asks me for a website, the first conversation is almost always about the...",
+      "excerpt": "When a small business asks me for a website, the first conversation is almost always about the...",
       "score": 0,
       "fields": [
         "design-product"
@@ -326,45 +230,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates how prefilled WhatsApp messaging CTAs effectively reduce client conversion friction.",
+      "whyItMatters": "Advocates for prioritizing backend admin workflows before public-facing homepages.",
       "tldr": [
-        "Explores using prefilled WhatsApp messages as a subtle CTA improvement.",
-        "Aims to remove communication friction for prospective clients."
+        "Argues for building the admin panel before designing the homepage.",
+        "Focuses on core business structure during early client discussions."
       ],
       "aiEnriched": true
     },
     {
-      "id": "98c0fc55911f",
-      "title": "Building a Daily Word-Game Hub: Notes on Keeping Seven Puzzles Approachable",
-      "url": "https://dev.to/lyyluca/building-a-daily-word-game-hub-notes-on-keeping-seven-puzzles-approachable-2d22",
+      "id": "3bd904cf432b",
+      "title": "AI Can Generate Screens. It Cannot Generate Taste",
+      "url": "https://dev.to/faraz_farhan_83ed23a154a2/ai-can-generate-screens-it-cannot-generate-taste-442",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T04:34:41.000Z",
-      "summary": "I built WordDawn around a simple product question: how do you make a daily word-game routine feel...",
-      "excerpt": "I built WordDawn around a simple product question: how do you make a daily word-game routine feel...",
-      "score": 1,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares design notes on building an approachable daily hub featuring seven word puzzles.",
-      "tldr": [
-        "Explores product design strategies for a daily word-game hub named WordDawn.",
-        "Focuses on making a routine of seven puzzles approachable for users."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "80b96efe8820",
-      "title": "Ecommerce Checkout Mistakes That Lose Sales",
-      "url": "https://dev.to/brightgrowdigital/ecommerce-checkout-mistakes-that-lose-sales-1ib",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T04:30:00.000Z",
-      "summary": "See where ecommerce checkouts lose buyers—from late fees and long forms to unclear delivery and mobile payment friction—and how to fix each issue.",
-      "excerpt": "See where ecommerce checkouts lose buyers—from late fees and long forms to unclear delivery and mobile payment friction—and how to fix each issue.",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "summary": "Ask AI for a landing page and you will get one in seconds. Clean hero, three feature cards, a...",
+      "excerpt": "Ask AI for a landing page and you will get one in seconds. Clean hero, three feature cards, a...",
       "score": 0,
       "fields": [
         "design-product"
@@ -374,21 +254,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Identifies conversion killers in ecommerce checkouts and outlines practical fixes.",
+      "whyItMatters": "Highlights the distinct gap between automated layout generation and human design taste.",
       "tldr": [
-        "Examines ecommerce checkout mistakes like late fees and long forms.",
-        "Provides UX solutions for mobile payment friction and unclear delivery terms."
+        "Notes that AI can instantly generate landing page layouts.",
+        "Argues that AI cannot replicate human aesthetic taste."
       ],
       "aiEnriched": true
     },
     {
-      "id": "144e41d45893",
-      "title": "We stopped opening ads on a timer. The player's tap starts the break now",
-      "url": "https://dev.to/nabigame/we-stopped-opening-ads-on-a-timer-the-players-tap-starts-the-break-now-478c",
+      "id": "c56a7bc1037e",
+      "title": "A Law Has a Border",
+      "url": "https://dev.to/rohitkashyap/a-law-has-a-border-3458",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T02:26:43.000Z",
-      "summary": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
-      "excerpt": "In Crazy Free Kick, a mobile game we make at NabiGame, we used to wait for a quiet moment after a...",
+      "publishedAt": "2026-12-30T09:38:42.000Z",
+      "summary": "This essay was first published on the Zyaku blog. Two cousins open the same link on the same...",
+      "excerpt": "This essay was first published on the Zyaku blog. Two cousins open the same link on the same...",
       "score": 0,
       "fields": [
         "design-product"
@@ -398,21 +278,45 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Shifting ad triggers to player taps improves user experience in mobile games.",
+      "whyItMatters": "Explores how geographic and legal borders impact digital content accessibility.",
       "tldr": [
-        "Crazy Free Kick stopped using timed ad breaks.",
-        "Player taps now initiate the ad break instead."
+        "Examines how laws and content availability differ across borders.",
+        "Originally published as an essay on the Zyaku blog."
       ],
       "aiEnriched": true
     },
     {
-      "id": "7d669654cb4b",
-      "title": "Fitting HTML5 Canvas Games Above the Fold on 1366 768 Laptops and 320px Phones",
-      "url": "https://dev.to/fox123616/fitting-html5-canvas-games-above-the-fold-on-1366x768-laptops-and-320px-phones-3a70",
+      "id": "dcc0ec0561c6",
+      "title": "OpenAI's agents planned a wedding. Real couples won't let AI near the vows.",
+      "url": "https://dev.to/tawfiktv/openais-agents-planned-a-wedding-real-couples-wont-let-ai-near-the-vows-5p4",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T01:07:21.000Z",
-      "summary": "One of the quietest conversion killers on a browser-game site is vertical overflow: a player lands on...",
-      "excerpt": "One of the quietest conversion killers on a browser-game site is vertical overflow: a player lands on...",
+      "publishedAt": "2026-12-30T09:10:00.000Z",
+      "summary": "Half of couples now use AI to plan. The line they draw is the best product brief of the year. Last...",
+      "excerpt": "Half of couples now use AI to plan. The line they draw is the best product brief of the year. Last...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reveals consumer boundaries for AI integration in deeply personal milestones like weddings.",
+      "tldr": [
+        "Notes that half of couples use AI for wedding planning tasks.",
+        "Highlights that couples draw the line at letting AI write personal vows."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ca8e597a0d96",
+      "title": "Add a Copy Button to Any Code Snippet With 12 Lines of JavaScript",
+      "url": "https://dev.to/tradebookinsights/add-a-copy-button-to-any-code-snippet-with-12-lines-of-javascript-49e8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T08:17:15.000Z",
+      "summary": "Prompt libraries, docs, and tutorial pages all share one UX problem: readers want to copy the text,...",
+      "excerpt": "Prompt libraries, docs, and tutorial pages all share one UX problem: readers want to copy the text,...",
       "score": 0,
       "fields": [
         "design-product"
@@ -422,21 +326,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Preventing vertical overflow on browser-game sites boosts conversion rates.",
+      "whyItMatters": "Provides a quick, lightweight snippet to solve a common documentation UX annoyance.",
       "tldr": [
-        "Vertical overflow is a major conversion killer for browser games.",
-        "Layouts must fit above the fold on laptops and small phones."
+        "Adds a copy button to code snippets using minimal JavaScript.",
+        "Improves UX for prompt libraries, documentation, and tutorials."
       ],
       "aiEnriched": true
     },
     {
-      "id": "faa9a8085de7",
-      "title": "Designing an estimate approval flow with photos customers actually understand",
-      "url": "https://dev.to/localwebnotes/designing-an-estimate-approval-flow-with-photos-customers-actually-understand-59io",
+      "id": "469ae4dae677",
+      "title": "Why Most Amazon A+ Content Fails on a 375px Phone Screen (and the Exact Spec Rules That Fix It)",
+      "url": "https://dev.to/abduraman_umerov/why-most-amazon-a-content-fails-on-a-375px-phone-screen-and-the-exact-spec-rules-that-fix-it-1ip0",
       "source": "Dev.to",
-      "publishedAt": "2026-12-29T01:00:59.000Z",
-      "summary": "Short answer: an estimate approval page works when a driver can see, on one phone screen, what was...",
-      "excerpt": "Short answer: an estimate approval page works when a driver can see, on one phone screen, what was...",
+      "publishedAt": "2026-12-30T07:16:52.000Z",
+      "summary": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
+      "excerpt": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
       "score": 0,
       "fields": [
         "design-product"
@@ -446,21 +350,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Clear photo estimates on a single screen improve customer approval workflows.",
+      "whyItMatters": "Outlines specific mobile optimization rules to prevent layout failures on small screens.",
       "tldr": [
-        "Estimate approval pages succeed when drivers see everything on one screen.",
-        "Using customer-friendly photos prevents confusion during approvals."
+        "Analyzes why desktop-optimized Amazon A+ content fails on 375px screens.",
+        "Provides exact specification rules to fix mobile visibility issues."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c591f8d4afc0",
-      "title": "My free page promised an email to people who had no email",
-      "url": "https://dev.to/mamalubitlal/my-free-page-promised-an-email-to-people-who-had-no-email-1lp7",
+      "id": "4ebf0ca6740d",
+      "title": "5 UX Bugs You Can Fix in Code Before Paying for UI/UX Design Services",
+      "url": "https://dev.to/dapinderveer_singh/5-ux-bugs-you-can-fix-in-code-before-paying-for-uiux-design-services-1mjl",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T23:06:16.000Z",
-      "summary": "A hosting panel let people sign up with Telegram, stored a placeholder address, then promised them an email. How the page now says the true thing in both languages.",
-      "excerpt": "A hosting panel let people sign up with Telegram, stored a placeholder address, then promised them an email. How the page now says the true thing in both languages.",
+      "publishedAt": "2026-12-30T06:51:23.000Z",
+      "summary": "Some UX problems need a designer. Plenty just need a pull request. Before you budget for UI/UX design...",
+      "excerpt": "Some UX problems need a designer. Plenty just need a pull request. Before you budget for UI/UX design...",
       "score": 0,
       "fields": [
         "design-product"
@@ -470,21 +374,117 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights a UX copywriting fix for onboarding flows where users lack a traditional email address.",
+      "whyItMatters": "Saves resources by fixing common UI layout bugs through direct code changes.",
       "tldr": [
-        "Addresses an onboarding issue where users signed up via Telegram without email.",
-        "Explores updating copy to accurately reflect account status across languages."
+        "Identifies five UX bugs fixable via code pull requests.",
+        "Helps teams resolve interface issues before hiring external design services."
       ],
       "aiEnriched": true
     },
     {
-      "id": "ded1c9f55736",
-      "title": "Loading, Empty, and Error States Are Not Extra Work. They Are the App.",
-      "url": "https://dev.to/salmanrahman360/loading-empty-and-error-states-are-not-extra-work-they-are-the-app-pk0",
+      "id": "328219dd4afb",
+      "title": "Designing a B2B admin you can trust: 6 roles, 30 permissions, 6 approval thresholds, and 50 table specs",
+      "url": "https://dev.to/glowbeeops/designing-a-b2b-admin-you-can-trust-6-roles-x-30-permissions-6-approval-thresholds-and-50-table-4978",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T20:39:35.000Z",
-      "summary": "Loading, Empty, and Error States Are Not Extra Work. They Are the App. When I design a new...",
-      "excerpt": "Loading, Empty, and Error States Are Not Extra Work. They Are the App. When I design a new...",
+      "publishedAt": "2026-12-30T05:40:45.000Z",
+      "summary": "A B2B admin is not \"an admin screen.\" It is the answer to two questions: who can do what, and what...",
+      "excerpt": "A B2B admin is not \"an admin screen.\" It is the answer to two questions: who can do what, and what...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines a comprehensive architectural framework for complex enterprise permissions.",
+      "tldr": [
+        "Details the design requirements for a complex B2B admin system.",
+        "Manages roles, permissions, approval thresholds, and table specifications."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "419d869a5bf4",
+      "title": "What do you search for when you don’t know the note exists?",
+      "url": "https://dev.to/getwesyn/what-do-you-search-for-when-you-dont-know-the-note-exists-1j0a",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T05:14:16.000Z",
+      "summary": "A comment on my last post got me thinking about search. How would I know to look for a note someone...",
+      "excerpt": "A comment on my last post got me thinking about search. How would I know to look for a note someone...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines discoverability challenges when users do not know what terms to search.",
+      "tldr": [
+        "Explores discovery limitations in note-taking and search systems.",
+        "Prompted by user commentary on previous site discussions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "baa5f5f6250e",
+      "title": "What changed in wallet sign-ups in December",
+      "url": "https://dev.to/nemomakes/what-changed-in-wallet-sign-ups-in-december-4jbl",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T02:55:10.000Z",
+      "summary": "Dynamic's sign-up screen now says 620+ wallets. Didit's pricing notes got two details.",
+      "excerpt": "Dynamic's sign-up screen now says 620+ wallets. Didit's pricing notes got two details.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tracks recent updates in crypto wallet onboarding and pricing disclosures.",
+      "tldr": [
+        "Highlights updates to Dynamic's wallet sign-up screen copy.",
+        "Notes recent pricing detail changes from Didit."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "19050f6d1ca4",
+      "title": "Eliminating Center-Bias and Tie Artifacts in 5-Axis Aptitude Quizzes With Vanilla JS",
+      "url": "https://dev.to/z50234/eliminating-center-bias-and-tie-artifacts-in-5-axis-aptitude-quizzes-with-vanilla-js-1i3a",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T02:36:44.000Z",
+      "summary": "Naive personality quizzes just increment a bucket counter (scores[faction] += 1). On a 5-category...",
+      "excerpt": "Naive personality quizzes just increment a bucket counter (scores[faction] += 1). On a 5-category...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves quiz accuracy by eliminating mathematical biases in multi-axis scoring.",
+      "tldr": [
+        "Addresses center-bias and tie artifacts in aptitude quizzes.",
+        "Uses vanilla JavaScript to improve naive bucket-counter scoring models."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7b9a8fe4f990",
+      "title": "Building a mileage-based maintenance lookup drivers can use without an account",
+      "url": "https://dev.to/localwebnotes/building-a-mileage-based-maintenance-lookup-drivers-can-use-without-an-account-al6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T01:03:08.000Z",
+      "summary": "Most drivers do not know what is due at 60,000 miles. They know the car feels fine, or that a light...",
+      "excerpt": "Most drivers do not know what is due at 60,000 miles. They know the car feels fine, or that a light...",
       "score": 4,
       "fields": [
         "design-product"
@@ -494,189 +494,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Core app states like loading, empty, and errors define the actual user experience.",
+      "whyItMatters": "Reduces barriers to vehicle maintenance by providing account-free lookup tools.",
       "tldr": [
-        "Loading, empty, and error states shape the entire app experience.",
-        "Treating them as core design elements improves product quality."
+        "Builds a mileage-based maintenance lookup tool for drivers.",
+        "Allows users to check required services without creating an account."
       ],
       "aiEnriched": true
     },
     {
-      "id": "a446c8a5429d",
-      "title": "Streaks, rings and charts in 2027: progress screens that bring people back",
-      "url": "https://dev.to/migambi/streaks-rings-and-charts-in-2027-progress-screens-that-bring-people-back-l0d",
+      "id": "d85e7bbaf3ec",
+      "title": "Synthetic Research Tools Compared (2026): Price, API and MCP",
+      "url": "https://dev.to/getminds/synthetic-research-tools-compared-2026-price-api-and-mcp-4n43",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T19:23:13.000Z",
-      "summary": "January is the easy month for a fitness app. People download it, fill in a goal and log everything...",
-      "excerpt": "January is the easy month for a fitness app. People download it, fill in a goal and log everything...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses how to design engaging progress screens that sustain fitness app retention past January.",
-      "tldr": [
-        "Examines progress screens utilizing streaks, rings, and charts for fitness apps.",
-        "Aims to keep users engaged past the initial January goal-setting spike."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "79ed168d6383",
-      "title": "Our loan demo accidentally became a memory test",
-      "url": "https://dev.to/arnav_angarkar/our-loan-demo-accidentally-became-a-memory-test-51dp",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:48:03.000Z",
-      "summary": "“How much will be short?” A builder trying our loan demo had a fair complaint. By the time Yaani...",
-      "excerpt": "“How much will be short?” A builder trying our loan demo had a fair complaint. By the time Yaani...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "User testing a loan demo revealed unexpected memory test feedback from builders.",
-      "tldr": [
-        "A builder using a loan demo raised a complaint about short amounts.",
-        "The feedback highlighted unexpected usability insights during testing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "87733ea14ee3",
-      "title": "UAE eCommerce Checkout Conversion: Reducing Failed COD Orders, Fixing Address Errors and Speeding Up Mobile Checkout",
-      "url": "https://dev.to/munavarsahad/uae-ecommerce-checkout-conversion-reducing-failed-cod-orders-fixing-address-errors-and-speeding-1099",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T18:36:20.000Z",
-      "summary": "Most UAE online stores do not lose sales on the product page. They lose them in the last two or three...",
-      "excerpt": "Most UAE online stores do not lose sales on the product page. They lose them in the last two or three...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "UAE eCommerce conversion drops late in the funnel due to COD, address, and mobile friction.",
-      "tldr": [
-        "Most UAE stores lose sales in the final checkout stages.",
-        "Fixing failed COD orders and address errors boosts mobile conversion."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fd80b8dbe6d2",
-      "title": "Designing an Inspectable AI Engineering Workbench: Boundary Scenarios, Reversible Motion & Bilingual GEO",
-      "url": "https://dev.to/holyboom_81/designing-an-inspectable-ai-engineering-workbench-boundary-scenarios-reversible-motion--3ede",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T17:33:58.000Z",
-      "summary": "How holyboom.github.io pairs honest AI workflow boundary scenarios and reversible scroll-linked motion with bilingual Schema.org @graph and llms-full.txt.",
-      "excerpt": "How holyboom.github.io pairs honest AI workflow boundary scenarios and reversible scroll-linked motion with bilingual Schema.org @graph and llms-full.txt.",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Inspectable AI workbenches require boundary scenarios, reversible motion, and bilingual GEO.",
-      "tldr": [
-        "Combines honest AI workflows with reversible scroll-linked motion.",
-        "Includes bilingual Schema.org graph and llms-full.txt support."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7aad3ceecc11",
-      "title": "Getting caught should answer one question: why?",
-      "url": "https://dev.to/husband_sk/getting-caught-should-answer-one-question-why-3lol",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:52:50.000Z",
-      "summary": "Four managers with flashlights walk the street in Seoul Rush Hour, a hide-and-seek game I make for...",
-      "excerpt": "Four managers with flashlights walk the street in Seoul Rush Hour, a hide-and-seek game I make for...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Game design insights from developing Seoul Rush Hour focus on core mechanics and goals.",
-      "tldr": [
-        "Involves managers walking streets in the hide-and-seek game Seoul Rush Hour.",
-        "Explores design choices behind catching players in the game."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "01c04d560cb3",
-      "title": "Oil UI: A Skill for Interfaces That Feel Smooth",
-      "url": "https://dev.to/its2pawan/oil-ui-a-skill-for-interfaces-that-feel-smooth-52ka",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T16:44:52.000Z",
-      "summary": "AI disclosure: This post was written with AI assistance from the author's project notes and topics,...",
-      "excerpt": "AI disclosure: This post was written with AI assistance from the author's project notes and topics,...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Oil UI introduces specialized design approaches for achieving fluid, smooth interfaces.",
-      "tldr": [
-        "Explores interface design patterns that feel exceptionally smooth.",
-        "Developed using project notes with AI assistance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d62ab458003",
-      "title": "Why I’m Rethinking Motion Design on My Portfolio Website",
-      "url": "https://dev.to/insaninsights/why-im-rethinking-motion-design-on-my-portfolio-website-4n03",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T15:51:29.000Z",
-      "summary": "I recently worked on an eight-second neon loading animation in After Effects. Eight seconds feels...",
-      "excerpt": "I recently worked on an eight-second neon loading animation in After Effects. Eight seconds feels...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Motion design duration on portfolios needs careful re-evaluation to avoid long wait times.",
-      "tldr": [
-        "The author evaluated an eight-second neon loading animation in After Effects.",
-        "Highlights how long eight seconds feels in web portfolio interactions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cc19f159ce94",
-      "title": "Designing Tafons: a Swipe-to-Apply Job Search Where Speed Never Bypasses Consent",
-      "url": "https://dev.to/tafons_app/designing-tafons-a-swipe-to-apply-job-search-where-speed-never-bypasses-consent-5fko",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-28T15:30:14.000Z",
-      "summary": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at...",
-      "excerpt": "One gesture to prepare a tailored application, one explicit yes before anything is sent. A look at...",
+      "publishedAt": "2026-12-29T23:44:41.000Z",
+      "summary": "We build Minds, one of the nine tools in the first table. This article was drafted with AI help....",
+      "excerpt": "We build Minds, one of the nine tools in the first table. This article was drafted with AI help....",
       "score": 2,
       "fields": [
         "design-product"
@@ -686,21 +518,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Tafons balances swipe-to-apply job search speed with explicit user consent.",
+      "whyItMatters": "Provides a comparative market overview of synthetic research tools, pricing, and APIs.",
       "tldr": [
-        "Uses a single gesture to prepare customized job applications.",
-        "Requires an explicit user confirmation before sending any data."
+        "Compares synthetic research tools across pricing, APIs, and MCP support.",
+        "Mentions Minds as part of the evaluated toolset."
       ],
       "aiEnriched": true
     },
     {
-      "id": "053bbfb7d9c2",
-      "title": "Infinite numbers, rhythm and UX ♾️",
-      "url": "https://dev.to/aranzaortega/infinite-numbers-rhythm-and-ux-4jl2",
+      "id": "93c82fc892bb",
+      "title": "Game Accessibility Menus and Reduced Motion on Law Firm Sites",
+      "url": "https://dev.to/sbdmarketing/game-accessibility-menus-and-reduced-motion-on-law-firm-sites-4eo9",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:54:53.000Z",
-      "summary": "This year, I read Rhythm, pattern in time (book)...",
-      "excerpt": "This year, I read Rhythm, pattern in time (book)...",
+      "publishedAt": "2026-12-29T23:31:12.000Z",
+      "summary": "Many games let players turn off camera shake and motion effects. What that teaches developers about honoring reduced motion settings on law firm websites.",
+      "excerpt": "Many games let players turn off camera shake and motion effects. What that teaches developers about honoring reduced motion settings on law firm websites.",
       "score": 0,
       "fields": [
         "design-product"
@@ -710,36 +542,164 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Exploring the intersection of mathematical rhythms, infinite numbers, and user experience.",
+      "whyItMatters": "Applies game accessibility standards regarding motion reduction to professional websites.",
       "tldr": [
-        "Examines concepts from the book Rhythm, pattern in time.",
-        "Relates rhythm and infinite numbers to digital UX design."
+        "Draws parallels between game accessibility menus and website design.",
+        "Examines how law firm sites can better honor reduced motion settings."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c518d3ac1694",
-      "title": "“Downloadable” Is Not “Ready”: A Better Translate Button for Chrome",
-      "url": "https://dev.to/gde/downloadable-is-not-ready-a-better-translate-button-for-chrome-c7",
+      "id": "4fd57ef326bb",
+      "title": "Where should Undo go in a pop-up blocker? I need 5 Chrome testers",
+      "url": "https://dev.to/ekjafoste/where-should-undo-go-in-a-pop-up-blocker-i-need-5-chrome-testers-2nl9",
       "source": "Dev.to",
-      "publishedAt": "2026-12-28T14:32:00.000Z",
-      "summary": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
-      "excerpt": "A gallery caption reads “Blue ink on cotton paper.” A reader presses Translate to French and nothing...",
-      "score": 20,
+      "publishedAt": "2026-12-29T21:42:26.000Z",
+      "summary": "You open a product page and a “Get 20% off” pop-up covers the specs. Your blocker hides it. Two...",
+      "excerpt": "You open a product page and a “Get 20% off” pop-up covers the specs. Your blocker hides it. Two...",
+      "score": 2,
       "fields": [
         "design-product"
       ],
       "priority": "normal",
-      "priorityScore": 1,
+      "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Improving browser translation features prevents awkward or broken media caption translations.",
+      "whyItMatters": "Seeks user testing feedback on UI placement patterns for automated pop-up blockers.",
       "tldr": [
-        "Gallery captions often fail simple browser translation tasks.",
-        "Proposes better translation handling for web content like Chrome."
+        "Addresses the UX dilemma of where to place Undo buttons in blockers.",
+        "Recruits Chrome testers to evaluate interface placement."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "7a93d982717c",
+      "title": "Which Form Field Makes People Quit? Find It With 40 Lines of JavaScript",
+      "url": "https://dev.to/milescalder/which-form-field-makes-people-quit-find-it-with-40-lines-of-javascript-90c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T21:23:03.000Z",
+      "summary": "A signup form gets plenty of views and very few submits. The usual fix is a redesign: fewer fields, a...",
+      "excerpt": "A signup form gets plenty of views and very few submits. The usual fix is a redesign: fewer fields, a...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Pinpoints exact form field abandonment issues using targeted client-side tracking scripts.",
+      "tldr": [
+        "Identifies specific form fields causing user drop-off using JavaScript.",
+        "Offers an alternative diagnostic approach to full form redesigns."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "704d9f232bc7",
+      "title": "Acknowledged doesn’t mean resolved: a small UI state bug",
+      "url": "https://dev.to/devmedic23/acknowledged-doesnt-mean-resolved-a-small-ui-state-bug-1f9g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T20:55:42.000Z",
+      "summary": "When we revised a warning dialog in an iOS app, I wanted the user to acknowledge it without making...",
+      "excerpt": "When we revised a warning dialog in an iOS app, I wanted the user to acknowledge it without making...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights subtle UI state challenges in clearly distinguishing acknowledgment from resolution.",
+      "tldr": [
+        "Examines a UI state bug encountered during warning dialog revisions.",
+        "Focuses on user acknowledgement patterns in an iOS app."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "aa4c70adbafe",
+      "title": "Ask for Permissions at the Moment of Need, Not at First Launch",
+      "url": "https://dev.to/salmanrahman360/ask-for-permissions-at-the-moment-of-need-not-at-first-launch-59dh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T20:40:12.000Z",
+      "summary": "The first screen of an app should answer one simple question. What can I do here? Too many apps open...",
+      "excerpt": "The first screen of an app should answer one simple question. What can I do here? Too many apps open...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a1f7bedb09e1",
+      "title": "The Day the Streak Breaks Is the Day Users Quit",
+      "url": "https://dev.to/penciltale/the-day-the-streak-breaks-is-the-day-users-quit-43o9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T19:46:44.000Z",
+      "summary": "Streaks motivate until they punish. The screen after a missed day decides whether the habit survives.",
+      "excerpt": "Streaks motivate until they punish. The screen after a missed day decides whether the habit survives.",
+      "score": 2,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "033b0375ffdd",
+      "title": "Mine Competitor Reviews for UX Problems Before You Design",
+      "url": "https://dev.to/nom_code/mine-competitor-reviews-for-ux-problems-before-you-design-2lc9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T19:41:28.000Z",
+      "summary": "Before you design onboarding, a paywall or a settings screen, it helps to know where competitors...",
+      "excerpt": "Before you design onboarding, a paywall or a settings screen, it helps to know where competitors...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a0a60083cb5c",
+      "title": "How I built an Android head-unit launcher with 433 3D car models",
+      "url": "https://dev.to/vrumlauncher/how-i-built-an-android-head-unit-launcher-with-433-3d-car-models-2jcj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T19:32:39.000Z",
+      "summary": "Disclosure: I build and sell Vrum Launcher. This is a build log about the product decisions, not an...",
+      "excerpt": "Disclosure: I build and sell Vrum Launcher. This is a build log about the product decisions, not an...",
+      "score": 2,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "987200e92c34",
+      "title": "Testing product hypotheses without A/B tests: EXANTE experience",
+      "url": "https://dev.to/exante_technology/testing-product-hypotheses-without-ab-tests-exante-experience-25gf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-29T16:09:05.000Z",
+      "summary": "I'm Alexey, a product manager at EXANTE. We serve a specialised client base, including professional...",
+      "excerpt": "I'm Alexey, a product manager at EXANTE. We serve a specialised client base, including professional...",
+      "score": 5,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }
