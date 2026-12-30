@@ -11,11 +11,12 @@ export interface BriefOption {
 
 interface BriefCardProps {
   options: BriefOption[];
+  isStale?: boolean;
 }
 
 const STORAGE_BRIEF_EXPANDED = 'daybrief:briefExpanded';
 
-export function BriefCard({ options }: BriefCardProps) {
+export function BriefCard({ options, isStale = false }: BriefCardProps) {
   const [expanded, setExpanded] = useState<boolean>(() =>
     loadJsonStorage<boolean>(STORAGE_BRIEF_EXPANDED, true)
   );
@@ -36,14 +37,14 @@ export function BriefCard({ options }: BriefCardProps) {
 
   return (
     <section
-      aria-label="Today's Brief"
+      aria-label={isStale ? 'Latest Brief' : "Today's Brief"}
       className="mb-5 overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-xs dark:border-stone-800 dark:bg-stone-900"
     >
       <div className="flex items-center justify-between gap-2 border-b border-stone-100 px-4 py-2.5 sm:px-5 dark:border-stone-800/80">
         <div className="flex min-w-0 items-center gap-2 text-[11px]">
           <span className="inline-flex shrink-0 items-center gap-1 font-semibold tracking-wider text-amber-700 uppercase dark:text-amber-400">
             <Sparkles className="h-3 w-3" />
-            Today&apos;s Brief
+            {isStale ? 'Latest Brief' : "Today's Brief"}
           </span>
           <span className="text-stone-300 dark:text-stone-700">·</span>
           <span className="truncate font-medium text-stone-600 dark:text-stone-300">
