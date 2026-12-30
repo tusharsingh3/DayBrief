@@ -1,210 +1,113 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "7b54e2d2cb98",
-    "headline": "AI Evidence, Alzheimer's Breakthroughs, and Holiday Health Alerts",
-    "overview": "As 2026 clinical AI research hits its stride, new diagnostic blood tests are transforming Alzheimer's detection and sparking intense patient interest. Meanwhile, public health officials are issuing urgent warnings about end-of-year heart attack spikes and tracking shifting drug policy trends as overdose rates stabilize.",
+    "signature": "77f244816012",
+    "headline": "Healthcare Under Pressure: From Transplant Risks to Systemic Insurance Flaws",
+    "overview": "Today's healthcare landscape reveals deep structural vulnerabilities, highlighted by critical safety breaches at a New Jersey organ transplant center and growing alarm over U.S. health insurance flaws. Meanwhile, broader public health trends show rising adult obesity rates and cities battling the surge of retail smoke shops.",
     "keyPoints": [
-      "Clinical AI research shaped the 2026 healthcare landscape with a strong focus on evidence-based validation.",
-      "A new blood test capable of detecting Alzheimer's-associated brain changes is driving high patient demand.",
-      "The NHS issued a public warning regarding the heightened risk of heart attacks during the festive period.",
-      "Experts are examining critical addiction policy trends as overdose rates return to pre-pandemic levels."
+      "Congressional findings expose severe ethical breaches putting New Jersey organ transplant patients at risk.",
+      "A recent survey highlights a significant upward trend in adult overweight and obesity rates over the past decade.",
+      "Cities are aggressively pushing back against the rapid proliferation of local retail smoke shops.",
+      "Investigative reports continue to shed light on deep structural flaws and systemic costs in U.S. health insurance."
     ],
     "sources": [
       {
-        "name": "STAT News",
-        "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026"
+        "name": "NPR Health",
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
       },
       {
         "name": "BBC Health",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "name": "NPR Health",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease"
+        "name": "STAT News",
+        "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation"
       }
     ],
-    "generatedAt": "2026-12-29T14:15:17.738Z"
+    "generatedAt": "2026-12-30T16:11:19.627Z"
   },
   "items": [
     {
-      "id": "642a2208daf5",
-      "title": "Health economist discusses the annual influx in gym memberships in the new year",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
-      "source": "NPR Health",
-      "publishedAt": "2026-12-29T09:44:29.000Z",
-      "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
-      "excerpt": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines the economic factors driving the traditional surge in New Year gym memberships.",
-      "tldr": [
-        "NPR discusses the annual financial boom for gyms in the new year.",
-        "Health economist Heather Royer shares insights on consumer behavior."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5b316a38cab9",
-      "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
-      "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29T09:30:00.000Z",
-      "summary": "Access to drug prevention education often depends on where a young person goes to school.",
-      "excerpt": "There’s a familiar refrain in drug policy that we can’t “arrest or seize our way out of the drug crisis.” It’s a cliché, but as a former official with the Drug Enforcement Agency, I know it points to an important truth: Lasting progress requires preventing substance use before it starts. And prevention begins by ensuring young people have the facts they need to make informed decisions.\n\nSome of this education happens formally, through public service announcements and school-based prevention campaigns. But much of it happens informally, as young people watch and listen to people they trust and admire — and draw their own conclusions. For me, like most people, it was a combination of the two.\n\nRead the rest&hellip;",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses applying successful smoking cessation strategies to national drug prevention efforts.",
-      "tldr": [
-        "An opinion piece explores parallels between smoking cessation and drug prevention.",
-        "Access to drug education currently depends heavily on school location."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b137f02b0013",
-      "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
-      "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29T09:30:00.000Z",
-      "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
-      "excerpt": "This year was defined by a rapid acceleration in awareness — if not always adoption — of artificial intelligence in medicine, especially generative AI. Patients are getting more comfortable asking chatbots about their health, pressuring health systems to come up with safe solutions that pair convenience with connections to real care. Doctors are flocking to chatbots of their own , inspiring debate over the best way to judge the technology’s performance and how generative AI is reshaping the practice of medicine.\n\nChange is coming so fast that evidence can’t always keep up. But there’s important research being done to inform the safe and appropriate implementation of AI in medicine — and STAT is examining the progress made this year. Nearly 20 clinical AI experts in industry, policy, and academia shared their nominations for the most important academic paper in clinical AI from 2026.\n\nSTAT asked why they nominated the work: What kind of impact or conversation did it inspire? Are you nominating it because it’s great science, or because it illuminates important gaps in the field’s methodology or understanding? When the paper was published, did it get its due, or was it perhaps overhyped?\n\nContinue to STAT+ to read the full story&hellip;",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights key clinical AI research papers that shaped the healthcare landscape in 2026.",
-      "tldr": [
-        "Experts highlight the most important clinical AI research published in 2026.",
-        "The review focuses on how researchers evaluated exploding health AI evidence."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b81d531cad1f",
-      "title": "3 questions about drug and addiction policy to watch",
-      "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29T09:30:00.000Z",
-      "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
-      "excerpt": "This year, a miracle endured. After overdose death rates in the U.S. began to drop in 2024, preliminary data shows that trend continued into the summer of 2026, with a predicted 65,724 fatal overdoses in the 12 months before June.\n\n“It’s great that we have gotten back to where we were before the pandemic,” said Sarah Wakeman, an addiction doctor and medical director for substance use disorder at Mass General Brigham. Still, she added, at the time, this many deaths “was considered sort of unheard of — and a crisis.”\n\nRead the rest&hellip;",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies critical addiction and drug policy trends as overdose rates return to pre-pandemic levels.",
-      "tldr": [
-        "Overdose rates have returned to pre-pandemic levels.",
-        "Experts raise concerns over potential treatment cuts and shifting drug supplies."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f7d43cd77201",
-      "title": "I travelled six hours a day by bus to watch my husband die",
-      "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
+      "id": "d530874f0a1b",
+      "title": "Adult obesity has risen in past decade - survey",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
-      "publishedAt": "2026-12-29T07:10:25.000Z",
-      "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
-      "excerpt": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "publishedAt": "2026-12-30T15:18:40.000Z",
+      "summary": "Over half of respondents were overweight, according to their BMI.",
+      "excerpt": "Over half of respondents were overweight, according to their BMI.",
       "score": 0,
       "fields": [
         "healthcare"
       ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Highlights systemic gaps in rural end-of-life care availability.",
-      "tldr": [
-        "Eileen Jones traveled six hours daily for her husband's care.",
-        "She cites a lack of local rural hospital care as the primary issue."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "eb00d81a8cca",
-      "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
-      "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays",
-      "source": "STAT News",
-      "publishedAt": "2026-12-29T05:30:00.000Z",
-      "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
-      "excerpt": "In this holiday season, I offer my Neurotransmissions holiday message.\n\nI have great hope. America can tackle the vast problem of dementia.\n\nContinue to STAT+ to read the full story&hellip;",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Offers an optimistic perspective on shifting medical and cultural approaches to treating dementia.",
+      "whyItMatters": "A recent survey highlights a significant public health trend regarding rising adult overweight and obesity rates.",
       "tldr": [
-        "An opinion piece by Jason Karlawish expresses hope for dementia care.",
-        "The author advocates viewing dementia as a problem of the mind."
+        "Over half of survey respondents were classified as overweight.",
+        "The findings track obesity trends over the past decade."
       ],
       "aiEnriched": true
     },
     {
-      "id": "6620453c2c56",
-      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
+      "id": "d6e6190e7103",
+      "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
-      "publishedAt": "2026-12-29T03:21:17.000Z",
-      "summary": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
-      "excerpt": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+      "publishedAt": "2026-12-30T10:54:55.000Z",
+      "summary": "Lis McLean MS shares her alcohol dependency story in the hope others will see support is available.",
+      "excerpt": "Lis McLean MS shares her alcohol dependency story in the hope others will see support is available.",
       "score": 0,
       "fields": [
         "healthcare"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "The NHS has issued a public warning about an increased risk of heart attacks during the festive period.",
+      "whyItMatters": "Personal recovery stories aim to raise awareness and encourage individuals to seek alcohol dependency support.",
       "tldr": [
-        "NHS warns of a seasonal heart attack spike during the festive period.",
-        "The public is advised to stay vigilant and recognize key warning signs."
+        "Politician Lis McLean shares her alcohol dependency story.",
+        "She hopes to show others that support is available."
       ],
       "aiEnriched": true
     },
     {
-      "id": "b8840b6eecaa",
-      "title": "New blood test can detect changes associated with Alzheimer's disease",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+      "id": "eefe189b8d42",
+      "title": "I've missed out on life due to endometriosis pain",
+      "url": "https://www.bbc.co.uk/news/videos/cq0llp7034r7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-30T10:33:19.000Z",
+      "summary": "A woman from North Yorkshire says she has \"missed out on life\" due to endometriosis pain.",
+      "excerpt": "A woman from North Yorkshire says she has \"missed out on life\" due to endometriosis pain.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Personal accounts bring ongoing visibility to the debilitating impact of endometriosis pain.",
+      "tldr": [
+        "A North Yorkshire woman describes missing out on life.",
+        "Her struggle highlights the severe impact of endometriosis."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "dc568e2e3f01",
+      "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
       "source": "NPR Health",
-      "publishedAt": "2026-12-28T22:04:32.000Z",
-      "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
-      "excerpt": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage…",
+      "excerpt": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.\n\n(Image credit: Scott Maucione)",
       "score": 0,
       "fields": [
         "healthcare"
@@ -214,10 +117,226 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "A new blood test can detect Alzheimer's-associated brain changes, driving high patient interest.",
+      "whyItMatters": "Cities are pushing back against the proliferation of retail smoke shops and their perceived community impacts.",
       "tldr": [
-        "A new blood test can identify brain changes linked to Alzheimer's disease.",
-        "An increasing number of patients are asking their doctors about this test."
+        "Local officials are trying to rein in urban smoke shops.",
+        "Baltimore currently has about 15 smoke shops per square mile."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1d5125fb7e98",
+      "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+      "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+      "excerpt": "Researchers net tilapia to transport to rice paddies in the Senegal River Valley. Naomi Nibishaka crosses the newly constructed pedestrian bridge over a river in Rwanda. Bottom, from left: Sangita Kalita, an eye screening volunteer, helps clients at the Rangia Post office. Kelly Chibale founded the Holistic Drug Discovery and Development Centre at the University of Cape Town in South Africa.'/> Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.\n\n(Image credit: Clockwise from top left: Ricci Shryock for NPR; Claire Harbage/NPR; Subhamoy Bhattacharjee for NPR and Tommy Trenchard for NPR.)",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Unconventional community solutions offer creative ways to address modern societal challenges.",
+      "tldr": [
+        "Solutions involve fish, post offices, and DIY fertilizer.",
+        "Thinkers are addressing systemic issues with creative ideas."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f22cf24b0620",
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30T09:30:00.000Z",
+      "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
+      "excerpt": "The Food and Drug Administration remains on uneven footing heading into what promises to be an eventful 2027.\n\nIn 2026, leadership departures , staff turnover , and a record-setting Cyclospora outbreak put the spotlight on the continuing aftershocks of the 2025 DOGE-led personnel cuts at the agency.\n\nOne FDA reviewer told STAT they worry about damage caused by the turmoil of the past two years to the agency’s international reputation as the regulatory gold standard.\n\nContinue to STAT+ to read the full story&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Monitoring FDA priorities helps forecast upcoming regulatory shifts and healthcare policy challenges.",
+      "tldr": [
+        "Bernie Sanders oversees a crucial funding bill.",
+        "The rise of AI presents major regulatory challenges."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e332f9c5d2fd",
+      "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+      "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30T09:30:00.000Z",
+      "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
+      "excerpt": "As the year wraps up, STAT asked readers to share their hottest takes on medicine in 2026. Below, you’ll find a selection of those responses. The topic people were most excited to discuss? Artificial intelligence, of course.\n\nAll of this turmoil in health care, public health, and scientific funding that’s been occurring this year and last could turn out to be a really good thing in the long run. Consider it to be the proverbial chest pain that lands people in the emergency room so that they finally take true caring for their health seriously. I said on a panel back in 2016 that our health care, public health, and biomedical research systems were already very broken and in need of rebuilding after decades of neglect. When the moderator asked me what policies are needed to change things, I responded that simple policies don’t tend to change such complex systems for the better due to entrenched interests. What’s often needed are disasters to tear things down before they are rebuilt. When the moderator tasked me to give examples of such disasters, I responded, “Oh maybe like a pandemic or the collapse of some major institutions.” We’ve had the pandemic, but it seems like the right lessons weren’t learned. The question then is: How many more disasters will be needed before the right lessons are finally learned and some real transformational rebuilding occurs?\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reader perspectives capture prevailing frustrations and thoughts on scientific funding and medicine.",
+      "tldr": [
+        "Readers share hot takes on medicine in 2026.",
+        "Turmoil in health care is compared to chest pain landing people in the ER."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9fb7fde8a491",
+      "title": "Opinion: How the U.S. medical school association thinks about AI",
+      "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30T09:30:00.000Z",
+      "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
+      "excerpt": "This article is part of a First Opinion series on the future of medical school .\n\nIt was standing room only for the introduction of the Association of American Medical Colleges’ new educational framework for artificial intelligence in medical education during Learn Serve Lead 2026, the AAMC’s annual meeting. This was more than a session introducing a new resource to guide educational practices — it was a call to our community to reimagine the role of physicians in this emerging era of AI in health care and medical education.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Medical school associations are actively shaping how health educators integrate artificial intelligence.",
+      "tldr": [
+        "AAMC leaders discuss the role of AI in medical education.",
+        "Educators must adopt new methods to determine what works."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "11d59ac68dce",
+      "title": "8 charts that show just how broken the U.S. health insurance system really is",
+      "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach",
+      "source": "STAT News",
+      "publishedAt": "2026-12-30T09:30:00.000Z",
+      "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
+      "excerpt": "Health insurance premiums for America’s workers and businesses have soared faster than wages and inflation over the past 40 years. The premium hikes that employers paid for 2026 are the highest in the 16 years since the Affordable Care Act was passed.\n\nSTAT’s series, “ Out of Pocket, Out of Reach ,” probes how America’s employer-based health insurance system — the dominant form of coverage for people younger than 65 — continues to crumble in slow motion.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigative series shed light on systemic cost and structural flaws within the U.S. health insurance system.",
+      "tldr": [
+        "STAT is investigating costly employer-based health insurance.",
+        "Eight charts illustrate flaws in the U.S. insurance system."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fa5b4f3856a2",
+      "title": "Living in my car meant I had to turn down bowel surgery",
+      "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-30T06:38:54.000Z",
+      "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+      "excerpt": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "This case highlights the intersection of homelessness, rental market barriers, and critical medical care access.",
+      "tldr": [
+        "Sarah had to turn down bowel surgery after becoming homeless.",
+        "She lacked a guarantor for a rental property."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5576571bb537",
+      "title": "Through something utterly traumatic, I found a true passion",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-30T06:14:20.000Z",
+      "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+      "excerpt": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Inspirational personal accounts demonstrate finding purpose following rare disease diagnoses.",
+      "tldr": [
+        "A woman found passion after a traumatic rare disease diagnosis.",
+        "She reports feeling oddly lucky despite the ordeal."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f02bbaf44f97",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-29T22:08:49.000Z",
+      "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "excerpt": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Congressional findings reveal severe ethical breaches that put organ transplant patients at risk.",
+      "tldr": [
+        "A new congressional report criticizes a New Jersey organ organization.",
+        "Unethical actions by a New York hospital put patients at risk."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b936925e9d82",
+      "title": "The last working day for Link, the hospital dog",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-29T21:46:35.000Z",
+      "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+      "excerpt": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The retirement of a facility animal highlights the unique morale impact they hold in hospitals.",
+      "tldr": [
+        "Link the hospital dog reached his last working day.",
+        "His retirement impacts the environment at a Missouri children's hospital."
       ],
       "aiEnriched": true
     }

@@ -1,293 +1,785 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "10fcc092e03f",
-    "headline": "Breakthroughs in AI, Quantum Physics, and Material Science Shape Today's Science Brief",
-    "overview": "Today's scientific landscape features major leaps across disciplines, from machine learning tackling ecological threats to groundbreaking discoveries in quantum materials and nanotechnology. Meanwhile, new biomedical insights highlight the health benefits of selenium and vitamin D, and novel simulations offer fresh pathways to detect dark matter.",
+    "signature": "a91e82ed251e",
+    "headline": "Extreme Weather Slams US Coasts While Breakthroughs Reshape Science",
+    "overview": "Severe storms and coastal flooding batter the US while scientists unveil major discoveries in subatomic physics, exocomets, and LED technology. Meanwhile, new studies highlight urgent climate threats from rapid Arctic warming to shifting soil carbon.",
     "keyPoints": [
-      "New machine-learning frameworks significantly improve early prediction accuracy for destructive grasshopper plagues.",
-      "Physicists showed how collective electron interactions can reverse magnetic responses in quantum materials.",
-      "Researchers synthesized a previously thought impossible nickel-based Prussian blue analog with metal sites at every junction.",
-      "UK Biobank data analysis suggests vitamin D could reduce cancer deaths by up to 13% for certain individuals."
+      "Severe coastal storms cause fatalities, widespread flooding, and power outages as California braces for El Niño weather.",
+      "Physicists discovered a new family of exotic particles made entirely of charm quarks, advancing subatomic research.",
+      "Astronauts successfully completed a critical spacewalk to replace a malfunctioning cooling pump on the ISS.",
+      "A new molecular antenna breakthrough overcomes key electronic barriers to revolutionize LED technology."
     ],
     "sources": [
       {
         "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
+        "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html"
+      },
+      {
+        "name": "BBC Science",
+        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
       },
       {
         "name": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
       }
     ],
-    "generatedAt": "2026-12-29T14:14:56.865Z"
+    "generatedAt": "2026-12-30T16:11:14.439Z"
   },
   "items": [
     {
-      "id": "bb2357c98803",
-      "title": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
-      "url": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html",
+      "id": "3cb0ed9e3578",
+      "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
+      "url": "https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-29T14:00:03.000Z",
-      "summary": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons…",
-      "excerpt": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals and turning them into building materials that stand the test of time. These include egg whites, milk casein and even fresh animal blood.",
+      "publishedAt": "2026-12-30T15:40:02.000Z",
+      "summary": "In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise…",
+      "excerpt": "In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise the buyer. At Nigerian nightclubs, parties and weddings, there is almost always a hypeman: a performer whose job is to make one person feel like the most important person in the room.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the cultural evolution of traditional praise-singing into modern commercial hype culture in Lagos.",
+      "tldr": [
+        "In a Lagos club, the music changes and a hypeman praises a customer buying champagne.",
+        "Examines how traditional flattery has been turned into a business."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "dc35d8b7f006",
-      "title": "The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast",
-      "url": "https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html",
+      "id": "0f78cfd67e44",
+      "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
+      "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-29T14:00:01.000Z",
-      "summary": "In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted…",
-      "excerpt": "In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted food amounts to some 4.2 million Christmas dinners.",
+      "publishedAt": "2026-12-30T15:20:02.000Z",
+      "summary": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony,…",
+      "excerpt": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the constant pinging calls reverberating back and forth across the canopy.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Investigates ecological dynamics between bellbird colonies and eucalypt woodlands in Australia.",
+      "tldr": [
+        "Bellbird colonies are a defining experience in southeastern Australian eucalypt woodlands.",
+        "Explores how bellbirds can contribute to the decline of gum trees."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "7709d0a7efe3",
-      "title": "Stressed adults are turning to toys—here's the type of play that actually helps, according to research",
-      "url": "https://phys.org/news/2026-12-stressed-adults-toys-play.html",
+      "id": "3aca54203805",
+      "title": "A new family of exotic particles made entirely of charm quarks",
+      "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-29T13:50:01.000Z",
-      "summary": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
-      "excerpt": "As the news feels more relentless—from conflict to a warming climate—many adults are reaching for something unexpected: toys.",
+      "publishedAt": "2026-12-30T15:10:01.000Z",
+      "summary": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of…",
+      "excerpt": "The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discovery of a new exotic particle family provides deeper insights into quark interactions and subatomic physics.",
+      "tldr": [
+        "The CMS Collaboration found evidence for a new family of exotic particles.",
+        "The particles contain two charm quarks and two charm antiquarks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d4288323e1d3",
+      "title": "Century-old unfinished manuscript asks how money began",
+      "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T15:00:01.000Z",
+      "summary": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished…",
+      "excerpt": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did write were not published until 1982.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a century-old unfinished manuscript by John Maynard Keynes on the origins of money.",
+      "tldr": [
+        "Economist John Maynard Keynes worked on a book about ancient currencies and money origins.",
+        "The manuscript remains unfinished a century later."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "2990604188bd",
-      "title": "Carbon clues: How we can improve our knowledge of extinct mammal diets",
-      "url": "https://phys.org/news/2026-12-carbon-clues-knowledge-extinct-mammal.html",
+      "id": "a4a07b205c60",
+      "title": "How climate change is complicating lending to some of the world's poorest",
+      "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-29T13:40:02.000Z",
-      "summary": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional.…",
-      "excerpt": "How can scientists learn what extinct animals ate? Fossilized stomach contents—including the infamous \"fish within a fish\"—offer direct evidence, but such finds are exceptional. Another method is far less intuitive because its clues are invisible to the naked eye: At the molecular level, scientists can determine what a fossil herbivore ate. All you need are teeth that a museum curator is willing to let you turn into powder (oh, and lots of expensive scientific instruments).",
+      "publishedAt": "2026-12-30T14:40:04.000Z",
+      "summary": "From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.",
+      "excerpt": "From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details how climate change intensifies financial risks and lending difficulties for vulnerable populations.",
+      "tldr": [
+        "Severe floods, wildfires, and heat waves are worsening due to climate change.",
+        "These climate impacts make it harder for the world's poorest to protect homes and earn a living."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "bab35d23c022",
-      "title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
-      "url": "https://phys.org/news/2026-12-pink-chemistry-christmas-ham.html",
+      "id": "6ab041aef875",
+      "title": "Giant radio bubbles offer clues to the origin of odd radio circles",
+      "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-29T13:20:02.000Z",
-      "summary": "Christmas means many things to many people, but to me it means the rare time of year when I glaze, bake and consume an unreasonable amount of ham. Personally, it's just not…",
-      "excerpt": "Christmas means many things to many people, but to me it means the rare time of year when I glaze, bake and consume an unreasonable amount of ham. Personally, it's just not Christmas without a glazed ham.",
+      "publishedAt": "2026-12-30T14:30:02.000Z",
+      "summary": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000…",
+      "excerpt": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of mysterious faint radio circles, known as \"odd radio circles.\" This kind of finding could help connect different types of large-scale radio structures and reveal the origin of odd radio circles. The discovery paper was published in The Astrophysical Journal Letters on Nov. 25.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New astronomical observations of giant radio bubbles offer clues about the origins of odd radio circles.",
+      "tldr": [
+        "Astronomers found two large overlapping radio shells around elliptical galaxy LEDA 217397.",
+        "Each shell has a radius of nearly 114 kiloparsecs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "22aed109b6dc",
+      "title": "Gravity shapes seafloor volcanoes on ocean worlds",
+      "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T14:20:01.000Z",
+      "summary": "When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several…",
+      "excerpt": "When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several planetary bodies within our own solar system that have subsurface oceans that could be teeming with life as we know it, or even as we don't know it. These include worlds like Jupiter's moon Europa and Saturn's moon Enceladus, which both harbor vast subsurface oceans. But could the seafloors of these intriguing worlds have volcanic and geologic similarities to Earth's, and what processes could be responsible for forming them?",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "eafa6ea3208d",
-      "title": "Alien rings could be brighter than their own planets",
-      "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T13:00:06.000Z",
-      "summary": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet…",
-      "excerpt": "NASA's Habitable Worlds Observatory (HWO) is still more than a decade away from launching. However, its proposed mission objectives, particularly the search for exoplanet biosignatures, are providing researchers with a plethora of scientific opportunities. These include using HWO to identify exomoons and exorings, as discussed in two studies published in July 2024 and May 2026, titled \"Exomoons and Exorings with the Habitable Worlds Observatory. I. On the Detection of Earth–Moon Analog Shadows and Eclipses\" and \"Exomoons and Exorings with the Habitable Worlds Observatory. II. Finding 'Endor' with Lunar Eclipses,\" respectively.",
-      "score": 0,
-      "fields": [
-        "science"
+      "priorityReasons": [
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "5e1944e7a9fd",
-      "title": "Floating plastic may be a breeding trap for some wildlife, lake experiment reveals",
-      "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T13:00:01.000Z",
-      "summary": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on…",
-      "excerpt": "Plastic waste is rapidly accumulating in many lakes, rivers, seas and oceans worldwide. Despite the efforts of some governments, clearing this debris or reversing its effects on aquatic habitats has so far proved very challenging.",
-      "score": 0,
-      "fields": [
-        "science"
+      "whyItMatters": "Examines how gravity influences the formation of seafloor volcanoes across different ocean worlds.",
+      "tldr": [
+        "Earth is currently the only known planet with surface oceans.",
+        "Gravity plays a key role in shaping seafloor volcanoes on ocean worlds."
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "aiEnriched": true
     },
     {
-      "id": "595448dd4944",
-      "title": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
-      "url": "https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T12:40:04.000Z",
-      "summary": "Jatropha curcas is a monoecious, woody perennial plant in the Euphorbiaceae family. It has potential as an energy crop, but excessive vegetative growth, few inflorescences and a…",
-      "excerpt": "Jatropha curcas is a monoecious, woody perennial plant in the Euphorbiaceae family. It has potential as an energy crop, but excessive vegetative growth, few inflorescences and a low proportion of female flowers limit its seed yield. Although microRNA 156 (miR156) is known as a key age-dependent regulator of seed development and plant architecture in annual and perennial plants such as wheat and cotton, its regulatory function in Jatropha curcas had remained unclear.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "96ae1f0aee57",
-      "title": "Survey highlights how loneliness varies across groups of college students",
-      "url": "https://phys.org/news/2026-12-survey-highlights-loneliness-varies-groups.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T12:20:03.000Z",
-      "summary": "Loneliness has been linked to various physical and mental health problems. The World Health Organization (WHO) estimates that around 16% of the global population experiences…",
-      "excerpt": "Loneliness has been linked to various physical and mental health problems. The World Health Organization (WHO) estimates that around 16% of the global population experiences loneliness. The Department of Psychology at Lingnan University has conducted a cross-cultural study of loneliness among university students in the Chinese Mainland, the Hong Kong SAR, the Netherlands, and the US.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "ac47e9c391c3",
-      "title": "A common language for children of concern",
-      "url": "https://phys.org/news/2026-12-common-language-children.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T12:00:01.000Z",
-      "summary": "It takes a village to raise a child, but does everyone in that village speak the same language? Different professionals may spot different signs that a child needs help, yet…",
-      "excerpt": "It takes a village to raise a child, but does everyone in that village speak the same language? Different professionals may spot different signs that a child needs help, yet struggle to communicate their concerns.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "1fd9afdc0104",
-      "title": "Layered superconductor withstands extreme magnetic fields",
-      "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T11:40:01.000Z",
-      "summary": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly…",
-      "excerpt": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many technologies, ranging from medical devices to quantum computers, particle accelerators, fusion reactors and photonic circuits.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "1f627572c218",
-      "title": "New cell-level mapping links mitochondrial shape changes to gene expression",
-      "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T10:00:03.000Z",
-      "summary": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have…",
-      "excerpt": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "643c74c98ba3",
-      "title": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
-      "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-29T10:00:01.000Z",
-      "summary": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa…",
-      "excerpt": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a new article published in Frontiers in Science.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "6580847e7d98",
-      "title": "Wildlife shelter to honour farmer",
-      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "id": "41282f2e0f85",
+      "title": "Butterfly numbers booming in an 'unlikely spot'",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
-      "publishedAt": "2026-12-29T08:11:52.000Z",
-      "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-      "excerpt": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
+      "publishedAt": "2026-12-30T14:14:11.000Z",
+      "summary": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+      "excerpt": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a notable 60% population increase for butterflies in a monitored UK area.",
+      "tldr": [
+        "Butterfly numbers are up 60% in a monitored location.",
+        "Data has been tracked by volunteers since 1976."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "3afd557ce499",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "url": "https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss",
+      "id": "8650ded09e60",
+      "title": "Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon",
+      "url": "https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T14:00:01.000Z",
+      "summary": "Soil microbes decompose organic matter and acquire nutrients using extracellular enzymes, and their necromass—the dead cells and residues they leave behind—contributes to soil…",
+      "excerpt": "Soil microbes decompose organic matter and acquire nutrients using extracellular enzymes, and their necromass—the dead cells and residues they leave behind—contributes to soil organic carbon (SOC).",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reveals how soil aggregate size influences microbial biomass and necromass carbon storage.",
+      "tldr": [
+        "Soil microbes decompose organic matter and use extracellular enzymes.",
+        "Smaller soil aggregates hold more microbial biomass but less necromass carbon."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ec70370d1660",
+      "title": "Forming planet WISPIT 2b shows moderately eccentric orbit",
+      "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T13:40:04.000Z",
+      "summary": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth.…",
+      "excerpt": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach us about planetary formation and evolution?",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Studying protoplanets like WISPIT 2b helps scientists understand planetary formation and evolution.",
+      "tldr": [
+        "The forming planet WISPIT 2b shows a moderately eccentric orbit.",
+        "Protoplanet research helps scientists search for life beyond Earth."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8877b6e91f8e",
+      "title": "'Hot-dust clock' reveals how quasar feedback shapes host galaxies",
+      "url": "https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T13:40:02.000Z",
+      "summary": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of…",
+      "excerpt": "Researchers have proposed a \"hot-dust clock\" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to which dust dims light from star-forming regions, a process known as dust attenuation.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces a hot-dust clock method to track how quasar feedback shapes the evolution of host galaxies.",
+      "tldr": [
+        "Researchers proposed a hot-dust clock to arrange luminous quasars by evolutionary stage.",
+        "The sequence helps trace the long-term evolution of host galaxies."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5f06337fa02a",
+      "title": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
+      "url": "https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T13:20:04.000Z",
+      "summary": "The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific…",
+      "excerpt": "The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the early 1900s. Even after a specimen was obtained in 1931, this big cat left researchers in a zoological dilemma until a recent study revisited the museum specimen, this time with tools to unlock secrets hidden in the marozi's DNA.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Museum DNA analysis solves a century-old mystery, confirming the legendary East African marozi was a lion.",
+      "tldr": [
+        "The marozi was a mythical East African creature with lion and leopard-like features.",
+        "A nearly century-old museum skin confirmed the creature was actually a lion."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2e8fc52dc4f9",
+      "title": "Exhausted after 2026? Here's how to reset for 2027",
+      "url": "https://phys.org/news/2026-12-exhausted-reset.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T13:20:02.000Z",
+      "summary": "If you're reaching the end of 2026 feeling exhausted, you're not alone. Beyond Blue's annual Mental Health and Wellbeing Check of more than 5,000 Australians found that about half…",
+      "excerpt": "If you're reaching the end of 2026 feeling exhausted, you're not alone. Beyond Blue's annual Mental Health and Wellbeing Check of more than 5,000 Australians found that about half of those surveyed reported recent symptoms of anxiety or depression—a steady increase from 2022.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses widespread mental fatigue and exhaustion reported by thousands of Australians.",
+      "tldr": [
+        "About half of surveyed Australians reported feeling exhausted at the end of 2026.",
+        "Data comes from Beyond Blue's annual Mental Health and Wellbeing Check."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fb98125804d0",
+      "title": "'Unrelenting' storms set to slam California",
+      "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T13:00:06.000Z",
+      "summary": "California on Tuesday was buckling up for a week of extreme weather against the backdrop of El Niño, as powerful storms were expected to batter the region with intense rain and…",
+      "excerpt": "California on Tuesday was buckling up for a week of extreme weather against the backdrop of El Niño, as powerful storms were expected to batter the region with intense rain and violent winds as well as heavy mountain snow.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "California prepares for extreme weather and severe storms driven by El Niño conditions.",
+      "tldr": [
+        "California braced for a week of extreme weather amid El Niño.",
+        "Powerful storms were expected to bring intense rain and wind."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1e729b04bf14",
+      "title": "When machines find the proof, who does the understanding?",
+      "url": "https://phys.org/news/2026-12-machines-proof.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T13:00:01.000Z",
+      "summary": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G.…",
+      "excerpt": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G. H. Hardy, soon realized that the author had seen something in mathematics that most people could not.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on the nature of mathematical understanding when proofs are generated by machines.",
+      "tldr": [
+        "In 1913, a clerk in Madras sent mathematical formulas without proofs to Cambridge.",
+        "Raises questions about who understands mathematical proofs when machines find them."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5bff8eec188d",
+      "title": "The anatomy of a simple splash of liquid",
+      "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T12:40:06.000Z",
+      "summary": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
+      "excerpt": "When watched in slow motion, the response to an object falling into water is beautiful. In the video, a drop of water falls onto a smooth surface of water.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Breaks down the fluid dynamics and visual mechanics of a simple liquid splash in slow motion.",
+      "tldr": [
+        "Observes a drop of water falling onto a smooth water surface.",
+        "Shows the slow-motion response of liquid to an impacting object."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "11fd68d72754",
+      "title": "Study proposes framework to guide deployment of orchid–fungal symbioses in the field",
+      "url": "https://phys.org/news/2026-12-framework-deployment-orchidfungal-symbioses-field.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T12:40:04.000Z",
+      "summary": "Orchids depend on symbiotic fungi for seed germination and early seedling development. However, the fungi that perform well with orchids in laboratories often fail in natural…",
+      "excerpt": "Orchids depend on symbiotic fungi for seed germination and early seedling development. However, the fungi that perform well with orchids in laboratories often fail in natural habitats.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proposes a new framework to improve the field survival rates of orchid-fungal symbioses.",
+      "tldr": [
+        "Orchids depend on symbiotic fungi for seed germination and early development.",
+        "Fungi that succeed in laboratories often fail in natural field environments."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7ecdcdacfd24",
+      "title": "Arctic plants may fail to keep up with rapid warming",
+      "url": "https://phys.org/news/2026-12-arctic-rapid.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T12:20:07.000Z",
+      "summary": "As the Arctic warms, suitable habitats for plants are shifting northward. But many Arctic plants may struggle to keep up, putting them at greater regional risk, according to a new…",
+      "excerpt": "As the Arctic warms, suitable habitats for plants are shifting northward. But many Arctic plants may struggle to keep up, putting them at greater regional risk, according to a new study.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Warns that rapid Arctic warming threatens native plant habitats as they struggle to shift northward.",
+      "tldr": [
+        "Suitable habitats for Arctic plants are shifting northward as the region warms.",
+        "Many Arctic plants may struggle to keep up, increasing regional extinction risks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7c1c38d1c68b",
+      "title": "ArtScape makes Seattle street art searchable",
+      "url": "https://phys.org/news/2026-12-artscape-seattle-street-art-searchable.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T12:20:01.000Z",
+      "summary": "Public street art can help give a place its identity. What would Fremont be without the Troll? Yet urban art, which ranges from murals to sidewalk doodles, doesn't get cataloged…",
+      "excerpt": "Public street art can help give a place its identity. What would Fremont be without the Troll? Yet urban art, which ranges from murals to sidewalk doodles, doesn't get cataloged in the way that a museum collection does, with searchable names and images. That can make it harder to explore, particularly for blind or low-vision people.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "ArtScape cataloged Seattle's public street art to make local murals and urban installations searchable.",
+      "tldr": [
+        "Public street art helps give urban areas like Seattle their unique identity.",
+        "ArtScape makes previously uncataloged urban art searchable."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4bd7ddb8203d",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
-      "publishedAt": "2026-12-29T07:06:39.000Z",
-      "summary": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
-      "excerpt": "Sky watchers can expect a dazzling start to the new year as the Quadrantid meteor shower peaks between 3 and 4 January.",
+      "publishedAt": "2026-12-30T12:01:59.000Z",
+      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "excerpt": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe storms across the US East Coast cause fatalities and power cuts while the West Coast prepares for disruptions.",
+      "tldr": [
+        "Six people died during a severe US East Coast storm.",
+        "The storm caused power cuts, falling trees, and road issues."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "34bfe4c8687e",
+      "title": "How life could survive Mars' harsh conditions",
+      "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T12:00:08.000Z",
+      "summary": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains…",
+      "excerpt": "Recent Mars missions have detected organic compounds that raise the possibility of past or even present life on the red planet, although their biological origin remains unconfirmed. A perspective published in PNAS Nexus explores five adaptation strategies by which life could persist under the harsh conditions on Mars.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines how potential life forms could endure the harsh environmental conditions on Mars.",
+      "tldr": [
+        "Mars missions have detected organic compounds hinting at past or present life.",
+        "The biological origin of these compounds remains unconfirmed."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "6e673dcc453d",
-      "title": "Cushendun teenager joins project to save hometown coastline",
-      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "id": "cca49ff0c1c2",
+      "title": "How do descendants of refugees fare?",
+      "url": "https://phys.org/news/2026-12-descendants-refugees-fare.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T12:00:02.000Z",
+      "summary": "Refugees move to a country under traumatic circumstances, typically with few resources. After arriving, refugees may experience inequality for many years. But how do their…",
+      "excerpt": "Refugees move to a country under traumatic circumstances, typically with few resources. After arriving, refugees may experience inequality for many years. But how do their children and grandchildren fare?",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines the long-term socioeconomic outcomes for the descendants of refugees.",
+      "tldr": [
+        "Refugees typically arrive in new countries under traumatic and resource-poor conditions.",
+        "Explores how their descendants fare after experiencing initial inequality."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4259382a72a7",
+      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
+      "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T11:40:04.000Z",
+      "summary": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
+      "excerpt": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Astronauts successfully executed a critical spacewalk to replace a cooling pump on the ISS.",
+      "tldr": [
+        "Two spacewalking astronauts completed the installation of a new cooling pump.",
+        "NASA confirmed the successful operation on the International Space Station."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "02d89e7ad73e",
+      "title": "As Paraguay River rises, locals ask themselves: Stay or go?",
+      "url": "https://phys.org/news/2026-12-paraguay-river-locals-stay.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T11:40:01.000Z",
+      "summary": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call…",
+      "excerpt": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call to evacuate, others are hanging tough.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Rising river waters force difficult evacuation decisions for residents in Alberdi, Paraguay.",
+      "tldr": [
+        "Rising waters on the Paraguay River threaten to cut off the town of Alberdi.",
+        "Residents face difficult choices about whether to stay or heed evacuation calls."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "813c5b0da04c",
+      "title": "In Antarctica, an ice pilot takes on the frozen ocean",
+      "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T11:20:01.000Z",
+      "summary": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville…",
+      "excerpt": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Documents an icebreaker's challenging journey through massive Antarctic waves to resupply a station.",
+      "tldr": [
+        "The French icebreaker L'Astrolabe navigated seas with waves up to 12 meters high.",
+        "The vessel successfully neared Antarctica's Dumont d'Urville station with cargo."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a4415335c44b",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T11:00:04.000Z",
+      "summary": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+      "excerpt": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Another jaguar roaming into Arizona offers fresh hope for the endangered species returning to the US Southwest.",
+      "tldr": [
+        "A new jaguar crossed into southern Arizona from Mexico.",
+        "The sighting boosts hopes for reestablishing an enduring US presence."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "37046f940ac1",
+      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
+      "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T10:38:01.000Z",
+      "summary": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
+      "excerpt": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A study highlights the diverse array of critter species cohabiting in domestic human spaces.",
+      "tldr": [
+        "Scientists found 2,000 critter species sharing our homes.",
+        "Species include ladybugs, spiders, and occasionally an alligator."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8c799ce5243a",
+      "title": "New woodland on course for half a million trees",
+      "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Science",
-      "publishedAt": "2026-12-29T06:58:34.000Z",
-      "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-      "excerpt": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+      "publishedAt": "2026-12-30T10:19:59.000Z",
+      "summary": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
+      "excerpt": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A major tree-planting initiative aims to boost historically low woodland coverage in Lincolnshire.",
+      "tldr": [
+        "A new woodland project targets half a million planted trees.",
+        "Lincolnshire currently has among the lowest tree coverage in the UK."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "8b954607eb80",
-      "title": "AI models boost early warning of grasshopper plagues",
-      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "id": "865b5bd382a1",
+      "title": "How raising cows taught city school kids about their food",
+      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T07:25:07.000Z",
+      "summary": "How four city school teenagers raised calves and took them to the abattoir",
+      "excerpt": "How four city school teenagers raised calves and took them to the abattoir",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An educational project connected city teenagers directly to the realities of food production.",
+      "tldr": [
+        "City school teenagers raised calves as part of their education.",
+        "The project included taking the animals to the abattoir."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3b43994620d0",
+      "title": "What is the state of wildlife and nature in the West?",
+      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T06:20:43.000Z",
+      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+      "excerpt": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Wildlife conservation in the West saw notable success stories this year, including beaver reintroductions.",
+      "tldr": [
+        "The West enjoyed several positive wildlife updates this year.",
+        "Efforts included the successful reintroduction of beavers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "19f701c64d00",
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T06:05:25.000Z",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "excerpt": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Astronaut Luca Parmitano prepares for a high-profile role in NASA's upcoming Artemis mission.",
+      "tldr": [
+        "Luca Parmitano is training as pilot for NASA's 2027 Artemis launch.",
+        "The demanding mission has been a major focus of his preparation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7afcab71b306",
+      "title": "Astronomers just doubled the number of known transiting exocomet systems",
+      "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-29T02:20:01.000Z",
-      "summary": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability,…",
-      "excerpt": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+      "publishedAt": "2026-12-30T03:20:01.000Z",
+      "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that,…",
+      "excerpt": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
       "score": 0,
       "fields": [
         "science"
@@ -297,45 +789,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "New machine-learning frameworks significantly improve the prediction accuracy of destructive grasshopper plagues.",
+      "whyItMatters": "Astronomers significantly expanded the known catalog of transiting exocomet systems.",
       "tldr": [
-        "Researchers developed two new machine-learning frameworks for grasshopper prediction.",
-        "The models integrate insect developmental mechanisms to improve outbreak accuracy."
+        "Researchers doubled the number of known transiting exocomet systems.",
+        "The discovery highlights advancements in detecting distant, small celestial objects."
       ],
       "aiEnriched": true
     },
     {
-      "id": "05d497433132",
-      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+      "id": "37c1b033ffb0",
+      "title": "How white dwarf magnetism could power alien habitability",
+      "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T23:40:01.000Z",
-      "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led…",
-      "excerpt": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ordered gold nanoparticle superlattices achieve large-area and uniform optical field enhancement.",
-      "tldr": [
-        "Ultrasmall gold nanoparticles were assembled into ordered monolayer superlattices.",
-        "The technique spreads optical enhancement beyond isolated hot spots."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c21a64bcd486",
-      "title": "The Double Cluster in Perseus isn't a true binary after all",
-      "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T22:40:01.000Z",
-      "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between…",
-      "excerpt": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
+      "publishedAt": "2026-12-30T01:20:02.000Z",
+      "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's…",
+      "excerpt": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
       "score": 0,
       "fields": [
         "science"
@@ -345,21 +813,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Post-Gaia data reveals that the famous Double Cluster in Perseus is not a true binary open cluster.",
+      "whyItMatters": "White dwarf magnetism could redefine traditional criteria for planetary habitability in alien star systems.",
       "tldr": [
-        "The Double Cluster in Perseus was long thought to be a binary open cluster.",
-        "Post-Gaia data disproves its status as the only known binary open cluster."
+        "Scientists explore how white dwarf magnetism might power alien habitability.",
+        "The criteria for planetary habitability have shifted significantly in recent decades."
       ],
       "aiEnriched": true
     },
     {
-      "id": "459d37601c46",
-      "title": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
-      "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+      "id": "eb7e259c0b99",
+      "title": "New AI method turns rock scans into 3D models with less manual work",
+      "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
       "source": "Phys.org",
-      "publishedAt": "2026-12-28T21:20:01.000Z",
-      "summary": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast.…",
-      "excerpt": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
+      "publishedAt": "2026-12-29T23:40:04.000Z",
+      "summary": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock…",
+      "excerpt": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
       "score": 0,
       "fields": [
         "science"
@@ -369,336 +837,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Combining storm motion tracking and deep learning helps prevent catastrophic flash floods in steep mountain terrain.",
+      "whyItMatters": "A new AI technique reduces manual effort required to generate 3D models from rock core scans.",
       "tldr": [
-        "Intense rain on steep terrain reaches rivers very fast.",
-        "Mistimed storm forecasts lead to inaccurate flood warnings.",
-        "New method blends storm motion with deep learning to improve short-term forecasts."
+        "Skoltech scientists trained a neural network for 3D rock core modeling.",
+        "The method successfully converts rock scans with less manual work."
       ],
       "aiEnriched": true
     },
     {
-      "id": "262a61d1b9c3",
-      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T21:00:01.000Z",
-      "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of…",
-      "excerpt": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Microscope-driven infrared light targeting enables precise, step-by-step control over molecular chemical reactions.",
-      "tldr": [
-        "Selective excitation of molecular vibrations aids chemical control.",
-        "Vibrational energy forms a quantized ladder in molecules.",
-        "Microscope tips focus infrared light to excite carbon monoxide step by step."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4c0683e44a91",
-      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-      "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T20:40:01.000Z",
-      "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
-      "excerpt": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The year 2027 promises a major lineup of celestial spectacles involving the sun and moon.",
-      "tldr": [
-        "The moon and sun are teaming up for major space events in 2027.",
-        "The year is anticipated to be a banner period for space spectaculars."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6961aaeed159",
-      "title": "Surveillance cameras more focused on diverse communities, study reveals",
-      "url": "https://phys.org/news/2026-12-surveillance-cameras-focused-diverse-communities.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T20:28:43.000Z",
-      "summary": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a…",
-      "excerpt": "Drive to Home Depot to pick up some paint, drop off your children at school or head across town for a doctor's appointment, and chances are your movements are being recorded in a database accessible to police.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A new study reveals that public surveillance cameras disproportionately focus on diverse communities.",
-      "tldr": [
-        "Everyday movements during routine trips are frequently recorded.",
-        "A new study reveals surveillance cameras focus more heavily on diverse communities."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "30e5b2a296bb",
-      "title": "New framework guides responsible use of generative AI in online higher education",
-      "url": "https://phys.org/news/2026-12-framework-responsible-generative-ai-online.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T20:20:01.000Z",
-      "summary": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence…",
-      "excerpt": "Scholars from University of Phoenix have published a peer-reviewed study examining how higher education institutions can responsibly integrate generative artificial intelligence (AI) into online teaching and learning. The article, \"Harnessing ChatGPT in online higher education: Implications and teaching strategies through the lens of the diffusion of innovations theory,\" published in Artificial Intelligence in Education, offers research-informed recommendations for instructional design, faculty development, assessment practices and institutional policy.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A new peer-reviewed framework helps higher education institutions responsibly integrate generative AI.",
-      "tldr": [
-        "Scholars from the University of Phoenix published a peer-reviewed study.",
-        "The framework guides responsible integration of generative AI in online higher education."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e3133c69e6d8",
-      "title": "Survey results offer paths to overcoming resistance to edible insects as a sustainable food alternative",
-      "url": "https://phys.org/news/2026-12-survey-results-paths-resistance-edible.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T20:00:04.000Z",
-      "summary": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible…",
-      "excerpt": "A study by the University of Granada (UGR), published in the journal International Journal of Gastronomy and Food Science, examines how to encourage the acceptance of edible insects as a sustainable food alternative in Spain.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New survey insights offer practical pathways to overcoming consumer resistance to sustainable edible insects.",
-      "tldr": [
-        "Edible insects offer a sustainable food alternative.",
-        "A study published in the International Journal of Gastronomy and Food Science explores acceptance paths."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "15f1e352f7eb",
-      "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
-      "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T20:00:01.000Z",
-      "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and…",
-      "excerpt": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker. The findings support the proposal of a new structure, termed a host-guest coamorphous structure, elucidating how molecules are accommodated within disordered materials.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Uncovering host-guest structures in polymer amorphous regions deepens our understanding of disordered materials.",
-      "tldr": [
-        "Understanding molecular entry into disordered materials is vital.",
-        "Researchers uncovered host-guest structures in the amorphous regions of a polymer."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "49b6916c418a",
-      "title": "New study reveals masses of both stars in HD 70510",
-      "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:40:01.000Z",
-      "summary": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination…",
-      "excerpt": "Stellar masses are essential for understanding how stars are structured and how they evolve. Binary systems provide valuable mass constraints, but the unknown orbital inclination often prevents astronomers from determining the individual masses of stars in non-eclipsing systems. Stellar pulsations offer an independent way to constrain stellar properties and help overcome this limitation.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Determining the masses of both stars in HD 70510 improves our understanding of stellar structure and evolution.",
-      "tldr": [
-        "Stellar masses are essential for understanding stellar structure and evolution.",
-        "Binary systems provide valuable mass constraints despite orbital inclination challenges.",
-        "A new study reveals the exact masses of both stars in HD 70510."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4c7b108af73a",
-      "title": "Scientists build a nickel-based Prussian blue analog once thought impossible",
-      "url": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:30:01.000Z",
-      "summary": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure…",
-      "excerpt": "A research team led by Kyushu University has synthesized the first Prussian blue analog (PBA) whose three-dimensional framework has nickel ions at every metal site, a structure long thought to be impossible. In lab tests, the sodium-containing sample let protons, or positively charged hydrogen ions, pass through it more easily than through any previously reported PBA. Such materials are promising for use as solid electrolytes in fuel cells and other energy technologies. The study was published in Angewandte Chemie International Edition on Dec. 28, 2026.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Scientists synthesized a previously thought impossible nickel-based Prussian blue analog with metal sites at every junction.",
-      "tldr": [
-        "A research team led by Kyushu University synthesized a novel Prussian blue analog.",
-        "The three-dimensional framework features nickel ions at every metal site."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ec166945e067",
-      "title": "New bioink balances printing stability and cellular dynamics",
-      "url": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:20:01.000Z",
-      "summary": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is…",
-      "excerpt": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable enough to maintain printed shapes while remaining dynamic at the molecular level to accommodate cell spreading and proliferation.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A novel bioink balances printing stability with cellular dynamics to improve extrusion bioprinting.",
-      "tldr": [
-        "Extrusion bioprinting constructs tissue-like structures using living cells and hydrogel bioinks.",
-        "Balancing printing stability and cellular dynamics has been a major challenge."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0da56662dc36",
-      "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
-      "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:10:01.000Z",
-      "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional…",
-      "excerpt": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong Kong (CityUHK) and his research team reveals that collective electron rearrangement can reverse the sign of orbital magnetic susceptibility under specific conditions. The findings overturn a long-standing theoretical assumption in the scientific community and establish a vital framework for interpreting future nanoscale magnetic imaging experiments.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Collective electron interactions can reverse magnetic responses in quantum materials, defying conventional physics.",
-      "tldr": [
-        "Applying a weak magnetic field to moiré quantum materials triggers unexpected responses.",
-        "Magnetic responses can go in the exact opposite direction of conventional expectations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "da56318fbabb",
-      "title": "Antarctic air bubbles reveal a 500-year lag between temperature and CO₂ peaks during past warmings",
-      "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:00:06.000Z",
-      "summary": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling…",
-      "excerpt": "During the major deglaciations of the past, roughly 500 years elapsed between the peak temperature in Antarctica and the peak in atmospheric CO₂ concentration. Without calling into question the role of CO₂ in today's human-induced warming, these new results from research led by CNRS scientists suggest that natural carbon reservoirs kept responding to the initial warming for several centuries. The results are the subject of two studies published on Dec. 21 in Nature Communications.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Antarctic ice core data reveals a 500-year lag between peak temperatures and CO2 levels during past deglaciations.",
-      "tldr": [
-        "Antarctic air bubbles preserve historical records of past warmings.",
-        "A 500-year lag occurred between peak temperature and peak atmospheric CO2 during past deglaciations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "349e4aaffa44",
-      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T19:00:04.000Z",
-      "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting…",
-      "excerpt": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and collected the photons it emitted. This fluorescence makes it possible to measure the ion's motional frequencies and use them to track variations in the magnetic field.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Using a single calcium ion as a sensor accurately characterizes liquid-helium-free superconducting magnet stability.",
-      "tldr": [
-        "Researchers used a single calcium ion as a precise magnetic field sensor.",
-        "The technique measured the stability of a 7-tesla superconducting magnet."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "955bdcce9e8a",
-      "title": "Color by numbers: A simple formula predicts how dyes absorb light",
-      "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-28T18:40:03.000Z",
-      "summary": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a…",
-      "excerpt": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make the search for useful new dyes much faster.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A newly discovered simple formula predicts dye light absorption, reducing reliance on trial and error.",
-      "tldr": [
-        "Designing new dyes with specific colors has traditionally relied heavily on trial and error.",
-        "A simple formula can now successfully predict how dyes absorb light."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2b09a374e3b4",
-      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "id": "31d102868141",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
       "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T17:07:57.000Z",
-      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially…",
-      "excerpt": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "publishedAt": "2026-12-29T23:18:10.000Z",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often…",
+      "excerpt": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
       "score": 0,
       "fields": [
         "science"
@@ -708,45 +861,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Just 20 minutes of daily meditation can strengthen brain activity linked to recognizing and avoiding mistakes.",
+      "whyItMatters": "New findings reveal persistent zombie fungus corpses remaining attached to plants for months.",
       "tldr": [
-        "Mindfulness practice can strengthen brain activity associated with error recognition.",
-        "A 20-minute meditation session can help individuals make fewer mistakes."
+        "The zombie fungus behind The Last of Us has a newly discovered secret.",
+        "Dead ants can remain clinging to plants for at least 10 months."
       ],
       "aiEnriched": true
     },
     {
-      "id": "610a3842738a",
-      "title": "Strange distortions in cosmic light could unmask dark matter",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "id": "79f53fa444ad",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
       "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T16:53:48.000Z",
-      "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings…",
-      "excerpt": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New simulations show how wave-like dark matter could be detected through distortions in cosmic light.",
-      "tldr": [
-        "Astrophysicists developed new simulations regarding wave-like dark matter.",
-        "The models show hidden fingerprints left in light from distant cosmic objects."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4db2dae7ad7c",
-      "title": "A common mineral may hold the key to shutting down gut inflammation",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T15:23:23.000Z",
-      "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough…",
-      "excerpt": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
+      "publishedAt": "2026-12-29T23:07:29.000Z",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The…",
+      "excerpt": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
       "score": 0,
       "fields": [
         "science"
@@ -757,21 +886,21 @@
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Selenium was found to activate an immune biological switch that resolves gut inflammation.",
+      "whyItMatters": "Overcoming a key electronic barrier using molecular antennas could revolutionize LED technology.",
       "tldr": [
-        "Researchers discovered selenium helps shut down gut inflammation.",
-        "The mineral activates a biological switch restoring tissue health."
+        "Scientists overcame a fundamental barrier in electronics.",
+        "Tiny molecular antennas enable insulating nanoparticles to emit pure light."
       ],
       "aiEnriched": true
     },
     {
-      "id": "ae65ca36e93e",
-      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-28T14:50:22.000Z",
-      "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that…",
-      "excerpt": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels.",
+      "id": "f1f351729234",
+      "title": "Climate warming reshapes soil organic carbon composition, global study finds",
+      "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T21:40:01.000Z",
+      "summary": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field…",
+      "excerpt": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published in PNAS.",
       "score": 0,
       "fields": [
         "science"
@@ -781,21 +910,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "UK Biobank data analysis suggests vitamin D could reduce cancer deaths by up to 13%.",
+      "whyItMatters": "A global study shows climate warming alters soil organic carbon composition even when total stocks stay stable.",
       "tldr": [
-        "Vitamin D could cut cancer deaths by 13% for certain individuals.",
-        "Benefits depend on existing baseline levels of the vitamin in the body."
+        "Climate warming reshapes soil organic carbon composition globally.",
+        "Total soil organic carbon stock changes remain relatively small."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c51a9e4cc1bd",
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-28T14:16:14.000Z",
-      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-      "excerpt": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "id": "8bc017967119",
+      "title": "Why E.T. might use galactic stellar beacons to attract attention",
+      "url": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-29T20:00:02.000Z",
+      "summary": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been…",
+      "excerpt": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been around for decades now.",
       "score": 0,
       "fields": [
         "science"
@@ -805,10 +934,58 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "The Quadrantid meteor shower is active, offering peak viewing between January 3 and 4, 2027.",
+      "whyItMatters": "Researchers explore theoretical methods advanced civilizations might use to signal their presence via stars.",
       "tldr": [
-        "The 'fireball' meteor shower runs until January 12, 2027.",
-        "Peak viewing is expected between January 3 and 4."
+        "The study examines how E.T. might use galactic stellar beacons.",
+        "Advanced civilizations could deliberately alter stars like smoke signals."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "717bc95e1e13",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-29T18:15:14.000Z",
+      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "excerpt": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe coastal storms in the US are causing widespread flooding, power outages, and travel disruptions.",
+      "tldr": [
+        "Powerful storms pelted US coasts with torrential rain.",
+        "High winds toppled trees and power lines, disrupting travel."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fdc7896ae18d",
+      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-29T16:28:00.000Z",
+      "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural…",
+      "excerpt": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Laboratory research links the popular sugar substitute erythritol to heightened stroke risk and cell damage.",
+      "tldr": [
+        "Erythritol is a widely used sugar substitute linked to brain cell damage.",
+        "New research suggests it may impair blood vessel function and increase stroke risk."
       ],
       "aiEnriched": true
     }

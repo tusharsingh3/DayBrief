@@ -1,197 +1,65 @@
 {
   "fieldId": "finance",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "9a9660270bd9",
-    "headline": "Geopolitical Shocks and Fed Pressure Shake Global Markets",
-    "overview": "Financial markets navigate intense pressure as escalating U.S. military strikes on Cuba and tensions in the Strait of Hormuz threaten global trade and energy stability. Meanwhile, markets digest fierce political attacks on the Federal Reserve alongside fresh tech export curbs that test fragile U.S.-China relations.",
+    "signature": "e7710f8d9ea3",
+    "headline": "AI Security Breaches, Record Bankruptcies, and Mega Energy Deals Shake Markets",
+    "overview": "Today's financial landscape is dominated by major tech and security developments, highlighted by a Christmas cyber breach at Google that compromised Gemini AI code. Meanwhile, infrastructure spending surges with NRG Energy's $3.2 billion Texas plant deal for AI hyperscalers, even as broader economic strains push U.S. restaurant bankruptcies to record highs.",
     "keyPoints": [
-      "U.S. military strikes on Cuba and heightened risks in the Strait of Hormuz rattle global energy and trade markets.",
-      "Donald Trump publicly criticized the Federal Reserve as a major economic threat while demanding lower interest rates.",
-      "New U.S. chip export controls will automatically become law, further testing fragile trade relations with Beijing.",
-      "Singapore charged former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds tied to server transfers."
+      "Google disclosed that hackers stole cutting-edge Gemini AI code via compromised employee credentials.",
+      "NRG Energy struck a $3.2 billion, 15-year deal to power a Texas AI hyperscaler facility.",
+      "U.S. restaurant bankruptcies hit a record high of at least 790 filings in 2026.",
+      "Reckitt agreed to pay up to $425 million to resolve over 15,000 U.S. baby formula lawsuits."
     ],
     "sources": [
       {
         "name": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
       },
       {
         "name": "MarketWatch",
-        "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories"
+        "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories"
       },
       {
         "name": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-29T14:14:16.907Z"
+    "generatedAt": "2026-12-30T16:09:44.568Z"
   },
   "items": [
     {
-      "id": "868ea78186af",
-      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
-      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "id": "ac365e8f76b1",
+      "title": "Stocks fall as traders brace for Fed minutes: Live updates",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T14:03:05.000Z",
-      "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
-      "excerpt": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "publishedAt": "2026-12-30T16:01:41.000Z",
+      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "excerpt": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
       "score": 0,
       "fields": [
         "finance"
       ],
       "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "90c565280f4a",
-      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T13:58:12.000Z",
-      "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-      "excerpt": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "a9664d776742",
-      "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-      "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T13:40:11.000Z",
-      "summary": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
-      "excerpt": "BTIG blamed weaker cryptocurrency prices and a recent security incident involving corporate funds for its reduced share price forecast.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
-    },
-    {
-      "id": "fd68bc6b3469",
-      "title": "Here’s how to get your spark back at work in the new year",
-      "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T13:38:00.000Z",
-      "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
-      "excerpt": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "af428ae3a004",
-      "title": "Discount retailer Poundstretcher on brink of administration",
-      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-29T13:21:02.000Z",
-      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "978f6012d2be",
-      "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T13:11:50.000Z",
-      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "excerpt": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "critical",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "The U.S. military strike on Cuba signals potential escalation and direct geopolitical conflict.",
+      "whyItMatters": "Stocks fluctuate as investors await upcoming Federal Reserve minutes for monetary policy direction.",
       "tldr": [
-        "Trump called the military strike on Cuba a complete success.",
-        "The administration suggested further military action remains possible."
+        "Nasdaq Composite gave up early Santa rally gains on Tuesday.",
+        "Dow and S&P 500 remained in the green for the period."
       ],
       "aiEnriched": true
     },
     {
-      "id": "a23cffae4bd8",
-      "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+      "id": "f217052a06de",
+      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-29T13:11:00.000Z",
-      "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
-      "excerpt": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "e1119790caac",
-      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T13:09:44.000Z",
-      "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
-      "excerpt": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
-    },
-    {
-      "id": "82c0fdd642fd",
-      "title": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
-      "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T13:07:23.000Z",
-      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "c1a840c46f27",
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T13:00:11.000Z",
-      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-      "excerpt": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "publishedAt": "2026-12-30T15:57:00.000Z",
+      "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+      "excerpt": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
       "score": 0,
       "fields": [
         "finance"
@@ -201,151 +69,469 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Geopolitical tensions in Hormuz threaten global trade and energy markets amid ongoing vessel attacks.",
+      "whyItMatters": "Social Security highlights looming trust fund shortfalls and permanent cuts for early benefit claims.",
       "tldr": [
-        "Dozens of vessels were attacked in and around Hormuz starting Dec. 14.",
-        "Iran conditions direct talks on Washington meeting its specific demands."
+        "Claiming minimum benefits at age 62 could lock in a 45% cut for life.",
+        "The trust fund standard benefit is scheduled to pay 78% in late 2032."
       ],
       "aiEnriched": true
     },
     {
-      "id": "a39f47fc2464",
-      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-      "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T12:53:48.000Z",
-      "summary": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
-      "excerpt": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
+      "id": "6b7f8817b79a",
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T15:56:00.000Z",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "excerpt": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
       "score": 0,
       "fields": [
         "finance"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "c6dba45d606d",
-      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
-      "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T12:36:00.000Z",
-      "summary": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.",
-      "excerpt": "It’s been a difficult year for bond markets with surging demand from hyperscalers colliding with record government deficits and mounting inflationary pressures.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "6dd1e58c491a",
-      "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
-      "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "summary": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
-      "excerpt": "Databricks, Lambda AI and Nscale are other potential IPO candidates for 2027.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
-    },
-    {
-      "id": "4718b0985066",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T12:30:00.000Z",
-      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "excerpt": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "score": 0,
-      "fields": [
-        "finance"
+        "ai"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "8511c78ad36c",
-      "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
-      "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T12:28:00.000Z",
-      "summary": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
-      "excerpt": "With the 10-year Treasury yield above 5%, economist Mark Zandi puts a number on how much more the economy can take. Plus, how Google got Gemini back in the AI race.",
-      "score": 0,
-      "fields": [
-        "finance"
+      "whyItMatters": "Understanding annual tax-free gifting limits helps retirees avoid family and financial complications.",
+      "tldr": [
+        "Gifting $19,000 tax-free is a common part of retirement planning.",
+        "Proceed with caution due to family expectations and strings attached."
       ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
+      "aiEnriched": true
     },
     {
-      "id": "7ac43125be36",
-      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "id": "832ae7433bc2",
+      "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+      "url": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T12:03:33.000Z",
-      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-      "excerpt": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "publishedAt": "2026-12-30T15:35:46.000Z",
+      "summary": "Fundstrat’s Tom Lee sees fading tariff and oil pressures giving the Fed room to soften its stance. He targets 8,900 for the S&P 500 by year-end 2027.",
+      "excerpt": "Fundstrat’s Tom Lee sees fading tariff and oil pressures giving the Fed room to soften its stance. He targets 8,900 for the S&P 500 by year-end 2027.",
       "score": 0,
       "fields": [
         "finance"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "3d00cd1da1e1",
-      "title": "The race to build self-improving AI has an unconventional contender",
-      "url": "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-29T12:00:00.000Z",
-      "summary": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
-      "excerpt": "Ben Goertzel, who helped popularize the concept of artificial general intelligence, believes the next major AI breakthrough could come from outside Big Tech.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword"
-      ]
+        "ai"
+      ],
+      "whyItMatters": "Analyst Tom Lee projects a less hawkish Fed in 2027, setting a high S&P 500 target.",
+      "tldr": [
+        "Fading tariff and oil pressures could give the Fed room to soften its stance.",
+        "Fundstrat's Tom Lee targets 8,900 for the S&P 500 by year-end 2027."
+      ],
+      "aiEnriched": true
     },
     {
-      "id": "ceceed17fbf5",
-      "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
-      "url": "https://www.cnbc.com/2026/12/29/2027-stock-picks-amazon-meta-navan-and-shopify.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T11:42:01.000Z",
-      "summary": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
-      "excerpt": "Amazon, Meta, Navan and Shopify are among Wall Street analysts' top stock picks for 2027.",
+      "id": "61125875392c",
+      "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+      "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T15:33:00.000Z",
+      "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
+      "excerpt": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.",
       "score": 0,
       "fields": [
         "finance"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Value stocks are on track to outperform growth shares by the widest margin since 2000.",
+      "tldr": [
+        "Value stocks achieved blowout success over growth stocks in 2026.",
+        "The Russell 1000 Value Index is trouncing the Russell Growth Index."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b994a2d4b3c9",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T15:32:19.000Z",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Meta AI chief Alexandr Wang apologized following leaked audio containing offensive remarks.",
+      "tldr": [
+        "Alexandr Wang apologized for using a slur and calling humans 'stupid'.",
+        "He stated that his leaked comments were taken out of context."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ccd40552a2b4",
+      "title": "Learn how to moneymaxx in the new year",
+      "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T15:30:00.000Z",
+      "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+      "excerpt": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "MarketWatch introduces a financial challenge to help readers set money goals for the new year.",
+      "tldr": [
+        "The MarketWatch Money Challenge aims to guide financial success in 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7d8e6677749d",
+      "title": "Microsoft AI chief warns of risks: What you need to know",
+      "url": "https://www.cnbc.com/video/2026/12/30/microsoft-ai-chief-warns-of-risks.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T15:12:34.000Z",
+      "summary": "CNBC's Kate Rooney reports on Microsoft AI chief Mustafa Suleyman's predictions for artificial intelligence in 2027.",
+      "excerpt": "CNBC's Kate Rooney reports on Microsoft AI chief Mustafa Suleyman's predictions for artificial intelligence in 2027.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Microsoft AI chief Mustafa Suleyman shares notable predictions and warnings for artificial intelligence.",
+      "tldr": [
+        "CNBC's Kate Rooney reported on Suleyman's 2027 AI predictions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d05e1ab8c165",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T15:10:12.000Z",
+      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Kering's boss issued an apology after controversial remarks regarding high-spending shoppers.",
+      "tldr": [
+        "The Gucci owner's boss apologized after saying they 'milk' big spenders like cows.",
+        "Kering stated the comments did not reflect the spirit of the discussion."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a1addab6e67b",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T14:42:56.000Z",
+      "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "U.S. restaurant bankruptcies reached a record high of at least 790 filings in 2026.",
+      "tldr": [
+        "Restaurant bankruptcies hit a record high in 2026.",
+        "At least 790 filings were recorded according to BankruptcyData."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2395f1777a1d",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T14:30:00.000Z",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "MarketWatch highlights popular reader advice letters addressing retirement, social security, and disputes.",
+      "tldr": [
+        "The most popular Moneyist letter came from a Walmart worker in his 70s.",
+        "Other popular topics included Social Security and an $8,000 trip dispute."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "06519a471ef7",
+      "title": "Our top 10 things to watch in the stock market Wednesday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T14:17:33.000Z",
+      "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+      "excerpt": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stock futures point to minor gains following consecutive down sessions ahead of Wednesday trading.",
+      "tldr": [
+        "Futures indicate a small gain for the S&P 500 at the open.",
+        "The movement follows back-to-back down sessions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c6d22c82ab2c",
+      "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+      "url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T14:09:48.000Z",
+      "summary": "NRG Energy on Wednesday ⁠signed a 15-year deal to supply about 1 GW of ​power to a ​cloud and ​AI hyperscaler in Texas.",
+      "excerpt": "NRG Energy on Wednesday ⁠signed a 15-year deal to supply about 1 GW of ​power to a ​cloud and ​AI hyperscaler in Texas.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "NRG Energy signed a massive 15-year power deal to supply a Texas AI hyperscaler.",
+      "tldr": [
+        "NRG Energy will build a $3.2 billion Texas plant.",
+        "The 15-year deal supplies about 1 GW of power to an AI hyperscaler."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "415144002905",
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T14:07:31.000Z",
+      "summary": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "excerpt": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "FDA approvals in 2026 brought crucial first-ever treatments to rare disease patients.",
+      "tldr": [
+        "Roughly half of FDA-approved rare disease drugs in 2026 were first treatments."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "544de1235ade",
+      "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+      "url": "https://www.cnbc.com/2026/12/30/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T14:04:39.000Z",
+      "summary": "Reckitt will pay up ​to $425 million to settle ​over 15,000 claims alleging its Mead Johnson unit's baby formula caused a severe bowel illness.",
+      "excerpt": "Reckitt will pay up ​to $425 million to settle ​over 15,000 claims alleging its Mead Johnson unit's baby formula caused a severe bowel illness.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reckitt agreed to pay up to $425 million to resolve thousands of baby formula lawsuits.",
+      "tldr": [
+        "Reckitt will settle over 15,000 U.S. baby formula claims.",
+        "Lawsuits alleged Mead Johnson formula caused a severe bowel illness."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c8f5930ae673",
+      "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+      "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
+      "excerpt": "Juggling retirement planning with saving and paying off debt can be tough — but not impossible.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Balancing retirement savings, credit card debt, and job security requires careful financial strategy.",
+      "tldr": [
+        "Juggling retirement planning, savings, and debt can be challenging."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "786eb5964605",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T13:48:53.000Z",
+      "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "excerpt": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shifting political dynamics and foreign policy actions impact 2028 presidential polling and stakes.",
+      "tldr": [
+        "JD Vance's 2028 polling lead has narrowed amid recent geopolitical and domestic events."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "135a92db900d",
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T13:48:35.000Z",
+      "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "excerpt": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Treasury yields edged higher as traders parsed economic signals ahead of Fed meeting minutes.",
+      "tldr": [
+        "Treasury yields moved higher on Wednesday.",
+        "Investors awaited minutes from the Federal Reserve's December meeting."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5bdf4abecc41",
+      "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+      "url": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T13:42:47.000Z",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "excerpt": "Follow along as CNBC highlights the biggest moves of the day.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Markets track notable stock movements for major companies including Johnson & Johnson and Okta.",
+      "tldr": [
+        "CNBC highlighted stocks making the biggest moves on Wednesday."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6caf9a25f2a8",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T13:33:31.000Z",
+      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "excerpt": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Oracle is securing massive funding from Broadcom to acquire chips that lessen reliance on Nvidia.",
+      "tldr": [
+        "Oracle lined up to $15.7 billion from Broadcom for OpenAI chips.",
+        "The custom processors could reduce OpenAI's reliance on Nvidia."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0c1fe03dee3d",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T13:25:09.000Z",
+      "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "excerpt": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A federal judge's ruling temporarily halts single-stock perpetual futures across major crypto platforms.",
+      "tldr": [
+        "A New York federal judge stayed approvals for single-stock perpetual futures.",
+        "Affected platforms include Kalshi, Coinbase Derivatives, and Bitnomial."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "abcdc15b65a8",
-      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
       "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-29T11:30:00.000Z",
+      "publishedAt": "2026-12-30T13:15:00.000Z",
       "summary": "“He has given them until March 2027 to move out.”",
       "excerpt": "“He has given them until March 2027 to move out.”",
       "score": 0,
@@ -365,27 +551,34 @@
       "aiEnriched": true
     },
     {
-      "id": "a3c8aaea9a04",
-      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T11:19:30.000Z",
-      "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "excerpt": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "id": "1b69efb2768b",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-30T12:30:00.000Z",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "excerpt": "January can be a good time for investors to get healthy discounts on quality stocks",
       "score": 0,
       "fields": [
         "finance"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": []
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "January tax-loss selling can create buying opportunities for investors seeking discounted quality stocks.",
+      "tldr": [
+        "January can offer healthy discounts on quality stocks beaten down by tax-loss selling."
+      ],
+      "aiEnriched": true
     },
     {
       "id": "b53704957f5c",
-      "title": "We fear our 401(k)s will run out. So why do we treat our paychecks as infinite?",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
+      "publishedAt": "2026-12-30T12:15:00.000Z",
       "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
       "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
       "score": 0,
@@ -405,29 +598,37 @@
       "aiEnriched": true
     },
     {
-      "id": "6b169c4b1250",
-      "title": "My brother left 70% of his estate to charities. Can I challenge these beneficiary designations?",
-      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "id": "595becdfd81a",
+      "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
+      "url": "https://www.cnbc.com/2026/12/30/sp-500-2027-stock-market-technical-outlook.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T12:05:08.000Z",
+      "summary": "While the S&P 500 has recouped a chunk of its fourth-quarter losses, chart analysts around Wall Street hesitate to say this signals the all-clear for equities.",
+      "excerpt": "While the S&P 500 has recouped a chunk of its fourth-quarter losses, chart analysts around Wall Street hesitate to say this signals the all-clear for equities.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Wall Street chart analysts remain cautious despite the S&P 500 recovering some fourth-quarter losses.",
+      "tldr": [
+        "The S&P 500 recouped a chunk of its fourth-quarter losses.",
+        "Chart analysts hesitate to give the all-clear for equities."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6497ee21e8c1",
+      "title": "Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?",
+      "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-29T11:15:00.000Z",
-      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-      "excerpt": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "b89e3c934560",
-      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T10:23:53.000Z",
-      "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
-      "excerpt": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "publishedAt": "2026-12-30T12:01:00.000Z",
+      "summary": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
+      "excerpt": "The S&P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.",
       "score": 0,
       "fields": [
         "finance"
@@ -437,207 +638,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Travelers face disruptions and limited insurance coverage following U.S. military strikes.",
+      "whyItMatters": "The appearance of 'death crosses' on major indexes raises questions about a year-end stock rally.",
       "tldr": [
-        "U.S. strikes on Cuba disrupted flights on Monday.",
-        "Travel insurance may not cover costs for impacted travelers."
+        "The S&P 500 and Dow saw their first 'death crosses' since April 2025.",
+        "Wall Street evaluates whether a Santa Claus rally remains possible."
       ],
       "aiEnriched": true
     },
     {
-      "id": "11d5520bc45e",
-      "title": "Man who sofa surfed for two years calls for housing action",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+      "id": "7b91e58084be",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "publishedAt": "2026-12-29T07:10:17.000Z",
-      "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
-      "excerpt": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "a4f8abe55cb7",
-      "title": "Cost of living increases debt concerns",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "publishedAt": "2026-12-29T06:28:44.000Z",
-      "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
-      "excerpt": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "0837c78a6ec2",
-      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T04:42:42.000Z",
-      "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-      "excerpt": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New export controls challenge fragile U.S.-China trade relations and tech supply chains.",
-      "tldr": [
-        "Tougher U.S. chip curbs test the current trade truce between Washington and Beijing.",
-        "The legislation follows a six-month extension of the existing trade truce."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e628589146d0",
-      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-29T03:44:43.000Z",
-      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-      "excerpt": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Regional conflicts test digital asset resilience, with exchange flows recovering despite disruptions.",
-      "tldr": [
-        "The Iran war disrupted Dubai's crypto industry before exchange flows recovered.",
-        "Oil prices and U.S. sanctions may impact future market performance in 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ff5dc567488e",
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T22:02:35.000Z",
-      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "U.S. investors are shifting capital into domestic prediction markets following Indian regulatory hurdles.",
-      "tldr": [
-        "U.S. investors faced regulatory losses in India.",
-        "Capital is now shifting to back domestic prediction markets."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1e6e7d0cd3a5",
-      "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
-      "url": "https://www.cnbc.com/2026/12/28/wolfe-research-buyback-winners-2027.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T20:19:04.000Z",
-      "summary": "Wolfe Research screened stocks poised to benefit from stock repurchases in 2027.",
-      "excerpt": "Wolfe Research screened stocks poised to benefit from stock repurchases in 2027.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": []
-    },
-    {
-      "id": "ffe619cd4b05",
-      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T20:02:19.000Z",
-      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Daily market wrap-ups provide ongoing portfolio insights and late-session trading updates.",
-      "tldr": [
-        "Stocks faced a double-whammy during the trading session.",
-        "The Investing Club released its Anthropic investment case."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d7b25c26784c",
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T19:56:55.000Z",
-      "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "excerpt": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Home prices continue to climb even as broader housing market activity weakens.",
-      "tldr": [
-        "Home sales are dropping and mortgage demand weakens.",
-        "Prices continue to rise despite adverse market indicators."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0e11766ee6f",
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T18:31:18.000Z",
-      "summary": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "excerpt": "Trump said a military facility was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword"
-      ]
-    },
-    {
-      "id": "22fe071d1553",
-      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T17:31:11.000Z",
-      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-      "excerpt": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "publishedAt": "2026-12-30T10:47:35.000Z",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "score": 0,
       "fields": [
         "finance"
@@ -648,53 +663,21 @@
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Reviewing past market shocks and policy shifts helps contextualize investor risk appetite.",
+      "whyItMatters": "Google experienced a Christmas cyber-attack resulting in the theft of cutting-edge AI code.",
       "tldr": [
-        "A tumultuous AI trade and record rally marked 2026.",
-        "Oil disruptions and monetary policy shifts tested investors."
+        "Google reported cutting-edge AI code was stolen in a Christmas hack.",
+        "The breach follows a rise in cyber-attacks linked to advanced AI systems."
       ],
       "aiEnriched": true
     },
     {
-      "id": "254497205c6f",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "id": "e3fba8dc62d4",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T17:16:45.000Z",
-      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "excerpt": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "score": 0,
-      "fields": [
-        "finance"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "Singapore charged former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds tied to server transfers.",
-      "tldr": [
-        "Megaspeed was charged in Singapore over $161.84 million in alleged crime proceeds.",
-        "The charges involve conspiring to transfer 576 Nvidia-powered servers."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "TechCrunch",
-          "title": "Megaspeed now faces criminal charges in Singapore",
-          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore"
-        }
-      ]
-    },
-    {
-      "id": "74287a3a59ed",
-      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-      "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T16:59:21.000Z",
-      "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
-      "excerpt": "Nvidia could be the surprise 'contrarian' pick of 2027",
+      "publishedAt": "2026-12-30T10:31:09.000Z",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "excerpt": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
       "score": 0,
       "fields": [
         "finance"
@@ -704,21 +687,45 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Market analysts are evaluating Nvidia as a contrarian trading opportunity.",
+      "whyItMatters": "Undisclosed data collection by Anthropic raises user privacy concerns regarding AI desktop apps.",
       "tldr": [
-        "Nvidia is viewed as a potential coiled spring.",
-        "Traders are reassessing positions for upcoming market moves."
+        "Anthropic's undisclosed test collected device data via Claude Desktop.",
+        "The move prompted user questions about app access and data privacy."
       ],
       "aiEnriched": true
     },
     {
-      "id": "a2986c313415",
-      "title": "Here's when it may make sense to reduce your 401(k) contributions",
-      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "id": "722e0bb87c8a",
+      "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
+      "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T15:15:10.000Z",
-      "summary": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-      "excerpt": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+      "publishedAt": "2026-12-30T10:17:05.000Z",
+      "summary": "The U.S. Court of Appeals for the Federal Circuit said a federal law shielded Moderna from owing more money to Arbutus Biopharma and Genevant Sciences.",
+      "excerpt": "The U.S. Court of Appeals for the Federal Circuit said a federal law shielded Moderna from owing more money to Arbutus Biopharma and Genevant Sciences.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Moderna successfully avoids a massive patent payout following an appeals court ruling.",
+      "tldr": [
+        "The U.S. Court of Appeals shielded Moderna from owing more money.",
+        "The ruling avoids a $1.3 billion payout in a Covid vaccine patent dispute."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "84717588a885",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T10:13:40.000Z",
+      "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "excerpt": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
       "score": 0,
       "fields": [
         "finance"
@@ -728,21 +735,45 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Allocating funds away from 401(k)s can sometimes optimize broader financial objectives.",
+      "whyItMatters": "Luxury collectibles face a downturn while emotional ownership values persist.",
       "tldr": [
-        "Retirement savings remain a vital financial priority.",
-        "Other financial goals may occasionally warrant reduced contributions."
+        "Most collectible price indexes lagged behind comparable portfolios.",
+        "Researchers note emotional dividends help explain continued ownership."
       ],
       "aiEnriched": true
     },
     {
-      "id": "3c7ecbbeb993",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "id": "7fe35834fc6c",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T14:33:25.000Z",
-      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-      "excerpt": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "publishedAt": "2026-12-30T09:57:05.000Z",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "excerpt": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Political tensions rise as U.S. leadership addresses the Cuban regime and UN criticism.",
+      "tldr": [
+        "Trump stated that patience with the Cuban dictatorship is not unlimited.",
+        "The UN chief condemned recent American strikes in the region."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b8c9694ad563",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T07:50:23.000Z",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "excerpt": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
       "score": 0,
       "fields": [
         "finance"
@@ -752,44 +783,358 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Donald Trump publicly labeled the Federal Reserve the country's biggest enemy while calling for lower interest rates.",
+      "whyItMatters": "Cyberattacks on Asian banks result in millions lost and signal tighter customer restrictions.",
       "tldr": [
-        "Trump called the Federal Reserve the most dangerous enemy of the U.S.",
-        "The remarks included a direct call for lower interest rates."
+        "Four recent cyberattacks led to $20 million in unauthorized transfers.",
+        "Customers could face longer wait times and tighter limits in 2027."
       ],
       "aiEnriched": true
     },
     {
-      "id": "10510f02a618",
-      "title": "Trump says he will let export control bill become law without his signature",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "id": "007c0b3a811e",
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
       "source": "CNBC Top News",
-      "publishedAt": "2026-12-28T14:21:13.000Z",
-      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "excerpt": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "publishedAt": "2026-12-30T06:44:35.000Z",
+      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "excerpt": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Bitcoin analysts weigh wildly differing forecasts for 2027 following market headwinds.",
+      "tldr": [
+        "New 2027 bitcoin predictions range widely from $25,000 to $150,000.",
+        "Security concerns and macro factors previously weighed down 2026 growth."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5b0e1ede995e",
+      "title": "Young people have 'important part' in politics",
+      "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T06:38:21.000Z",
+      "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "excerpt": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Young politicians advocate for increased youth representation in government.",
+      "tldr": [
+        "Young politicians across the Channel Islands seek a stronger political voice.",
+        "They emphasize the important part young people play in politics."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0be12005835f",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-30T04:51:27.000Z",
+      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "excerpt": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
       "score": 0,
       "fields": [
         "finance"
       ],
       "priority": "high",
-      "priorityScore": 4,
+      "priorityScore": 0,
       "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Chinese markets face severe downturn pressures despite AI sector advancements.",
+      "tldr": [
+        "Chinese stocks are heading toward their worst year since 2022.",
+        "Tech-heavy Asian indexes have been lifted primarily by AI advancements."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "647d8b7b6d2a",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T01:40:10.000Z",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "High-profile corporate feuds highlight governance struggles in major Indian conglomerates.",
+      "tldr": [
+        "Tata and TVS groups navigated public boardroom disputes in 2026.",
+        "The feuds highlight tensions within some of India's most respected firms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "53c412c644d9",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-30T01:03:49.000Z",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "excerpt": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Experts debate the validity of apocalyptic predictions amid shifting global concerns.",
+      "tldr": [
+        "The year 2026 brought various apocalyptic predictions from experts.",
+        "Discussions continue over which global threats are genuine."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "40f93eed0498",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T22:24:58.000Z",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "excerpt": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Anthropic halts its desktop data collection test following immediate user pushback.",
+      "tldr": [
+        "Anthropic ended a Claude Desktop fraud test after privacy backlash.",
+        "The test had collected device data from less than 10% of users."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "dc7033dcabc9",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T21:53:43.000Z",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "excerpt": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Top frontier AI executives are summoned to testify before Congress in February.",
+      "tldr": [
+        "House Democrats called Musk, Amodei, Altman, and Zuckerberg to testify.",
+        "The hearing is scheduled for February before the House Energy and Commerce Committee."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "58d000de0c26",
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T21:31:47.000Z",
+      "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "excerpt": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Geopolitical friction heightens concerns over regional stability and export control impacts.",
+      "tldr": [
+        "Trump reportedly warned lawmakers about an inevitable Chinese attack on Taiwan.",
+        "The remarks follow the passage of a new export controls bill."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e39d2f6c83ca",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T21:08:46.000Z",
+      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "excerpt": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
         "2 sources",
         "ai"
       ],
-      "whyItMatters": "An export-control bill on chips will automatically become law without Trump's signature after the 10-day window.",
-      "tldr": [
-        "Trump will neither sign nor veto the chip export-control bill within 10 days.",
-        "The legislation will automatically pass into law without his signature."
-      ],
-      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "The Verge",
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
         }
-      ]
+      ],
+      "whyItMatters": "Google discloses a security breach involving employee credentials and Gemini AI code theft.",
+      "tldr": [
+        "An attacker stole code for two Gemini AI models from a testing environment.",
+        "The breach occurred after the perpetrator compromised an employee credential."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f32d727adf54",
+      "title": "Where can you borrow up to $500 fast?",
+      "url": "https://www.cnbc.com/select/how-to-borrow-500-dollars",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T18:57:39.000Z",
+      "summary": "Most lenders have loan limits in the thousands but we've scouted banks, credit unions, cash advance apps and other options for small-dollar loans.",
+      "excerpt": "Most lenders have loan limits in the thousands but we've scouted banks, credit unions, cash advance apps and other options for small-dollar loans.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Borrowers seeking quick small-dollar funds have options beyond traditional large loans.",
+      "tldr": [
+        "Most lenders maintain loan limits in the thousands of dollars.",
+        "Alternative options include credit unions and cash advance apps for small amounts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ab17fde7e1eb",
+      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T18:28:32.000Z",
+      "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+      "excerpt": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The new federal Saver's Match program offers retirement incentives starting in 2027.",
+      "tldr": [
+        "Eligible workers can claim up to $1,000 via a federal retirement match.",
+        "The match can be claimed when filing 2027 tax returns in 2028."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "90c565280f4a",
+      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T17:56:37.000Z",
+      "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+      "excerpt": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Real estate leaders identify data centers as key investment targets amid market shifts.",
+      "tldr": [
+        "Blackstone real estate co-chief David Levine discussed data center strategies.",
+        "The firm is navigating data centers, entertainment real estate, and new acquisitions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "779eb66ea6d5",
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "source": "CNBC Top News",
+      "publishedAt": "2026-12-29T16:56:12.000Z",
+      "summary": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+      "excerpt": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Experts warn prediction market traders about hidden risks in complex wagers.",
+      "tldr": [
+        "Experts highlighted four key risks in prediction market wagers.",
+        "Traders are advised to review thin trading and unclear settlement rules."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "af428ae3a004",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "publishedAt": "2026-12-29T16:18:28.000Z",
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "score": 0,
+      "fields": [
+        "finance"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Poundstretcher faces imminent administration as the retailer seeks a buyer.",
+      "tldr": [
+        "Discount retailer Poundstretcher is on the brink of administration.",
+        "The firm received 10 days of breathing room from creditors to find a buyer."
+      ],
+      "aiEnriched": true
     }
   ]
 }

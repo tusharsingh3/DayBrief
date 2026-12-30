@@ -1,33 +1,33 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-29T14:11:15.378Z",
+  "updatedAt": "2026-12-30T16:05:06.898Z",
   "brief": {
-    "signature": "3f44de123fa7",
-    "headline": "Tragedy, Test Collapses, and Transfer Shocks Dominate Sports",
-    "overview": "Today's sports landscape is marked by profound tragedy following the death of AFL star Jarman Impey, alongside major criminal investigations in English cricket. On the field, England suffered a crushing Test defeat to South Africa, while transfer speculation heats up with Ibrahima Konate eyeing a move to Real Madrid.",
+    "signature": "2078f81fa2f9",
+    "headline": "Tragedy Hits Santos as Leeds Climbs to Top Four and Darts Stars Shine",
+    "overview": "The sports world mourns the tragic loss of Santos goalkeeper Diogenes Vinicius da Silva and his infant son in a speedboat accident. Meanwhile, Premier League action sees Leeds United surge into the top four with a dominant win over Hull City, and the World Darts Championship continues as Rob Cross halts Beau Greaves' historic run while Luke Littler marches forward.",
     "keyPoints": [
-      "AFL star Jarman Impey tragically passes away at age 31 following a boating accident.",
-      "Police submit a file of evidence regarding serious criminal allegations against a prominent English cricket figure.",
-      "England's cricket team suffers a massive defeat against South Africa after a severe top-order collapse.",
-      "Ibrahima Konate clarifies his Liverpool exit as he targets becoming the world's best at Real Madrid."
+      "Santos goalkeeper Diogenes Vinicius da Silva and his baby son tragically die in a speedboat accident.",
+      "Leeds United thrash Hull City 5-0 away to break into the Premier League top four.",
+      "Rob Cross ends Beau Greaves' historic run at the World Darts Championship while Luke Littler advances.",
+      "Steve Smith casts doubt on his future at the Melbourne Cricket Ground following a rain-affected match."
     ],
     "sources": [
       {
         "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-29T14:15:55.355Z"
+    "generatedAt": "2026-12-30T16:12:23.633Z"
   },
   "items": [
     {
-      "id": "7f7465712ece",
-      "title": "McInnes warns of Dundee threat to Premiership leaders",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no?at_medium=RSS&at_campaign=rss",
+      "id": "9d9ff1ade8c1",
+      "title": "'We'll see if I come back' - Smith's uncertain future",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-29T14:03:29.000Z",
-      "summary": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on…",
-      "excerpt": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+      "publishedAt": "2026-12-30T15:16:28.000Z",
+      "summary": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
+      "excerpt": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
       "score": 0,
       "fields": [
         "sports"
@@ -37,21 +37,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Derek McInnes warns his Rangers players against complacency ahead of their upcoming match against Dundee.",
+      "whyItMatters": "Steve Smith casts doubt on his future at the Melbourne Cricket Ground following a rain-affected match.",
       "tldr": [
-        "Derek McInnes reminds players of a previous 2-2 draw against Dundee.",
-        "Rangers cannot take victory for granted when Dundee visit."
+        "Former Australia captain Steve Smith questions if he will play again at the MCG.",
+        "Rain prevented New Zealand from securing a series victory."
       ],
       "aiEnriched": true
     },
     {
-      "id": "4b16a4862631",
-      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss",
+      "id": "f1284d4d846a",
+      "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-29T14:00:33.000Z",
-      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
-      "excerpt": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+      "publishedAt": "2026-12-30T13:36:29.000Z",
+      "summary": "Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.",
+      "excerpt": "Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.",
       "score": 0,
       "fields": [
         "sports"
@@ -61,69 +61,245 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Mauricio Pochettino highlights how a World Cup ban row impacted the USA's tournament elimination.",
+      "whyItMatters": "Beau Greaves inspires fans after making history by reaching the fourth round of the PDC World Championship.",
       "tldr": [
-        "Folarin Balogun's World Cup ban was overturned prior to the team's exit.",
-        "Mauricio Pochettino claims the controversy significantly hurt the USA squad."
+        "Twenty-two-year-old Beau Greaves reached the fourth round of the PDC World Championship.",
+        "She is inspiring young boys and girls through her historic tournament run."
       ],
       "aiEnriched": true
     },
     {
-      "id": "0e96b820ac25",
-      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "id": "378b53c2ff35",
+      "title": "Sale flanker Ben Curry extends contract",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-29T13:57:24.000Z",
-      "summary": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
-      "excerpt": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "publishedAt": "2026-12-30T12:55:13.000Z",
+      "summary": "Sale Sharks flanker Ben Curry extends his contract to the end of the 2028-29 season.",
+      "excerpt": "Sale Sharks flanker Ben Curry extends his contract to the end of the 2028-29 season.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Sale Sharks secure flanker Ben Curry on a long-term contract extension.",
+      "tldr": [
+        "Ben Curry has extended his contract with Sale Sharks.",
+        "The new deal runs until the end of the 2028-29 season."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1f3cad79cf56",
+      "title": "England to discuss moving Root and Brook up order",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T12:00:07.000Z",
+      "summary": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+      "excerpt": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "England consider tactical batting changes by moving Joe Root and Harry Brook up the order.",
+      "tldr": [
+        "England plan to discuss altering their batting lineup.",
+        "Coach Stephen Fleming highlighted potential higher spots for Joe Root and Harry Brook."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6ec50ec97da7",
+      "title": "Sporting director Freedman leaves role amid Premier League return links",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T11:47:56.000Z",
+      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
+      "excerpt": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Dougie Freedman departs his sporting director role in Saudi Arabia amid Premier League links.",
+      "tldr": [
+        "Dougie Freedman left his position at Saudi Arabian side Diriyah.",
+        "His departure comes amid reports linking him with a return to the Premier League."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "280b53ac3fed",
+      "title": "How a South African teenager ended up playing with England's 1966 winners",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T11:16:57.000Z",
+      "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
+      "excerpt": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Uncovers a historical link between England's 1966 World Cup winners and South African football.",
+      "tldr": [
+        "England's 1966 World Cup winners played as guest players in South Africa during the 1970s.",
+        "The visits left a lasting impression on local teenager Colin Gie."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cec5269431c0",
+      "title": "Cardiff's Moylan living the dream amid transfer talk",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T11:15:08.000Z",
+      "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+      "excerpt": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Jack Moylan embraces his time at Cardiff City while drawing Premier League transfer attention.",
+      "tldr": [
+        "Jack Moylan states he is living the dream at Cardiff City.",
+        "He is reportedly attracting transfer interest from Premier League clubs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6a6ddb571add",
+      "title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T10:32:05.000Z",
+      "summary": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
+      "excerpt": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Rory McIlroy sets his sights on Masters history ahead of a major year for Irish golf.",
+      "tldr": [
+        "Rory McIlroy aims for Masters history in 2027.",
+        "Adare Manor is set to host the Ryder Cup in the same period."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "60e4c97baed7",
+      "title": "Fifa said NI players needed British passport in 2006",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T10:31:39.000Z",
+      "summary": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
+      "excerpt": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a past ruling by Fifa regarding passport requirements for Northern Ireland players.",
+      "tldr": [
+        "Fifa instructed the Irish Football Association in 2006 regarding player passports.",
+        "The ruling stated only players with a British passport could represent Northern Ireland."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c5cb0e1a446a",
+      "title": "Returning Raducanu confident but expects 'hiccups' after seven months out",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T09:34:42.000Z",
+      "summary": "Emma Raducanu says she feels confident in her body but expects \"hiccups down the road\" as she prepares to return to action after seven months out with injury.",
+      "excerpt": "Emma Raducanu says she feels confident in her body but expects \"hiccups down the road\" as she prepares to return to action after seven months out with injury.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Emma Raducanu prepares for her tennis comeback following a seven-month injury layoff.",
+      "tldr": [
+        "Emma Raducanu feels confident in her body ahead of her return.",
+        "She anticipates some physical hiccups after seven months out."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f33fbb8db9e6",
+      "title": "Santos goalkeeper and baby son die in speedboat accident",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T08:23:09.000Z",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+      "excerpt": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
       "score": 0,
       "fields": [
         "sports"
       ],
       "priority": "critical",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
-      "whyItMatters": "Police have submitted a file of evidence regarding serious criminal allegations against a prominent cricket figure.",
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss"
+        }
+      ],
+      "whyItMatters": "Tragic speedboat accident claims the lives of Santos goalkeeper Diogenes Vinicius da Silva and his infant son.",
       "tldr": [
-        "An English cricket figure faces spiking and sexual assault allegations.",
-        "Police investigating the case have submitted an evidence file to the CPS."
+        "Santos goalkeeper Diogenes Vinicius da Silva and his baby son died in a speedboat crash.",
+        "The fatal accident occurred east of Rio de Janeiro and claimed four lives in total."
       ],
       "aiEnriched": true
     },
     {
-      "id": "da8329e5c3d9",
-      "title": "England crumble to huge defeat in second Test",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "id": "5c6a16207b31",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-29T13:15:53.000Z",
-      "summary": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.",
-      "excerpt": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "England suffered a massive defeat in the second Test against South Africa after their top-order collapsed.",
-      "tldr": [
-        "England crumbled to a chastening defeat at Centurion Park.",
-        "South Africa's bowling attack steamrolled England's top-order."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "deee5986d0d9",
-      "title": "A collective top-order disappointment - SA-England player ratings",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T13:06:40.000Z",
-      "summary": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
-      "excerpt": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "publishedAt": "2026-12-30T07:43:30.000Z",
+      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+      "excerpt": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
       "score": 0,
       "fields": [
         "sports"
@@ -133,307 +309,19 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Player ratings reflect South Africa's comprehensive win over England, setting up a thrilling series decider.",
+      "whyItMatters": "Xavier Mbuyamba rebuilds his football career at LASK following early setbacks at top European clubs.",
       "tldr": [
-        "South Africa secured a comprehensive win against England at Centurion Park.",
-        "The victory sets up a deciding Test match in the new year."
+        "Xavier Mbuyamba is thriving at LASK after career hurdles.",
+        "He previously faced setbacks at Barcelona and Chelsea."
       ],
       "aiEnriched": true
     },
     {
-      "id": "db96beb74448",
-      "title": "Quiz: Test your knowledge of 2026 in rugby league",
-      "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c6174477kzgjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T12:08:30.000Z",
-      "summary": "Test your knowledge of the 2026 rugby league season with our end-of-year quiz.",
-      "excerpt": "Test your knowledge of the 2026 rugby league season with our end-of-year quiz.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fans can test their knowledge of the 2026 rugby league season through an end-of-year quiz.",
-      "tldr": [
-        "BBC Sport published an end-of-year quiz for rugby league fans.",
-        "The quiz covers events from the 2026 season."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c3a1b9fe36ef",
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T11:39:58.000Z",
-      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "excerpt": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Paul Pogba has publicly defended Manchester United's squad amid ongoing struggles this season.",
-      "tldr": [
-        "Paul Pogba criticized club legends for media comments about the squad.",
-        "He urged former players to stop harming the team's morale."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "70c5b3388d8e",
-      "title": "Lions hold off late Giants surge for 17-10 victory",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/cw2334g7y0xko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T11:23:14.000Z",
-      "summary": "The Detroit Lions hold off the New York Giants for a 17-10 victory in week 16 of the NFL.",
-      "excerpt": "The Detroit Lions hold off the New York Giants for a 17-10 victory in week 16 of the NFL.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The Detroit Lions secured a narrow victory over the New York Giants in Week 16 of the NFL.",
-      "tldr": [
-        "The Detroit Lions defeated the New York Giants 17-10.",
-        "The Lions held off a late surge from the Giants to secure the win."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "08d8895c3340",
-      "title": "Can NI and Republic of Ireland book Euros returns in 2027?",
-      "url": "https://www.bbc.co.uk/sport/articles/cqgm30kymzvro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T11:11:31.000Z",
-      "summary": "BBC Sport NI looks at what lies ahead for Northern Ireland and the Republic of Ireland in 2027.",
-      "excerpt": "BBC Sport NI looks at what lies ahead for Northern Ireland and the Republic of Ireland in 2027.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "BBC Sport previews the upcoming challenges for Northern Ireland and the Republic of Ireland in 2027.",
-      "tldr": [
-        "Both teams are looking ahead to potential Euro qualifications.",
-        "BBC Sport examines what lies ahead for the national sides in 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "71f1f205dfee",
-      "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T10:34:07.000Z",
-      "summary": "A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.",
-      "excerpt": "A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A festive round of Premiership fixtures featured significant shifts and talking points in the top four.",
-      "tldr": [
-        "Recent matches brought big crowds and movement in the league table.",
-        "Highlights included misfiring Bath and a Bristol bolter."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3845e2228d9c",
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T10:11:39.000Z",
-      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "excerpt": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Ibrahima Konate clarifies his Liverpool exit as he targets becoming the world's best at Real Madrid.",
-      "tldr": [
-        "Konate says his Liverpool departure differed from fan perceptions.",
-        "He aims to become the best centre-back globally at Real Madrid."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8308301beb38",
-      "title": "Australian rules player Impey dies in boat accident",
-      "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T09:48:37.000Z",
-      "summary": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
-      "excerpt": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "AFL star Jarman Impey has tragically died at age 31 following a boating accident.",
-      "tldr": [
-        "Jarman Impey died at the age of 31 in northern Victoria.",
-        "The Australian rules player was involved in a boating accident."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0ad6b0c99b36",
-      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T08:59:30.000Z",
-      "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
-      "excerpt": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Arvid Lindblad looks back on the highs and lows of his debut Formula 1 season.",
-      "tldr": [
-        "Lindblad experienced an emotional first race in Melbourne.",
-        "His debut campaign included a painful mistake in Las Vegas."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fb65ce4a8f5f",
-      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T08:53:28.000Z",
-      "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-      "excerpt": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Recaps key results from Week 16 of the NFL season.",
-      "tldr": [
-        "The Kansas City Chiefs bounced back against the 49ers.",
-        "The Jacksonville Jaguars secured a victory over the Cowboys."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "95b4a7716ea6",
-      "title": "The potential striker signings that could save a club's season",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T08:21:46.000Z",
-      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
-      "excerpt": "BBC Sport looks at some of the strikers who could be available this January.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "BBC Sport highlights potential striker signings available in January to help rescue struggling clubs.",
-      "tldr": [
-        "The January transfer window offers options for needy clubs.",
-        "Targeted striker signings could potentially save a season."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "56da83ec1322",
-      "title": "The amateur goalkeepers with millions of online fans",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T07:32:00.000Z",
-      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-      "excerpt": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Amateur goalkeepers are building massive global online followings rivalling professional players.",
-      "tldr": [
-        "Amateur players now attract millions of online fans.",
-        "Online audiences have transformed amateur sports visibility."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e3b7e9c722c7",
-      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T06:53:11.000Z",
-      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
-      "excerpt": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "BBC Sport breaks down Arsenal's key transfer dilemmas ahead of the upcoming window.",
-      "tldr": [
-        "Arsenal faces decisions regarding youth and squad exits.",
-        "Left-side issues may dictate the club's transfer business."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "586aeca2b11a",
+      "id": "b98cdb5745d1",
       "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-29T06:35:48.000Z",
+      "publishedAt": "2026-12-30T06:15:54.000Z",
       "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
       "score": 0,
@@ -445,21 +333,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Sports fans can test their expertise with a fresh set of daily trivia and quizzes.",
+      "whyItMatters": "Daily sports trivia and quizzes for readers to test their knowledge.",
       "tldr": [
-        "Readers can play the Who Am I? quiz.",
-        "Additional daily challenges include Five in Five and a brainteaser."
+        "Readers can test their ball knowledge with daily quizzes.",
+        "Includes Who Am I?, Five in Five, and Brainteaser formats."
       ],
       "aiEnriched": true
     },
     {
-      "id": "ce55fbbcb7c5",
-      "title": "The Welshman trying to improve world's second-worst team",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+      "id": "70a81eb77ce0",
+      "title": "'Be careful what you wish for' - Moyes warns Everton fans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-29T04:45:25.000Z",
-      "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
-      "excerpt": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+      "publishedAt": "2026-12-29T23:54:57.000Z",
+      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "excerpt": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
       "score": 0,
       "fields": [
         "sports"
@@ -469,45 +357,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "A 30-year-old Welsh coach is working to develop football standards on the island of Anguilla.",
+      "whyItMatters": "Everton manager David Moyes urges fans to exercise caution regarding their expectations amid poor form.",
       "tldr": [
-        "Ewan Gunter is aiming to improve the world's second-worst team.",
-        "The coach brings UK academy experience to the Caribbean island."
+        "David Moyes warned Everton fans to be careful what they wish for.",
+        "The warning followed fan frustration over the club's recent poor run of results."
       ],
       "aiEnriched": true
     },
     {
-      "id": "85f20ac5bea7",
-      "title": "Second seed Van Veen out after superb Gurney comeback",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+      "id": "c4a03b0acfe4",
+      "title": "Cross ends Greaves' dream run as Littler marches on",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-28T23:10:35.000Z",
-      "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
-      "excerpt": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Luke Humphries advanced to the last 16 of the PDC World Championship with a 4-0 win.",
-      "tldr": [
-        "Luke Humphries beat Ritchie Edhouse 4-0",
-        "He secured his spot in the PDC World Championship last 16"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f097fd37ca41",
-      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-28T20:08:37.000Z",
-      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
-      "excerpt": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "publishedAt": "2026-12-29T23:45:50.000Z",
+      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+      "excerpt": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
       "score": 0,
       "fields": [
         "sports"
@@ -517,21 +381,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Top European clubs are targeting prominent defenders and wingers ahead of the transfer window.",
+      "whyItMatters": "Rob Cross halts Beau Greaves' historic run at the World Darts Championship as Luke Littler advances.",
       "tldr": [
-        "Liverpool and Chelsea are eyeing Real Madrid's Alvaro Carreras",
-        "Amad Diallo attracts attention from AC Milan and Atletico Madrid"
+        "Rob Cross defeated Beau Greaves to end her World Darts Championship run.",
+        "Luke Littler reached the quarter-finals while Michael van Gerwen suffered an early exit."
       ],
       "aiEnriched": true
     },
     {
-      "id": "8ba44e1b839a",
-      "title": "McParland hat-trick helps Northampton past Quins",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+      "id": "5de69f3db133",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-28T19:47:10.000Z",
-      "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
-      "excerpt": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+      "publishedAt": "2026-12-29T23:23:18.000Z",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "excerpt": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
       "score": 0,
       "fields": [
         "sports"
@@ -541,69 +405,21 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Northampton Saints won an 11-try thriller against Harlequins at Allianz Stadium.",
+      "whyItMatters": "Phil McNulty warns Tottenham must address their striker shortage in January to sustain progress under Roberto De Zerbi.",
       "tldr": [
-        "McParland scored a hat-trick for Northampton",
-        "The champions outlasted Harlequins in an 11-try match"
+        "Tottenham have shown clear improvement under Roberto De Zerbi.",
+        "The team risks stalling their progress unless they sign a striker in January."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c56f5a0545b0",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "id": "e0370cbbcb47",
+      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
-      "publishedAt": "2026-12-28T19:25:37.000Z",
-      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-      "excerpt": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Everton faces a club crisis tied to absent owners and manager David Moyes.",
-      "tldr": [
-        "Everton's absent owners are central to the club crisis",
-        "Manager David Moyes must also shoulder the responsibility"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7a0f439a5db9",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-28T17:40:29.000Z",
-      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "excerpt": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Cristiano Ronaldo values reaching 1,000 goals above winning the Ballon d'Or.",
-      "tldr": [
-        "Ronaldo aims for 1,000 competitive goals",
-        "He claims this milestone tops winning the Ballon d'Or"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f1f9f7d5c0e8",
-      "title": "Paul considering retirement after defeat by Doumbe",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cv0llzdjnlz5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-28T16:05:27.000Z",
-      "summary": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
-      "excerpt": "Jake Paul says he is considering his future in boxing after suffering a heavy knockout loss against Cedric Doumbe on Christmas Eve.",
+      "publishedAt": "2026-12-29T23:12:26.000Z",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "excerpt": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
       "score": 0,
       "fields": [
         "sports"
@@ -613,10 +429,202 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Jake Paul is considering boxing retirement after suffering a heavy knockout loss.",
+      "whyItMatters": "Leeds United climb to fourth in the Premier League after a dominant win over Hull City.",
       "tldr": [
-        "Jake Paul lost by knockout to Cedric Doumbe",
-        "The defeat occurred on Christmas Eve"
+        "Leeds United hammered Hull City to move into the Premier League top four.",
+        "It marks their best position at this stage of a season since 2002."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "989d44284ffa",
+      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T22:58:30.000Z",
+      "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match…",
+      "excerpt": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Everton secure a goalless draw against Manchester City thanks to a debut clean sheet from Geronimo Rulli.",
+      "tldr": [
+        "Geronimo Rulli kept a clean sheet on his Premier League debut.",
+        "Manchester City were held to a goalless draw by Everton."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ee7024bd8836",
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T22:32:54.000Z",
+      "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "excerpt": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Transfer gossip highlights potential moves for Wesley Fofana, Amad Diallo, and Roberto Fernandez.",
+      "tldr": [
+        "Chelsea are reportedly open to selling Wesley Fofana.",
+        "Manchester United's Amad Diallo is in demand while Everton pursue Roberto Fernandez."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ad0194f50b71",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T22:31:51.000Z",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "excerpt": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Mikel Arteta stresses the importance of utilizing teenage talent Max Dowman in Arsenal's title defense.",
+      "tldr": [
+        "Mikel Arteta describes teenager Max Dowman as a special talent.",
+        "Arsenal need to utilize the youngster in their Premier League campaign."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9293bea72823",
+      "title": "Five-star Leeds thrash Hull to move into top four",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T22:29:08.000Z",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "excerpt": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Leeds United secure an emphatic 5-0 away win against Hull City to break into the Premier League top four.",
+      "tldr": [
+        "Leeds thrashed Hull City 5-0 to end their opponents' unbeaten home record.",
+        "The victory lifts Leeds into the top four places of the Premier League."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c3cda5273f1b",
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T22:29:05.000Z",
+      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw…",
+      "excerpt": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Omar Marmoush scores for Tottenham in a 1-1 home draw against Brighton following recent criticism.",
+      "tldr": [
+        "Omar Marmoush responded to manager Roberto De Zerbi by scoring for Tottenham.",
+        "Tottenham were held to a 1-1 draw at home by Brighton."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "32cfea830e28",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T20:00:14.000Z",
+      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "excerpt": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Geronimo Rulli validates Enzo Maresca's selection choice by keeping a clean sheet against Everton.",
+      "tldr": [
+        "Enzo Maresca dropped Gianluigi Donnarumma in favor of Geronimo Rulli.",
+        "Rulli justified the decision with a clean sheet in a goalless draw."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7dbc752926de",
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T19:13:29.000Z",
+      "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "excerpt": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stephen Fleming faces a rebuilding challenge to fix England's Test batting lineup over time.",
+      "tldr": [
+        "England's Test batting heavily relies on Joe Root and Harry Brook.",
+        "Coach Stephen Fleming will need time to rectify the rest of the batting order."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "762e4e369780",
+      "title": "Lossiemouth eases to victory in December Hurdle",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6n00j917994o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T16:42:48.000Z",
+      "summary": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
+      "excerpt": "Lossiemouth retains the December Hurdle title with a comfortable win at the final day of the Leopardstown Christmas Festival.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Lossiemouth successfully defends the December Hurdle title at the Leopardstown Christmas Festival.",
+      "tldr": [
+        "Lossiemouth won the December Hurdle with a comfortable performance.",
+        "The victory came on the final day of the Leopardstown Christmas Festival."
       ],
       "aiEnriched": true
     }
