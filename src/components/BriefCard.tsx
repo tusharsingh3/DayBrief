@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
 import type { FieldBrief } from '../types';
 import { formatRelativeTime, loadJsonStorage, saveJsonStorage } from '../utils';
@@ -21,11 +21,17 @@ export function BriefCard({ options, isStale = false }: BriefCardProps) {
     loadJsonStorage<boolean>(STORAGE_BRIEF_EXPANDED, true)
   );
   const [selectedId, setSelectedId] = useState<string>('all');
+  const contentRef = useRef<HTMLDivElement | null>(null);
 
   if (options.length === 0) return null;
 
   const isAllView = options.length > 1 && selectedId === 'all';
   const active = options.find((o) => o.id === selectedId) ?? options[0];
+
+  const selectTab = (id: string) => {
+    setSelectedId(id);
+    if (contentRef.current) contentRef.current.scrollTop = 0;
+  };
 
   const toggleExpanded = () => {
     setExpanded((prev) => {
@@ -71,7 +77,7 @@ export function BriefCard({ options, isStale = false }: BriefCardProps) {
         <div className="no-scrollbar flex items-center gap-1 overflow-x-auto border-b border-stone-100 px-4 py-2 sm:px-5 dark:border-stone-800/80">
           <button
             type="button"
-            onClick={() => setSelectedId('all')}
+            onClick={() => selectTab('all')}
             className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11.5px] font-medium transition ${
               isAllView
                 ? 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300'
@@ -86,7 +92,7 @@ export function BriefCard({ options, isStale = false }: BriefCardProps) {
               <button
                 key={opt.id}
                 type="button"
-                onClick={() => setSelectedId(opt.id)}
+                onClick={() => selectTab(opt.id)}
                 className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11.5px] font-medium transition ${
                   isActive
                     ? 'bg-amber-100 text-amber-900 dark:bg-amber-950 dark:text-amber-300'
@@ -101,7 +107,10 @@ export function BriefCard({ options, isStale = false }: BriefCardProps) {
       )}
 
       {expanded && (
-        <div className="px-4 py-3.5 sm:px-5 sm:py-4">
+        <div
+          ref={contentRef}
+          className="max-h-72 overflow-y-auto overscroll-contain px-4 py-3.5 sm:max-h-80 sm:px-5 sm:py-4"
+        >
           {isAllView ? (
             <div className="divide-y divide-stone-100 dark:divide-stone-800/80">
               {options.map((opt) => (
