@@ -35,6 +35,7 @@ const ALLOWED_CONTENT_TYPES = [
 
 const RATE_LIMIT_WINDOW_MS = 60_000;
 const RATE_LIMIT_MAX_REQUESTS = 30;
+const MAX_RATE_BUCKETS = 2000;
 const rateBuckets = new Map<string, { count: number; resetAt: number }>();
 
 /**
@@ -206,33 +207,78 @@ export async function validateTargetUrl(rawUrl: string): Promise<{ ok: true; url
   return { ok: true, url: target };
 }
 
-function getClientIp(req: ApiRequest): string {
+export function getClientIp(req: ApiRequest): string {
+  const realIp = req.headers?.['x-real-ip'];
+  if (typeof realIp === 'string' && realIp.trim()) {
+    return realIp.trim();
+  }
+  const vercelFwd = req.headers?.['x-vercel-forwarded-for'];
+  if (typeof vercelFwd === 'string' && vercelFwd.trim()) {
+    return vercelFwd.split(',')[0].trim();
+  }
   const fwd = req.headers?.['x-forwarded-for'];
   if (typeof fwd === 'string' && fwd.trim()) {
-    return fwd.split(',')[0].trim();
+    const parts = fwd.split(',').map((s) => s.trim()).filter(Boolean);
+    if (parts.length > 0) return parts[parts.length - 1];
   }
-  if (Array.isArray(fwd) && fwd[0]?.trim()) {
-    return fwd[0].split(',')[0].trim();
+  if (Array.isArray(fwd) && fwd.length > 0) {
+    const last = fwd[fwd.length - 1];
+    const parts = last.split(',').map((s) => s.trim()).filter(Boolean);
+    if (parts.length > 0) return parts[parts.length - 1];
   }
   return req.socket?.remoteAddress || 'unknown';
 }
 
-export function checkRateLimit(clientKey: string, nowMs = Date.now()): boolean {
-  if (rateBuckets.size > 2000) {
+export function resetRateLimitBuckets(): void {
+  rateBuckets.clear();
+}
+
+export function consumeRateLimit(
+  clientKey: string,
+  nowMs = Date.now(),
+): { allowed: boolean; limit: number; remaining: number; resetAt: number; retryAfterSec: number } {
+  if (rateBuckets.size >= MAX_RATE_BUCKETS) {
     for (const [key, bucket] of rateBuckets) {
       if (bucket.resetAt <= nowMs) rateBuckets.delete(key);
     }
   }
   const current = rateBuckets.get(clientKey);
   if (!current || current.resetAt <= nowMs) {
-    rateBuckets.set(clientKey, { count: 1, resetAt: nowMs + RATE_LIMIT_WINDOW_MS });
-    return true;
+    if (!current && rateBuckets.size >= MAX_RATE_BUCKETS) {
+      const oldestKey = rateBuckets.keys().next().value;
+      if (oldestKey !== undefined) rateBuckets.delete(oldestKey);
+    }
+    const resetAt = nowMs + RATE_LIMIT_WINDOW_MS;
+    rateBuckets.set(clientKey, { count: 1, resetAt });
+    return {
+      allowed: true,
+      limit: RATE_LIMIT_MAX_REQUESTS,
+      remaining: RATE_LIMIT_MAX_REQUESTS - 1,
+      resetAt,
+      retryAfterSec: 0,
+    };
   }
   if (current.count >= RATE_LIMIT_MAX_REQUESTS) {
-    return false;
+    return {
+      allowed: false,
+      limit: RATE_LIMIT_MAX_REQUESTS,
+      remaining: 0,
+      resetAt: current.resetAt,
+      retryAfterSec: Math.max(1, Math.ceil((current.resetAt - nowMs) / 1000)),
+    };
   }
   current.count += 1;
-  return true;
+  return {
+    allowed: true,
+    limit: RATE_LIMIT_MAX_REQUESTS,
+    remaining: Math.max(0, RATE_LIMIT_MAX_REQUESTS - current.count),
+    resetAt: current.resetAt,
+    retryAfterSec: 0,
+  };
+}
+
+export function checkRateLimit(clientKey: string, nowMs = Date.now()): boolean {
+  return consumeRateLimit(clientKey, nowMs).allowed;
 }
 
 async function readBodyWithLimit(response: Response, maxBytes: number): Promise<{ ok: true; text: string } | { ok: false }> {
@@ -313,13 +359,21 @@ async function fetchWithSafeRedirects(initialUrl: URL): Promise<Response> {
 }
 
 export default async function handler(req: ApiRequest, res: ApiResponse) {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+
   if (req.method !== 'GET') {
+    res.setHeader('Allow', 'GET');
     return res.status(405).json({ error: 'Method not allowed' });
   }
 
   const clientIp = getClientIp(req);
-  if (!checkRateLimit(clientIp)) {
-    res.setHeader('Retry-After', '60');
+  const rl = consumeRateLimit(`rss:${clientIp}`);
+  res.setHeader('X-RateLimit-Limit', String(rl.limit));
+  res.setHeader('X-RateLimit-Remaining', String(rl.remaining));
+  res.setHeader('X-RateLimit-Reset', String(Math.ceil(rl.resetAt / 1000)));
+  if (!rl.allowed) {
+    res.setHeader('Retry-After', String(rl.retryAfterSec));
+    res.setHeader('Cache-Control', 'no-store');
     return res.status(429).json({ error: 'Too many requests' });
   }
 
