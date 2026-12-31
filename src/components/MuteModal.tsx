@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { VolumeX, X } from 'lucide-react';
+import { useModalDialog } from '../hooks/useModalDialog';
 
 interface MuteModalProps {
   open: boolean;
@@ -23,15 +24,7 @@ export function MuteModal({
   onClose,
 }: MuteModalProps) {
   const [keyword, setKeyword] = useState('');
-
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [open, onClose]);
+  const dialogRef = useModalDialog(open, onClose);
 
   if (!open) return null;
 
@@ -54,6 +47,7 @@ export function MuteModal({
       aria-labelledby="mute-modal-title"
     >
       <div
+        ref={dialogRef}
         className="w-full max-w-md overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-2xl dark:border-stone-800 dark:bg-stone-900"
         onClick={(e) => e.stopPropagation()}
       >
@@ -67,7 +61,7 @@ export function MuteModal({
           <button
             type="button"
             onClick={onClose}
-            className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+            className="rounded-lg p-1.5 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
             aria-label="Close mute filters"
           >
             <X className="h-4 w-4" />
@@ -81,35 +75,36 @@ export function MuteModal({
               value={keyword}
               onChange={(e) => setKeyword(e.target.value)}
               placeholder="Mute keyword or topic (e.g. crypto, sponsored)…"
-              className="flex-1 rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs outline-none focus:border-stone-400 dark:border-stone-800 dark:bg-stone-950 dark:focus:border-stone-600"
+              aria-label="Keyword or topic to mute"
+              className="flex-1 rounded-lg border border-stone-200 bg-stone-50 px-3 py-1.5 text-xs focus-visible:border-stone-400 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-950 dark:focus-visible:border-stone-600"
             />
             <button
               type="submit"
-              className="rounded-lg bg-stone-900 px-3 py-1.5 font-medium text-white transition hover:bg-stone-800 dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-stone-200"
+              className="rounded-lg bg-stone-900 px-3 py-1.5 font-medium text-white transition hover:bg-stone-800 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-stone-200"
             >
               Mute
             </button>
           </form>
 
           <div>
-            <div className="mb-1.5 font-semibold tracking-wider text-stone-400 uppercase dark:text-stone-500">
+            <div className="mb-1.5 font-semibold tracking-wider text-stone-500 uppercase dark:text-stone-400">
               Muted keywords ({mutedKeywords.length})
             </div>
             {mutedKeywords.length === 0 ? (
-              <p className="text-stone-400 dark:text-stone-500">No muted keywords.</p>
+              <p className="text-stone-500 dark:text-stone-400">No muted keywords.</p>
             ) : (
               <div className="flex flex-wrap gap-1.5">
                 {mutedKeywords.map((kw) => (
                   <span
                     key={kw}
-                    className="inline-flex items-center gap-1 rounded-full border border-stone-200 bg-stone-100 px-2.5 py-0.5 text-stone-700 dark:border-stone-800 dark:bg-stone-800 dark:text-stone-200"
+                    className="inline-flex items-center gap-1 rounded-full border border-stone-200 bg-stone-100 px-2.5 py-0.5 text-stone-800 dark:border-stone-800 dark:bg-stone-800 dark:text-stone-200"
                   >
                     {kw}
                     <button
                       type="button"
                       onClick={() => onRemoveKeyword(kw)}
                       aria-label={`Remove muted keyword ${kw}`}
-                      className="text-stone-400 hover:text-stone-900 dark:hover:text-white"
+                      className="rounded text-stone-500 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:text-stone-400 dark:hover:text-white"
                     >
                       <X className="h-3 w-3" />
                     </button>
@@ -120,26 +115,26 @@ export function MuteModal({
           </div>
 
           <div>
-            <div className="mb-1.5 font-semibold tracking-wider text-stone-400 uppercase dark:text-stone-500">
+            <div className="mb-1.5 font-semibold tracking-wider text-stone-500 uppercase dark:text-stone-400">
               Muted sources ({mutedSources.length})
             </div>
             {mutedSources.length === 0 ? (
-              <p className="text-stone-400 dark:text-stone-500">
-                No muted sources. Hover any story to mute its source.
+              <p className="text-stone-500 dark:text-stone-400">
+                No muted sources. Use the mute button on any story card to hide its source.
               </p>
             ) : (
               <div className="flex flex-wrap gap-1.5">
                 {mutedSources.map((src) => (
                   <span
                     key={src}
-                    className="inline-flex items-center gap-1 rounded-full border border-stone-200 bg-stone-100 px-2.5 py-0.5 text-stone-700 dark:border-stone-800 dark:bg-stone-800 dark:text-stone-200"
+                    className="inline-flex items-center gap-1 rounded-full border border-stone-200 bg-stone-100 px-2.5 py-0.5 text-stone-800 dark:border-stone-800 dark:bg-stone-800 dark:text-stone-200"
                   >
                     {src}
                     <button
                       type="button"
                       onClick={() => onUnmuteSource(src)}
                       aria-label={`Unmute source ${src}`}
-                      className="text-stone-400 hover:text-stone-900 dark:hover:text-white"
+                      className="rounded text-stone-500 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:text-stone-400 dark:hover:text-white"
                     >
                       <X className="h-3 w-3" />
                     </button>
@@ -155,7 +150,7 @@ export function MuteModal({
             <button
               type="button"
               onClick={onClearAll}
-              className="text-xs font-medium text-red-600 hover:underline dark:text-red-400"
+              className="rounded text-xs font-medium text-red-700 hover:underline focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:outline-none dark:text-red-400"
             >
               Clear all mute rules
             </button>

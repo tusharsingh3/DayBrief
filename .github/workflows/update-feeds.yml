@@ -16,11 +16,18 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: .cache/feed-etags.json
+          key: feed-etags-${{ github.run_id }}
+          restore-keys: |
+            feed-etags-
       - run: npm run fetch
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -40,7 +47,7 @@ jobs:
           git checkout -B "$BRANCH"
           git add public/data
           git commit -m "chore: refresh 24h feeds"
-          git push --force origin "$BRANCH"
+          git push --force-with-lease origin "$BRANCH"
 
           PR_URL=$(gh pr list --head "$BRANCH" --state open --json url -q '.[0].url')
           if [ -z "$PR_URL" ]; then
@@ -52,5 +59,4 @@ jobs:
           fi
 
           gh pr merge "$PR_URL" --auto --squash --delete-branch \
-            || gh pr merge "$PR_URL" --squash --delete-branch \
-            || (sleep 5 && gh pr merge "$PR_URL" --squash --delete-branch)
+            || gh pr merge "$PR_URL" --squash --delete-branch

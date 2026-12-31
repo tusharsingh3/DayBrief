@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import {
   ArrowUpRight,
   Bookmark,
@@ -9,8 +8,9 @@ import {
   MessageSquare,
   X,
 } from 'lucide-react';
+import { useModalDialog } from '../hooks/useModalDialog';
 import type { Article } from '../types';
-import { formatRelativeTime, getHostname } from '../utils';
+import { formatRelativeTime, getHostname, toSafeExternalUrl } from '../utils';
 import { PriorityBadge } from './PriorityBadge';
 
 interface ArticleModalProps {
@@ -20,6 +20,7 @@ interface ArticleModalProps {
   saved: boolean;
   hasPrev: boolean;
   hasNext: boolean;
+  nowMs?: number;
   onPrev: () => void;
   onNext: () => void;
   onToggleSave: () => void;
@@ -34,32 +35,27 @@ export function ArticleModal({
   saved,
   hasPrev,
   hasNext,
+  nowMs = 0,
   onPrev,
   onNext,
   onToggleSave,
   onCopy,
   onClose,
 }: ArticleModalProps) {
-  useEffect(() => {
-    if (!article) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-      else if (e.key === 'ArrowLeft' && hasPrev) onPrev();
+  const dialogRef = useModalDialog(Boolean(article), onClose, {
+    onExtraKey: (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'ArrowLeft' && hasPrev) onPrev();
       else if (e.key === 'ArrowRight' && hasNext) onNext();
       else if (e.key.toLowerCase() === 's') onToggleSave();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener('keydown', onKey);
-    };
-  }, [article, hasPrev, hasNext, onPrev, onNext, onToggleSave, onClose]);
+    },
+  });
 
   if (!article) return null;
 
   const host = getHostname(article.url);
+  const safeArticleUrl = toSafeExternalUrl(article.url);
+  const safeCommentsUrl = toSafeExternalUrl(article.commentsUrl);
   const content = article.excerpt || article.summary;
   const paragraphs = content
     ? content.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
@@ -74,15 +70,20 @@ export function ArticleModal({
       aria-labelledby="article-modal-title"
     >
       <div
-        className="flex max-h-[55dvh] w-full max-w-2xl flex-col overflow-hidden rounded-t-2xl border border-stone-200 bg-white shadow-2xl sm:max-h-[75vh] sm:rounded-2xl dark:border-stone-800 dark:bg-stone-900"
+        ref={dialogRef}
+        className="flex max-h-[85dvh] w-full max-w-2xl flex-col overflow-hidden rounded-t-2xl border border-stone-200 bg-white shadow-2xl sm:max-h-[82vh] sm:rounded-2xl dark:border-stone-800 dark:bg-stone-900"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-stone-200 px-5 py-3.5 dark:border-stone-800">
-          <div className="flex min-w-0 items-center gap-2 text-xs text-stone-500 dark:text-stone-400">
-            <span className="font-medium text-stone-700 dark:text-stone-300">DayBrief</span>
-            <span className="text-stone-300 dark:text-stone-700">·</span>
+        <div className="flex justify-center pt-2 sm:hidden" aria-hidden="true">
+          <span className="h-1 w-10 rounded-full bg-stone-300 dark:bg-stone-700" />
+        </div>
+
+        <div className="flex shrink-0 items-center justify-between gap-3 border-b border-stone-200 px-5 py-3 dark:border-stone-800">
+          <div className="flex min-w-0 items-center gap-2 text-xs text-stone-600 dark:text-stone-400">
+            <span className="font-medium text-stone-800 dark:text-stone-200">DayBrief</span>
+            <span className="text-stone-400 dark:text-stone-600" aria-hidden="true">·</span>
             <time dateTime={article.publishedAt} className="shrink-0">
-              {formatRelativeTime(article.publishedAt)}
+              {formatRelativeTime(article.publishedAt, nowMs || undefined)}
             </time>
           </div>
           <div className="flex shrink-0 items-center gap-1">
@@ -90,7 +91,7 @@ export function ArticleModal({
               type="button"
               disabled={!hasPrev}
               onClick={onPrev}
-              className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 disabled:opacity-30 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              className="rounded-lg p-1.5 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none disabled:opacity-30 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
               aria-label="Previous story"
               title="Previous (←)"
             >
@@ -100,7 +101,7 @@ export function ArticleModal({
               type="button"
               disabled={!hasNext}
               onClick={onNext}
-              className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 disabled:opacity-30 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              className="rounded-lg p-1.5 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none disabled:opacity-30 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
               aria-label="Next story"
               title="Next (→)"
             >
@@ -109,7 +110,7 @@ export function ArticleModal({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-lg p-1.5 text-stone-500 transition hover:bg-stone-100 hover:text-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              className="rounded-lg p-1.5 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
               aria-label="Close reader"
             >
               <X className="h-4 w-4" />
@@ -123,13 +124,13 @@ export function ArticleModal({
             {article.fields.map((fid) => (
               <span
                 key={fid}
-                className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-600 dark:bg-stone-800 dark:text-stone-300"
+                className="rounded-md bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-700 dark:bg-stone-800 dark:text-stone-300"
               >
                 {fieldMap.get(fid) ?? (fid === 'custom' ? 'Custom' : fid)}
               </span>
             ))}
             {article.score > 0 && (
-              <span className="text-[11px] text-stone-400 tabular-nums dark:text-stone-500">
+              <span className="text-[11px] text-stone-500 tabular-nums dark:text-stone-400">
                 {article.score} pts
               </span>
             )}
@@ -144,7 +145,7 @@ export function ArticleModal({
 
           {article.whyItMatters && (
             <div className="mt-4 rounded-xl border border-amber-200/80 bg-amber-50/70 px-3.5 py-2.5 text-[13.5px] leading-snug text-amber-950 dark:border-amber-900/60 dark:bg-amber-950/30 dark:text-amber-200">
-              <span className="mr-1.5 text-[10.5px] font-semibold tracking-wider text-amber-700 uppercase dark:text-amber-400">
+              <span className="mr-1.5 text-[10.5px] font-semibold tracking-wider text-amber-800 uppercase dark:text-amber-400">
                 Why it matters
               </span>
               {article.whyItMatters}
@@ -153,7 +154,7 @@ export function ArticleModal({
 
           {article.tldr && article.tldr.length > 0 && (
             <div className="mt-4">
-              <div className="mb-1.5 text-[11px] font-semibold tracking-wider text-stone-400 uppercase dark:text-stone-500">
+              <div className="mb-1.5 text-[11px] font-semibold tracking-wider text-stone-500 uppercase dark:text-stone-400">
                 TL;DR
               </div>
               <ul className="list-disc space-y-1 pl-4 text-[14px] leading-relaxed text-stone-700 dark:text-stone-300">
@@ -168,7 +169,7 @@ export function ArticleModal({
             {paragraphs.length > 0 ? (
               paragraphs.map((p, idx) => <p key={idx}>{p}</p>)
             ) : (
-              <p className="text-sm text-stone-500 dark:text-stone-400">
+              <p className="text-sm text-stone-600 dark:text-stone-400">
                 No feed preview provided by {article.source}.
               </p>
             )}
@@ -176,34 +177,44 @@ export function ArticleModal({
 
           {article.relatedSources && article.relatedSources.length > 0 && (
             <div className="mt-5 rounded-xl border border-stone-200 bg-stone-50 p-3.5 dark:border-stone-800 dark:bg-stone-950/60">
-              <div className="mb-2 text-[11px] font-semibold tracking-wider text-stone-500 uppercase dark:text-stone-400">
+              <div className="mb-2 text-[11px] font-semibold tracking-wider text-stone-600 uppercase dark:text-stone-400">
                 Also covered by {article.relatedSources.length} source{article.relatedSources.length > 1 ? 's' : ''}
               </div>
               <ul className="space-y-1.5 text-xs">
-                {article.relatedSources.map((rel) => (
-                  <li key={rel.url}>
-                    <a
-                      href={rel.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-baseline gap-1.5 text-stone-700 hover:underline dark:text-stone-300"
-                    >
-                      <span className="font-semibold">{rel.source}:</span>
-                      <span>{rel.title}</span>
-                    </a>
-                  </li>
-                ))}
+                {article.relatedSources.map((rel) => {
+                  const safeRelUrl = toSafeExternalUrl(rel.url);
+                  if (!safeRelUrl) {
+                    return (
+                      <li key={`${rel.source}-${rel.title}`} className="text-stone-700 dark:text-stone-300">
+                        <span className="font-semibold">{rel.source}:</span> {rel.title}
+                      </li>
+                    );
+                  }
+                  return (
+                    <li key={rel.url}>
+                      <a
+                        href={safeRelUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-baseline gap-1.5 text-stone-700 hover:underline dark:text-stone-300"
+                      >
+                        <span className="font-semibold">{rel.source}:</span>
+                        <span>{rel.title}</span>
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           )}
 
           {article.priorityReasons && article.priorityReasons.length > 0 && (
-            <div className="mt-5 flex flex-wrap items-center gap-1.5 text-[11.5px] text-stone-400 dark:text-stone-500">
+            <div className="mt-5 flex flex-wrap items-center gap-1.5 text-[11.5px] text-stone-500 dark:text-stone-400">
               <span>Signals:</span>
               {article.priorityReasons.map((r) => (
                 <span
                   key={r}
-                  className="rounded bg-stone-100 px-1.5 py-0.5 text-stone-500 dark:bg-stone-800/80 dark:text-stone-400"
+                  className="rounded bg-stone-100 px-1.5 py-0.5 text-stone-600 dark:bg-stone-800/80 dark:text-stone-300"
                 >
                   {r}
                 </span>
@@ -211,21 +222,22 @@ export function ArticleModal({
             </div>
           )}
 
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 pt-3 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-500">
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 pt-3 text-xs text-stone-500 dark:border-stone-800/70 dark:text-stone-400">
             <span>
-              Credit: <span className="font-medium text-stone-600 dark:text-stone-300">{article.source}</span>
+              Credit: <span className="font-medium text-stone-700 dark:text-stone-200">{article.source}</span>
               {host ? ` (${host})` : ''}
             </span>
             <span>{new Date(article.publishedAt).toLocaleString()}</span>
           </div>
         </div>
 
-        <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-stone-200 bg-stone-50 px-5 py-3 dark:border-stone-800 dark:bg-stone-950/60">
+        <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-stone-200 bg-stone-50 px-5 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] dark:border-stone-800 dark:bg-stone-950/60">
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={onToggleSave}
-              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition ${
+              aria-pressed={saved}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                 saved
                   ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
                   : 'border-stone-200 bg-white text-stone-700 hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800'
@@ -238,11 +250,11 @@ export function ArticleModal({
             <button
               type="button"
               onClick={onCopy}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
             >
               {copied ? (
                 <>
-                  <Check className="h-3.5 w-3.5 text-emerald-600" />
+                  <Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
                   Copied
                 </>
               ) : (
@@ -253,12 +265,12 @@ export function ArticleModal({
               )}
             </button>
 
-            {article.commentsUrl && (
+            {safeCommentsUrl && (
               <a
-                href={article.commentsUrl}
+                href={safeCommentsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-3 py-1.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
               >
                 <MessageSquare className="h-3.5 w-3.5" />
                 Discussion
@@ -266,15 +278,17 @@ export function ArticleModal({
             )}
           </div>
 
-          <a
-            href={article.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white transition hover:bg-stone-800 dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-stone-200"
-          >
-            Read original
-            <ArrowUpRight className="h-3.5 w-3.5" />
-          </a>
+          {safeArticleUrl && (
+            <a
+              href={safeArticleUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white transition hover:bg-stone-800 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-stone-200"
+            >
+              Read original
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+          )}
         </div>
       </div>
     </div>

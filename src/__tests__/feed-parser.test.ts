@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+import {
+  canonicalizeUrl,
+  decodeEntities,
+  extractAtomLink,
+  parseXmlFeed,
+  stripHtml,
+} from '../../shared/feed-parser.mjs';
+
+describe('shared feed parser', () => {
+  it('parses Atom <link> regardless of attribute order and skips rel="self"', () => {
+    const entry = `
+      <entry>
+        <link rel="self" href="https://example.com/self.xml" />
+        <link href="https://example.com/post-1" rel="alternate" type="text/html" />
+      </entry>
+    `;
+    expect(extractAtomLink(entry)).toBe('https://example.com/post-1');
+  });
+
+  it('decodes astral Unicode numeric entities without corruption', () => {
+    expect(decodeEntities('Launch &#x1F680; &#128293;')).toBe('Launch 🚀 🔥');
+  });
+
+  it('strips HTML tags cleanly before truncation', () => {
+    const html = `<p>Hello <script>alert(1)</script><strong>world</strong></p>`;
+    expect(stripHtml(html)).toBe('Hello world');
+  });
+
+  it('canonicalizes URLs by removing tracking params, hashes, and trailing slashes', () => {
+    expect(
+      canonicalizeUrl('https://example.com/post/?utm_source=hn&keep=1&fbclid=abc#section')
+    ).toBe('https://example.com/post?keep=1');
+  });
+
+  it('rejects future timestamps and parses valid RSS items', () => {
+    const nowMs = Date.parse('2026-12-30T12:00:00Z');
+    const xml = `
+      <rss version="2.0"><channel>
+        <item>
+          <title>Valid &#x1F680; Story</title>
+          <link>https://example.com/valid?utm_medium=rss</link>
+          <pubDate>Wed, 30 Dec 2026 11:00:00 GMT</pubDate>
+          <description><![CDATA[<p>Read <a href="https://example.com">more</a> about it.</p>]]></description>
+        </item>
+        <item>
+          <title>Future Story</title>
+          <link>https://example.com/future</link>
+          <pubDate>Thu, 31 Dec 2026 12:00:00 GMT</pubDate>
+        </item>
+      </channel></rss>
+    `;
+    const items = parseXmlFeed(xml, 'Example', { nowMs, cutoffMs: nowMs - 24 * 3600_000 });
+    expect(items).toHaveLength(1);
+    expect(items[0].title).toBe('Valid 🚀 Story');
+    expect(items[0].url).toBe('https://example.com/valid');
+    expect(items[0].summary).toBe('Read more about it.');
+  });
+});

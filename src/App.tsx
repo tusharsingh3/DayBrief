@@ -5,31 +5,45 @@ import {
   CheckCheck,
   Clock,
   Download,
-  EyeOff,
   Keyboard,
-  Layers,
   Link2,
-  MessageSquare,
   Moon,
   Plus,
+  RefreshCw,
   Search,
   Sun,
   VolumeX,
   X,
 } from 'lucide-react';
 import { ArticleModal } from './components/ArticleModal';
+import { ArticleRow } from './components/ArticleRow';
 import { BriefCard, type BriefOption } from './components/BriefCard';
 import { FieldPickerModal } from './components/FieldPickerModal';
 import { KeyboardShortcutsModal } from './components/KeyboardShortcutsModal';
 import { MuteModal } from './components/MuteModal';
-import { PriorityBadge } from './components/PriorityBadge';
 import { SourceHealthModal } from './components/SourceHealthModal';
 import { SponsorCard, type SponsorItem } from './components/SponsorCard';
-import type { Article, FieldBrief, FieldFeed, MetaData, SortMode } from './types';
+import { Toast } from './components/Toast';
+import type {
+  Article,
+  CustomFeedStatus,
+  FieldBrief,
+  FieldFeed,
+  MetaData,
+  SortMode,
+  WindowHoursOption,
+} from './types';
 import {
+  compactSavedArticle,
+  deferRevokeObjectUrl,
+  escapeMarkdownText,
+  escapeMarkdownUrl,
   formatRelativeTime,
-  loadJsonStorage,
+  loadSavedArticles,
+  loadStringArray,
+  loadTheme,
   saveJsonStorage,
+  toSafeExternalUrl,
 } from './utils';
 
 const STORAGE_FIELDS = 'daybrief:fields';
@@ -39,17 +53,43 @@ const STORAGE_CUSTOM_FEEDS = 'daybrief:customFeeds';
 const STORAGE_THEME = 'daybrief:theme';
 const STORAGE_MUTED_SOURCES = 'daybrief:mutedSources';
 const STORAGE_MUTED_KEYWORDS = 'daybrief:mutedKeywords';
+const MAX_SAVED_ARTICLES = 200;
+const WINDOW_OPTIONS: WindowHoursOption[] = [6, 12, 24, 48];
+const POLL_INTERVAL_MS = 15 * 60_000;
 
-function getInitialFields(meta: MetaData): string[] {
+interface ToastState {
+  id: number;
+  message: string;
+  actionLabel?: string;
+  onAction?: () => void;
+}
+
+function getInitialFields(meta: MetaData, hasCustomFeeds: boolean): string[] {
   const valid = new Set(meta.fields.map((f) => f.id));
   const urlParam = new URLSearchParams(window.location.search).get('fields');
-  if (urlParam) {
+  if (urlParam !== null) {
     const fromUrl = urlParam.split(',').map((s) => s.trim()).filter((id) => valid.has(id));
-    if (fromUrl.length > 0) return fromUrl;
+    if (fromUrl.length > 0 || hasCustomFeeds) return fromUrl;
   }
-  const stored = loadJsonStorage<string[]>(STORAGE_FIELDS, []).filter((id) => valid.has(id));
+  const stored = loadStringArray(STORAGE_FIELDS).filter((id) => valid.has(id));
   if (stored.length > 0) return stored;
   return meta.defaultFields.filter((id) => valid.has(id));
+}
+
+function getInitialSort(): SortMode {
+  const s = new URLSearchParams(window.location.search).get('sort');
+  return s === 'latest' || s === 'top' || s === 'priority' ? s : 'latest';
+}
+
+function getInitialWindowHours(): WindowHoursOption {
+  const w = Number(new URLSearchParams(window.location.search).get('window'));
+  return w === 6 || w === 12 || w === 24 || w === 48 ? w : 24;
+}
+
+function withPublishedMs(item: Article): Article {
+  if (typeof item.publishedMs === 'number' && Number.isFinite(item.publishedMs)) return item;
+  const ms = Date.parse(item.publishedAt);
+  return { ...item, publishedMs: Number.isFinite(ms) ? ms : 0 };
 }
 
 export function App() {
@@ -57,39 +97,50 @@ export function App() {
   const [feeds, setFeeds] = useState<Record<string, Article[]>>({});
   const [briefs, setBriefs] = useState<Record<string, FieldBrief | undefined>>({});
   const [customFeeds, setCustomFeeds] = useState<string[]>(() =>
-    loadJsonStorage<string[]>(STORAGE_CUSTOM_FEEDS, [])
+    loadStringArray(STORAGE_CUSTOM_FEEDS).filter((u) => toSafeExternalUrl(u) !== null)
   );
+  const [customFeedStatuses, setCustomFeedStatuses] = useState<Record<string, CustomFeedStatus>>({});
   const [customArticles, setCustomArticles] = useState<Article[]>([]);
   const [selectedFields, setSelectedFields] = useState<string[]>([]);
   const [activeFilterField, setActiveFilterField] = useState<string>('all');
-  const [search, setSearch] = useState('');
-  const [sort, setSort] = useState<SortMode>('latest');
-  const [highOnly, setHighOnly] = useState(false);
-  const [unreadOnly, setUnreadOnly] = useState(false);
+  const [search, setSearch] = useState<string>(
+    () => new URLSearchParams(window.location.search).get('q') ?? ''
+  );
+  const [sort, setSort] = useState<SortMode>(getInitialSort);
+  const [windowHours, setWindowHours] = useState<WindowHoursOption>(getInitialWindowHours);
+  const [highOnly, setHighOnly] = useState<boolean>(
+    () => new URLSearchParams(window.location.search).get('high') === '1'
+  );
+  const [unreadOnly, setUnreadOnly] = useState<boolean>(
+    () => new URLSearchParams(window.location.search).get('unread') === '1'
+  );
   const [savedOnly, setSavedOnly] = useState(false);
   const [focusedIndex, setFocusedIndex] = useState<number>(-1);
-  const [openArticleId, setOpenArticleId] = useState<string | null>(null);
+  const [openArticle, setOpenArticle] = useState<Article | null>(null);
   const [pickerOpen, setPickerOpen] = useState(false);
   const [healthOpen, setHealthOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
   const [muteOpen, setMuteOpen] = useState(false);
   const [mutedSources, setMutedSources] = useState<string[]>(() =>
-    loadJsonStorage<string[]>(STORAGE_MUTED_SOURCES, [])
+    loadStringArray(STORAGE_MUTED_SOURCES)
   );
   const [mutedKeywords, setMutedKeywords] = useState<string[]>(() =>
-    loadJsonStorage<string[]>(STORAGE_MUTED_KEYWORDS, [])
+    loadStringArray(STORAGE_MUTED_KEYWORDS)
   );
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [readIds, setReadIds] = useState<string[]>(() => loadJsonStorage<string[]>(STORAGE_READ, []));
+  const [retryToken, setRetryToken] = useState(0);
+  const [readIds, setReadIds] = useState<string[]>(() => loadStringArray(STORAGE_READ));
   const [savedArticles, setSavedArticles] = useState<Article[]>(() =>
-    loadJsonStorage<Article[]>(STORAGE_SAVED, [])
+    loadSavedArticles(STORAGE_SAVED)
   );
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [copiedShare, setCopiedShare] = useState(false);
   const [sponsors, setSponsors] = useState<SponsorItem[]>([]);
+  const [toast, setToast] = useState<ToastState | null>(null);
+  const [nowMs, setNowMs] = useState<number>(() => Date.now());
   const [dark, setDark] = useState<boolean>(() => {
-    const stored = loadJsonStorage<string | null>(STORAGE_THEME, null);
+    const stored = loadTheme(STORAGE_THEME);
     if (stored === 'dark') return true;
     if (stored === 'light') return false;
     return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
@@ -97,6 +148,38 @@ export function App() {
 
   const itemRefs = useRef<Array<HTMLLIElement | null>>([]);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
+  const toastIdRef = useRef(0);
+  const customFeedsRef = useRef(customFeeds);
+  useEffect(() => {
+    customFeedsRef.current = customFeeds;
+  }, [customFeeds]);
+
+  const showToast = useCallback((message: string, actionLabel?: string, onAction?: () => void) => {
+    const id = ++toastIdRef.current;
+    setToast({ id, message, actionLabel, onAction });
+  }, []);
+
+  useEffect(() => {
+    if (!toast || toast.actionLabel === 'Refresh') return;
+    const timer = window.setTimeout(() => {
+      setToast((curr) => (curr?.id === toast.id ? null : curr));
+    }, 4500);
+    return () => window.clearTimeout(timer);
+  }, [toast]);
+
+  // Keep relative timestamps and rolling cutoff fresh in long-lived tabs
+  useEffect(() => {
+    const tick = () => setNowMs(Date.now());
+    const interval = window.setInterval(tick, 60_000);
+    const onVisibility = () => {
+      if (document.visibilityState === 'visible') tick();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.clearInterval(interval);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, []);
 
   useEffect(() => {
     saveJsonStorage(STORAGE_MUTED_SOURCES, mutedSources);
@@ -111,82 +194,210 @@ export function App() {
     saveJsonStorage(STORAGE_THEME, dark ? 'dark' : 'light');
   }, [dark]);
 
+  // Fetch custom RSS feeds with AbortController and per-feed status tracking
   useEffect(() => {
     saveJsonStorage(STORAGE_CUSTOM_FEEDS, customFeeds);
     if (customFeeds.length === 0) {
-      setCustomArticles([]);
       return;
     }
+
+    const controller = new AbortController();
+    let cancelled = false;
+
     Promise.allSettled(
       customFeeds.map(async (url) => {
-        const res = await fetch(`/api/rss?url=${encodeURIComponent(url)}`);
-        if (!res.ok) return [] as Article[];
-        const json = (await res.json()) as { items?: Article[] };
-        return json.items ?? [];
+        const res = await fetch(`/api/rss?url=${encodeURIComponent(url)}`, {
+          signal: controller.signal,
+        });
+        const contentType = res.headers.get('content-type') || '';
+        if (!res.ok) {
+          let errMsg = 'Failed to fetch feed';
+          if (contentType.includes('application/json')) {
+            const errJson = (await res.json().catch(() => null)) as { error?: string } | null;
+            if (errJson?.error) errMsg = errJson.error;
+          }
+          throw new Error(errMsg);
+        }
+        if (!contentType.includes('application/json')) {
+          throw new Error('Invalid response from /api/rss proxy');
+        }
+        const json = (await res.json()) as { source?: string; items?: Article[] };
+        const items = Array.isArray(json.items) ? json.items.map(withPublishedMs) : [];
+        return { url, source: json.source, items };
       })
     ).then((results) => {
+      if (cancelled) return;
       const merged: Article[] = [];
-      for (const r of results) {
-        if (r.status === 'fulfilled') merged.push(...r.value);
-      }
+      const statuses: Record<string, CustomFeedStatus> = {};
+      results.forEach((r, i) => {
+        const url = customFeeds[i];
+        if (r.status === 'fulfilled') {
+          merged.push(...r.value.items);
+          statuses[url] = {
+            status: 'ok',
+            count: r.value.items.length,
+            source: r.value.source,
+          };
+        } else {
+          statuses[url] = {
+            status: 'error',
+            error: r.reason instanceof Error ? r.reason.message : 'Unable to load feed',
+          };
+        }
+      });
       setCustomArticles(merged);
+      setCustomFeedStatuses(statuses);
     });
+
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
   }, [customFeeds]);
 
+  // Initial metadata + sponsors fetch
   useEffect(() => {
-    fetch('/data/meta.json')
+    const controller = new AbortController();
+    let cancelled = false;
+
+    fetch('/data/meta.json', { signal: controller.signal })
       .then((res) => {
         if (!res.ok) throw new Error(`Failed to load feed index (${res.status})`);
         return res.json() as Promise<MetaData>;
       })
       .then((data) => {
+        if (cancelled) return;
+        setError(null);
         setMeta(data);
-        setSelectedFields(getInitialFields(data));
+        const initial = getInitialFields(data, customFeedsRef.current.length > 0);
+        setSelectedFields(initial);
+        if (initial.length === 0) setLoading(false);
       })
       .catch((err) => {
+        if (cancelled || err?.name === 'AbortError') return;
         setError(err instanceof Error ? err.message : 'Unable to load feeds');
         setLoading(false);
       });
 
-    fetch('/sponsors.json')
+    fetch('/sponsors.json', { signal: controller.signal })
       .then((res) => (res.ok ? (res.json() as Promise<SponsorItem[]>) : []))
-      .then((items) => setSponsors(Array.isArray(items) ? items : []))
-      .catch(() => setSponsors([]));
-  }, []);
+      .then((items) => {
+        if (!cancelled) setSponsors(Array.isArray(items) ? items : []);
+      })
+      .catch(() => {
+        if (!cancelled) setSponsors([]);
+      });
 
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
+  }, [retryToken]);
+
+  // Background meta.json polling for new stories toast
   useEffect(() => {
-    if (!meta || selectedFields.length === 0) return;
+    if (!meta?.updatedAt) return;
+    const checkForUpdates = async () => {
+      if (document.visibilityState !== 'visible') return;
+      try {
+        const res = await fetch('/data/meta.json', { cache: 'no-store' });
+        if (!res.ok) return;
+        const latest = (await res.json()) as MetaData;
+        if (latest.updatedAt && latest.updatedAt !== meta.updatedAt) {
+          showToast('New stories available', 'Refresh', () => {
+            setFeeds({});
+            setBriefs({});
+            setRetryToken((t) => t + 1);
+            setToast(null);
+          });
+        }
+      } catch {
+        // silent background check
+      }
+    };
+    const id = window.setInterval(checkForUpdates, POLL_INTERVAL_MS);
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') void checkForUpdates();
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener('visibilitychange', onVisible);
+    };
+  }, [meta?.updatedAt, showToast]);
 
+  // Sync URL query params & selected fields persistence cleanly
+  useEffect(() => {
+    if (!meta) return;
     saveJsonStorage(STORAGE_FIELDS, selectedFields);
     const params = new URLSearchParams(window.location.search);
-    params.set('fields', selectedFields.join(','));
-    const nextUrl = `${window.location.pathname}?${params.toString()}`;
-    window.history.replaceState({}, '', nextUrl);
+    if (selectedFields.length > 0) {
+      params.set('fields', selectedFields.join(','));
+    } else {
+      params.delete('fields');
+    }
+    if (sort !== 'latest') params.set('sort', sort);
+    else params.delete('sort');
+    if (highOnly) params.set('high', '1');
+    else params.delete('high');
+    if (unreadOnly) params.set('unread', '1');
+    else params.delete('unread');
+    if (search.trim()) params.set('q', search.trim());
+    else params.delete('q');
+    if (windowHours !== 24) params.set('window', String(windowHours));
+    else params.delete('window');
 
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    if (nextUrl !== `${window.location.pathname}${window.location.search}`) {
+      window.history.replaceState({}, '', nextUrl);
+    }
+  }, [meta, selectedFields, sort, highOnly, unreadOnly, search, windowHours]);
+
+  const effectiveFilterField = useMemo(() => {
+    if (selectedFields.length === 0 && customFeeds.length > 0) {
+      return activeFilterField === 'all' ? 'all' : 'custom';
+    }
     if (
       activeFilterField !== 'all' &&
       activeFilterField !== 'custom' &&
       !selectedFields.includes(activeFilterField)
     ) {
-      setActiveFilterField('all');
+      return 'all';
     }
+    if (activeFilterField === 'custom' && customFeeds.length === 0) {
+      return 'all';
+    }
+    return activeFilterField;
+  }, [selectedFields, customFeeds.length, activeFilterField]);
+
+  // Fetch missing built-in feeds with AbortController cancellation
+  useEffect(() => {
+    if (!meta || selectedFields.length === 0) return;
 
     const missing = selectedFields.filter((id) => !(id in feeds));
-    if (missing.length === 0) {
-      setLoading(false);
-      return;
-    }
+    if (missing.length === 0) return;
 
-    setLoading(true);
+    const controller = new AbortController();
+    let cancelled = false;
+
     Promise.all(
       missing.map(async (id) => {
-        const res = await fetch(`/data/feeds/${id}.json`);
-        if (!res.ok) return { id, items: [] as Article[], brief: undefined as FieldBrief | undefined };
+        const res = await fetch(`/data/feeds/${id}.json`, { signal: controller.signal });
+        if (!res.ok) {
+          throw new Error(`Feed ${id} failed (${res.status})`);
+        }
         const json = (await res.json()) as FieldFeed;
-        return { id, items: json.items, brief: json.brief };
+        return {
+          id,
+          items: Array.isArray(json.items) ? json.items.map(withPublishedMs) : [],
+          brief: json.brief,
+        };
       })
     )
       .then((results) => {
+        if (cancelled) return;
+        setError(null);
         setFeeds((prev) => {
           const next = { ...prev };
           for (const r of results) next[r.id] = r.items;
@@ -198,11 +409,19 @@ export function App() {
           return next;
         });
       })
-      .catch(() => {
+      .catch((err) => {
+        if (cancelled || err?.name === 'AbortError') return;
         setError('Some feeds could not be loaded.');
       })
-      .finally(() => setLoading(false));
-  }, [meta, selectedFields, activeFilterField, feeds]);
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
+  }, [meta, selectedFields, feeds, retryToken]);
 
   const fieldMap = useMemo(() => {
     const map = new Map<string, string>();
@@ -217,68 +436,56 @@ export function App() {
   const sourceHealth = useMemo(() => {
     const all = meta?.fields.flatMap((f) => f.sources) ?? [];
     return {
-      ok: all.filter((s) => s.ok).length,
+      ok: all.filter((s) => s.ok && (s.count ?? 0) > 0).length,
       total: all.length,
     };
   }, [meta]);
 
   const { cutoff, isStaleSnapshot } = useMemo(() => {
-    const windowMs = (meta?.windowHours ?? 24) * 3600 * 1000;
-    const nowMs = Date.now();
+    const windowMs = windowHours * 3600 * 1000;
+    const baseWindowMs = (meta?.windowHours ?? 24) * 3600 * 1000;
     const updatedAtMs = meta?.updatedAt ? Date.parse(meta.updatedAt) : NaN;
-    const stale = Number.isFinite(updatedAtMs) && nowMs - updatedAtMs >= windowMs;
+    const stale = Number.isFinite(updatedAtMs) && nowMs - updatedAtMs >= baseWindowMs;
     const anchorMs = stale ? updatedAtMs : nowMs;
     return {
       cutoff: anchorMs - windowMs,
       isStaleSnapshot: stale,
     };
-  }, [meta?.updatedAt, meta?.windowHours]);
+  }, [meta, windowHours, nowMs]);
 
   const fieldsWithStories = useMemo(() => {
     const set = new Set<string>();
     for (const fieldId of selectedFields) {
       const list = feeds[fieldId] ?? [];
-      if (list.some((item) => Date.parse(item.publishedAt) >= cutoff)) {
+      if (list.some((item) => (item.publishedMs ?? Date.parse(item.publishedAt)) >= cutoff)) {
         set.add(fieldId);
       }
     }
     return set;
   }, [selectedFields, feeds, cutoff]);
 
-  const articles = useMemo(() => {
-    if (savedOnly) {
-      let savedList = [...savedArticles];
-      const q = search.trim().toLowerCase();
-      if (q) {
-        savedList = savedList.filter(
-          (a) =>
-            a.title.toLowerCase().includes(q) ||
-            a.source.toLowerCase().includes(q) ||
-            a.summary.toLowerCase().includes(q)
-        );
-      }
-      return savedList;
-    }
-
+  // Pre-filter base pool (before unread/high/mute/search) for accurate empty-state diagnosis
+  const baseArticles = useMemo(() => {
     const deduped = new Map<string, Article>();
-
     const includeCustom =
+      customFeeds.length > 0 &&
       customArticles.length > 0 &&
-      (activeFilterField === 'all' || activeFilterField === 'custom');
+      (effectiveFilterField === 'all' || effectiveFilterField === 'custom');
 
     const targets =
-      activeFilterField === 'custom'
+      effectiveFilterField === 'custom'
         ? []
-        : activeFilterField === 'all'
+        : effectiveFilterField === 'all'
           ? selectedFields
-          : [activeFilterField];
+          : [effectiveFilterField];
 
     for (const fieldId of targets) {
       for (const item of feeds[fieldId] ?? []) {
-        if (Date.parse(item.publishedAt) < cutoff) continue;
+        const ms = item.publishedMs ?? Date.parse(item.publishedAt);
+        if (ms < cutoff) continue;
         const existing = deduped.get(item.url);
         if (!existing) {
-          deduped.set(item.url, { ...item, fields: [fieldId] });
+          deduped.set(item.url, { ...item, publishedMs: ms, fields: [fieldId] });
         } else {
           const mergedFields = existing.fields.includes(fieldId)
             ? existing.fields
@@ -296,14 +503,33 @@ export function App() {
 
     if (includeCustom) {
       for (const item of customArticles) {
-        if (Date.parse(item.publishedAt) < cutoff) continue;
+        const ms = item.publishedMs ?? Date.parse(item.publishedAt);
+        if (ms < cutoff) continue;
         if (!deduped.has(item.url)) {
-          deduped.set(item.url, { ...item, fields: ['custom'] });
+          deduped.set(item.url, { ...item, publishedMs: ms, fields: ['custom'] });
         }
       }
     }
 
-    let list = [...deduped.values()];
+    return [...deduped.values()];
+  }, [feeds, customFeeds.length, customArticles, selectedFields, effectiveFilterField, cutoff]);
+
+  const articles = useMemo(() => {
+    if (savedOnly) {
+      let savedList = [...savedArticles];
+      const q = search.trim().toLowerCase();
+      if (q) {
+        savedList = savedList.filter(
+          (a) =>
+            a.title.toLowerCase().includes(q) ||
+            a.source.toLowerCase().includes(q) ||
+            a.summary.toLowerCase().includes(q)
+        );
+      }
+      return savedList;
+    }
+
+    let list = [...baseArticles];
     if (mutedSources.length > 0) {
       const mutedSet = new Set(mutedSources.map((s) => s.toLowerCase()));
       list = list.filter((a) => !mutedSet.has(a.source.toLowerCase()));
@@ -338,31 +564,24 @@ export function App() {
         (a, b) =>
           rank(b.priority) - rank(a.priority) ||
           (b.priorityScore ?? 0) - (a.priorityScore ?? 0) ||
-          Date.parse(b.publishedAt) - Date.parse(a.publishedAt)
+          (b.publishedMs ?? 0) - (a.publishedMs ?? 0)
       );
     } else if (sort === 'top') {
-      list.sort((a, b) => b.score - a.score || Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+      list.sort((a, b) => b.score - a.score || (b.publishedMs ?? 0) - (a.publishedMs ?? 0));
     } else {
-      list.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
+      list.sort((a, b) => (b.publishedMs ?? 0) - (a.publishedMs ?? 0));
     }
 
     return list;
-  }, [
-    savedOnly,
-    savedArticles,
-    feeds,
-    customArticles,
-    selectedFields,
-    activeFilterField,
-    search,
-    sort,
-    highOnly,
-    unreadOnly,
-    readSet,
-    mutedSources,
-    mutedKeywords,
-    cutoff,
-  ]);
+  }, [savedOnly, savedArticles, baseArticles, search, sort, highOnly, unreadOnly, readSet, mutedSources, mutedKeywords]);
+
+  // Trim stale DOM refs when list shrinks; clamp focusedIndex on read
+  useEffect(() => {
+    itemRefs.current.length = articles.length;
+  }, [articles.length]);
+
+  const effectiveFocusedIndex =
+    articles.length === 0 ? -1 : focusedIndex >= articles.length ? articles.length - 1 : focusedIndex;
 
   const unreadCount = useMemo(
     () => articles.filter((a) => !readSet.has(a.id)).length,
@@ -371,32 +590,52 @@ export function App() {
 
   const muteCount = mutedSources.length + mutedKeywords.length;
 
+  // Keep ArticleModal navigation list stable even when Unread mode marks the opened article read
+  const modalList = useMemo(() => {
+    if (!openArticle) return articles;
+    if (articles.some((a) => a.id === openArticle.id)) return articles;
+    return [openArticle, ...articles];
+  }, [articles, openArticle]);
+
   const openIndex = useMemo(
-    () => (openArticleId ? articles.findIndex((a) => a.id === openArticleId) : -1),
-    [openArticleId, articles]
-  );
-  const openArticle = openIndex >= 0 ? articles[openIndex] : null;
-
-  const markRead = useCallback(
-    (id: string) => {
-      setReadIds((prev) => {
-        if (prev.includes(id)) return prev;
-        const next = [...prev.slice(-499), id];
-        saveJsonStorage(STORAGE_READ, next);
-        return next;
-      });
-    },
-    []
+    () => (openArticle ? modalList.findIndex((a) => a.id === openArticle.id) : -1),
+    [openArticle, modalList]
   );
 
-  const toggleSave = useCallback((article: Article) => {
-    setSavedArticles((prev) => {
-      const exists = prev.some((a) => a.id === article.id);
-      const next = exists ? prev.filter((a) => a.id !== article.id) : [article, ...prev];
-      saveJsonStorage(STORAGE_SAVED, next);
+  const markRead = useCallback((id: string) => {
+    setReadIds((prev) => {
+      if (prev.includes(id)) return prev;
+      const next = [...prev.slice(-499), id];
+      saveJsonStorage(STORAGE_READ, next);
       return next;
     });
   }, []);
+
+  const handleOpenArticle = useCallback(
+    (item: Article, idx: number) => {
+      setFocusedIndex(idx);
+      setOpenArticle(item);
+      markRead(item.id);
+    },
+    [markRead]
+  );
+
+  const toggleSave = useCallback(
+    (article: Article) => {
+      setSavedArticles((prev) => {
+        const exists = prev.some((a) => a.id === article.id);
+        const next = exists
+          ? prev.filter((a) => a.id !== article.id)
+          : [compactSavedArticle(article), ...prev].slice(0, MAX_SAVED_ARTICLES);
+        const ok = saveJsonStorage(STORAGE_SAVED, next);
+        if (!ok) {
+          showToast('Storage full — could not save bookmark.');
+        }
+        return next;
+      });
+    },
+    [showToast]
+  );
 
   const markAllRead = useCallback(() => {
     if (articles.length === 0) return;
@@ -409,23 +648,48 @@ export function App() {
     });
   }, [articles]);
 
-  const muteSource = useCallback((source: string) => {
-    setMutedSources((prev) =>
-      prev.some((s) => s.toLowerCase() === source.toLowerCase()) ? prev : [...prev, source]
-    );
-  }, []);
+  const muteSource = useCallback(
+    (source: string) => {
+      setMutedSources((prev) =>
+        prev.some((s) => s.toLowerCase() === source.toLowerCase()) ? prev : [...prev, source]
+      );
+      showToast(`Muted ${source}`, 'Undo', () => {
+        setMutedSources((prev) => prev.filter((s) => s.toLowerCase() !== source.toLowerCase()));
+        setToast(null);
+      });
+    },
+    [showToast]
+  );
 
   const exportOpml = () => {
     const esc = (s: string) =>
       s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const origin = window.location.origin;
+
     const fieldOutlines = selectedFields.map((id) => {
-      const label = fieldMap.get(id) ?? id;
-      const htmlUrl = `${window.location.origin}/?fields=${encodeURIComponent(id)}`;
-      return `      <outline text="${esc(label)}" title="${esc(label)}" type="link" htmlUrl="${esc(htmlUrl)}" />`;
+      const metaField = meta?.fields.find((f) => f.id === id);
+      const label = metaField?.label ?? fieldMap.get(id) ?? id;
+      const xmlUrl = `${origin}${metaField?.feedUrl ?? `/data/feeds/${encodeURIComponent(id)}.xml`}`;
+      const htmlUrl = `${origin}/?fields=${encodeURIComponent(id)}`;
+      return `      <outline text="${esc(label)}" title="${esc(label)}" type="rss" xmlUrl="${esc(xmlUrl)}" htmlUrl="${esc(htmlUrl)}" />`;
     });
+
+    const sourceOutlines: string[] = [];
+    for (const id of selectedFields) {
+      const metaField = meta?.fields.find((f) => f.id === id);
+      for (const src of metaField?.sources ?? []) {
+        if (src.url && toSafeExternalUrl(src.url)) {
+          sourceOutlines.push(
+            `      <outline text="${esc(src.name)}" title="${esc(src.name)}" type="rss" xmlUrl="${esc(src.url)}" />`
+          );
+        }
+      }
+    }
+
     const customOutlines = customFeeds.map(
       (u) => `      <outline text="${esc(u)}" title="${esc(u)}" type="rss" xmlUrl="${esc(u)}" />`
     );
+
     const opml = [
       '<?xml version="1.0" encoding="UTF-8"?>',
       '<opml version="2.0">',
@@ -433,9 +697,16 @@ export function App() {
       `    <title>DayBrief Subscriptions (${new Date().toISOString().slice(0, 10)})</title>`,
       '  </head>',
       '  <body>',
-      '    <outline text="DayBrief Fields" title="DayBrief Fields">',
+      '    <outline text="DayBrief Curated Feeds" title="DayBrief Curated Feeds">',
       ...fieldOutlines,
       '    </outline>',
+      ...(sourceOutlines.length > 0
+        ? [
+            '    <outline text="Underlying RSS Sources" title="Underlying RSS Sources">',
+            ...sourceOutlines,
+            '    </outline>',
+          ]
+        : []),
       ...(customOutlines.length > 0
         ? [
             '    <outline text="Custom RSS Feeds" title="Custom RSS Feeds">',
@@ -446,22 +717,26 @@ export function App() {
       '  </body>',
       '</opml>',
     ].join('\n');
+
     const blob = new Blob([opml], { type: 'text/x-opml+xml;charset=utf-8' });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
     link.download = 'daybrief-feeds.opml';
     link.click();
-    URL.revokeObjectURL(url);
+    deferRevokeObjectUrl(url);
   };
 
   const exportSavedMarkdown = () => {
     const lines = [
       `# DayBrief Saved Stories (${new Date().toLocaleDateString()})`,
       '',
-      ...savedArticles.map(
-        (a) => `- [${a.title}](${a.url}) — *${a.source}* (${(a.priority ?? 'normal').toUpperCase()})`
-      ),
+      ...savedArticles.map((a) => {
+        const title = escapeMarkdownText(a.title);
+        const safeUrl = escapeMarkdownUrl(toSafeExternalUrl(a.url) ?? '#');
+        const source = escapeMarkdownText(a.source);
+        return `- [${title}](${safeUrl}) — *${source}* (${(a.priority ?? 'normal').toUpperCase()})`;
+      }),
     ];
     const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
     const url = URL.createObjectURL(blob);
@@ -469,12 +744,80 @@ export function App() {
     link.href = url;
     link.download = 'daybrief-saved.md';
     link.click();
-    URL.revokeObjectURL(url);
+    deferRevokeObjectUrl(url);
   };
 
+  const exportBackup = () => {
+    const payload = {
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      fields: selectedFields,
+      customFeeds,
+      mutedSources,
+      mutedKeywords,
+      savedArticles,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `daybrief-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    link.click();
+    deferRevokeObjectUrl(url);
+    showToast('Backup exported.');
+  };
+
+  const importBackup = async (file: File): Promise<{ ok: boolean; message: string }> => {
+    try {
+      const parsed = JSON.parse(await file.text()) as Record<string, unknown>;
+      if (!parsed || typeof parsed !== 'object') {
+        return { ok: false, message: 'Invalid backup file format.' };
+      }
+      if (Array.isArray(parsed.customFeeds)) {
+        const urls = parsed.customFeeds.filter(
+          (u): u is string => typeof u === 'string' && toSafeExternalUrl(u) !== null
+        );
+        setCustomFeeds([...new Set(urls)]);
+      }
+      if (Array.isArray(parsed.mutedSources)) {
+        setMutedSources(parsed.mutedSources.filter((s): s is string => typeof s === 'string'));
+      }
+      if (Array.isArray(parsed.mutedKeywords)) {
+        setMutedKeywords(parsed.mutedKeywords.filter((s): s is string => typeof s === 'string'));
+      }
+      if (Array.isArray(parsed.fields) && meta) {
+        const valid = new Set(meta.fields.map((f) => f.id));
+        const nextFields = parsed.fields.filter((id): id is string => typeof id === 'string' && valid.has(id));
+        if (nextFields.length > 0) setSelectedFields(nextFields);
+      }
+      if (Array.isArray(parsed.savedArticles)) {
+        const validSaved = parsed.savedArticles
+          .filter(
+            (a): a is Article =>
+              Boolean(a) &&
+              typeof a === 'object' &&
+              typeof (a as Article).id === 'string' &&
+              typeof (a as Article).title === 'string' &&
+              typeof (a as Article).url === 'string' &&
+              toSafeExternalUrl((a as Article).url) !== null
+          )
+          .slice(0, MAX_SAVED_ARTICLES)
+          .map((a) => compactSavedArticle({ ...a, fields: Array.isArray(a.fields) ? a.fields : [] }));
+        setSavedArticles(validSaved);
+        saveJsonStorage(STORAGE_SAVED, validSaved);
+      }
+      return { ok: true, message: 'Backup restored successfully.' };
+    } catch {
+      return { ok: false, message: 'Could not parse backup JSON file.' };
+    }
+  };
+
+  // Global keyboard shortcuts (ignoring Cmd/Ctrl/Alt combos)
   useEffect(() => {
     if (openArticle || pickerOpen || healthOpen || shortcutsOpen || muteOpen) return;
     const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') {
         if (e.key === 'Escape') (e.target as HTMLElement).blur();
@@ -513,22 +856,31 @@ export function App() {
           itemRefs.current[next]?.scrollIntoView({ block: 'nearest' });
           return next;
         });
-      } else if (e.key === 'Enter' && focusedIndex >= 0 && articles[focusedIndex]) {
+      } else if (e.key === 'Enter' && effectiveFocusedIndex >= 0 && articles[effectiveFocusedIndex]) {
         e.preventDefault();
-        const item = articles[focusedIndex];
-        markRead(item.id);
-        setOpenArticleId(item.id);
-      } else if (e.key.toLowerCase() === 'm' && focusedIndex >= 0 && articles[focusedIndex]) {
-        markRead(articles[focusedIndex].id);
-      } else if (e.key.toLowerCase() === 's' && focusedIndex >= 0 && articles[focusedIndex]) {
-        toggleSave(articles[focusedIndex]);
+        handleOpenArticle(articles[effectiveFocusedIndex], effectiveFocusedIndex);
+      } else if (e.key.toLowerCase() === 'm' && effectiveFocusedIndex >= 0 && articles[effectiveFocusedIndex]) {
+        markRead(articles[effectiveFocusedIndex].id);
+      } else if (e.key.toLowerCase() === 's' && effectiveFocusedIndex >= 0 && articles[effectiveFocusedIndex]) {
+        toggleSave(articles[effectiveFocusedIndex]);
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [articles, focusedIndex, openArticle, pickerOpen, healthOpen, shortcutsOpen, muteOpen, markRead, toggleSave]);
+  }, [
+    articles,
+    effectiveFocusedIndex,
+    openArticle,
+    pickerOpen,
+    healthOpen,
+    shortcutsOpen,
+    muteOpen,
+    markRead,
+    toggleSave,
+    handleOpenArticle,
+  ]);
 
-  const copyLink = async (id: string, url: string) => {
+  const copyLink = useCallback(async (id: string, url: string) => {
     try {
       await navigator.clipboard.writeText(url);
       setCopiedId(id);
@@ -536,7 +888,7 @@ export function App() {
     } catch {
       // clipboard unavailable
     }
-  };
+  }, []);
 
   const copyShareView = async () => {
     try {
@@ -553,6 +905,14 @@ export function App() {
     setSelectedFields((prev) => prev.filter((f) => f !== id));
   };
 
+  const resetFilters = useCallback(() => {
+    setSearch('');
+    setHighOnly(false);
+    setUnreadOnly(false);
+    setActiveFilterField('all');
+    setWindowHours((curr) => (curr < 48 ? 24 : curr));
+  }, []);
+
   const briefOptions = useMemo<BriefOption[]>(() => {
     if (savedOnly) return [];
     const isFreshBrief = (id: string, b?: FieldBrief): b is FieldBrief => {
@@ -561,10 +921,10 @@ export function App() {
       return Number.isFinite(genMs) && genMs >= cutoff;
     };
 
-    if (activeFilterField !== 'all' && activeFilterField !== 'custom') {
-      const b = briefs[activeFilterField];
-      return isFreshBrief(activeFilterField, b)
-        ? [{ id: activeFilterField, label: fieldMap.get(activeFilterField) ?? activeFilterField, brief: b }]
+    if (effectiveFilterField !== 'all' && effectiveFilterField !== 'custom') {
+      const b = briefs[effectiveFilterField];
+      return isFreshBrief(effectiveFilterField, b)
+        ? [{ id: effectiveFilterField, label: fieldMap.get(effectiveFilterField) ?? effectiveFilterField, brief: b }]
         : [];
     }
     const list: BriefOption[] = [];
@@ -575,55 +935,122 @@ export function App() {
       }
     }
     return list;
-  }, [savedOnly, activeFilterField, selectedFields, briefs, fieldMap, fieldsWithStories, cutoff]);
+  }, [savedOnly, effectiveFilterField, selectedFields, briefs, fieldMap, fieldsWithStories, cutoff]);
 
   const activeSponsor = useMemo(() => {
     if (savedOnly) return null;
-    return sponsors.find((s) => {
-      if (!s.active) return false;
-      if (!s.fields || s.fields.length === 0) return true;
-      if (activeFilterField !== 'all' && activeFilterField !== 'custom') {
-        return s.fields.includes(activeFilterField);
+    return (
+      sponsors.find((s) => {
+        if (!s.active) return false;
+        if (!s.fields || s.fields.length === 0) return true;
+        if (effectiveFilterField !== 'all' && effectiveFilterField !== 'custom') {
+          return s.fields.includes(effectiveFilterField);
+        }
+        return s.fields.some((f) => selectedFields.includes(f));
+      }) ?? null
+    );
+  }, [savedOnly, sponsors, effectiveFilterField, selectedFields]);
+
+  const emptyState = useMemo(() => {
+    if (savedOnly) {
+      if (savedArticles.length > 0 && search.trim()) {
+        return {
+          message: `No saved stories matching "${search.trim()}".`,
+          action: 'Clear search',
+          onAction: () => setSearch(''),
+        };
       }
-      return s.fields.some((f) => selectedFields.includes(f));
-    }) ?? null;
-  }, [savedOnly, sponsors, activeFilterField, selectedFields]);
+      return {
+        message: 'No saved stories yet.',
+        action: 'Back to feed',
+        onAction: () => setSavedOnly(false),
+      };
+    }
+    if (baseArticles.length > 0) {
+      if (search.trim()) {
+        return {
+          message: `No stories matching "${search.trim()}".`,
+          action: 'Reset filters',
+          onAction: resetFilters,
+        };
+      }
+      if (unreadOnly && baseArticles.every((a) => readSet.has(a.id))) {
+        return {
+          message: 'All caught up! No unread stories left.',
+          action: 'Show all stories',
+          onAction: () => setUnreadOnly(false),
+        };
+      }
+      if (highOnly || unreadOnly || muteCount > 0) {
+        return {
+          message: 'All stories are hidden by your active filters or mute rules.',
+          action: 'Reset filters',
+          onAction: resetFilters,
+        };
+      }
+    }
+    return {
+      message: `No stories found in the last ${windowHours} hours.`,
+      action: 'Adjust fields',
+      onAction: () => {
+        resetFilters();
+        setPickerOpen(true);
+      },
+    };
+  }, [savedOnly, savedArticles.length, search, baseArticles, unreadOnly, readSet, highOnly, muteCount, windowHours, resetFilters]);
 
   return (
     <div className="min-h-screen bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100">
       <header className="sticky top-0 z-30 border-b border-stone-200/80 bg-stone-50/90 backdrop-blur-md dark:border-stone-800/80 dark:bg-stone-950/90">
-        <div className="mx-auto flex max-w-4xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-          <div className="flex items-baseline gap-2.5">
-            <a href="/" className="font-display text-3xl leading-none tracking-tight">
-              DayBrief
-            </a>
-            <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-amber-800 dark:bg-amber-950 dark:text-amber-300">
-              {meta?.windowHours ?? 24}H
-            </span>
+        <div className="mx-auto flex max-w-4xl items-center justify-between gap-2 px-4 py-3 sm:gap-3 sm:px-6">
+          <div className="flex items-baseline gap-2">
+            <h1 className="font-display text-3xl leading-none tracking-tight">
+              <a
+                href="/"
+                className="rounded focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none"
+              >
+                DayBrief
+              </a>
+            </h1>
+            <select
+              aria-label="Time window"
+              value={windowHours}
+              onChange={(e) => setWindowHours(Number(e.target.value) as WindowHoursOption)}
+              className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-semibold tracking-wide text-amber-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:bg-amber-950 dark:text-amber-300"
+            >
+              {WINDOW_OPTIONS.map((w) => (
+                <option key={w} value={w}>
+                  {w}H
+                </option>
+              ))}
+            </select>
             {meta?.updatedAt && (
-              <span className="hidden text-xs text-stone-400 sm:inline dark:text-stone-500">
-                Updated {formatRelativeTime(meta.updatedAt)}
+              <span className="hidden text-xs text-stone-500 sm:inline dark:text-stone-400">
+                Updated {formatRelativeTime(meta.updatedAt, nowMs)}
               </span>
             )}
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
             <div className="relative hidden sm:block">
-              <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-stone-400" />
+              <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-stone-500 dark:text-stone-400" />
               <input
                 ref={searchInputRef}
                 type="search"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Filter… (/)"
-                className="w-36 rounded-lg border border-stone-200 bg-white py-1.5 pr-2.5 pl-8 text-xs transition outline-none focus:w-48 focus:border-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:focus:border-stone-600"
+                aria-label="Filter stories"
+                className="w-36 rounded-lg border border-stone-200 bg-white py-1.5 pr-2.5 pl-8 text-xs transition focus:w-48 focus-visible:border-stone-400 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:focus-visible:border-stone-600"
               />
             </div>
 
             <button
               type="button"
               onClick={() => setSavedOnly((v) => !v)}
-              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition ${
+              aria-pressed={savedOnly}
+              aria-label={`Saved stories (${savedArticles.length})`}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                 savedOnly
                   ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
                   : 'border-stone-200 bg-white text-stone-700 hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800'
@@ -633,41 +1060,47 @@ export function App() {
               <Bookmark className={`h-3.5 w-3.5 ${savedOnly ? 'fill-current' : ''}`} />
               <span className="hidden sm:inline">Saved</span>
               {savedArticles.length > 0 && (
-                <span className="tabular-nums opacity-70">{savedArticles.length}</span>
+                <span className="tabular-nums opacity-80">{savedArticles.length}</span>
               )}
             </button>
 
             <button
               type="button"
               onClick={copyShareView}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
-              title="Copy shareable link for your selected fields"
+              aria-label={copiedShare ? 'Share link copied' : 'Copy shareable link'}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:bg-stone-800"
+              title="Copy shareable link for your selected view"
             >
-              {copiedShare ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Link2 className="h-3.5 w-3.5" />}
+              {copiedShare ? (
+                <Check className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+              ) : (
+                <Link2 className="h-3.5 w-3.5" />
+              )}
               <span className="hidden sm:inline">{copiedShare ? 'Copied' : 'Share'}</span>
             </button>
 
             <button
               type="button"
               onClick={() => setDark((d) => !d)}
-              className="rounded-lg border border-stone-200 bg-white p-1.5 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
-              aria-label="Toggle theme"
+              className="rounded-lg border border-stone-200 bg-white p-1.5 text-stone-600 transition hover:bg-stone-100 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+              aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
             >
               {dark ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
             </button>
           </div>
         </div>
 
-        <div className="mx-auto flex max-w-4xl items-center justify-between gap-3 border-t border-stone-200/60 px-4 py-2 sm:px-6 dark:border-stone-800/60">
-          <div className="no-scrollbar flex flex-1 items-center gap-1.5 overflow-x-auto">
+        {/* Responsive secondary bar: stacks cleanly on < sm so field pills never collapse to 0px */}
+        <div className="mx-auto flex max-w-4xl flex-col gap-2 border-t border-stone-200/60 px-4 py-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3 sm:px-6 dark:border-stone-800/60">
+          <div className="no-scrollbar flex min-w-0 items-center gap-1.5 overflow-x-auto sm:flex-1">
             {savedOnly ? (
-              <div className="flex items-center gap-2 text-xs text-stone-600 dark:text-stone-300">
+              <div className="flex items-center gap-2 text-xs text-stone-700 dark:text-stone-300">
                 <span className="font-semibold">Saved stories</span>
                 {savedArticles.length > 0 && (
                   <button
                     type="button"
                     onClick={exportSavedMarkdown}
-                    className="inline-flex items-center gap-1 rounded-md border border-stone-200 bg-white px-2 py-0.5 text-xs font-medium text-stone-600 transition hover:bg-stone-100 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300"
+                    className="inline-flex items-center gap-1 rounded-md border border-stone-200 bg-white px-2 py-0.5 text-xs font-medium text-stone-700 transition hover:bg-stone-100 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300"
                   >
                     <Download className="h-3 w-3" />
                     Export .md
@@ -678,31 +1111,33 @@ export function App() {
               <>
                 <button
                   type="button"
+                  aria-pressed={effectiveFilterField === 'all'}
                   onClick={() => setActiveFilterField('all')}
-                  className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition ${
-                    activeFilterField === 'all'
+                  className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
+                    effectiveFilterField === 'all'
                       ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                      : 'text-stone-600 hover:bg-stone-200/70 dark:text-stone-400 dark:hover:bg-stone-800'
+                      : 'text-stone-700 hover:bg-stone-200/70 dark:text-stone-300 dark:hover:bg-stone-800'
                   }`}
                 >
                   All
                 </button>
 
                 {selectedFields.map((id) => {
-                  const active = activeFilterField === id;
+                  const active = effectiveFilterField === id;
                   return (
                     <div
                       key={id}
                       className={`group flex shrink-0 items-center rounded-full text-xs font-medium transition ${
                         active
                           ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                          : 'bg-stone-200/60 text-stone-700 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-300 dark:hover:bg-stone-800'
+                          : 'bg-stone-200/70 text-stone-800 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-200 dark:hover:bg-stone-800'
                       }`}
                     >
                       <button
                         type="button"
+                        aria-pressed={active}
                         onClick={() => setActiveFilterField(active ? 'all' : id)}
-                        className="py-1 pr-2 pl-3"
+                        className="rounded-l-full py-1 pr-2 pl-3 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none"
                       >
                         {fieldMap.get(id) ?? id}
                       </button>
@@ -710,7 +1145,7 @@ export function App() {
                         <button
                           type="button"
                           onClick={() => removeSelectedField(id)}
-                          className={`pr-2 opacity-50 transition hover:opacity-100 ${
+                          className={`rounded-r-full pr-2 opacity-70 transition hover:opacity-100 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                             active ? 'text-white dark:text-stone-900' : ''
                           }`}
                           aria-label={`Remove ${fieldMap.get(id) ?? id}`}
@@ -725,11 +1160,12 @@ export function App() {
                 {customFeeds.length > 0 && (
                   <button
                     type="button"
-                    onClick={() => setActiveFilterField(activeFilterField === 'custom' ? 'all' : 'custom')}
-                    className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition ${
-                      activeFilterField === 'custom'
+                    aria-pressed={effectiveFilterField === 'custom'}
+                    onClick={() => setActiveFilterField(effectiveFilterField === 'custom' ? 'all' : 'custom')}
+                    className={`shrink-0 rounded-full px-3 py-1 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
+                      effectiveFilterField === 'custom'
                         ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                        : 'bg-stone-200/60 text-stone-700 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-300 dark:hover:bg-stone-800'
+                        : 'bg-stone-200/70 text-stone-800 hover:bg-stone-200 dark:bg-stone-800/80 dark:text-stone-200 dark:hover:bg-stone-800'
                     }`}
                   >
                     Custom
@@ -739,7 +1175,7 @@ export function App() {
                 <button
                   type="button"
                   onClick={() => setPickerOpen(true)}
-                  className="inline-flex shrink-0 items-center gap-1 rounded-full border border-dashed border-stone-300 px-2.5 py-1 text-xs font-medium text-stone-600 transition hover:border-stone-500 hover:text-stone-900 dark:border-stone-700 dark:text-stone-400 dark:hover:border-stone-500 dark:hover:text-stone-100"
+                  className="inline-flex shrink-0 items-center gap-1 rounded-full border border-dashed border-stone-400 px-2.5 py-1 text-xs font-medium text-stone-700 transition hover:border-stone-600 hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-600 dark:text-stone-300 dark:hover:border-stone-400 dark:hover:text-stone-100"
                 >
                   <Plus className="h-3 w-3" />
                   Fields
@@ -749,14 +1185,15 @@ export function App() {
           </div>
 
           {!savedOnly && (
-            <div className="flex shrink-0 items-center gap-1.5">
+            <div className="no-scrollbar flex shrink-0 items-center gap-1.5 overflow-x-auto">
               <button
                 type="button"
+                aria-pressed={unreadOnly}
                 onClick={() => setUnreadOnly((v) => !v)}
-                className={`rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                className={`shrink-0 rounded-lg border px-2 py-1 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                   unreadOnly
                     ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
-                    : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                    : 'border-stone-200 bg-white text-stone-700 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:text-stone-100'
                 }`}
                 title="Show only unread stories (u)"
               >
@@ -767,7 +1204,8 @@ export function App() {
                 <button
                   type="button"
                   onClick={markAllRead}
-                  className="hidden items-center gap-1 rounded-lg border border-stone-200 bg-white px-2 py-1 text-xs font-medium text-stone-500 transition hover:text-stone-900 sm:inline-flex dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100"
+                  aria-label="Mark all visible stories as read"
+                  className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-stone-200 bg-white px-2 py-1 text-xs font-medium text-stone-700 transition hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:text-stone-100"
                   title="Mark all visible stories as read"
                 >
                   <CheckCheck className="h-3.5 w-3.5" />
@@ -777,10 +1215,11 @@ export function App() {
               <button
                 type="button"
                 onClick={() => setMuteOpen(true)}
-                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                aria-label={`Muted sources and keywords (${muteCount})`}
+                className={`inline-flex shrink-0 items-center gap-1 rounded-lg border px-2 py-1 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                   muteCount > 0
                     ? 'border-stone-400 bg-stone-200/70 text-stone-900 dark:border-stone-600 dark:bg-stone-800 dark:text-stone-100'
-                    : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                    : 'border-stone-200 bg-white text-stone-700 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:text-stone-100'
                 }`}
                 title="Muted sources and keywords"
               >
@@ -790,27 +1229,33 @@ export function App() {
 
               <button
                 type="button"
+                aria-pressed={highOnly}
                 onClick={() => setHighOnly((v) => !v)}
-                className={`rounded-lg border px-2 py-1 text-xs font-medium transition ${
+                className={`shrink-0 rounded-lg border px-2 py-1 text-xs font-medium transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                   highOnly
                     ? 'border-amber-300 bg-amber-100 text-amber-900 dark:border-amber-800 dark:bg-amber-950 dark:text-amber-300'
-                    : 'border-stone-200 bg-white text-stone-500 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                    : 'border-stone-200 bg-white text-stone-700 hover:text-stone-900 dark:border-stone-800 dark:bg-stone-900 dark:text-stone-300 dark:hover:text-stone-100'
                 }`}
                 title="Show only Critical and High priority stories"
               >
                 High+
               </button>
 
-              <div className="flex items-center rounded-lg border border-stone-200 bg-white p-0.5 text-xs dark:border-stone-800 dark:bg-stone-900">
+              <div
+                role="group"
+                aria-label="Sort order"
+                className="flex shrink-0 items-center rounded-lg border border-stone-200 bg-white p-0.5 text-xs dark:border-stone-800 dark:bg-stone-900"
+              >
                 {(['latest', 'top', 'priority'] as SortMode[]).map((mode) => (
                   <button
                     key={mode}
                     type="button"
+                    aria-pressed={sort === mode}
                     onClick={() => setSort(mode)}
-                    className={`rounded-md px-2 py-1 font-medium capitalize transition ${
+                    className={`rounded-md px-2 py-1 font-medium capitalize transition focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none ${
                       sort === mode
                         ? 'bg-stone-900 text-white dark:bg-stone-100 dark:text-stone-900'
-                        : 'text-stone-500 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
+                        : 'text-stone-600 hover:text-stone-900 dark:text-stone-300 dark:hover:text-stone-100'
                     }`}
                   >
                     {mode}
@@ -824,38 +1269,53 @@ export function App() {
 
       <main className="mx-auto max-w-4xl px-4 py-4 sm:px-6">
         <div className="relative mb-3 sm:hidden">
-          <Search className="pointer-events-none absolute top-1/2 left-3 h-3.5 w-3.5 -translate-y-1/2 text-stone-400" />
+          <Search className="pointer-events-none absolute top-1/2 left-3 h-3.5 w-3.5 -translate-y-1/2 text-stone-500 dark:text-stone-400" />
           <input
             type="search"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Filter stories…"
-            className="w-full rounded-lg border border-stone-200 bg-white py-2 pr-3 pl-9 text-sm outline-none focus:border-stone-400 dark:border-stone-800 dark:bg-stone-900 dark:focus:border-stone-600"
+            aria-label="Filter stories"
+            className="w-full rounded-lg border border-stone-200 bg-white py-2 pr-3 pl-9 text-sm focus-visible:border-stone-400 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:border-stone-800 dark:bg-stone-900 dark:focus-visible:border-stone-600"
           />
         </div>
 
         {error && (
-          <div className="mb-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700 dark:border-red-900/50 dark:bg-red-950/40 dark:text-red-300">
-            {error}
+          <div
+            role="alert"
+            className="mb-4 flex items-center justify-between gap-3 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800 dark:border-red-900/50 dark:bg-red-950/40 dark:text-red-300"
+          >
+            <span>{error}</span>
+            <button
+              type="button"
+              onClick={() => {
+                setError(null);
+                setRetryToken((t) => t + 1);
+              }}
+              className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-red-300 bg-white px-2.5 py-1 text-xs font-medium text-red-800 transition hover:bg-red-100 focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:outline-none dark:border-red-800 dark:bg-red-950 dark:text-red-200"
+            >
+              <RefreshCw className="h-3 w-3" />
+              Retry
+            </button>
           </div>
         )}
 
         {isStaleSnapshot && meta?.updatedAt && !savedOnly && !loading && (
-          <div className="mb-4 flex items-center gap-2 rounded-xl border border-amber-200/90 bg-amber-50/80 px-3.5 py-2.5 text-xs text-amber-900 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
-            <Clock className="h-3.5 w-3.5 shrink-0 text-amber-600 dark:text-amber-400" />
+          <div className="mb-4 flex items-center gap-2 rounded-xl border border-amber-200/90 bg-amber-50/80 px-3.5 py-2.5 text-xs text-amber-950 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-200">
+            <Clock className="h-3.5 w-3.5 shrink-0 text-amber-700 dark:text-amber-400" />
             <span>
-              Feed updates are delayed (last updated {formatRelativeTime(meta.updatedAt)}). Showing the latest
-              available {meta.windowHours}h snapshot.
+              Feed updates are delayed (last updated {formatRelativeTime(meta.updatedAt, nowMs)}). Showing the latest
+              available {windowHours}h snapshot.
             </span>
           </div>
         )}
 
         {briefOptions.length > 0 && !loading && (
-          <BriefCard options={briefOptions} isStale={isStaleSnapshot} />
+          <BriefCard options={briefOptions} isStale={isStaleSnapshot} nowMs={nowMs} />
         )}
 
         {loading && !savedOnly ? (
-          <div className="divide-y divide-stone-200/70 dark:divide-stone-800/70">
+          <div className="divide-y divide-stone-200/70 dark:divide-stone-800/70" aria-busy="true">
             {Array.from({ length: 8 }).map((_, i) => (
               <div key={i} className="animate-pulse py-4">
                 <div className="mb-2 h-3 w-40 rounded bg-stone-200 dark:bg-stone-800" />
@@ -866,180 +1326,54 @@ export function App() {
           </div>
         ) : articles.length === 0 ? (
           <div className="py-16 text-center">
-            <p className="text-sm text-stone-500 dark:text-stone-400">
-              {savedOnly
-                ? 'No saved stories yet.'
-                : `No stories found in the last ${meta?.windowHours ?? 24} hours.`}
-            </p>
-            {savedOnly ? (
-              <button
-                type="button"
-                onClick={() => setSavedOnly(false)}
-                className="mt-3 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
-              >
-                Back to feed
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => {
-                  setSearch('');
-                  setHighOnly(false);
-                  setPickerOpen(true);
-                }}
-                className="mt-3 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
-              >
-                Adjust fields
-              </button>
-            )}
+            <p className="text-sm text-stone-600 dark:text-stone-400">{emptyState.message}</p>
+            <button
+              type="button"
+              onClick={emptyState.onAction}
+              className="mt-3 rounded-lg bg-stone-900 px-3.5 py-1.5 text-xs font-medium text-white transition hover:bg-stone-800 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:bg-stone-100 dark:text-stone-900 dark:hover:bg-stone-200"
+            >
+              {emptyState.action}
+            </button>
           </div>
         ) : (
           <ol className="divide-y divide-stone-200/80 dark:divide-stone-800/80">
-            {articles.map((item, idx) => {
-              const isRead = readSet.has(item.id);
-              const isSaved = savedSet.has(item.id);
-              const isFocused = idx === focusedIndex;
-              return (
-                <Fragment key={item.id}>
-                <li
-                  ref={(el) => {
+            {articles.map((item, idx) => (
+              <Fragment key={item.id}>
+                <ArticleRow
+                  item={item}
+                  idx={idx}
+                  isRead={readSet.has(item.id)}
+                  isSaved={savedSet.has(item.id)}
+                  isFocused={idx === effectiveFocusedIndex}
+                  isCopied={copiedId === item.id}
+                  nowMs={nowMs}
+                  fieldMap={fieldMap}
+                  onRef={(el) => {
                     itemRefs.current[idx] = el;
                   }}
-                  className={`group -mx-2 rounded-lg px-2 py-4 transition ${
-                    isFocused ? 'bg-stone-200/45 dark:bg-stone-800/40' : ''
-                  } ${isRead ? 'opacity-55' : ''}`}
-                >
-                  <div className="mb-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-stone-500 dark:text-stone-400">
-                    <span className="font-medium text-stone-700 dark:text-stone-300">
-                      {item.source}
-                    </span>
-                    <span className="text-stone-300 dark:text-stone-700">·</span>
-                    <time dateTime={item.publishedAt} title={new Date(item.publishedAt).toLocaleString()}>
-                      {formatRelativeTime(item.publishedAt)}
-                    </time>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setFocusedIndex(idx);
-                      markRead(item.id);
-                      setOpenArticleId(item.id);
-                    }}
-                    className="text-left text-[16px] leading-snug font-semibold tracking-[-0.01em] text-stone-900 decoration-stone-300 underline-offset-4 transition hover:underline dark:text-stone-100 dark:decoration-stone-600"
-                  >
-                    {item.title}
-                  </button>
-
-                  {(item.whyItMatters || item.summary) && (
-                    <p className="mt-1 line-clamp-2 text-[13.5px] leading-relaxed text-stone-600 dark:text-stone-400">
-                      {item.whyItMatters || item.summary}
-                    </p>
-                  )}
-
-                  <div className="mt-2 flex flex-wrap items-center gap-2 text-[11.5px]">
-                    <PriorityBadge priority={item.priority} />
-
-                    {item.fields.map((fid) => (
-                      <span
-                        key={fid}
-                        className="rounded-md bg-stone-200/70 px-1.5 py-0.5 font-medium text-stone-600 dark:bg-stone-800 dark:text-stone-400"
-                      >
-                        {fieldMap.get(fid) ?? fid}
-                      </span>
-                    ))}
-
-                    {item.relatedSources && item.relatedSources.length > 0 && (
-                      <button
-                        type="button"
-                        onClick={() => {
-                          markRead(item.id);
-                          setOpenArticleId(item.id);
-                        }}
-                        className="inline-flex items-center gap-1 rounded-md bg-indigo-50 px-1.5 py-0.5 font-medium text-indigo-700 transition hover:bg-indigo-100 dark:bg-indigo-950/60 dark:text-indigo-300"
-                      >
-                        <Layers className="h-3 w-3" />
-                        +{item.relatedSources.length} source{item.relatedSources.length > 1 ? 's' : ''}
-                      </button>
-                    )}
-
-                    {item.score > 0 && (
-                      <span className="text-stone-400 tabular-nums dark:text-stone-500">
-                        {item.score} pts
-                      </span>
-                    )}
-
-                    {item.commentsUrl && (
-                      <a
-                        href={item.commentsUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-stone-400 transition hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300"
-                      >
-                        <MessageSquare className="h-3 w-3" />
-                        Thread
-                      </a>
-                    )}
-
-                    <div className="ml-auto flex items-center gap-2">
-                      <button
-                        type="button"
-                        onClick={() => muteSource(item.source)}
-                        className="inline-flex items-center gap-1 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300"
-                        aria-label={`Mute ${item.source}`}
-                        title={`Mute source: ${item.source}`}
-                      >
-                        <EyeOff className="h-3.5 w-3.5" />
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => toggleSave(item)}
-                        className={`inline-flex items-center gap-1 transition ${
-                          isSaved
-                            ? 'text-amber-600 dark:text-amber-400'
-                            : 'text-stone-400 opacity-0 group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300'
-                        }`}
-                        aria-label={isSaved ? 'Remove bookmark' : 'Save story'}
-                        title="Save (s)"
-                      >
-                        <Bookmark className={`h-3.5 w-3.5 ${isSaved ? 'fill-current' : ''}`} />
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => copyLink(item.id, item.url)}
-                        className="inline-flex items-center gap-1 text-stone-400 opacity-0 transition group-hover:opacity-100 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300"
-                        aria-label="Copy link"
-                      >
-                        {copiedId === item.id ? (
-                          <Check className="h-3.5 w-3.5 text-emerald-600" />
-                        ) : (
-                          <Link2 className="h-3.5 w-3.5" />
-                        )}
-                      </button>
-                    </div>
-                  </div>
-                </li>
+                  onOpen={handleOpenArticle}
+                  onMuteSource={muteSource}
+                  onToggleSave={toggleSave}
+                  onCopyLink={copyLink}
+                />
                 {activeSponsor && idx === Math.min(3, articles.length - 1) && (
                   <SponsorCard sponsor={activeSponsor} />
                 )}
-                </Fragment>
-              );
-            })}
+              </Fragment>
+            ))}
           </ol>
         )}
 
-        <footer className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 py-6 text-xs text-stone-400 dark:border-stone-800/70 dark:text-stone-600">
+        <footer className="mt-8 flex flex-wrap items-center justify-between gap-2 border-t border-stone-200/70 py-6 text-xs text-stone-600 dark:border-stone-800/70 dark:text-stone-400">
           <span>
             {articles.length} stories · {selectedFields.length} fields ·{' '}
-            {isStaleSnapshot ? `Snapshot ${meta?.windowHours ?? 24}h` : `Rolling ${meta?.windowHours ?? 24}h`}
+            {isStaleSnapshot ? `Snapshot ${windowHours}h` : `Rolling ${windowHours}h`}
           </span>
           <div className="flex items-center gap-3">
             <button
               type="button"
               onClick={exportOpml}
-              className="inline-flex items-center gap-1 underline decoration-stone-300 underline-offset-2 transition hover:text-stone-700 dark:decoration-stone-700 dark:hover:text-stone-300"
+              className="inline-flex items-center gap-1 rounded underline decoration-stone-400 underline-offset-2 transition hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:decoration-stone-600 dark:hover:text-stone-200"
               title="Export selected fields & custom RSS feeds as OPML"
             >
               <Download className="h-3 w-3" />
@@ -1048,7 +1382,7 @@ export function App() {
             <button
               type="button"
               onClick={() => setShortcutsOpen(true)}
-              className="hidden items-center gap-1 underline decoration-stone-300 underline-offset-2 transition hover:text-stone-700 sm:inline-flex dark:decoration-stone-700 dark:hover:text-stone-300"
+              className="hidden items-center gap-1 rounded underline decoration-stone-400 underline-offset-2 transition hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none sm:inline-flex dark:decoration-stone-600 dark:hover:text-stone-200"
               title="Keyboard shortcuts (?)"
             >
               <Keyboard className="h-3 w-3" />
@@ -1058,9 +1392,9 @@ export function App() {
               <button
                 type="button"
                 onClick={() => setHealthOpen(true)}
-                className="underline decoration-stone-300 underline-offset-2 transition hover:text-stone-700 dark:decoration-stone-700 dark:hover:text-stone-300"
+                className="rounded underline decoration-stone-400 underline-offset-2 transition hover:text-stone-900 focus-visible:ring-2 focus-visible:ring-amber-500 focus-visible:outline-none dark:decoration-stone-600 dark:hover:text-stone-200"
               >
-                {sourceHealth.ok}/{sourceHealth.total} live
+                {sourceHealth.ok}/{sourceHealth.total} active
               </button>
             )}
           </div>
@@ -1073,9 +1407,32 @@ export function App() {
         fields={meta?.fields ?? []}
         selected={selectedFields}
         customFeeds={customFeeds}
+        customFeedStatuses={customFeedStatuses}
         onChange={setSelectedFields}
-        onAddCustomFeed={(url) => setCustomFeeds((prev) => [...prev, url])}
-        onRemoveCustomFeed={(url) => setCustomFeeds((prev) => prev.filter((u) => u !== url))}
+        onAddCustomFeed={(url) => {
+          setCustomFeedStatuses((prev) => ({ ...prev, [url]: { status: 'loading' } }));
+          setCustomFeeds((prev) => [...prev, url]);
+        }}
+        onRemoveCustomFeed={(url) => {
+          setCustomFeedStatuses((prev) => {
+            const next = { ...prev };
+            delete next[url];
+            return next;
+          });
+          setCustomFeeds((prev) => prev.filter((u) => u !== url));
+        }}
+        onImportCustomFeeds={(urls) => {
+          setCustomFeedStatuses((prev) => {
+            const next = { ...prev };
+            for (const url of urls) {
+              if (!next[url]) next[url] = { status: 'loading' };
+            }
+            return next;
+          });
+          setCustomFeeds((prev) => [...new Set([...prev, ...urls])]);
+        }}
+        onExportBackup={exportBackup}
+        onImportBackup={importBackup}
       />
 
       <SourceHealthModal
@@ -1113,26 +1470,37 @@ export function App() {
         copied={openArticle !== null && copiedId === openArticle.id}
         saved={openArticle !== null && savedSet.has(openArticle.id)}
         hasPrev={openIndex > 0}
-        hasNext={openIndex >= 0 && openIndex < articles.length - 1}
+        hasNext={openIndex >= 0 && openIndex < modalList.length - 1}
+        nowMs={nowMs}
         onPrev={() => {
-          const next = articles[openIndex - 1];
+          const next = modalList[openIndex - 1];
           if (next) {
             markRead(next.id);
-            setOpenArticleId(next.id);
+            setOpenArticle(next);
           }
         }}
         onNext={() => {
-          const next = articles[openIndex + 1];
+          const next = modalList[openIndex + 1];
           if (next) {
             markRead(next.id);
-            setOpenArticleId(next.id);
+            setOpenArticle(next);
           }
         }}
         onToggleSave={() => openArticle && toggleSave(openArticle)}
         onCopy={() => openArticle && copyLink(openArticle.id, openArticle.url)}
-        onClose={() => setOpenArticleId(null)}
+        onClose={() => setOpenArticle(null)}
       />
+
+      {toast && (
+        <Toast
+          message={toast.message}
+          actionLabel={toast.actionLabel}
+          onAction={toast.onAction}
+          onDismiss={() => setToast(null)}
+        />
+      )}
     </div>
   );
 }
+
 export default App;
