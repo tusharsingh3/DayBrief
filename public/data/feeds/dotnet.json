@@ -1,25 +1,145 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "7fec60ff80e3",
-    "headline": ".NET 11 Breaks Decimals, C# 14 Lands Null-Conditional Assignment",
-    "overview": "Today's .NET developments bring crucial runtime warnings for upcoming versions alongside advanced architectural guidance. Developers must prepare for breaking behavioral changes in .NET 11 decimals and master new C# 14 syntax while navigating modern AI integration strategies.",
+    "signature": "94b0277186eb",
+    "headline": "Modern C# Language Evolutions Meet Advanced AI Orchestration",
+    "overview": "Today's .NET landscape highlights major language advancements, including new union types and C#'s null-conditional assignment operator. Meanwhile, developers are tackling complex integrations, from choosing the right AI feature frameworks to orchestrating multi-agent systems.",
     "keyPoints": [
-      ".NET 11 introduces breaking behavioral changes for decimal casting and Math.Round operations.",
-      "C# 14 adds the null-conditional assignment operator, altering execution flow.",
-      "Developers can now evaluate function tools, MCP, and Skills for .NET AI features.",
-      "LiveClaude v2.3.18 launches a C# supervisor for managing multiple AI coding agents."
+      "Modern C# development welcomes union types for cleaner handling of methods returning multiple types.",
+      "C# 14 introduces the null-conditional assignment operator, impacting execution flow on the right-hand side.",
+      ".NET developers can now leverage LiveClaude v2.3.18, a C# supervisor for managing multiple AI coding agents.",
+      "New guidance helps .NET teams choose between function tools, MCP, and Skills for building AI features."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/rinat_kozin/psa-in-net-11-decimal123-is-no-longer-123-and-mathround-rounds-differently-57pa"
+        "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e"
       }
     ],
-    "generatedAt": "2026-12-30T18:51:42.788Z"
+    "generatedAt": "2026-12-31T00:44:40.756Z"
   },
   "items": [
+    {
+      "id": "70b7ee2cbdb8",
+      "title": "Orquestando flujos multi-agente con Microsoft Agent Framework",
+      "url": "https://dev.to/drkclw/orquestando-flujos-multi-agente-con-microsoft-agent-framework-3b84",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:40:55.000Z",
+      "summary": "Al diseñar un sistema de agentes, puede ser tentador comenzar con una arquitectura multiagente por...",
+      "excerpt": "Al diseñar un sistema de agentes, puede ser tentador comenzar con una arquitectura multiagente por...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores architectural approaches for orchestrating multi-agent systems using Microsoft Agent Framework.",
+      "tldr": [
+        "Discusses designing systems with multiple AI agents.",
+        "Focuses on Microsoft Agent Framework orchestration."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "702513965269",
+      "title": "Bring your WinForms-Applications to Console, with just one line of code",
+      "url": "https://dev.to/bhuebschen/bring-your-winforms-applications-to-console-with-just-one-line-of-code-2gc7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:47:06.000Z",
+      "summary": "I've been working on TextForms, an open-source library that runs a WinForms app either as a normal...",
+      "excerpt": "I've been working on TextForms, an open-source library that runs a WinForms app either as a normal...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces TextForms, an open-source library to run WinForms applications as console apps.",
+      "tldr": [
+        "Run WinForms applications as console apps easily.",
+        "Requires just a single line of code using TextForms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e419e44f5693",
+      "title": "Modern C# Development: Union Types Are Here!",
+      "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:41:53.000Z",
+      "summary": "Hey lovely readers, Have you ever written a method that could return a few different things? A...",
+      "excerpt": "Hey lovely readers, Have you ever written a method that could return a few different things? A...",
+      "score": 6,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights union types in modern C# development for handling methods that return multiple types.",
+      "tldr": [
+        "Explores union types in modern C# development.",
+        "Simplifies methods that return multiple different types."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "57ca64345f01",
+      "title": "I made Ctrl+V show the text before it pastes. Here is what Windows taught me.",
+      "url": "https://dev.to/yehiagg/i-made-ctrlv-show-the-text-before-it-pastes-here-is-what-windows-taught-me-4ecf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:19:53.000Z",
+      "summary": "You press Ctrl+V and the wrong text comes out. You undo it, go back, copy again and paste again. I...",
+      "excerpt": "You press Ctrl+V and the wrong text comes out. You undo it, go back, copy again and paste again. I...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares insights from Windows development while creating a tool to preview text before pasting.",
+      "tldr": [
+        "Created a utility to show text before pasting with Ctrl+V.",
+        "Shares lessons learned from Windows development."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ec937c9448f7",
+      "title": "I tried keeping section names close to their section. No limit helped",
+      "url": "https://dev.to/ahmed_manai/i-tried-keeping-section-names-close-to-their-section-no-limit-helped-5amd",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:03:40.000Z",
+      "summary": "This is the third post about one small idea in docs-rag-mcp, my MCP server for searching your own...",
+      "excerpt": "This is the third post about one small idea in docs-rag-mcp, my MCP server for searching your own...",
+      "score": 2,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses documentation and section naming experiments within the docs-rag-mcp server project.",
+      "tldr": [
+        "Part of a series on the docs-rag-mcp search server.",
+        "Explores keeping section names close to their sections."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "3b045a0d298c",
       "title": "Building Ripple Windows: An Open Source Windows Cleanup and Tuning Utility with Review-Before-Apply",
@@ -405,30 +525,6 @@
       "aiEnriched": true
     },
     {
-      "id": "e552b640a2ef",
-      "title": "How to Sort Data and Add Data Validation in Excel with C#: Single-Key, Multi-Key, Custom Order and Dropdown Lists",
-      "url": "https://dev.to/sironly/how-to-sort-data-and-add-data-validation-in-excel-with-c-single-key-multi-key-custom-order-and-162p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:15:40.000Z",
-      "summary": "Before handing a detail sheet to a colleague, two things often get done first: sort the rows by a...",
-      "excerpt": "Before handing a detail sheet to a colleague, two things often get done first: sort the rows by a...",
-      "score": 1,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how to automate Excel data sorting and validation using C#.",
-      "tldr": [
-        "Covers single-key, multi-key, and custom order data sorting in Excel using C#.",
-        "Explains how to add data validation and dropdown lists programmatically."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "585b7f7219b5",
       "title": "The Assignment That Skipped Its Own Right-Hand Side",
       "url": "https://dev.to/ssukhpinder/the-assignment-that-skipped-its-own-right-hand-side-4bnl",
@@ -641,102 +737,6 @@
       "tldr": [
         "Evaluates service boundaries between .NET and Python applications.",
         "Helps choose between gRPC, message queues, and REST for isolated computation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9f403084de97",
-      "title": "Groups, Companies, Users and Databases: How Do They Fit Together in a Multi-Company ERP?",
-      "url": "https://dev.to/jeff377/groups-companies-users-and-databases-how-do-they-fit-together-in-a-multi-company-erp-3ibi",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T00:38:51.000Z",
-      "summary": "Four deployment scenarios, seen through who can sign in and which database holds the data",
-      "excerpt": "Four deployment scenarios, seen through who can sign in and which database holds the data",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines multi-tenant ERP architecture patterns concerning database isolation and user grouping.",
-      "tldr": [
-        "Analyzes four distinct deployment scenarios for multi-company ERP systems.",
-        "Explores how user authentication maps to specific database data containers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "67778fdbbe4e",
-      "title": "Why Injecting a Scoped Service into a Singleton Can Cause Problems in .NET",
-      "url": "https://dev.to/naimulkarim/why-injecting-a-scoped-service-into-a-singleton-can-cause-problems-in-net-1db8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T00:25:16.000Z",
-      "summary": "Dependency Injection makes managing object lifetimes much easier in .NET. But choosing the wrong...",
-      "excerpt": "Dependency Injection makes managing object lifetimes much easier in .NET. But choosing the wrong...",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Warns against capturing scoped services inside singletons in .NET dependency injection containers.",
-      "tldr": [
-        "Explains object lifetime management risks in .NET dependency injection.",
-        "Shows why injecting a scoped service into a singleton causes runtime issues."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "904f43fed8e0",
-      "title": "PS5 Suite: managing a jailbroken PS5 from desktop and Android, with one C payload and one Avalonia app",
-      "url": "https://dev.to/manos_moyrtzakis/ps5-suite-managing-a-jailbroken-ps5-from-desktop-and-android-with-one-c-payload-and-one-avalonia-3n5o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:43:59.000Z",
-      "summary": "PS5 Suite is a free, open-source (GPL-3.0) companion app for a jailbroken PS5. I'm its developer....",
-      "excerpt": "PS5 Suite is a free, open-source (GPL-3.0) companion app for a jailbroken PS5. I'm its developer....",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Introduces an open-source cross-platform tool to manage jailbroken PlayStation 5 consoles.",
-      "tldr": [
-        "PS5 Suite is a free, open-source companion app for jailbroken PS5 consoles.",
-        "Built using a C payload and an Avalonia desktop and Android application."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5d0b021e481e",
-      "title": "PSA: in .NET 11 (decimal)1.23 is no longer 1.23, and Math.Round rounds differently",
-      "url": "https://dev.to/rinat_kozin/psa-in-net-11-decimal123-is-no-longer-123-and-mathround-rounds-differently-57pa",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T20:07:29.000Z",
-      "summary": "The same C# code on two versions of .NET: double x = 1.23; decimal a = (decimal)x; // .NET 10:...",
-      "excerpt": "The same C# code on two versions of .NET: double x = 1.23; decimal a = (decimal)x; // .NET 10:...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights breaking behavioral changes in decimal casting and rounding in .NET 11.",
-      "tldr": [
-        "Changes in .NET 11 alter how decimal casting and Math.Round behave.",
-        "The exact same C# code produces different results compared to .NET 10."
       ],
       "aiEnriched": true
     }

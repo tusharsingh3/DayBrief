@@ -1,29 +1,53 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "9bd8deb55751",
-    "headline": "Critical Flaws Hit Enterprise Systems and Major Tech Infrastructure",
-    "overview": "Today's security landscape is dominated by critical enterprise breaches and rapid-fire exploits targeting foundational software. From zero-day attacks on print management and AI agents to foundational flaws in Linux and Citrix, organizations face an urgent patching window across infrastructure.",
+    "signature": "5ea7bb18bf5b",
+    "headline": "Critical Infrastructure Under Siege: Global Crypto and Enterprise Systems Breached",
+    "overview": "Today's security landscape is dominated by catastrophic infrastructure compromises and foundational cryptographic threats. From massive enterprise data exfiltration and critical Apache breaches to stealthy mobile malware and AI-driven mathematical vulnerabilities, organizations face an unprecedented wave of high-severity exploits.",
     "keyPoints": [
-      "The Apache Software Foundation suffered a major breach exposing internal backups and credentials via a public demo.",
-      "A 26-year-old Linux glibc flaw and a new kernel bug expose major distributions to privilege escalation and firewall bypasses.",
-      "PaperCut issued emergency patches for seven vulnerabilities actively exploited in zero-day attacks.",
-      "Hackers exploited a critical Citrix NetScaler flaw to hijack 94 unauthorized sessions in just eight seconds."
+      "The NSA warns that AI-driven mathematical breakthroughs now threaten foundational ECC, DSA, and Diffie-Hellman encryption.",
+      "The Apache Software Foundation suffered a major breach exposing internal systems, backups, and credentials via a public demo.",
+      "A critical Citrix NetScaler flaw allowed hackers to hijack 94 unauthorized sessions in just eight seconds.",
+      "Thousands of iPhones are infected with malware that conceals command-and-control addresses inside brand logos."
     ],
     "sources": [
       {
-        "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        "name": "BleepingComputer",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography"
       },
       {
-        "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
+        "name": "The Hacker News",
+        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
       }
     ],
-    "generatedAt": "2026-12-30T18:52:06.273Z"
+    "generatedAt": "2026-12-31T00:44:53.138Z"
   },
   "items": [
+    {
+      "id": "96baec53a3da",
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-30T22:47:28.000Z",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps…",
+      "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AI-driven mathematical breakthroughs threaten foundational encryption algorithms used globally.",
+      "tldr": [
+        "NSA warns that AI discoveries endanger ECC, DSA, and Diffie-Hellman encryption.",
+        "Widely used cryptographic methods face emerging mathematical risks."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "3c46abc65a77",
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -358,56 +382,6 @@
           "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
         }
       ]
-    },
-    {
-      "id": "8d36156278d8",
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T20:36:45.000Z",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed…",
-      "excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "PaperCut issues emergency patches for multiple print management software flaws exploited in zero-day attacks.",
-      "tldr": [
-        "PaperCut released emergency updates for its NG and MF software.",
-        "Seven flaws were addressed, some exploited as zero-days on internet-exposed servers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e3cdec87d993",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-29T19:17:32.000Z",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "An unauthenticated RCE flaw in ByteDance's open-source AI agent project is actively exploited.",
-      "tldr": [
-        "A critical vulnerability (CVE-2026-81735) affects ByteDance's UI-TARS.",
-        "Attackers are actively exploiting the bug to execute commands without authentication."
-      ],
-      "aiEnriched": true
     }
   ]
 }

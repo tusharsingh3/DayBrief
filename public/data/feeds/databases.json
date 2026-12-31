@@ -1,15 +1,15 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "c183ef40222f",
-    "headline": "Security Gaps in Supabase, DuckDB Scales, and Hard-Earned Postgres Lessons",
-    "overview": "Today's database landscape highlights critical security and architectural shifts, led by a stark audit showing 1 in 4 open-source Supabase apps leave tables exposed. Meanwhile, DuckDB breaks out of single-machine limits with DuckDB Scales, and developers tackle deep performance tuning from Postgres RLS to custom Java columnar engines.",
+    "signature": "1be84fccbe31",
+    "headline": "Security Gaps in Open-Source Supabase and DuckDB Scales Expansion",
+    "overview": "Today's database landscape highlights critical security and architectural shifts, led by a stark audit revealing that 25% of public Supabase apps leave tables open. Meanwhile, analytical capabilities expand as DuckDB steps into distributed territory with the launch of DuckDB Scales.",
     "keyPoints": [
-      "An analysis of 568 public Supabase apps reveals that 25% leave database tables dangerously open.",
-      "DuckDB expands beyond single-machine analytics with the new distributed DuckDB Scales project.",
-      "Postgres developers share vital lessons on securing multi-tenancy with Row-Level Security.",
-      "A custom Java 21 columnar SQL database achieves blazing 4ms execution for live crypto DEX swaps."
+      "An analysis of 568 open-source Supabase apps shows one in four leaves database tables open due to migration misconfigurations.",
+      "DuckDB expands beyond single-machine analytics with the official introduction of DuckDB Scales.",
+      "Engineers share deep operational lessons on PostgreSQL optimization, connection pooling traps, and transaction retries.",
+      "Critical reminders emphasize that untested backups are unreliable and localhost environments mask production performance issues."
     ],
     "sources": [
       {
@@ -17,9 +17,129 @@
         "url": "https://dev.to/zaichenko/i-applied-the-migrations-of-568-open-source-supabase-apps-1-in-4-leaves-a-table-open-3a7f"
       }
     ],
-    "generatedAt": "2026-12-30T18:51:40.393Z"
+    "generatedAt": "2026-12-31T00:44:30.094Z"
   },
   "items": [
+    {
+      "id": "b859aa904613",
+      "title": "Why did SQLite still return SQLITE_BUSY_SNAPSHOT after rollback?",
+      "url": "https://dev.to/mekala2745/why-did-sqlite-still-return-sqlitebusysnapshot-after-rollback-4l5e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:02:02.000Z",
+      "summary": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
+      "excerpt": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores a nuanced database locking issue encountered with SQLite snapshot retries.",
+      "tldr": [
+        "Investigates why SQLite returned SQLITE_BUSY_SNAPSHOT after a rollback.",
+        "Involved a failed write due to quota limits and open reading cursors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "93168d8a7595",
+      "title": "Exploding a bill of materials in Postgres with one recursive query",
+      "url": "https://dev.to/witscode/exploding-a-bill-of-materials-in-postgres-with-one-recursive-query-30op",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:50:04.000Z",
+      "summary": "Explode a multi-level bill of materials in Postgres with one recursive query, add up shared parts correctly, and stop a part from containing itself.",
+      "excerpt": "Explode a multi-level bill of materials in Postgres with one recursive query, add up shared parts correctly, and stop a part from containing itself.",
+      "score": 2,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates advanced SQL recursive querying for hierarchical data processing.",
+      "tldr": [
+        "Explodes a multi-level bill of materials using a single Postgres recursive query.",
+        "Calculates shared parts correctly while preventing circular references."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "dd9d288aefdc",
+      "title": "What happens to Neon when the pageserver goes down, and how fast it comes back from the bucket",
+      "url": "https://dev.to/gligorcogligorov/what-happens-to-neon-when-the-pageserver-goes-down-and-how-fast-it-comes-back-from-the-bucket-4pi5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:10:36.000Z",
+      "summary": "Disclosure: I work with the RustFS team. This post was written with help from an AI assistant; the...",
+      "excerpt": "Disclosure: I work with the RustFS team. This post was written with help from an AI assistant; the...",
+      "score": 4,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides architectural insights into Neon serverless database resilience and recovery.",
+      "tldr": [
+        "Examines system behavior during a Neon pageserver outage.",
+        "Explains recovery speed and interaction with storage buckets."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "275ef95c0095",
+      "title": "NULL meant \"show it everywhere\". Then we opened a second country",
+      "url": "https://dev.to/karataevdaniil/null-meant-show-it-everywhere-then-we-opened-a-second-country-214a",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:56:36.000Z",
+      "summary": "I run a small catalogue of dogs and cats from breeders in Moldova. In December we opened a second...",
+      "excerpt": "I run a small catalogue of dogs and cats from breeders in Moldova. In December we opened a second...",
+      "score": 2,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights common database schema design pitfalls when expanding applications internationally.",
+      "tldr": [
+        "Discusses how a NULL value originally meant showing an entry everywhere.",
+        "Explains schema complications that arose after expanding to a second country."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "baa19a5c4fd3",
+      "title": "ORA-01034: ORACLE Not Available. The Database Was Up the Whole Time.",
+      "url": "https://dev.to/uptimearchitect/ora-01034-oracle-not-available-the-database-was-up-the-whole-time-3fn5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:45:07.000Z",
+      "summary": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different…",
+      "excerpt": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different ORACLE_HOME string gives ORA-01034 while the database is open, / as sysdba says 'Connected to an idle instance', a trailing slash gives ORA-12547 instead, a static listener entry passes ORA-01034 to remote clients, and every startup state has its own error. After PMON is killed, logins keep working for about a minute. With a lab that proves each step.",
+      "score": 3,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Clarifies common Oracle Database error codes related to shared memory and SID configuration.",
+      "tldr": [
+        "Analyzes ORA-01034 and ORA-27101 errors on Oracle Database Free 26ai.",
+        "Traces the issue to incorrect ORACLE_SID settings or mismatched realms."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "c2363467962d",
       "title": "Cursor pagination in Postgres and Node.js lost 86 of my 1,000 rows",
@@ -28,7 +148,7 @@
       "publishedAt": "2026-12-30T18:38:46.000Z",
       "summary": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
       "excerpt": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
-      "score": 2,
+      "score": 5,
       "fields": [
         "databases"
       ],
@@ -76,12 +196,12 @@
       "publishedAt": "2026-12-30T18:06:59.000Z",
       "summary": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
       "excerpt": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
-      "score": 6,
+      "score": 23,
       "fields": [
         "databases"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -100,7 +220,7 @@
       "publishedAt": "2026-12-30T18:03:16.000Z",
       "summary": "A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation...",
       "excerpt": "A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation...",
-      "score": 2,
+      "score": 4,
       "fields": [
         "databases"
       ],
@@ -124,7 +244,7 @@
       "publishedAt": "2026-12-30T17:06:29.000Z",
       "summary": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
       "excerpt": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
-      "score": 2,
+      "score": 3,
       "fields": [
         "databases"
       ],
@@ -189,6 +309,30 @@
       "aiEnriched": true
     },
     {
+      "id": "eedce31e791c",
+      "title": "Dùng SQLite tìm hội thoại Zalo bị bỏ sót khi bàn giao ca",
+      "url": "https://dev.to/zalodesk/dung-sqlite-tim-hoi-thoai-zalo-bi-bo-sot-khi-ban-giao-ca-14hl",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T15:49:57.000Z",
+      "summary": "Ca sáng có 3 hội thoại đang mở. Ca chiều nhận đúng 3 dòng. Vậy mà khách C vẫn chờ báo giá đến tối. Lý...",
+      "excerpt": "Ca sáng có 3 hội thoại đang mở. Ca chiều nhận đúng 3 dòng. Vậy mà khách C vẫn chờ báo giá đến tối. Lý...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shows a practical, real-world application of SQLite for auditing missing communication logs.",
+      "tldr": [
+        "Applies SQLite to investigate missed Zalo conversations during shift handovers.",
+        "Addresses discrepancies between open chat threads and recorded handover logs."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "ee51e81f7a63",
       "title": "Patroni + etcd on Three Machines: The Failures We Hit",
       "url": "https://dev.to/agent7jacob/patroni-etcd-on-three-machines-the-failures-we-hit-11l0",
@@ -196,7 +340,7 @@
       "publishedAt": "2026-12-30T15:05:06.000Z",
       "summary": "Three machines went live on a Tuesday, and three of the four failures we hit that day came from the network we plugged in. Here is what went wrong, what we learned, and the fixes…",
       "excerpt": "Three machines went live on a Tuesday, and three of the four failures we hit that day came from the network we plugged in. Here is what went wrong, what we learned, and the fixes we used.",
-      "score": 2,
+      "score": 3,
       "fields": [
         "databases"
       ],
@@ -233,54 +377,6 @@
       "tldr": [
         "Audited 1,168 public GitHub repositories with Supabase migrations",
         "Found that 24% of applications leave a table open to public read and write"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "59414ccadb96",
-      "title": "Syncing connections, folders, queries, and settings across devices with Navidog Server",
-      "url": "https://dev.to/antocl/syncing-connections-folders-queries-and-settings-across-devices-with-navidog-server-45d7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:46:50.000Z",
-      "summary": "The Navidog desktop and Android tablet client works completely offline with local storage and...",
-      "excerpt": "The Navidog desktop and Android tablet client works completely offline with local storage and...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Introduces multi-device sync capabilities for Navidog Server users.",
-      "tldr": [
-        "Navidog desktop and tablet clients function offline with local storage.",
-        "New server release enables syncing connections, folders, and queries."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d8be457cda5",
-      "title": "Faster bulk column edits and valid ENUM dropdowns in Navidog's data grid",
-      "url": "https://dev.to/antocl/faster-bulk-column-edits-and-valid-enum-dropdowns-in-navidogs-data-grid-1c9f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:45:10.000Z",
-      "summary": "Updating an entire column across a table page or filtering an ENUM status column by hand is...",
-      "excerpt": "Updating an entire column across a table page or filtering an ENUM status column by hand is...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves data grid usability with bulk column edits and ENUM filtering enhancements in Navidog.",
-      "tldr": [
-        "Adds support for faster bulk column edits across table pages.",
-        "Introduces valid ENUM dropdown filtering for status columns."
       ],
       "aiEnriched": true
     },
@@ -353,6 +449,30 @@
       "tldr": [
         "Written by the creator of a monitoring agent for small teams",
         "Investigates performance discrepancies between local and production setups"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "63eba81330cb",
+      "title": "Should I use a CHECK constraint or a domain to enforce a rule in Postgres?",
+      "url": "https://dev.to/omqkhafi/should-i-use-a-check-constraint-or-a-domain-to-enforce-a-rule-in-postgres-41bb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "Short answer. Put the rule in the database whenever data can arrive without going through your...",
+      "excerpt": "Short answer. Put the rule in the database whenever data can arrive without going through your...",
+      "score": 3,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Helps developers choose the optimal data integrity enforcement mechanism in PostgreSQL.",
+      "tldr": [
+        "Compares Postgres CHECK constraints versus domains for rule enforcement.",
+        "Recommends database-level rule placement when data bypasses application logic."
       ],
       "aiEnriched": true
     },
@@ -477,6 +597,30 @@
       "aiEnriched": true
     },
     {
+      "id": "fbfb91cc8815",
+      "title": "Your Backup Has Never Been Restored. You Don't Have a Backup 🛟",
+      "url": "https://dev.to/aheadkit/your-backup-has-never-been-restored-you-dont-have-a-backup-36p6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T10:00:00.000Z",
+      "summary": "A green backup job proves almost nothing. Here are the silent ways restores fail, the 3-2-1 rule in plain language, and a drill you can run this week.",
+      "excerpt": "A green backup job proves almost nothing. Here are the silent ways restores fail, the 3-2-1 rule in plain language, and a drill you can run this week.",
+      "score": 9,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reminds engineers that untested database backups are fundamentally unreliable.",
+      "tldr": [
+        "Emphasizes that successful backup jobs do not guarantee successful restores.",
+        "Explores silent restore failure modes, the 3-2-1 rule, and testing drills."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "6321c127b942",
       "title": "Why Your 24/7 Crypto Bot Bleeds Overnight: Time-of-Day Telemetry & Order-Flow Clustering (Log #5)",
       "url": "https://dev.to/rmchel/why-your-247-crypto-bot-bleeds-overnight-time-of-day-telemetry-order-flow-clustering-log-5-3568",
@@ -556,7 +700,7 @@
       "publishedAt": "2026-12-30T04:46:25.000Z",
       "summary": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. There...",
       "excerpt": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. There...",
-      "score": 5,
+      "score": 7,
       "fields": [
         "databases"
       ],
@@ -617,174 +761,6 @@
       "tldr": [
         "Part two of the 2026 summary for PostgreSQL RPM repositories",
         "Announces official package support for Amazon Linux 2023"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "233f8d3d5f77",
-      "title": "I Asked AI Which Session Uses the Most CPU. It Was Wrong.",
-      "url": "https://dev.to/der_dba/i-asked-ai-which-session-uses-the-most-cpu-it-was-wrong-2c0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:12:51.000Z",
-      "summary": "Hey folks. I asked my AI assistant one short question: which sessions are using the most CPU right...",
-      "excerpt": "Hey folks. I asked my AI assistant one short question: which sessions are using the most CPU right...",
-      "score": 2,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights limitations in AI assistants when diagnosing accurate CPU usage across sessions.",
-      "tldr": [
-        "Tested an AI assistant's ability to identify high CPU sessions",
-        "Found that the AI's diagnostic output was incorrect"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0a8ac377cae3",
-      "title": "Designing a comment replies system with infinite nesting in MongoDB (for Axion)",
-      "url": "https://dev.to/startupcafe/designing-a-comment-replies-system-with-infinite-nesting-in-mongodb-for-axion-2io1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:05:56.000Z",
-      "summary": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
-      "excerpt": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
-      "score": 22,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a practical guide for implementing infinitely nested comment replies using MongoDB.",
-      "tldr": [
-        "Explores designing a comment replies system with infinite nesting.",
-        "Targeted for use within the Axion platform architecture."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1ef288caeefd",
-      "title": "Caching Should Be Your Last Resort, Not Your First Fix",
-      "url": "https://dev.to/chriscodes401/caching-should-be-your-last-resort-not-your-first-fix-3m1b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:31:50.000Z",
-      "summary": "A cache can make a slow system look fast while adding invalidation bugs and stale data. Fix the slow thing first, then cache what is left.",
-      "excerpt": "A cache can make a slow system look fast while adding invalidation bugs and stale data. Fix the slow thing first, then cache what is left.",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights common pitfalls of premature caching and advocates for optimizing root performance issues first.",
-      "tldr": [
-        "Caching can introduce invalidation bugs and stale data.",
-        "Developers should fix slow underlying systems before adding a cache."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4d8d38bbd02c",
-      "title": "MigrationLab: Can small AI agents write database migrations that don't break your running app?",
-      "url": "https://dev.to/harsha711/migrationlab-can-small-ai-agents-write-database-migrations-that-dont-break-your-running-app-12j8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:25:02.000Z",
-      "summary": "On October 17, I took part in an NVIDIA x Red Hat hackathon. The goal was to build a team of small...",
-      "excerpt": "On October 17, I took part in an NVIDIA x Red Hat hackathon. The goal was to build a team of small...",
-      "score": 5,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the feasibility of utilizing small AI agents for safe database migrations during hackathons.",
-      "tldr": [
-        "Built during an NVIDIA and Red Hat hackathon on October 17.",
-        "Investigates if small AI agents can write non-breaking DB migrations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c545c2e858f5",
-      "title": "I removed ORDER BY. MySQL got 5 slower. Then I asked for more columns.",
-      "url": "https://dev.to/konstantinos_chantzis/i-removed-order-by-mysql-got-5x-slower-then-i-asked-for-more-columns-4n26",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:57:01.000Z",
-      "summary": "MySQL needed 83 logical reads to give me 50 IDs. I asked for the rest of the columns too. It needed 15.",
-      "excerpt": "MySQL needed 83 logical reads to give me 50 IDs. I asked for the rest of the columns too. It needed 15.",
-      "score": 22,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates surprising query optimization behaviors in MySQL when altering columns and sorting.",
-      "tldr": [
-        "Removing ORDER BY made MySQL performance behavior shift unexpectedly.",
-        "Requesting additional columns reduced the necessary logical reads."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "00710300a0a3",
-      "title": "Stop Trusting WHERE tenant_id: Tenant Isolation With Postgres Row-Level Security",
-      "url": "https://dev.to/webisoft/stop-trusting-where-tenantid-tenant-isolation-with-postgres-row-level-security-bja",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:56:43.000Z",
-      "summary": "Most multi-tenant apps keep customers apart with one line of SQL, repeated everywhere: SELECT *...",
-      "excerpt": "Most multi-tenant apps keep customers apart with one line of SQL, repeated everywhere: SELECT *...",
-      "score": 3,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Advocates for robust tenant isolation in multi-tenant apps using Postgres Row-Level Security instead of standard WHERE clauses.",
-      "tldr": [
-        "Many apps rely on repetitive WHERE tenant_id clauses for multi-tenancy.",
-        "Proposes Postgres Row-Level Security as a more secure isolation method."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a1daa885f5f3",
-      "title": "Built a 4ms Columnar SQL Database for Live Ethereum & Solana DEX Swaps in Java 21",
-      "url": "https://dev.to/mandalmdlx/how-i-built-a-4ms-columnar-sql-database-for-live-ethereum-solana-dex-swaps-in-java-21-1eh8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:29:55.000Z",
-      "summary": "Most crypto analytics dashboards glue together Postgres, ClickHouse, Kafka, and a heavy web...",
-      "excerpt": "Most crypto analytics dashboards glue together Postgres, ClickHouse, Kafka, and a heavy web...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Showcases a high-performance custom Java 21 columnar SQL database achieving 4ms execution for crypto DEX swaps.",
-      "tldr": [
-        "Built a custom columnar SQL database for live Ethereum and Solana DEX swaps.",
-        "Achieves 4ms performance using Java 21 without traditional heavy stacks."
       ],
       "aiEnriched": true
     }

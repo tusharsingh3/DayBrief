@@ -1,15 +1,15 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "0e18b8b9d207",
-    "headline": "Tragedy in Brazil, Record-Breaking Feats, and Premier League Shouts",
-    "overview": "Today's sports landscape is marked by profound tragedy following the deaths of Santos goalkeeper Diogenes Vinicius da Silva and his son in a speedboat accident, alongside historic achievements. On the pitch and oche, Billy Loughnane shattered a 24-year-old racing record, Leeds United surged into the Premier League top four, and darts stars Gary Anderson and Beau Greaves made waves at the World Championship.",
+    "signature": "83e3efd79fb5",
+    "headline": "Tragedy strikes football as Arsenal stretch lead and Liverpool mount comeback",
+    "overview": "The sports world mourns the tragic passing of Santos goalkeeper Diogenes Vinicius da Silva and his infant son. On the pitch, Arsenal extended their Premier League lead to six points, while Liverpool fought back to secure a dramatic 5-2 victory over Aston Villa.",
     "keyPoints": [
       "Santos goalkeeper Diogenes Vinicius da Silva and his infant son tragically died in a speedboat accident.",
-      "Billy Loughnane broke AP McCoy's 24-year-old record for single-code winners in a calendar year in Great Britain.",
-      "Leeds United climbed to fourth in the Premier League after securing an emphatic 5-0 away win against Hull City.",
-      "Gary Anderson reached his 11th PDC World Darts Championship quarter-final after defeating Daryl Gurney."
+      "Arsenal extended their lead at the top of the Premier League table to six points after beating Fulham.",
+      "Liverpool came from two goals down to claim a 5-2 victory against 10-man Aston Villa.",
+      "Lorenzo Musetti defeated Novak Djokovic to secure a high-profile Six Kings tournament victory."
     ],
     "sources": [
       {
@@ -17,9 +17,681 @@
         "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-30T18:53:34.169Z"
+    "generatedAt": "2026-12-31T00:46:16.125Z"
   },
   "items": [
+    {
+      "id": "b7ebad51ea9c",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T00:09:06.000Z",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "excerpt": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Troy Deeney shares his weekly Premier League selections for fan discussion.",
+      "tldr": [
+        "Troy Deeney reveals his Premier League team of the week",
+        "Features selected standout players from the latest round of matches"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "02c4ed02925b",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T00:08:49.000Z",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "excerpt": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Marcus Rashford's form and future will directly shape Manchester United's January transfer window strategy.",
+      "tldr": [
+        "Marcus Rashford's recent form shifts sentiment around his future",
+        "His contract situation will dictate Manchester United's January strategy"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "88850ee8ba9a",
+      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T00:06:24.000Z",
+      "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+      "excerpt": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An analysis into the controversial red card shown to Dundee goalkeeper Owen Goodman at Ibrox.",
+      "tldr": [
+        "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances",
+        "Pundits debate whether it was a howler or a referee miscommunication"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "23844f668460",
+      "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:59:26.000Z",
+      "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to…",
+      "excerpt": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Alisson and Trey Nyoni played crucial roles in Liverpool's comeback win over Aston Villa.",
+      "tldr": [
+        "Pundits praise Alisson's mentality and Trey Nyoni's quick learning",
+        "The duo helped inspire Liverpool to a comeback victory against Villa"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9d819db221ab",
+      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:56:42.000Z",
+      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+      "excerpt": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A look at how the Premier League table would appear based solely on the 2026 calendar year.",
+      "tldr": [
+        "The Premier League schedule concludes for the year 2026",
+        "An evaluation shows Arsenal finishing top and Spurs 15th"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9998b1b26831",
+      "title": "Man Utd starting to play like a Pochettino team - Hart",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:56:18.000Z",
+      "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in…",
+      "excerpt": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Pundit Joe Hart notes tactical improvements at Manchester United under Mauricio Pochettino.",
+      "tldr": [
+        "Joe Hart highlights Manchester United adopting Pochettino's tactical style",
+        "The team is showing improved pressing abilities on the pitch"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d86c68d6fd34",
+      "title": "How Arsenal keep finding different ways to win",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:55:58.000Z",
+      "summary": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
+      "excerpt": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stephen Warnock breaks down the tactical reasons behind Arsenal's difficult-to-beat winning formula.",
+      "tldr": [
+        "Stephen Warnock analyzes Arsenal's successful run on Match of the Day",
+        "The Gunners continue finding different strategic ways to secure wins"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b4f0e1a586bf",
+      "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:55:49.000Z",
+      "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
+      "excerpt": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Gary Anderson secured his place in his 11th PDC World Darts Championship quarter-final after defeating Daryl Gurney.",
+      "tldr": [
+        "Gary Anderson defeats Daryl Gurney at the World Darts Championship.",
+        "He advances to his 11th tournament quarter-final."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a55244cd3fe3",
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:45:38.000Z",
+      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "excerpt": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Mikel Arteta explains his recent selection choices regarding Myles Lewis-Skelly.",
+      "tldr": [
+        "Mikel Arteta left Myles Lewis-Skelly out of the matchday squad",
+        "Arteta described the omission as painful while praising the player"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3565beeb1467",
+      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:21:24.000Z",
+      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+      "excerpt": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Chelsea manager Xabi Alonso handed teenager Chizaram Ezenwata an opportunity against Ipswich.",
+      "tldr": [
+        "Eighteen-year-old Chizaram Ezenwata was selected by Chelsea boss Xabi Alonso",
+        "The move came as Joao Pedro was only fit enough for the bench"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8f7c7f00e70f",
+      "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:15:21.000Z",
+      "summary": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent…",
+      "excerpt": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent off for a high challenge on Nottingham Forest's Ryan Yates in the third minute of added time.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Matthias Jaissle expressed frustration over a throw-in decision prior to Dan Burn's red card.",
+      "tldr": [
+        "Newcastle boss Matthias Jaissle criticized the fourth official's decision",
+        "Play continued leading up to Dan Burn getting sent off"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ac670a85578d",
+      "title": "Liverpool score five as they fight back to beat 10-man Villa",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:10:31.000Z",
+      "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
+      "excerpt": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Liverpool secured a resounding 5-2 victory after overcoming a two-goal deficit against 10-man Aston Villa.",
+      "tldr": [
+        "Liverpool fought back from 2-0 down to defeat Aston Villa 5-2",
+        "Tyrone Mings received a red card in the first half for Villa"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c6dfdec2b121",
+      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T23:08:07.000Z",
+      "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+      "excerpt": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Mauricio Pochettino praised Manchester United's momentum after securing consecutive Premier League wins.",
+      "tldr": [
+        "Manchester United secured a 2-0 victory over Sunderland",
+        "Pochettino expressed happiness over recording back-to-back league wins"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e27862567edd",
+      "title": "Cricket coach honoured after 30 years of service",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:54:13.000Z",
+      "summary": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+      "excerpt": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Cricket coach Bharat Patel is recognized for three decades of passionate service.",
+      "tldr": [
+        "Bharat Patel receives honors after 30 years of coaching cricket",
+        "He notes that teaching the sport remains his lifelong passion"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "86adbce6758e",
+      "title": "Musetti beats Djokovic for £5.65m Six Kings win",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:49:42.000Z",
+      "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.65m in the Six Kings Slam exhibition tournament in Riyadh.",
+      "excerpt": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.65m in the Six Kings Slam exhibition tournament in Riyadh.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Lorenzo Musetti claimed a high-profile win and £5.65m prize against Novak Djokovic.",
+      "tldr": [
+        "Lorenzo Musetti defeated veteran Novak Djokovic",
+        "The victory took place at the Six Kings Slam exhibition in Riyadh"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fa3c809d8c02",
+      "title": "Cycling coach, 20, recognised in New Year Honours",
+      "url": "https://www.bbc.co.uk/news/articles/cmd9929jkljjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:45:32.000Z",
+      "summary": "Caitlyn Beardsmore says she found out she was receiving a British Empire Medal on her birthday.",
+      "excerpt": "Caitlyn Beardsmore says she found out she was receiving a British Empire Medal on her birthday.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Young cycling coach Caitlyn Beardsmore received a British Empire Medal.",
+      "tldr": [
+        "Twenty-year-old cycling coach Caitlyn Beardsmore is recognized in New Year Honours",
+        "She discovered she was receiving a British Empire Medal on her birthday"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bb0749728ae7",
+      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:42:19.000Z",
+      "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+      "excerpt": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Nottingham Forest fought back from a two-goal deficit to draw against Newcastle at St James' Park.",
+      "tldr": [
+        "Nottingham Forest rallied from 2-0 down to secure a draw",
+        "The four-goal thriller took place away at Newcastle United"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ac9301a86943",
+      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:36:52.000Z",
+      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the…",
+      "excerpt": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Chelsea defeated Ipswich Town 4-0 away, keeping Ipswich rooted at the bottom of the table.",
+      "tldr": [
+        "Morgan Rogers scored a brilliant curling effort in a 4-0 win",
+        "Chelsea's victory leaves Ipswich Town at the bottom of the standings"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5ddedf685d7e",
+      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:33:08.000Z",
+      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games…",
+      "excerpt": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "David Brooks ended his goal drought to help Bournemouth secure an away win over Crystal Palace.",
+      "tldr": [
+        "David Brooks scored his first Premier League goal in 12 months",
+        "Bournemouth defeated Crystal Palace 2-0 to snap a seven-game winless run"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6d34e4dc9e44",
+      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:31:28.000Z",
+      "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "excerpt": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Several notable sports stars including Olympic champions and an F1 driver received MBEs in the New Year Honours.",
+      "tldr": [
+        "Winter Olympic gold medallists Matt Weston and Tabby Stoecker receive MBEs",
+        "Formula One driver Lando Norris is also named on the New Year Honours list"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c4ca5353b8fe",
+      "title": "Cricketer Woakes among New Year Honours recipients",
+      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:31:25.000Z",
+      "summary": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+      "excerpt": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Former England cricketer Chris Woakes is recognized in the New Year Honours list.",
+      "tldr": [
+        "Former England bowler Woakes is named among New Year Honours recipients",
+        "He is one of over 20 honourees from Coventry and Warwickshire"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6fac7da99709",
+      "title": "MBEs for Halfpenny, North, Pritchard and Ramsey in New Year Honours",
+      "url": "https://www.bbc.co.uk/sport/articles/crgqq9nj7qxgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:31:11.000Z",
+      "summary": "Ex-Wales rugby internationals Leigh Halfpenny and George North, Paralympic gold medalist Ben Pritchard and Wales footballer turned coach Aaron Ramsey are awarded MBEs.",
+      "excerpt": "Ex-Wales rugby internationals Leigh Halfpenny and George North, Paralympic gold medalist Ben Pritchard and Wales footballer turned coach Aaron Ramsey are awarded MBEs.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Several prominent Welsh rugby and football figures were awarded MBEs in the New Year Honours.",
+      "tldr": [
+        "Ex-rugby internationals Leigh Halfpenny and George North receive MBEs",
+        "Paralympian Ben Pritchard and coach Aaron Ramsey are also recognized"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d4abdb8c4657",
+      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:30:39.000Z",
+      "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
+      "excerpt": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Swimmer Archie Goodburn reflects on receiving an MBE for his brain cancer advocacy work.",
+      "tldr": [
+        "Archie Goodburn received an MBE for brain cancer advocacy",
+        "The Commonwealth athlete was diagnosed with inoperable tumours at age 22"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "974dd22bfdbc",
+      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:28:49.000Z",
+      "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+      "excerpt": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Arsenal extended their lead at the top of the Premier League table to six points.",
+      "tldr": [
+        "Arsenal came from behind to beat Fulham 2-1 away from home",
+        "The victory moves the Gunners six points clear at the summit"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "023f4ad0fc39",
+      "title": "Brentford get back to winning ways after beating Coventry",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:28:43.000Z",
+      "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+      "excerpt": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Brentford boosted their European qualification hopes with a comfortable win over Coventry City.",
+      "tldr": [
+        "Brentford defeated Coventry City 3-1 in the Premier League",
+        "The win revives the club's ambitions for European football"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "331763bd77bc",
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T22:28:36.000Z",
+      "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the…",
+      "excerpt": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Marcus Rashford scored early as Manchester United recorded consecutive league wins under Pochettino.",
+      "tldr": [
+        "Marcus Rashford scored United's fastest goal of the season",
+        "Manchester United defeated Sunderland 2-0 at Old Trafford"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "31e5b39684f0",
+      "title": "Loughnane breaks McCoy's record for most winners in a year",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T19:30:19.000Z",
+      "summary": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
+      "excerpt": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Billy Loughnane broke AP McCoy's 24-year-old record for single-code winners in a calendar year in Great Britain.",
+      "tldr": [
+        "Jockey Billy Loughnane sets a new single-code winners record.",
+        "He surpasses AP McCoy's 24-year-old British record."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "23a81e635136",
+      "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T19:11:08.000Z",
+      "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are…",
+      "excerpt": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tracks potential upcoming player transfers and club competition in European football.",
+      "tldr": [
+        "Manchester United and Bayern Munich are reportedly targeting striker Igor Matanovic.",
+        "Nottingham Forest are currently in talks to sign wingback Maxi Araujo."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "8511232491b0",
       "title": "Warrington head coach Burgess signs brother Tom",
@@ -41,78 +713,6 @@
       "tldr": [
         "Tom Burgess signs a one-year deal with Warrington Wolves.",
         "He will be coached by his older brother, Sam Burgess."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8ff6e5f31b5d",
-      "title": "Devine 'just couldn't give anymore' at Glens",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj200xrx0rxgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T18:04:42.000Z",
-      "summary": "Former Glentoran manager Declan Devine says he \"hit a brick wall\" and was struggling to cope with the physical demands of the job before his departure from the east Belfast club.",
-      "excerpt": "Former Glentoran manager Declan Devine says he \"hit a brick wall\" and was struggling to cope with the physical demands of the job before his departure from the east Belfast club.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Declan Devine opened up about hitting a physical and mental wall leading to his departure from Glentoran.",
-      "tldr": [
-        "Declan Devine reflects on his departure from Glentoran.",
-        "He stated he hit a brick wall and struggled with physical demands."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "31e5b39684f0",
-      "title": "Loughnane beats McCoy's calendar year winners record",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T17:43:41.000Z",
-      "summary": "Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.",
-      "excerpt": "Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Billy Loughnane broke AP McCoy's 24-year-old record for single-code winners in a calendar year in Great Britain.",
-      "tldr": [
-        "Jockey Billy Loughnane sets a new single-code winners record.",
-        "He surpasses AP McCoy's 24-year-old British record."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b4f0e1a586bf",
-      "title": "Ruthless Anderson books spot in 11th quarter-final",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T17:08:28.000Z",
-      "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
-      "excerpt": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Gary Anderson secured his place in his 11th PDC World Darts Championship quarter-final after defeating Daryl Gurney.",
-      "tldr": [
-        "Gary Anderson defeats Daryl Gurney at the World Darts Championship.",
-        "He advances to his 11th tournament quarter-final."
       ],
       "aiEnriched": true
     },
@@ -166,7 +766,7 @@
     },
     {
       "id": "f1284d4d846a",
-      "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+      "title": "'Sky is the limit for Beau' - what next for trailblazer Greaves?",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T13:36:29.000Z",
@@ -185,54 +785,6 @@
       "tldr": [
         "Twenty-two-year-old Beau Greaves reached the fourth round of the PDC World Championship.",
         "She is inspiring young boys and girls through her historic tournament run."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "378b53c2ff35",
-      "title": "Sale flanker Ben Curry extends contract",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm200l02y96zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T12:55:13.000Z",
-      "summary": "Sale Sharks flanker Ben Curry extends his contract to the end of the 2028-29 season.",
-      "excerpt": "Sale Sharks flanker Ben Curry extends his contract to the end of the 2028-29 season.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Sale Sharks secure flanker Ben Curry on a long-term contract extension.",
-      "tldr": [
-        "Ben Curry has extended his contract with Sale Sharks.",
-        "The new deal runs until the end of the 2028-29 season."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2fc0c5754303",
-      "title": "Quiz: How well do you remember the Championship in 2026?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T12:18:13.000Z",
-      "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-      "excerpt": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Test your knowledge of the 2026 Championship season with this interactive sports quiz.",
-      "tldr": [
-        "A quiz reviewing the 2026 Championship season is published.",
-        "Covers unwanted EFL records and World Cup player performances."
       ],
       "aiEnriched": true
     },
@@ -285,30 +837,6 @@
       "aiEnriched": true
     },
     {
-      "id": "ef293f3a6ff3",
-      "title": "Mackay leaves Hibs amid recruitment restructure",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T11:22:04.000Z",
-      "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-      "excerpt": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Malky Mackay has exited his role as Hibernian sporting director amid a club recruitment restructure.",
-      "tldr": [
-        "Malky Mackay leaves Hibernian as sporting director.",
-        "Chairman Ian Gordon cites a need to address supporter frustration."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "280b53ac3fed",
       "title": "How a South African teenager ended up playing with England's 1966 winners",
       "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
@@ -357,30 +885,6 @@
       "aiEnriched": true
     },
     {
-      "id": "2c1647e1f7cb",
-      "title": "Golf saved my life, now I'm playing for England - amputee Browne",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/ckqx5n7epne9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T11:12:33.000Z",
-      "summary": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
-      "excerpt": "Amputee golfer Mike Browne on how the sport saved his life after an accident while in the military and being selected for England.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Amputee golfer Mike Browne shares his inspiring journey to the England squad after a military accident.",
-      "tldr": [
-        "Mike Browne discusses how golf saved his life after a military accident.",
-        "He has now been selected to play for England."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "6a6ddb571add",
       "title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
       "url": "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss",
@@ -401,30 +905,6 @@
       "tldr": [
         "Rory McIlroy aims for Masters history in 2027.",
         "Adare Manor is set to host the Ryder Cup in the same period."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "60e4c97baed7",
-      "title": "Fifa said NI players needed British passport in 2006",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T10:31:39.000Z",
-      "summary": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
-      "excerpt": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights a past ruling by Fifa regarding passport requirements for Northern Ireland players.",
-      "tldr": [
-        "Fifa instructed the Irish Football Association in 2006 regarding player passports.",
-        "The ruling stated only players with a British passport could represent Northern Ireland."
       ],
       "aiEnriched": true
     },
@@ -465,9 +945,8 @@
         "sports"
       ],
       "priority": "critical",
-      "priorityScore": 4,
+      "priorityScore": 0,
       "priorityReasons": [
-        "2 sources",
         "ai"
       ],
       "whyItMatters": "Tragic speedboat accident claims the lives of Santos goalkeeper Diogenes Vinicius da Silva and his infant son.",
@@ -475,14 +954,7 @@
         "Santos goalkeeper Diogenes Vinicius da Silva and his baby son died in a speedboat crash.",
         "The fatal accident occurred east of Rio de Janeiro and claimed four lives in total."
       ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss"
-        }
-      ]
+      "aiEnriched": true
     },
     {
       "id": "5c6a16207b31",
@@ -505,271 +977,6 @@
       "tldr": [
         "Xavier Mbuyamba is thriving at LASK after career hurdles.",
         "He previously faced setbacks at Barcelona and Chelsea."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b98cdb5745d1",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T06:15:54.000Z",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Daily sports trivia and quizzes for readers to test their knowledge.",
-      "tldr": [
-        "Readers can test their ball knowledge with daily quizzes.",
-        "Includes Who Am I?, Five in Five, and Brainteaser formats."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a4e79bb9b1a5",
-      "title": "Newly released government files show concerns over George Best's funeral funding",
-      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T01:20:21.000Z",
-      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-      "excerpt": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Newly released government files reveal historical concerns surrounding the funding of George Best's funeral.",
-      "tldr": [
-        "Government files regarding George Best's funeral have been released.",
-        "Files highlight past concerns over the funding of the event."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "70a81eb77ce0",
-      "title": "'Be careful what you wish for' - Moyes warns Everton fans",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T23:54:57.000Z",
-      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-      "excerpt": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Everton manager David Moyes urges fans to exercise caution regarding their expectations amid poor form.",
-      "tldr": [
-        "David Moyes warned Everton fans to be careful what they wish for.",
-        "The warning followed fan frustration over the club's recent poor run of results."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5de69f3db133",
-      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T23:23:18.000Z",
-      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "excerpt": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Phil McNulty warns Tottenham must address their striker shortage in January to sustain progress under Roberto De Zerbi.",
-      "tldr": [
-        "Tottenham have shown clear improvement under Roberto De Zerbi.",
-        "The team risks stalling their progress unless they sign a striker in January."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e0370cbbcb47",
-      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T23:12:26.000Z",
-      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "excerpt": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Leeds United climb to fourth in the Premier League after a dominant win over Hull City.",
-      "tldr": [
-        "Leeds United hammered Hull City to move into the Premier League top four.",
-        "It marks their best position at this stage of a season since 2002."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "989d44284ffa",
-      "title": "Everton left to rue missed chances in goalless draw against Man City",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T22:58:30.000Z",
-      "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match…",
-      "excerpt": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Everton secure a goalless draw against Manchester City thanks to a debut clean sheet from Geronimo Rulli.",
-      "tldr": [
-        "Geronimo Rulli kept a clean sheet on his Premier League debut.",
-        "Manchester City were held to a goalless draw by Everton."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ee7024bd8836",
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T22:32:54.000Z",
-      "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-      "excerpt": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Transfer gossip highlights potential moves for Wesley Fofana, Amad Diallo, and Roberto Fernandez.",
-      "tldr": [
-        "Chelsea are reportedly open to selling Wesley Fofana.",
-        "Manchester United's Amad Diallo is in demand while Everton pursue Roberto Fernandez."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ad0194f50b71",
-      "title": "Arsenal must use 'special talent' Dowman - Arteta",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T22:31:51.000Z",
-      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-      "excerpt": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Mikel Arteta stresses the importance of utilizing teenage talent Max Dowman in Arsenal's title defense.",
-      "tldr": [
-        "Mikel Arteta describes teenager Max Dowman as a special talent.",
-        "Arsenal need to utilize the youngster in their Premier League campaign."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9293bea72823",
-      "title": "Five-star Leeds thrash Hull to move into top four",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T22:29:08.000Z",
-      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
-      "excerpt": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Leeds United secure an emphatic 5-0 away win against Hull City to break into the Premier League top four.",
-      "tldr": [
-        "Leeds thrashed Hull City 5-0 to end their opponents' unbeaten home record.",
-        "The victory lifts Leeds into the top four places of the Premier League."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c3cda5273f1b",
-      "title": "Marmoush scores but Tottenham held at home by Brighton",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T22:29:05.000Z",
-      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw…",
-      "excerpt": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Omar Marmoush scores for Tottenham in a 1-1 home draw against Brighton following recent criticism.",
-      "tldr": [
-        "Omar Marmoush responded to manager Roberto De Zerbi by scoring for Tottenham.",
-        "Tottenham were held to a 1-1 draw at home by Brighton."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7dbc752926de",
-      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-29T19:13:29.000Z",
-      "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
-      "excerpt": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Stephen Fleming faces a rebuilding challenge to fix England's Test batting lineup over time.",
-      "tldr": [
-        "England's Test batting heavily relies on Joe Root and Harry Brook.",
-        "Coach Stephen Fleming will need time to rectify the rest of the batting order."
       ],
       "aiEnriched": true
     }

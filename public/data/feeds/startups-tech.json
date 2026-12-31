@@ -1,15 +1,15 @@
 {
   "fieldId": "startups-tech",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "e05b272eb181",
-    "headline": "Cyber Incidents, AI Scrutiny, and New Regulatory Strains Hit Tech",
-    "overview": "Today's briefing highlights escalating cybersecurity crises, including an FBI investigation into a major Google Gemini code breach. Meanwhile, regulators and lawmakers are cracking down on prediction markets while tech giants face internal discord and new safety mandates.",
+    "signature": "082036b8f17c",
+    "headline": "FBI Probes Google AI Breach Amid Escalating 2026 Cyber Threats",
+    "overview": "Tech security takes center stage today as the FBI investigates a major code theft targeting Google's Gemini AI, highlighting a brutal year for digital infrastructure. Meanwhile, regulators and lawmakers are cracking down across multiple fronts, from a fresh ban on war-themed prediction markets to new child safety settlements for Snapchat.",
     "keyPoints": [
-      "The FBI is investigating a major cyberattack and code theft targeting Google's Gemini AI models.",
-      "President Trump signed legislation expanding CFTC bans to prohibit prediction market gambling on war and death.",
-      "Snapchat agreed to a child safety settlement introducing a 90-minute daily time limit and feed controls for teens.",
-      "Meta's private warnings about AI diverge starkly from its public optimism, as executives predict a post-work society."
+      "The FBI is actively investigating a major cyberattack and code theft targeting Google's Gemini AI models.",
+      "A new federal ban signed by Trump expands CFTC rules to prohibit prediction market gambling on war and death.",
+      "Snapchat agreed to a child safety settlement introducing a 90-minute daily time limit and new feed controls for teens.",
+      "The EPA reversed its controversial plan to close its searchable web archive, pushing the deadline past December."
     ],
     "sources": [
       {
@@ -25,9 +25,81 @@
         "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do"
       }
     ],
-    "generatedAt": "2026-12-30T18:52:41.385Z"
+    "generatedAt": "2026-12-31T00:45:12.310Z"
   },
   "items": [
+    {
+      "id": "96841d53f4b5",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of…",
+      "excerpt": "Photo: Getty Images \" data-portal-copyright=\" Photo: Getty Images \" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&strip=all&crop=0,0,100,100\" /> The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.\n\nDozens of health and environmental groups opposed plans to retire the archive , which scientists and advocates rely on to track down the EPA's history of research and policies going back to the 1990s. As the Trump administration has worked to roll back environmental protections , it has also attempted to take down information from federal websites about climate change and public health disparities stemming from ind …\n\nRead the full story at The Verge.",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The EPA reversed its plan to close its searchable web archive, delaying the December 31st deadline.",
+      "tldr": [
+        "The EPA delayed the shutdown of its online web archive.",
+        "The searchable repository will remain active past December 31st."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2405ae9b1c6f",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-30T21:07:58.000Z",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "excerpt": "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just \"a green globule\" behind; and a fourth blew up onstage in the film's final concert scene.\n\nBut does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal.\n\nChristmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific \"papers.\" This year's crop covers such topics as statistical issues with Santa's classification of children into \"naughty\" and \"nice\"; possible concussions suffered by Home Alone 's \"wet bandits,\" Harry and Marv; the efficacy of video game health potions ; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026 , my money would be on the eels getting fast-tracked the process.)",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An analysis explores mortality risks for drummers referencing the Spinal Tap curse trope.",
+      "tldr": [
+        "An analysis investigates mortality risks among drummers.",
+        "The piece examines the famous Spinal Tap curse concept."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5c9ffc764b57",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-30T20:12:33.000Z",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "excerpt": "For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US. It's been easy because, for the most part, it hasn't changed much. Democratic administrations have supported research and wanted to act on the scientific community's conclusions on issues like climate change and pollution; Republican administrations have supported research and wanted to avoid taking action on those same conclusions. Support for the research enterprise was a constant.\n\nThe second Trump administration has been... different. When it comes to science-based policy decisions, they're like previous Republican administrations turned up to 11. They're not only refusing to act on scientific findings, but also attempting to roll back previous actions on everything from climate change to forever chemicals to mercury.\n\nBut the administration's policy towards research itself has been nearly impossible to make sense out of. On the one hand, it's proposing crippling cuts to science funding and all but declaring war on universities . On the other hand they're promising to lead a second scientific revolution and usher in a \" golden age of science .\"",
+      "score": 0,
+      "fields": [
+        "startups-tech"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The Trump Administration's fragmented approach to science policy is analyzed as overly confused.",
+      "tldr": [
+        "The administration's approach to science is split into four distinct policies.",
+        "Observers characterize the overall strategy as notably confused."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "0819fac89f6c",
       "title": "Is Kalshi stacked against the little guy?",
@@ -243,10 +315,9 @@
         "startups-tech"
       ],
       "priority": "critical",
-      "priorityScore": 7,
+      "priorityScore": 3,
       "priorityReasons": [
         "high-impact keyword",
-        "2 sources",
         "ai"
       ],
       "whyItMatters": "The FBI is investigating a major cyberattack and code theft targeting Google's Gemini AI models.",
@@ -254,14 +325,7 @@
         "FBI investigates cyberattack against Google.",
         "Hackers stole code from two recently released Gemini AI models."
       ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "CNBC Top News",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        }
-      ]
+      "aiEnriched": true
     },
     {
       "id": "cefe7bf109d6",
@@ -404,174 +468,6 @@
       "tldr": [
         "Google pulls the Camera Coach feature from Pixel devices.",
         "The tool was heavily promoted during the Pixel 10 launch."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "674dbfc108e9",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-30T00:02:26.000Z",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Meta's private warnings about AI diverge starkly from its public optimism.",
-      "tldr": [
-        "Contrasts Meta's public AI narrative with private executive warnings.",
-        "Highlights statements made by chief AI officer Alexandr Wang."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5138f338ef81",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T23:24:45.000Z",
-      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's…",
-      "excerpt": "Photo: Getty Images \" data-portal-copyright=\" Photo: Getty Images \" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100\" /> Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.\n\nThe White House has tried to frame its strikes on Cuba as necessary for \"securing the Western Hemisphere\" - including the Straits of Florida and Yucat&aacute;n Channel through which 94 percent of LNG pass, according to a map it posted on X Monday.\n\nBut the safety of those shipping routes didn't become a tangible concern until …\n\nRead the full story at The Verge.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "US strikes on Cuba threaten critical energy shipping lanes and global supply security.",
-      "tldr": [
-        "Trump administration attacks Cuban military facilities.",
-        "Strikes put key oil and gas shipping routes at risk."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9344b62c8f33",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T23:23:56.000Z",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A retrospective look at top investigative scoops across cybersecurity, AI, and EVs in 2026.",
-      "tldr": [
-        "Recaps favorite journalistic scoops from TechCrunch in 2026.",
-        "Covers AI, cybersecurity, EVs, venture capital, and climate tech."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f8c877cc7fa4",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge",
-      "publishedAt": "2026-12-29T22:44:41.000Z",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun…",
-      "excerpt": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times . In a recording obtained by the paper, he said, \"We're such retards. Humans are so stupid. AI is definitely going to be better at building businesses than humans.\"\n\nThe quotes have a different tone from the way Meta and Mark Zuckerberg have preferred to portray its AI goals in public . Recently, Zuckerberg wrote about entrepreneurship , for example , saying in his manifesto that \"everyone will have powerful …\n\nRead the full story at The Verge.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Meta AI chief Alexandr Wang predicts a post-work society where AI outruns humans.",
-      "tldr": [
-        "Meta's AI chief spoke at a private startup founder event.",
-        "Predicted AI will outrun humans leading to a post-work society."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "756dfa12d639",
-      "title": "Politics overrules personal experience: partisanship and antidepressants",
-      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-29T20:41:40.000Z",
-      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
-      "excerpt": "Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn't the only factor driving these differences in opinion, it's clear that partisans are more willing to adopt the views of their political peers and leadership.\n\nNow, two researchers—Bethany Albertson and Michael Shepherd—have documented how the loopy medical views of RFK Jr. may be driving an expansion of partisan differences on yet another topic where we have lots of solid medical data: antidepressant use. Earlier in 2026, Kennedy announced that the federal government would be seeking to discourage the use of antidepressants . Albertson and Shepherd used polling to show that his statements on the matter seem to expand partisan views on the use of these drugs—even if people had personal experience with them.\n\nPolitical polarization and polling\n\nAntidepressants are essential tools for treating a variety of neurological ailments, and we have years of studies showing where they work, as well as many instances where they don't. But RFK Jr., whose misrepresentations of science are legion , says that antidepressants are overprescribed and harder to quit than heroin. He has been unable to offer any evidence in support of his claims, as none exists.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Study reveals partisan exposure to political statements worsens existing polarization.",
-      "tldr": [
-        "Examines how partisanship affects views on antidepressants.",
-        "Reading RFK Jr.'s statements increases political polarization."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3893ff1c073a",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T20:15:00.000Z",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to…",
-      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "XPeng CEO projects humanoid robotics will surpass car profits within three years.",
-      "tldr": [
-        "XPeng CEO He Xiaopeng forecasts robotics profitability.",
-        "Humanoid robots could outearn the automotive business by 2029."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "78ed1d3014db",
-      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more",
-      "source": "TechCrunch",
-      "publishedAt": "2026-12-29T19:44:30.000Z",
-      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are…",
-      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
-      "score": 0,
-      "fields": [
-        "startups-tech"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Future Ventures investors eye more opportunities after scoring big with SpaceX.",
-      "tldr": [
-        "Steve Jurvetson and Maryanna Saenko generated huge returns via SpaceX.",
-        "New investors are eager to join Future Ventures."
       ],
       "aiEnriched": true
     }

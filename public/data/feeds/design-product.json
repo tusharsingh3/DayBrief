@@ -1,33 +1,33 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "c352fb69bb86",
-    "headline": "Balancing Deep Accessibility and Consumer Boundaries in Modern Product Design",
-    "overview": "Today's design landscape highlights a shift toward radical empathy, from building sensory-calm archives for autistic users to respecting strict consumer boundaries around AI in personal milestones. At the same time, designers are refining everyday workflows by mining competitor reviews for UX flaws, delaying app permissions, and optimizing user retention.",
+    "signature": "588ebbcf2bfb",
+    "headline": "Redefining Accessibility and AI Boundaries in Modern Design",
+    "overview": "Today's design landscape explores the shifting boundaries of user experience, from pioneering heuristics for AI agents and sensory-calm archives to strict consumer limits on personal tech. Designers are balancing technical constraints like multi-crop layouts and short-code searches with deeply personal, human-centric prototyping.",
     "keyPoints": [
-      "Advancing accessibility beyond basic compliance yields genuinely inclusive digital experiences like sensory-calm archives.",
-      "Consumer research reveals strict boundaries, showing real couples reject AI integration in deeply personal wedding milestones.",
-      "Delaying app permission requests until the exact moment of need significantly improves initial onboarding and reduces drop-off.",
-      "Analyzing competitor reviews before starting new designs uncovers actionable UX flaws and prevents costly missteps."
+      "New AX heuristics emerge for products where the user is an AI agent rather than a human.",
+      "Archives built for autistic brains push accessibility standards far beyond basic WCAG compliance.",
+      "Consumers draw firm boundaries, rejecting AI integration for deeply personal milestones like wedding vows.",
+      "Practical UX fixes target user frustration, from detecting rage clicks to handling mobile exit intent."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/juno_08ca200da8eaaaa4a819/beyond-wcag-building-a-sensory-calm-bilingual-history-archive-for-autistic-brains-em3"
+        "url": "https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj"
       }
     ],
-    "generatedAt": "2026-12-30T18:52:26.623Z"
+    "generatedAt": "2026-12-31T00:45:08.941Z"
   },
   "items": [
     {
-      "id": "5147c88976a2",
-      "title": "The Power of Empty Space",
-      "url": "https://dev.to/isabellajackson99/the-power-of-empty-space-59mc",
+      "id": "90f566570c7c",
+      "title": "Editing a travel plan with one sentence, without calling a model",
+      "url": "https://dev.to/husband_sk/editing-a-travel-plan-with-one-sentence-without-calling-a-model-31gm",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:23:00.000Z",
-      "summary": "The Invisible Element When designing a data visualization, we often obsess over the data...",
-      "excerpt": "The Invisible Element When designing a data visualization, we often obsess over the data...",
+      "publishedAt": "2026-12-30T22:51:49.000Z",
+      "summary": "\"Push everything on day 1 back 30 minutes.\" That is a normal thing to say when a flight lands late....",
+      "excerpt": "\"Push everything on day 1 back 30 minutes.\" That is a normal thing to say when a flight lands late....",
       "score": 0,
       "fields": [
         "design-product"
@@ -37,10 +37,154 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Empty space is a vital, often-overlooked element in creating effective data visualizations.",
+      "whyItMatters": "Explores natural language editing for travel plans without relying on generative AI models.",
       "tldr": [
-        "Designers frequently obsess solely over the data itself.",
-        "Negative space plays an invisible yet crucial role in design."
+        "Allows users to edit travel plans using natural sentences.",
+        "Achieved without calling an external model."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "438f65db8bb1",
+      "title": "A 3D jiu-jitsu prototype for my daughter: designing around one learner (EN/PT)",
+      "url": "https://dev.to/joaobranquinho81/a-3d-jiu-jitsu-prototype-for-my-daughter-designing-around-one-learner-enpt-ol4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:11:04.000Z",
+      "summary": "English I built a 3D jiu-jitsu prototype for my daughter, Sophia. 🥋 Her training at...",
+      "excerpt": "English I built a 3D jiu-jitsu prototype for my daughter, Sophia. 🥋 Her training at...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights personal design and prototyping tailored to a single individual learner.",
+      "tldr": [
+        "Built a 3D jiu-jitsu prototype specifically for a daughter named Sophia.",
+        "Demonstrates designing and prototyping around a unique user."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "94e697f838e2",
+      "title": "10 heuristics for AX: reviewing a product whose user is an agent",
+      "url": "https://dev.to/diegoprieri/10-heuristics-for-ax-reviewing-a-product-whose-user-is-an-agent-4ldj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:58:12.000Z",
+      "summary": "UX has heuristics you can review a screen against. Agents use our products now, so here's a first set for Artificial Experience, each tied to code.",
+      "excerpt": "UX has heuristics you can review a screen against. Agents use our products now, so here's a first set for Artificial Experience, each tied to code.",
+      "score": 9,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Introduces heuristics for Artificial Experience (AX) as software increasingly serves AI agents.",
+      "tldr": [
+        "Proposes new heuristics for reviewing products used by AI agents.",
+        "Connects each heuristic directly to underlying code implementation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "313462dd85da",
+      "title": "Your Android App Will Meet a Bigger Screen. Be Ready Before It Does.",
+      "url": "https://dev.to/salmanrahman360/your-android-app-will-meet-a-bigger-screen-be-ready-before-it-does-18ei",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:40:10.000Z",
+      "summary": "Your Android App Will Meet a Bigger Screen. Be Ready Before It Does. Most of us design our...",
+      "excerpt": "Your Android App Will Meet a Bigger Screen. Be Ready Before It Does. Most of us design our...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reminds developers to adapt their Android app layouts for larger screen formats.",
+      "tldr": [
+        "Addresses the transition of Android apps to larger screens.",
+        "Urges developers to prepare their designs proactively."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "69e71204b851",
+      "title": "What I learned building a math game for kids with AI",
+      "url": "https://dev.to/janosbali/what-i-learned-building-a-math-game-for-kids-with-ai-109i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:27:33.000Z",
+      "summary": "I'm a software developer and DevOps engineer, and I've been experimenting with AI-assisted...",
+      "excerpt": "I'm a software developer and DevOps engineer, and I've been experimenting with AI-assisted...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Shares practical lessons learned from using AI assistance to build an educational math game for kids.",
+      "tldr": [
+        "Developed a math game for children using AI-assisted tools.",
+        "Offers insights from a software developer and DevOps engineer."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "809f37caac56",
+      "title": "Searching for \"3\" returned 21 results. Only 4 were right",
+      "url": "https://dev.to/suraj_kumarjha_48d97a177/searching-for-3-returned-21-results-only-4-were-right-5cmj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:30:00.000Z",
+      "summary": "Substring search is bad at short codes. How I made a small fault code search useful, and why the code alone is not a key.",
+      "excerpt": "Substring search is bad at short codes. How I made a small fault code search useful, and why the code alone is not a key.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how to fix poor substring search results when querying short codes.",
+      "tldr": [
+        "Found that searching for short codes yielded poor substring results.",
+        "Improved a small fault code search to make it genuinely useful."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a81156f34808",
+      "title": "I rebuilt my Google Playground game after the first version failed the fun test",
+      "url": "https://dev.to/himanshu_748/i-rebuilt-my-google-playground-game-after-the-first-version-failed-the-fun-test-3fl4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:29:52.000Z",
+      "summary": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
+      "excerpt": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Emphasizes the importance of iterative game design and passing the fun test.",
+      "tldr": [
+        "Rebuilt a Google Playground game after the initial version failed to be fun.",
+        "Aimed to make delivering a letter feel like a tiny adventure."
       ],
       "aiEnriched": true
     },
@@ -52,7 +196,7 @@
       "publishedAt": "2026-12-30T17:49:33.000Z",
       "summary": "Most web accessibility guides stop at the basics: alt text, keyboard focus rings, ARIA labels, and...",
       "excerpt": "Most web accessibility guides stop at the basics: alt text, keyboard focus rings, ARIA labels, and...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "design-product"
       ],
@@ -137,6 +281,30 @@
       "tldr": [
         "Milestones must be designed to capture actual user attention.",
         "Insights are drawn from building a dedicated relationship counter app."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6d170e64e6a6",
+      "title": "The 200-Millisecond Wait: Designing Feedback",
+      "url": "https://dev.to/cassidyomalley29/the-200-millisecond-wait-designing-feedback-4l4g",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T15:39:00.000Z",
+      "summary": "The Morning Coffee Check It is 7:00 AM. Your user is rushing to the office. They tap the...",
+      "excerpt": "The Morning Coffee Check It is 7:00 AM. Your user is rushing to the office. They tap the...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stresses the importance of a 200-millisecond feedback window when designing responsive UI experiences.",
+      "tldr": [
+        "Examines the critical 200-millisecond wait time in UI feedback design.",
+        "Focuses on accommodating users rushing through workflows."
       ],
       "aiEnriched": true
     },
@@ -286,6 +454,30 @@
       "aiEnriched": true
     },
     {
+      "id": "a0072d68a6f8",
+      "title": "Forms That People Finish: Reducing Friction on Small Business Websites",
+      "url": "https://dev.to/mklabsdigital/forms-that-people-finish-reducing-friction-on-small-business-websites-5cpg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T13:01:42.000Z",
+      "summary": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
+      "excerpt": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides strategies for reducing user friction to improve form completion rates on small business sites.",
+      "tldr": [
+        "Frames website forms as a negotiation for the visitor's time.",
+        "Focuses on reducing friction to help users successfully finish forms."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "29274ab51d22",
       "title": "Claude Design: read a moodboard as a list of decisions",
       "url": "https://dev.to/phongdesigns/claude-design-read-a-moodboard-as-a-list-of-decisions-546k",
@@ -430,6 +622,30 @@
       "aiEnriched": true
     },
     {
+      "id": "469ae4dae677",
+      "title": "Why Most Amazon A+ Content Fails on a 375px Phone Screen (and the Exact Spec Rules That Fix It)",
+      "url": "https://dev.to/abduraman_umerov/why-most-amazon-a-content-fails-on-a-375px-phone-screen-and-the-exact-spec-rules-that-fix-it-1ip0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T07:16:52.000Z",
+      "summary": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
+      "excerpt": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Outlines specific layout rules to fix Amazon A+ content that breaks on smaller mobile screens.",
+      "tldr": [
+        "Explains why Amazon A+ modules often fail on 375px mobile screens.",
+        "Provides exact specification rules to fix mobile display issues."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "4ebf0ca6740d",
       "title": "5 UX Bugs You Can Fix in Code Before Paying for UI/UX Design Services",
       "url": "https://dev.to/dapinderveer_singh/5-ux-bugs-you-can-fix-in-code-before-paying-for-uiux-design-services-1mjl",
@@ -522,222 +738,6 @@
       "tldr": [
         "Addresses center-bias and tie artifacts in aptitude quizzes.",
         "Uses vanilla JavaScript to improve naive bucket-counter scoring models."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d85e7bbaf3ec",
-      "title": "Synthetic Research Tools Compared (2026): Price, API and MCP",
-      "url": "https://dev.to/getminds/synthetic-research-tools-compared-2026-price-api-and-mcp-4n43",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:44:41.000Z",
-      "summary": "We build Minds, one of the nine tools in the first table. This article was drafted with AI help....",
-      "excerpt": "We build Minds, one of the nine tools in the first table. This article was drafted with AI help....",
-      "score": 2,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a comparative market overview of synthetic research tools, pricing, and APIs.",
-      "tldr": [
-        "Compares synthetic research tools across pricing, APIs, and MCP support.",
-        "Mentions Minds as part of the evaluated toolset."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "93c82fc892bb",
-      "title": "Game Accessibility Menus and Reduced Motion on Law Firm Sites",
-      "url": "https://dev.to/sbdmarketing/game-accessibility-menus-and-reduced-motion-on-law-firm-sites-4eo9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:31:12.000Z",
-      "summary": "Many games let players turn off camera shake and motion effects. What that teaches developers about honoring reduced motion settings on law firm websites.",
-      "excerpt": "Many games let players turn off camera shake and motion effects. What that teaches developers about honoring reduced motion settings on law firm websites.",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Applies game accessibility standards regarding motion reduction to professional websites.",
-      "tldr": [
-        "Draws parallels between game accessibility menus and website design.",
-        "Examines how law firm sites can better honor reduced motion settings."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4fd57ef326bb",
-      "title": "Where should Undo go in a pop-up blocker? I need 5 Chrome testers",
-      "url": "https://dev.to/ekjafoste/where-should-undo-go-in-a-pop-up-blocker-i-need-5-chrome-testers-2nl9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:42:26.000Z",
-      "summary": "You open a product page and a “Get 20% off” pop-up covers the specs. Your blocker hides it. Two...",
-      "excerpt": "You open a product page and a “Get 20% off” pop-up covers the specs. Your blocker hides it. Two...",
-      "score": 2,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Seeks user testing feedback on UI placement patterns for automated pop-up blockers.",
-      "tldr": [
-        "Addresses the UX dilemma of where to place Undo buttons in blockers.",
-        "Recruits Chrome testers to evaluate interface placement."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7a93d982717c",
-      "title": "Which Form Field Makes People Quit? Find It With 40 Lines of JavaScript",
-      "url": "https://dev.to/milescalder/which-form-field-makes-people-quit-find-it-with-40-lines-of-javascript-90c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:23:03.000Z",
-      "summary": "A signup form gets plenty of views and very few submits. The usual fix is a redesign: fewer fields, a...",
-      "excerpt": "A signup form gets plenty of views and very few submits. The usual fix is a redesign: fewer fields, a...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Pinpoints exact form field abandonment issues using targeted client-side tracking scripts.",
-      "tldr": [
-        "Identifies specific form fields causing user drop-off using JavaScript.",
-        "Offers an alternative diagnostic approach to full form redesigns."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "704d9f232bc7",
-      "title": "Acknowledged doesn’t mean resolved: a small UI state bug",
-      "url": "https://dev.to/devmedic23/acknowledged-doesnt-mean-resolved-a-small-ui-state-bug-1f9g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T20:55:42.000Z",
-      "summary": "When we revised a warning dialog in an iOS app, I wanted the user to acknowledge it without making...",
-      "excerpt": "When we revised a warning dialog in an iOS app, I wanted the user to acknowledge it without making...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights subtle UI state challenges in clearly distinguishing acknowledgment from resolution.",
-      "tldr": [
-        "Examines a UI state bug encountered during warning dialog revisions.",
-        "Focuses on user acknowledgement patterns in an iOS app."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "aa4c70adbafe",
-      "title": "Ask for Permissions at the Moment of Need, Not at First Launch",
-      "url": "https://dev.to/salmanrahman360/ask-for-permissions-at-the-moment-of-need-not-at-first-launch-59dh",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T20:40:12.000Z",
-      "summary": "The first screen of an app should answer one simple question. What can I do here? Too many apps open...",
-      "excerpt": "The first screen of an app should answer one simple question. What can I do here? Too many apps open...",
-      "score": 3,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Delaying permission requests improves initial app onboarding and reduces drop-off.",
-      "tldr": [
-        "First app screens should focus on core value, not permissions.",
-        "Ask for permissions contextually at the exact moment of need."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a1f7bedb09e1",
-      "title": "The Day the Streak Breaks Is the Day Users Quit",
-      "url": "https://dev.to/penciltale/the-day-the-streak-breaks-is-the-day-users-quit-43o9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:46:44.000Z",
-      "summary": "Streaks motivate until they punish. The screen after a missed day decides whether the habit survives.",
-      "excerpt": "Streaks motivate until they punish. The screen after a missed day decides whether the habit survives.",
-      "score": 2,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Handling broken streaks carefully prevents users from abandoning habit-forming apps.",
-      "tldr": [
-        "Streaks motivate users but can feel punishing when broken.",
-        "The interface following a missed day dictates habit survival."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "033b0375ffdd",
-      "title": "Mine Competitor Reviews for UX Problems Before You Design",
-      "url": "https://dev.to/nom_code/mine-competitor-reviews-for-ux-problems-before-you-design-2lc9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:41:28.000Z",
-      "summary": "Before you design onboarding, a paywall or a settings screen, it helps to know where competitors...",
-      "excerpt": "Before you design onboarding, a paywall or a settings screen, it helps to know where competitors...",
-      "score": 3,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzing competitor reviews uncovers actionable UX flaws before starting new designs.",
-      "tldr": [
-        "Mine competitor feedback before designing key screens.",
-        "Identify existing user pain points in onboarding and paywalls."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0a60083cb5c",
-      "title": "How I built an Android head-unit launcher with 433 3D car models",
-      "url": "https://dev.to/vrumlauncher/how-i-built-an-android-head-unit-launcher-with-433-3d-car-models-2jcj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:32:39.000Z",
-      "summary": "Disclosure: I build and sell Vrum Launcher. This is a build log about the product decisions, not an...",
-      "excerpt": "Disclosure: I build and sell Vrum Launcher. This is a build log about the product decisions, not an...",
-      "score": 2,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Product build logs offer practical design and technical lessons for niche apps.",
-      "tldr": [
-        "An Android head-unit launcher built with 433 3D car models.",
-        "Explores product decisions behind a specialized commercial launcher."
       ],
       "aiEnriched": true
     }

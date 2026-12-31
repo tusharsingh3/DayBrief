@@ -1,33 +1,105 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "6401aa79071a",
-    "headline": "Zero-Cost Browser Tools & Rust-Powered 3D Assets Trend in Web Dev",
-    "overview": "Developers are pushing client-side boundaries today, leveraging Next.js static exports, WebGPU, and WASM to build robust, zero-dollar browser tools that run entirely offline. Meanwhile, backend and systems engineering highlights range from troubleshooting Nginx 504 timeouts to avoiding subtle idempotency traps when re-importing autonomous AI agents.",
+    "signature": "01f2a97d5a98",
+    "headline": "Token Flaws, Mail Importer Risks, and 2027 React Blueprints",
+    "overview": "Today's top web development developments spotlight critical security oversights, including uninvalidated tokens after Supabase user deletions and mail importer vulnerabilities. Meanwhile, engineers are rethinking modern stacks with updated 2027 React blueprints, image optimization techniques using Astro, and robust practices for building MCP servers.",
     "keyPoints": [
-      "Next.js static export combined with WebGPU and WASM enables powerful, offline-first image tools at zero hosting cost.",
-      "A zero-dependency Rust generator successfully streamlines the creation of modular 3D assets.",
-      "Developers exploring MCP servers and autonomous agents are uncovering critical edge cases in billing idempotency.",
-      "Troubleshooting Nginx 504 gateway errors demands looking past basic proxy timeout configuration adjustments."
+      "A critical security flaw revealed that deleted Supabase users could still write data using old tokens.",
+      "Exposed vulnerabilities highlight the risks when mail importers connect to unverified external servers.",
+      "New React 2027 guides offer updated blueprints for application structuring and AI tooling integration.",
+      "Developers sharing lessons from building image-returning MCP servers and troubleshooting Nginx 504 errors."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/ansujkm/how-i-built-43-browser-local-image-tools-at-0mo-nextjs-static-export-webgpuwasm-17hc"
+        "url": "https://dev.to/lucagennaro/i-deleted-a-supabase-user-their-old-token-could-still-write-data-2fo9"
       }
     ],
-    "generatedAt": "2026-12-30T18:51:27.169Z"
+    "generatedAt": "2026-12-31T00:44:04.142Z"
   },
   "items": [
+    {
+      "id": "69850d83d995",
+      "title": "Report One Job Alert as Spam and My App Can No Longer Email You a Sign-In Link",
+      "url": "https://dev.to/nabeelbaghoor/report-one-job-alert-as-spam-and-my-app-can-no-longer-email-you-a-sign-in-link-21oj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:37:42.000Z",
+      "summary": "I recently wrote a guide to getting app emails delivered. One line in it says to look at your email...",
+      "excerpt": "I recently wrote a guide to getting app emails delivered. One line in it says to look at your email...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights common email deliverability pitfalls tied to spam reporting.",
+      "tldr": [
+        "Reporting a job alert email as spam blocked sign-in links",
+        "Discusses strategies for reliable app email delivery"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a7f82bd6f4cf",
+      "title": "I forgot I had a website. ChatGPT had been sending people to it.",
+      "url": "https://dev.to/mehalogen/i-forgot-i-had-a-website-chatgpt-had-been-sending-people-to-it-gho",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:33:17.000Z",
+      "summary": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
+      "excerpt": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
+      "score": 7,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates unexpected traffic generation from AI chatbots.",
+      "tldr": [
+        "An abandoned website unexpectedly gained visitors",
+        "ChatGPT was actively directing users to the forgotten site"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "595422bcedb1",
+      "title": "I fit my 2026 into one sentence with exactly 365 letters",
+      "url": "https://dev.to/mehalogen/i-fit-my-2026-into-one-sentence-with-exactly-365-letters-4b8i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:08:55.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Showcases a creative submission for a developer challenge.",
+      "tldr": [
+        "Summarized the year 2026 in a single sentence",
+        "The sentence contains exactly 365 letters"
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "c311bf33e069",
       "title": "From a Smartphone to Google Gemini 4 Sprints: My 2026 Journey & 2027 Goals",
       "url": "https://dev.to/saklain_khan_b775cd44ca3b/from-a-smartphone-to-google-gemini-4-sprints-my-2026-journey-2027-goals-5gk9",
       "source": "Dev.to",
       "publishedAt": "2026-12-30T18:45:46.000Z",
-      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I don't own a...",
-      "excerpt": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I don't own a...",
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 —...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 —...",
       "score": 0,
       "fields": [
         "web-frontend"
@@ -41,6 +113,54 @@
       "tldr": [
         "Written as a submission for the DEV New Year Challenge focusing on 2027 goals.",
         "Explores experiences using a smartphone alongside Google Gemini 4 sprints."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0ffd94a17ee7",
+      "title": "4 bad requests that NestJS ValidationPipe lets through (one turns false into true)",
+      "url": "https://dev.to/sumago/4-bad-requests-that-nestjs-validationpipe-lets-through-one-turns-false-into-true-469l",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:29:20.000Z",
+      "summary": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
+      "excerpt": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes validation security flaws in NestJS ValidationPipe.",
+      "tldr": [
+        "Identifies four bad requests let through by ValidationPipe",
+        "One specific flaw converts boolean false into true"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9ce440405269",
+      "title": "Your mail importer connects to servers you don't control. Here is what one can do to it.",
+      "url": "https://dev.to/suststudio/your-mail-importer-connects-to-servers-you-dont-control-here-is-what-one-can-do-to-it-39f7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:18:32.000Z",
+      "summary": "We recently built an importer for Stacwise, our email and productivity suite: you point it at your...",
+      "excerpt": "We recently built an importer for Stacwise, our email and productivity suite: you point it at your...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes potential vulnerabilities when mail importers connect to external servers.",
+      "tldr": [
+        "Mail importers connect to external servers outside your control",
+        "Explores security implications and potential attack vectors"
       ],
       "aiEnriched": true
     },
@@ -100,7 +220,7 @@
       "publishedAt": "2026-12-30T16:02:36.000Z",
       "summary": "Over the past five days, I ran a small zero-login edge auditing tool (GEO & Conversion X-Ray) on...",
       "excerpt": "Over the past five days, I ran a small zero-login edge auditing tool (GEO & Conversion X-Ray) on...",
-      "score": 1,
+      "score": 3,
       "fields": [
         "web-frontend"
       ],
@@ -141,26 +261,26 @@
       "aiEnriched": true
     },
     {
-      "id": "ad6b5c6eec96",
-      "title": "How I Built a Zero-Dependency Rust glTF 2.0 (.glb) Generator for 60 Modular 3D Assets",
-      "url": "https://dev.to/ihyaabrar/how-i-built-a-zero-dependency-rust-gltf-20-glb-generator-for-60-modular-3d-assets-1bfe",
+      "id": "0bbae1eb36a5",
+      "title": "I deleted a Supabase user. Their old token could still write data.",
+      "url": "https://dev.to/lucagennaro/i-deleted-a-supabase-user-their-old-token-could-still-write-data-2fo9",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:32:56.000Z",
-      "summary": "I needed a consistent set of modular office and indie dev studio 3D assets (2.0m grid snap, 2.8m wall...",
-      "excerpt": "I needed a consistent set of modular office and indie dev studio 3D assets (2.0m grid snap, 2.8m wall...",
-      "score": 9,
+      "publishedAt": "2026-12-30T15:02:19.000Z",
+      "summary": "I built a small app database on a local PostgreSQL 16, created a user called Ana, gave her some data,...",
+      "excerpt": "I built a small app database on a local PostgreSQL 16, created a user called Ana, gave her some data,...",
+      "score": 5,
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
+      "priority": "high",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "A zero-dependency Rust generator streamlines the creation of modular 3D assets.",
+      "whyItMatters": "Highlights a critical token invalidation flaw after user deletion.",
       "tldr": [
-        "Built a custom glTF 2.0 (.glb) generator in Rust with zero dependencies.",
-        "Designed to handle 60 modular office and studio assets on a 2.0m grid."
+        "A deleted Supabase user's old token still wrote data",
+        "Demonstrates authorization persistence risks in database users"
       ],
       "aiEnriched": true
     },
@@ -196,7 +316,7 @@
       "publishedAt": "2026-12-30T14:00:04.000Z",
       "summary": "Instagram has a kind of Reel made for testing: the Trial Reel. Meta's content publishing docs define...",
       "excerpt": "Instagram has a kind of Reel made for testing: the Trial Reel. Meta's content publishing docs define...",
-      "score": 3,
+      "score": 5,
       "fields": [
         "web-frontend"
       ],
@@ -285,13 +405,13 @@
       "aiEnriched": true
     },
     {
-      "id": "ef8c394685cb",
-      "title": "4 Next.js and Astro Indexing Bugs That Pass Browser Checks (and How Code Audits Catch Them)",
-      "url": "https://dev.to/abhijeethchandragi/4-nextjs-and-astro-indexing-bugs-that-pass-browser-checks-and-how-code-audits-catch-them-p2a",
+      "id": "a0d756ad64c6",
+      "title": "Browser game music with no audio files: an adaptive engine on plain Web Audio",
+      "url": "https://dev.to/towneers/browser-game-music-with-no-audio-files-an-adaptive-engine-on-plain-web-audio-3aa9",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:16:28.000Z",
-      "summary": "If you check technical SEO by opening DevTools on localhost or running a single-prompt checklist...",
-      "excerpt": "If you check technical SEO by opening DevTools on localhost or running a single-prompt checklist...",
+      "publishedAt": "2026-12-30T13:10:00.000Z",
+      "summary": "Disclosure: we build Towneers, a free multiplayer pixel-art city life sim that runs in the browser....",
+      "excerpt": "Disclosure: we build Towneers, a free multiplayer pixel-art city life sim that runs in the browser....",
       "score": 3,
       "fields": [
         "web-frontend"
@@ -301,10 +421,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Automated code audits catch technical SEO indexing bugs that standard browser checks miss.",
+      "whyItMatters": "Shows how to build dynamic browser game audio without static files.",
       "tldr": [
-        "Identifies four specific Next.js and Astro indexing bugs overlooked in local environments.",
-        "Highlights limitations of relying solely on basic DevTools checklists for technical SEO."
+        "Created an adaptive game music engine using plain Web Audio",
+        "Powers audio for a multiplayer pixel-art browser game"
       ],
       "aiEnriched": true
     },
@@ -316,7 +436,7 @@
       "publishedAt": "2026-12-30T11:50:46.000Z",
       "summary": "A few days ago I launched Nuqty. You draw something on a grid and it stands up in 3D. It worked. But...",
       "excerpt": "A few days ago I launched Nuqty. You draw something on a grid and it stands up in 3D. It worked. But...",
-      "score": 9,
+      "score": 11,
       "fields": [
         "web-frontend"
       ],
@@ -341,7 +461,7 @@
       "publishedAt": "2026-12-30T10:31:31.000Z",
       "summary": "I was building a social media platform with a special algorithm that gives new voices and communities...",
       "excerpt": "I was building a social media platform with a special algorithm that gives new voices and communities...",
-      "score": 156,
+      "score": 161,
       "fields": [
         "web-frontend"
       ],
@@ -390,7 +510,7 @@
       "publishedAt": "2026-12-30T10:10:20.000Z",
       "summary": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
       "excerpt": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
-      "score": 5,
+      "score": 7,
       "fields": [
         "web-frontend"
       ],
@@ -407,30 +527,6 @@
       "aiEnriched": true
     },
     {
-      "id": "1d3e8e0999a6",
-      "title": "I wanted to remember what I read. Then I discovered how easy it is to generate a terrible quiz",
-      "url": "https://dev.to/startupcafe/i-wanted-to-remember-what-i-read-then-i-discovered-how-easy-it-is-to-generate-a-terrible-quiz-373f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:58:59.000Z",
-      "summary": "The hardest part of turning a blog post into a quiz was deciding what not to ask An...",
-      "excerpt": "The hardest part of turning a blog post into a quiz was deciding what not to ask An...",
-      "score": 28,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Automating quiz generation from written text highlights the core difficulty of curating meaningful questions.",
-      "tldr": [
-        "Explores the process of turning long-form blog posts into automated review quizzes.",
-        "Highlights the primary challenge of deciding which key points to omit or include."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "264408fb01aa",
       "title": "5 ways to build a habit in 2027 (that's still alive in February)",
       "url": "https://dev.to/james_anderson_h/5-ways-to-build-a-habit-in-2027-thats-still-alive-in-february-2cem",
@@ -438,7 +534,7 @@
       "publishedAt": "2026-12-30T08:47:39.000Z",
       "summary": "On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog....",
       "excerpt": "On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog....",
-      "score": 8,
+      "score": 10,
       "fields": [
         "web-frontend"
       ],
@@ -643,102 +739,6 @@
       "tldr": [
         "Covers parsing birth dates for Chinese BaZi and Korean Saju.",
         "Uses VSOP87B Solar Terms and historical IANA DST cutoffs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2332c6ab10c6",
-      "title": "A Starting Architecture for an LLM Chat App That Doesn't Make Things Up",
-      "url": "https://dev.to/kshyatisekhar_panda_a6076/a-starting-architecture-for-an-llm-chat-app-that-doesnt-make-things-up-op8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:08:15.000Z",
-      "summary": "Most diagrams of an LLM chat app look the same. A frontend, an API, a model. Question goes in, answer...",
-      "excerpt": "Most diagrams of an LLM chat app look the same. A frontend, an API, a model. Question goes in, answer...",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers architectural strategies for building reliable, hallucination-resistant LLM chat applications.",
-      "tldr": [
-        "Addresses common architectural pitfalls in standard LLM chat apps.",
-        "Focuses on preventing models from making things up."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4a4b6539e303",
-      "title": "How I Built 43 Browser-Local Image Tools at $0/mo (Next.js Static Export + WebGPU/WASM)",
-      "url": "https://dev.to/ansujkm/how-i-built-43-browser-local-image-tools-at-0mo-nextjs-static-export-webgpuwasm-17hc",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:23:32.000Z",
-      "summary": "Most everyday image utilities on the web — background removers, passport photo makers, exam signature...",
-      "excerpt": "Most everyday image utilities on the web — background removers, passport photo makers, exam signature...",
-      "score": 30,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates cost-effective web development using Next.js static export, WebGPU, and WASM.",
-      "tldr": [
-        "Built 43 browser-local image tools running at zero dollars per month.",
-        "Leverages Next.js static export alongside WebGPU and WASM."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "804f49bad6f0",
-      "title": "My Billing Was Idempotent. Re-importing an Agent Could Still Charge the Same Calls Twice.",
-      "url": "https://dev.to/nabeelbaghoor/my-billing-was-idempotent-re-importing-an-agent-could-still-charge-the-same-calls-twice-33o1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:34:52.000Z",
-      "summary": "My usage billing had a comment above it that said \"Safe to run any number of times: each call is...",
-      "excerpt": "My usage billing had a comment above it that said \"Safe to run any number of times: each call is...",
-      "score": 8,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights subtle edge cases in billing idempotency when re-importing autonomous agents.",
-      "tldr": [
-        "Explores a scenario where idempotent billing still double-charged API calls.",
-        "Occurred during the re-importing process of an agent."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "233794017c1b",
-      "title": "I made my portfolio a train ride through a painting",
-      "url": "https://dev.to/sarthwa8/i-made-my-portfolio-a-train-ride-through-a-painting-10ik",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:32:04.000Z",
-      "summary": "I just finished my portfolio, and it's a train ride. As you scroll, a train crosses a calm sea at...",
-      "excerpt": "I just finished my portfolio, and it's a train ride. As you scroll, a train crosses a calm sea at...",
-      "score": 4,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Showcases creative frontend development through an interactive, scroll-driven portfolio design.",
-      "tldr": [
-        "Features a portfolio designed as an interactive train ride.",
-        "Scroll actions drive the train across a calm sea at painting scenery."
       ],
       "aiEnriched": true
     }
