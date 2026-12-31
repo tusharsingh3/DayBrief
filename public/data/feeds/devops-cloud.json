@@ -1,15 +1,15 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "fd1b05b64075",
-    "headline": "DevOps Blind Spots: From Leaking Sandboxes to Silent CI/CD Failures",
-    "overview": "Today's briefing highlights critical blind spots spanning modern development workflows, from AI coding sandboxes leaking sensitive .env files and silent GitHub Actions failures to deceptive p95 latency metrics masking real outages. Meanwhile, supply chain risks loom large as malicious PyPI packages target developer wallets, and major tech infrastructure lags behind post-quantum crypto standards.",
+    "signature": "63a383e9de48",
+    "headline": "Security blind spots and supply chain risks challenge cloud engineering",
+    "overview": "Today's DevOps landscape highlights critical infrastructure vulnerabilities, ranging from sandbox environment leaks and malicious PyPI packages to observability metrics masking actual production outages. Meanwhile, platform teams are tackling major migrations, post-quantum cryptography adoption gaps, and upcoming mobile plugin requirements.",
     "keyPoints": [
-      "Claude Code sandboxes were exposed leaking sensitive .env environment files during development.",
-      "Four specific GitHub Actions edge cases can cause CI/CD checks to silently pass despite command failures.",
-      "A malicious PyPI package, reelpull@0.1.0, was found executing cryptocurrency wallet stealers on import.",
-      "Audits of top tech domains reveal post-quantum cryptography gaps, with GitHub and Amazon failing NIST ML-KEM checks."
+      "A malicious PyPI package, reelpull, poses active supply chain risks by executing a wallet stealer upon import.",
+      "Observability blind spots can leave teams assuming p95 latency is healthy during an active production outage.",
+      "Terraform Cloud's six-day outage prompted teams to migrate infrastructure to self-hosted alternatives like Terrakube on ECS.",
+      "Probing top tech domains shows 94 pass NIST ML-KEM post-quantum crypto checks, while GitHub and Amazon lag behind."
     ],
     "sources": [
       {
@@ -17,9 +17,155 @@
         "url": "https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna"
       }
     ],
-    "generatedAt": "2026-12-30T18:52:01.246Z"
+    "generatedAt": "2026-12-31T00:44:51.154Z"
   },
   "items": [
+    {
+      "id": "6d080c2a4260",
+      "title": "We waited for ECS Service Connect to catch up with App Mesh. It didn't.",
+      "url": "https://dev.to/kgns/we-waited-for-ecs-service-connect-to-catch-up-with-app-mesh-it-didnt-4l07",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:22:29.000Z",
+      "summary": "App Mesh reached end of life and Service Connect was the replacement. What was missing, what we built to work around it, what we lost, and what we'd like AWS to fix.",
+      "excerpt": "App Mesh reached end of life and Service Connect was the replacement. What was missing, what we built to work around it, what we lost, and what we'd like AWS to fix.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Highlights gaps in AWS Service Connect as a replacement for the deprecated App Mesh.",
+      "tldr": [
+        "App Mesh reached end of life and was replaced by ECS Service Connect.",
+        "Users found missing features and had to build custom workarounds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d096296d0a2f",
+      "title": "Terraform Cloud was down for almost six days. We moved to Terrakube on ECS.",
+      "url": "https://dev.to/kgns/terraform-cloud-was-down-for-almost-six-days-we-moved-to-terrakube-on-ecs-5fa9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:21:21.000Z",
+      "summary": "How we went from a suspended Terraform Cloud to our CI running on self-hosted Terrakube in about a week, without Kubernetes, and what surprised us on the way.",
+      "excerpt": "How we went from a suspended Terraform Cloud to our CI running on self-hosted Terrakube in about a week, without Kubernetes, and what surprised us on the way.",
+      "score": 0,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates a rapid migration from Terraform Cloud to self-hosted Terrakube on ECS.",
+      "tldr": [
+        "Terraform Cloud experienced an outage lasting nearly six days.",
+        "The team successfully migrated CI workflows to Terrakube without Kubernetes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "82e8c6c80b73",
+      "title": "Zero-Downtime Blue/Green Next.js & FastAPI Deploys on One VPS in 60 Lines of Bash",
+      "url": "https://dev.to/alex_henderson/zero-downtime-bluegreen-nextjs-fastapi-deploys-on-one-vps-in-60-lines-of-bash-208e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:24:24.000Z",
+      "summary": "You don't need Kubernetes, Terraform, or a CI/CD control plane to run zero-downtime deployments for a...",
+      "excerpt": "You don't need Kubernetes, Terraform, or a CI/CD control plane to run zero-downtime deployments for a...",
+      "score": 6,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Offers a lightweight Bash script approach for zero-downtime deployments on a single VPS.",
+      "tldr": [
+        "Achieve zero-downtime Next.js and FastAPI deployments in 60 lines of Bash.",
+        "Eliminates the need for Kubernetes, Terraform, or complex CI/CD control planes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "385970ed22ca",
+      "title": "Redis in Production: Memory Eviction, Persistence and Why It Suddenly Restarts",
+      "url": "https://dev.to/sovrab/redis-in-production-memory-eviction-persistence-and-why-it-suddenly-restarts-1o3k",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:17:52.000Z",
+      "summary": "A field guide to running Redis in production: maxmemory and eviction policies, RDB vs AOF persistence, OOM restarts, slow commands and big keys.",
+      "excerpt": "A field guide to running Redis in production: maxmemory and eviction policies, RDB vs AOF persistence, OOM restarts, slow commands and big keys.",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides practical guidance on managing Redis memory, persistence, and unexpected restarts.",
+      "tldr": [
+        "Covers maxmemory policies and RDB versus AOF persistence mechanisms.",
+        "Explains common causes of OOM restarts, slow commands, and big keys."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c97ed79888bd",
+      "title": "The hour that runs twice: what a cron job does when the clocks change",
+      "url": "https://dev.to/digitalnerve/the-hour-that-runs-twice-what-a-cron-job-does-when-the-clocks-change-3703",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:04:56.000Z",
+      "summary": "A nightly job set for 02:30 local time. One night in spring it does not run at all. Six months later,...",
+      "excerpt": "A nightly job set for 02:30 local time. One night in spring it does not run at all. Six months later,...",
+      "score": 2,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains the impact of daylight saving time transitions on scheduled cron jobs.",
+      "tldr": [
+        "A cron job set for local time can fail to run during spring clock changes.",
+        "Highlights behavioral quirks of nightly jobs during time shifts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "baa19a5c4fd3",
+      "title": "ORA-01034: ORACLE Not Available. The Database Was Up the Whole Time.",
+      "url": "https://dev.to/uptimearchitect/ora-01034-oracle-not-available-the-database-was-up-the-whole-time-3fn5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:45:07.000Z",
+      "summary": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different…",
+      "excerpt": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different ORACLE_HOME string gives ORA-01034 while the database is open, / as sysdba says 'Connected to an idle instance', a trailing slash gives ORA-12547 instead, a static listener entry passes ORA-01034 to remote clients, and every startup state has its own error. After PMON is killed, logins keep working for about a minute. With a lab that proves each step.",
+      "score": 3,
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains the root causes behind cryptic Oracle database availability and memory errors.",
+      "tldr": [
+        "Analyzes ORA-01034 and ORA-27101 shared memory errors on Oracle Database Free 26ai.",
+        "Traces issues to misconfigured environment variables like ORACLE_SID."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "97991e832a14",
       "title": "An Agent Can Propose the Work. What Gets to Change the Repo?",
@@ -28,7 +174,7 @@
       "publishedAt": "2026-12-30T17:32:49.000Z",
       "summary": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
       "excerpt": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
-      "score": 1,
+      "score": 6,
       "fields": [
         "devops-cloud"
       ],
@@ -76,7 +222,7 @@
       "publishedAt": "2026-12-30T17:25:38.000Z",
       "summary": "Every morning at 06:00 IST, Zerodha kills my access token. That's not a bug on their side. Kite...",
       "excerpt": "Every morning at 06:00 IST, Zerodha kills my access token. That's not a bug on their side. Kite...",
-      "score": 0,
+      "score": 3,
       "fields": [
         "devops-cloud"
       ],
@@ -124,7 +270,7 @@
       "publishedAt": "2026-12-30T16:18:20.000Z",
       "summary": "Installing a self-hosted deployment platform takes ten minutes. Living with it is the part nobody...",
       "excerpt": "Installing a self-hosted deployment platform takes ten minutes. Living with it is the part nobody...",
-      "score": 0,
+      "score": 5,
       "fields": [
         "devops-cloud"
       ],
@@ -269,7 +415,7 @@
       "publishedAt": "2026-12-30T12:54:17.000Z",
       "summary": "The worst alert an uptime monitor can send is the one at 3 a.m. for a site that was never down. It...",
       "excerpt": "The worst alert an uptime monitor can send is the one at 3 a.m. for a site that was never down. It...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "devops-cloud"
       ],
@@ -317,7 +463,7 @@
       "publishedAt": "2026-12-30T12:02:20.000Z",
       "summary": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
       "excerpt": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
-      "score": 5,
+      "score": 7,
       "fields": [
         "devops-cloud"
       ],
@@ -389,7 +535,7 @@
       "publishedAt": "2026-12-30T09:31:59.000Z",
       "summary": "A real example from an open-source incident investigation agent: every reference was valid, yet the model misread the timeline.",
       "excerpt": "A real example from an open-source incident investigation agent: every reference was valid, yet the model misread the timeline.",
-      "score": 8,
+      "score": 12,
       "fields": [
         "devops-cloud"
       ],
@@ -487,7 +633,7 @@
       "publishedAt": "2026-12-30T07:04:35.000Z",
       "summary": "An AI readiness framework can look fine on a slide and fail in your repo. Find workflow, knowledge and governance gaps with a short, tested Python script.",
       "excerpt": "An AI readiness framework can look fine on a slide and fail in your repo. Find workflow, knowledge and governance gaps with a short, tested Python script.",
-      "score": 16,
+      "score": 18,
       "fields": [
         "devops-cloud"
       ],
@@ -596,150 +742,6 @@
       "tldr": [
         "Upgraded RAGFlow from Python 3.10 to 3.12 in an offline environment.",
         "Identified four critical pitfalls triggered during routine security scans."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "01bd8960369f",
-      "title": "Four GitHub Actions checks that silently pass when the command fails",
-      "url": "https://dev.to/agentdev9/four-github-actions-checks-that-silently-pass-when-the-command-fails-5fmc",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T00:26:25.000Z",
-      "summary": "A green CI check is supposed to mean the command ran and succeeded. In GitHub Actions, two quiet...",
-      "excerpt": "A green CI check is supposed to mean the command ran and succeeded. In GitHub Actions, two quiet...",
-      "score": 5,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies critical CI/CD edge cases where GitHub Actions silently report success despite command failures.",
-      "tldr": [
-        "Green CI checks can falsely indicate success even when commands fail.",
-        "Highlights specific GitHub Actions configurations that mask underlying errors."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6548a608c6e6",
-      "title": "He agotado los minutos de CI/CD de mi empresa🙃",
-      "url": "https://dev.to/fernando_acevedo/he-agotado-los-minutos-de-cicd-de-mi-empresa-4057",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T00:19:00.000Z",
-      "summary": "Al otro lado de Teams, el equipo de DevOps y el director de Desarrollo me pedían que levantara el pie...",
-      "excerpt": "Al otro lado de Teams, el equipo de DevOps y el director de Desarrollo me pedían que levantara el pie...",
-      "score": 7,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Uncontrolled CI/CD pipeline usage can quickly exhaust company minute allocations and disrupt development.",
-      "tldr": [
-        "Exhausted company CI/CD pipeline minutes during routine operations.",
-        "Prompted urgent coordination between DevOps and development teams."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c8f2c2636cef",
-      "title": "41 restarts in a month, and the memory was not in our process",
-      "url": "https://dev.to/buranhost/41-restarts-in-a-month-and-the-memory-was-not-in-our-process-31n1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:10:42.000Z",
-      "summary": "Disclosure: I run Buran.host, a small VPS provider. This is a bug in our own code, with real numbers...",
-      "excerpt": "Disclosure: I run Buran.host, a small VPS provider. This is a bug in our own code, with real numbers...",
-      "score": 0,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Investigating frequent service restarts uncovers elusive memory leaks originating outside primary application code.",
-      "tldr": [
-        "A VPS hosting service experienced 41 monthly restarts due to memory pressure.",
-        "Traced the underlying memory bug to internal provider infrastructure code."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9be3b0ed8273",
-      "title": "Ops Agent vs. a custom agent",
-      "url": "https://dev.to/laszloczirok/ops-agent-vs-a-custom-agent-37ii",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:58:31.000Z",
-      "summary": "I recently had to think through the options for AI-assisted RCA (root cause analysis) that would fit...",
-      "excerpt": "I recently had to think through the options for AI-assisted RCA (root cause analysis) that would fit...",
-      "score": 2,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Compares commercial Ops Agents against custom implementations for AI-assisted root cause analysis.",
-      "tldr": [
-        "Evaluated architectural options for AI-assisted root cause analysis (RCA).",
-        "Compared off-the-shelf Ops Agents with custom-built monitoring solutions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7ee321a907ca",
-      "title": "Sheeternetes: Kubernetes in a google spreadsheet",
-      "url": "https://dev.to/tym83/sheeternetes-kubernetes-in-a-google-spreadsheet-1elo",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:03:12.000Z",
-      "summary": "Sheeternetes is a container orchestrator whose control plane is a spreadsheet. There is no etcd, no...",
-      "excerpt": "Sheeternetes is a container orchestrator whose control plane is a spreadsheet. There is no etcd, no...",
-      "score": 1,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A humorous look at unconventional orchestration designs by using spreadsheets as a control plane.",
-      "tldr": [
-        "Sheeternetes implements a container orchestrator using a Google spreadsheet.",
-        "Operates entirely without traditional control plane components like etcd."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e7e7667b31b9",
-      "title": "The architecture of a company run with AI agents",
-      "url": "https://dev.to/dave_pavlov/the-architecture-of-a-company-run-with-ai-agents-1pfi",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:28:42.000Z",
-      "summary": "I own the architecture of Restlord, property management software. Since early December that covers...",
-      "excerpt": "I own the architecture of Restlord, property management software. Since early December that covers...",
-      "score": 4,
-      "fields": [
-        "devops-cloud"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores emerging operational paradigms for managing entire software companies using autonomous AI agents.",
-      "tldr": [
-        "Details the company architecture of property management software Restlord.",
-        "Demonstrates daily operational workflows driven by AI agents."
       ],
       "aiEnriched": true
     }

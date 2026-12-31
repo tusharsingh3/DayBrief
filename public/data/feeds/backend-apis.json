@@ -1,29 +1,319 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "198723da2ea8",
-    "headline": "Critical Linux TCP Vulnerability and IPv6 Rate-Limiting Flaws Surface",
-    "overview": "Backend infrastructure faces severe security tests today, marked by a critical remote kernel memory corruption flaw in the Linux TCP stack and widespread IPv6 handling errors in rate limiters. Alongside these core system vulnerabilities, developers are rethinking API design, gateway defenses for AI models, and database performance metrics.",
+    "signature": "f5be952b4327",
+    "headline": "Security Upgrades, IPv6 Rate Limits, and PQC Urgency Dominate Backend Engineering",
+    "overview": "Today's backend landscape is dominated by critical security shifts, led by the NSA's urgent directive pushing teams to migrate to post-quantum cryptography. Meanwhile, infrastructure engineers are grappling with hidden vulnerabilities, including rate limiters failing on IPv6 addresses and major gateway defenses against prompt injections.",
     "keyPoints": [
-      "CVE-2026-157840 exposes a severe remote kernel memory corruption vulnerability in the Linux TCP stack.",
-      "Tests reveal that 4 out of 10 popular backend rate limiters mistakenly treat every IPv6 address as a new client.",
-      "A newly disclosed glibc bug exposes a critical local privilege escalation flaw in core system libraries.",
-      "New gateway-level defense strategies target prompt injection vulnerabilities at the AI model layer."
+      "The NSA issued an urgent directive mandating immediate cryptographic updates for PQC migration.",
+      "Testing reveals that 4 out of 10 popular backend rate limiters mistakenly treat every IPv6 address as a new client.",
+      "New gateway-level defense strategies are emerging to tackle prompt injection vulnerabilities in AI models.",
+      "Gleam v1.20.0 was released, enforcing stricter package versioning by actively banning ZeroVer."
     ],
     "sources": [
       {
         "name": "Lobsters",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography"
       },
       {
         "name": "Dev.to",
-        "url": "https://dev.to/sheharyar_malik/i-tested-10-rate-limiters-on-ipv6-4-count-every-address-as-a-new-client-6g0"
+        "url": "https://dev.to/neeraj_singhi_golang/prompt-injection-at-the-gateway-layer-request-normalization-policy-enforcement-and-the-trust-2cjc"
       }
     ],
-    "generatedAt": "2026-12-30T18:51:36.983Z"
+    "generatedAt": "2026-12-31T00:44:19.059Z"
   },
   "items": [
+    {
+      "id": "e64dbee582f5",
+      "title": "Why My FastAPI Batch Job Pipeline Showed the Same Job as QUEUED and COMPLETED",
+      "url": "https://dev.to/shaheer_rizwan/why-my-fastapi-batch-job-pipeline-showed-the-same-job-as-queued-and-completed-4n1m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:41:16.000Z",
+      "summary": "I looked back at a screenshot from an old AI image-generation pipeline prototype I built with FastAPI...",
+      "excerpt": "I looked back at a screenshot from an old AI image-generation pipeline prototype I built with FastAPI...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding concurrency bugs in pipeline prototypes prevents unexpected job status display issues.",
+      "tldr": [
+        "Reviewed an old AI image-generation pipeline built with FastAPI.",
+        "Investigated why a batch job showed simultaneous QUEUED and COMPLETED states."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9850b68c763e",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T00:07:36.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a creative approach to countering spambots on community platforms.",
+      "tldr": [
+        "Targeted spambots on lemmy.1095.me.",
+        "Intercepted funds as part of anti-spam measures."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d674c6ddb831",
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-30T23:09:34.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides practical guidance for software installation on SteamOS hardware.",
+      "tldr": [
+        "Outlines steps to install Anubis on SteamOS.",
+        "Addresses configuration specifics for the gaming operating system."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "010b8128aa4f",
+      "title": "Drawing 2D SDFs as if they were vector shapes",
+      "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-30T22:52:05.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers graphical rendering techniques to improve visual representation of 2D signed distance fields.",
+      "tldr": [
+        "Explores rendering 2D signed distance functions (SDFs).",
+        "Techniques mimic the visual quality of vector shapes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "28cf78d8474b",
+      "title": "The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-30T22:46:17.000Z",
+      "summary": "The following cryptographic algorithms are affected: DSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve…",
+      "excerpt": "The following cryptographic algorithms are affected:\n\nDSA (Digital Signature Algorithm) Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24) Elliptic Curve Pairing-based cryptography Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)\n\nAnnoyingly we still dont know how many bits of security we should expect to lose in elliptic curves as they are actually deployed",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "The NSA's urgent directive on PQC migration mandates immediate cryptographic protocol updates across systems.",
+      "tldr": [
+        "NSA released new info on cryptography breakthroughs.",
+        "Urges immediate migration to Post-Quantum Cryptography (PQC).",
+        "Highlights affected algorithms including DSA and specific Diffie-Hellman groups."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b859aa904613",
+      "title": "Why did SQLite still return SQLITE_BUSY_SNAPSHOT after rollback?",
+      "url": "https://dev.to/mekala2745/why-did-sqlite-still-return-sqlitebusysnapshot-after-rollback-4l5e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:02:02.000Z",
+      "summary": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
+      "excerpt": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Troubleshooting SQLite concurrency errors helps maintain reliable database transactions under load.",
+      "tldr": [
+        "Analyzed an unexpected SQLITE_BUSY_SNAPSHOT error after a rollback.",
+        "Involved quota write failures and audit reading cursors."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3e600a3b03d8",
+      "title": "Building a Data-Quality Gate for Visa DCAP Enriched Checkout Data",
+      "url": "https://dev.to/chargebacks911/building-a-data-quality-gate-for-visa-dcap-enriched-checkout-data-47f7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:59:16.000Z",
+      "summary": "Visa's Digital Commerce Authentication Program (DCAP) offers an interchange reduction on qualifying...",
+      "excerpt": "Visa's Digital Commerce Authentication Program (DCAP) offers an interchange reduction on qualifying...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ensures data integrity for payment systems leveraging Visa's DCAP interchange reduction.",
+      "tldr": [
+        "Built a data-quality gate for Visa DCAP enriched checkout data.",
+        "Aims to secure interchange reductions on qualifying transactions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9b022aa16adf",
+      "title": "10,000 Orders, 10,000 Addresses, One Private Key",
+      "url": "https://dev.to/stapleport/10000-orders-10000-addresses-one-private-key-159e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:19:29.000Z",
+      "summary": "How can a server sweep crypto payments without being able to redirect them? I work on...",
+      "excerpt": "How can a server sweep crypto payments without being able to redirect them? I work on...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates secure private key management for automated crypto payment sweeping architectures.",
+      "tldr": [
+        "Managed 10,000 orders and addresses using a single private key.",
+        "Addressed server security requirements for sweeping crypto payments safely."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8466a1b9abb4",
+      "title": "Break or die",
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-30T20:01:03.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discussion touching upon engineering resilience and failure handling.",
+      "tldr": [
+        "Community discussion centered around resilience strategies.",
+        "Explores high-pressure software engineering choices."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9e26bfc1f979",
+      "title": "How I Built a Grounded 'Ask Your Notes' AI Assistant with Express, MongoDB, and Gemini (No Vector DB Required)",
+      "url": "https://dev.to/manas-3321/how-i-built-a-grounded-ask-your-notes-ai-assistant-with-express-mongodb-and-gemini-no-vector-2694",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:27:24.000Z",
+      "summary": "When you add an AI chat panel to a personal notes app, the usual advice is to spin up a vector...",
+      "excerpt": "When you add an AI chat panel to a personal notes app, the usual advice is to spin up a vector...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a lightweight architecture for AI-powered note search without vector database dependencies.",
+      "tldr": [
+        "Built a grounded AI assistant using Express, MongoDB, and Gemini.",
+        "Eliminated the need for a dedicated vector database."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e643a2fb4b43",
+      "title": "Runtime Configuration: Updating a Banner via a Merge Request Without Restarting the Service",
+      "url": "https://dev.to/fattakhov/runtime-configuration-updating-a-banner-via-a-merge-request-without-restarting-the-service-178a",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:59:49.000Z",
+      "summary": "On a game I worked on, we moved our backend settings into a separate repository. Alongside the list...",
+      "excerpt": "On a game I worked on, we moved our backend settings into a separate repository. Alongside the list...",
+      "score": 3,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Enables zero-downtime configuration updates via CI/CD merge requests.",
+      "tldr": [
+        "Moved game backend settings into a separate repository.",
+        "Updated banners via merge requests without restarting the service."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "83100ffe42c4",
+      "title": "What Overwriting State Hid in My Security Tools",
+      "url": "https://dev.to/ricomanifesto/what-overwriting-state-hid-in-my-security-tools-23l0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:57:23.000Z",
+      "summary": "I used to assume static sites didn’t have state problems, and event sourcing meant running a message...",
+      "excerpt": "I used to assume static sites didn’t have state problems, and event sourcing meant running a message...",
+      "score": 9,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reveals hidden state management complexities in security tools previously thought immune.",
+      "tldr": [
+        "Examined overlooked state issues in static sites and event sourcing.",
+        "Highlighted hidden implications in security tool design."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "4e2affa13841",
       "title": "The route was right there and never ran: a catch-all that shadowed a webhook",
@@ -32,7 +322,7 @@
       "publishedAt": "2026-12-30T17:40:35.000Z",
       "summary": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a...",
       "excerpt": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a...",
-      "score": 0,
+      "score": 2,
       "fields": [
         "backend-apis"
       ],
@@ -45,6 +335,30 @@
       "tldr": [
         "Discusses a catch-all route shadowing a webhook.",
         "Shared as a backend design note from a mobility platform."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f0f2f594f4ef",
+      "title": "Fonts can do WHAT?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-30T17:38:27.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores advanced and unexpected capabilities of modern digital typography.",
+      "tldr": [
+        "Discusses advanced features and capabilities of fonts.",
+        "Highlights unconventional use cases for typography."
       ],
       "aiEnriched": true
     },
@@ -81,7 +395,7 @@
       "publishedAt": "2026-12-30T17:06:29.000Z",
       "summary": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
       "excerpt": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
-      "score": 2,
+      "score": 3,
       "fields": [
         "backend-apis"
       ],
@@ -118,6 +432,30 @@
       "tldr": [
         "Tested 10 rate limiters with 20 requests from a single IPv6 network.",
         "Four rate limiters failed by counting every address as a new client."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ec58ac31205b",
+      "title": "Building an Android AI App? Handle Google Play Grace Periods and Account Holds as Separate States",
+      "url": "https://dev.to/tg960_t_2fe3a4c1a404058ad/building-an-android-ai-app-handle-google-play-grace-periods-and-account-holds-as-separate-states-48jc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T15:28:44.000Z",
+      "summary": "A renewal fails in the middle of the night. The same user opens your Android app the next morning and...",
+      "excerpt": "A renewal fails in the middle of the night. The same user opens your Android app the next morning and...",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves subscription handling logic for Android apps dealing with failed renewals.",
+      "tldr": [
+        "Addresses Google Play grace periods and account holds in Android apps.",
+        "Treats failed renewals and user re-engagement as distinct states."
       ],
       "aiEnriched": true
     },
@@ -363,30 +701,6 @@
       "aiEnriched": true
     },
     {
-      "id": "3ae1c4680803",
-      "title": "Making axum SSE streams resume after a reconnect with Last-Event-ID",
-      "url": "https://dev.to/importstatic/making-axum-sse-streams-resume-after-a-reconnect-with-last-event-id-1g4g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:44:45.000Z",
-      "summary": "Originally published on ImportStatic. When a browser's EventSource reconnects, it sends the id of...",
-      "excerpt": "Originally published on ImportStatic. When a browser's EventSource reconnects, it sends the id of...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves real-time web applications by enabling resilient SSE stream reconnections.",
-      "tldr": [
-        "Explores making axum SSE streams resume after a reconnect.",
-        "Utilizes the Last-Event-ID header sent by browsers."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "926278bbfa22",
       "title": "Per location low stock alerts need memory, so keep the last quantity and alert state for each variant and location in .NET",
       "url": "https://dev.to/tayyab_hafiz_dev_0/per-location-low-stock-alerts-need-memory-so-keep-the-last-quantity-and-alert-state-for-each-fba",
@@ -507,30 +821,6 @@
       "aiEnriched": true
     },
     {
-      "id": "0ce4541bbeea",
-      "title": "Retry, Timeout and Bulkhead: Three Patterns for Calls That Fail",
-      "url": "https://dev.to/abdeldjalilchougui/retry-timeout-and-bulkhead-three-patterns-for-calls-that-fail-3nh8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:04:04.000Z",
-      "summary": "Timeouts cap how long a call can hurt you, retries recover from brief glitches, and bulkheads keep one slow dependency from using up all your resource",
-      "excerpt": "Timeouts cap how long a call can hurt you, retries recover from brief glitches, and bulkheads keep one slow dependency from using up all your resource",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines foundational resilience patterns for robust distributed system design.",
-      "tldr": [
-        "Covers three patterns for handling failing calls: Retry, Timeout, and Bulkhead.",
-        "Explains how they prevent cascading failures and resource exhaustion."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "f467265f8f4a",
       "title": "Upgrading SSH keys",
       "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys",
@@ -562,7 +852,7 @@
       "publishedAt": "2026-12-30T12:02:20.000Z",
       "summary": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
       "excerpt": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
-      "score": 5,
+      "score": 7,
       "fields": [
         "backend-apis"
       ],
@@ -658,7 +948,7 @@
       "publishedAt": "2026-12-30T09:00:04.000Z",
       "summary": "When a worker dies between handing an email to the mail server and writing sent into the database, no...",
       "excerpt": "When a worker dies between handing an email to the mail server and writing sent into the database, no...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "backend-apis"
       ],
@@ -682,7 +972,7 @@
       "publishedAt": "2026-12-30T08:33:51.000Z",
       "summary": "A junior developer—or a coding agent—just opened a pull request with this 9-line helper: def...",
       "excerpt": "A junior developer—or a coding agent—just opened a pull request with this 9-line helper: def...",
-      "score": 4,
+      "score": 5,
       "fields": [
         "backend-apis"
       ],
@@ -771,29 +1061,6 @@
       "aiEnriched": true
     },
     {
-      "id": "7e82406d1d5f",
-      "title": "What are Capability-Based Systems? (2016)",
-      "url": "https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T04:33:56.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores foundational computing concepts around capability-based systems.",
-      "tldr": [
-        "Revisits the technical concept of capability-based systems."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "105135704969",
       "title": "Stopping Prompt Injection at the Model Gateway",
       "url": "https://dev.to/neeraj_singhi_golang/prompt-injection-at-the-gateway-layer-request-normalization-policy-enforcement-and-the-trust-2cjc",
@@ -801,7 +1068,7 @@
       "publishedAt": "2026-12-30T04:26:46.000Z",
       "summary": "Prompt injection is a backend security problem disguised as an AI problem. The attack surface is a...",
       "excerpt": "Prompt injection is a backend security problem disguised as an AI problem. The attack surface is a...",
-      "score": 6,
+      "score": 10,
       "fields": [
         "backend-apis"
       ],
@@ -907,244 +1174,6 @@
       "whyItMatters": "Reflects on developer sentiment regarding major code hosting platforms.",
       "tldr": [
         "An individual decision to leave GitHub."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9905f7f1ec9b",
-      "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
-      "url": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T23:36:59.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores low-level hardware and radio frequency capabilities in mobile modems.",
-      "tldr": [
-        "Unleashing hidden RF capabilities in Qualcomm modems."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0a8ac377cae3",
-      "title": "Designing a comment replies system with infinite nesting in MongoDB (for Axion)",
-      "url": "https://dev.to/startupcafe/designing-a-comment-replies-system-with-infinite-nesting-in-mongodb-for-axion-2io1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:05:56.000Z",
-      "summary": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
-      "excerpt": "(Quick note: I accidentally deleted the original post, so I'm reposting it here 😅) Hey guys! 👋🏼 I...",
-      "score": 22,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers database architecture strategies for handling hierarchical data structures.",
-      "tldr": [
-        "Details designing a comment replies system with infinite nesting.",
-        "Implemented specifically using MongoDB for Axion."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "15168134daa6",
-      "title": "Your Benchmark Is Lying to You",
-      "url": "https://dev.to/chriscodes401/your-benchmark-is-lying-to-you-56ie",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:32:28.000Z",
-      "summary": "Microbenchmarks, warm caches, tidy test data and closed-loop load generators all flatter your code. Here is how to get numbers you can trust.",
-      "excerpt": "Microbenchmarks, warm caches, tidy test data and closed-loop load generators all flatter your code. Here is how to get numbers you can trust.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Warns against misleading performance metrics caused by idealized benchmark environments.",
-      "tldr": [
-        "Microbenchmarks and warm caches can flatter code performance.",
-        "Provides tips on how to obtain trustworthy metrics."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1ef288caeefd",
-      "title": "Caching Should Be Your Last Resort, Not Your First Fix",
-      "url": "https://dev.to/chriscodes401/caching-should-be-your-last-resort-not-your-first-fix-3m1b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:31:50.000Z",
-      "summary": "A cache can make a slow system look fast while adding invalidation bugs and stale data. Fix the slow thing first, then cache what is left.",
-      "excerpt": "A cache can make a slow system look fast while adding invalidation bugs and stale data. Fix the slow thing first, then cache what is left.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Promotes root-cause problem solving over masking performance issues with caches.",
-      "tldr": [
-        "Caching can mask slow systems while introducing invalidation bugs.",
-        "Advocates fixing the underlying slow logic before applying caches."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3ea39661d01d",
-      "title": "I tested headroom-ai on our RAG message payloads and saw where it works",
-      "url": "https://dev.to/samuel_oakley/i-tested-headroom-ai-on-our-rag-message-payloads-and-saw-where-it-works-5207",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T22:05:06.000Z",
-      "summary": "Most teams blame embeddings when RAG prompts bloat, but repeated JSON payloads are the real bill. Here is where headroom-ai helps and where it will not.",
-      "excerpt": "Most teams blame embeddings when RAG prompts bloat, but repeated JSON payloads are the real bill. Here is where headroom-ai helps and where it will not.",
-      "score": 8,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Evaluates tools for optimizing RAG message payloads and reducing token bloat.",
-      "tldr": [
-        "Tests headroom-ai on RAG message payloads.",
-        "Identifies that repeated JSON payloads are a major source of bloat."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e14ef341ecf1",
-      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T22:02:02.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "critical",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "Discloses a severe remote kernel memory corruption vulnerability in the Linux TCP stack.",
-      "tldr": [
-        "CVE-2026-157840 'ConfusedTCP' affects Linux kernels from v3.6 to v7.4.",
-        "Causes remote kernel memory corruption on default configurations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "324f56733fc8",
-      "title": "From plain JWTs to rotating refresh tokens",
-      "url": "https://dev.to/isai7eja/from-plain-jwts-to-rotating-refresh-tokens-3bp8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T20:47:56.000Z",
-      "summary": "Most tutorials stop at \"sign a JWT, put it in localStorage, done.\" That works for a demo. It stops...",
-      "excerpt": "Most tutorials stop at \"sign a JWT, put it in localStorage, done.\" That works for a demo. It stops...",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves authentication design by moving beyond basic JWT implementations.",
-      "tldr": [
-        "Basic JWT tutorials storing tokens in localStorage are insufficient for production.",
-        "Demonstrates a progression to rotating refresh tokens."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8aff43deddca",
-      "title": "glibc local privilege escalation bug",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T20:41:35.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes a local privilege escalation flaw in a core system library.",
-      "tldr": [
-        "Details a local privilege escalation bug found in glibc."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7b9242645923",
-      "title": "The Birth of 386BSD",
-      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-29T20:24:40.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Recounts historical operating system development milestones.",
-      "tldr": [
-        "Explores the origins and creation of 386BSD."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6af9687d2c46",
-      "title": "Why I'm planning to use separate endpoints with shared logic for likes in Axion",
-      "url": "https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:17:00.000Z",
-      "summary": "Hey guys! 🤗 I'm back, and today let's have a really good debate: should I make one single route for...",
-      "excerpt": "Hey guys! 🤗 I'm back, and today let's have a really good debate: should I make one single route for...",
-      "score": 27,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Evaluates API design choices regarding endpoint separation and shared business logic.",
-      "tldr": [
-        "Debates whether to use a single route or separate endpoints for likes.",
-        "Focuses on an implementation plan for Axion using shared logic."
       ],
       "aiEnriched": true
     }

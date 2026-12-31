@@ -1,29 +1,341 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "578b3f304ea7",
-    "headline": "Apple Hardware Leaks and Critical Firmware Glitches Hit Mobile Devs",
-    "overview": "Today's mobile landscape is dominated by hardware leaks and urgent software maintenance. While a bizarre AirPods firmware bug silently eats iPhone storage through failed downloads, developers face looming platform deadlines including Google Play's 16 KB page size requirement and strict new California age confirmation rules.",
+    "signature": "772e5804e264",
+    "headline": "Regulatory Shifts and Technical Mandates Reshape Mobile Development",
+    "overview": "Mobile developers face critical deadlines as Google Play enforces new 16 KB page size and permission requirements, while European regulators help alternative browsers gain ground. Meanwhile, early Apple leaks and quantum-encryption demands hint at major shifts ahead for platform ecosystems.",
     "keyPoints": [
-      "An active AirPods Pro 3 firmware bug is consuming iPhone storage via failed repeated downloads.",
-      "Google Play's upcoming 16 KB page size rule forces Flutter developers to audit older plugins.",
-      "Leaks indicate upcoming iPhone 20 Pro models will feature larger screens with smaller dimensions.",
-      "Apple is rolling out mandatory age confirmation for new Apple Accounts to meet California law."
+      "Google Play's upcoming 16 KB page size and January 2027 permission changes force immediate Flutter manifest audits.",
+      "Europe's DMA policies have successfully helped alternative browsers like Firefox gain 8 million new users.",
+      "The NSA is pushing for post-quantum encryption, raising important security questions for consumer messaging apps like iMessage.",
+      "Fresh leaks indicate the iPhone 20 Pro will feature larger screens despite packing smaller overall physical dimensions."
     ],
     "sources": [
       {
-        "name": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone"
-      },
-      {
         "name": "Dev.to",
         "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0"
+      },
+      {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users"
       }
     ],
-    "generatedAt": "2026-12-30T18:52:18.545Z"
+    "generatedAt": "2026-12-31T00:44:57.806Z"
   },
   "items": [
+    {
+      "id": "24d287dfb35e",
+      "title": "Why scheduled texts don't send on Android (and what I tell users to change)",
+      "url": "https://dev.to/elias_autosms/why-scheduled-texts-dont-send-on-android-and-what-i-tell-users-to-change-2mjj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T23:13:52.000Z",
+      "summary": "I'm a solo Android dev and I build AutoSMS, a small app that schedules text messages, including...",
+      "excerpt": "I'm a solo Android dev and I build AutoSMS, a small app that schedules text messages, including...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Understanding Android background restrictions helps developers build reliable scheduling apps.",
+      "tldr": [
+        "Written by a solo developer behind the AutoSMS scheduling app.",
+        "Explores common reasons why scheduled texts fail to send on Android."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "db6a31fd2945",
+      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T23:09:50.000Z",
+      "summary": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the…",
+      "excerpt": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "EU regulatory policies are actively shifting market share toward alternative browsers like Firefox.",
+      "tldr": [
+        "Mozilla CEO attributes 8 million new Firefox users to the EU's DMA.",
+        "Highlights the tangible impact of European tech regulations on big tech."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7eac42c1f67c",
+      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T22:56:06.000Z",
+      "summary": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for…",
+      "excerpt": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "NSA pushes for quantum-resistant encryption algorithms, raising questions for consumer messaging platforms.",
+      "tldr": [
+        "US agencies are urging faster phase-outs of legacy cryptographic algorithms.",
+        "Examines the implications of these security updates for Apple's iMessage."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7437e1275f00",
+      "title": "Building FitCheck: Automating Wardrobe Data with AI Cutouts",
+      "url": "https://dev.to/yazlabs/building-fitcheck-automating-wardrobe-data-with-ai-cutouts-29dg",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T22:49:14.000Z",
+      "summary": "The Friction of Manual Tagging As a developer who enjoys curating outfits, I hit a wall...",
+      "excerpt": "The Friction of Manual Tagging As a developer who enjoys curating outfits, I hit a wall...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Automating manual wardrobe tagging with AI cuts friction in niche lifestyle app development.",
+      "tldr": [
+        "Focuses on building 'FitCheck' to streamline clothing data management.",
+        "Leverages AI image cutouts to solve tedious manual tagging tasks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7cfcf613859e",
+      "title": "I built a free dashboard for React Native, and I'd like you to try to break it",
+      "url": "https://dev.to/svemula9/i-built-a-free-dashboard-for-react-native-and-id-like-you-to-try-to-break-it-3igf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:58:01.000Z",
+      "summary": "When I work on a React Native app, the information I need is scattered: one window for the simulator,...",
+      "excerpt": "When I work on a React Native app, the information I need is scattered: one window for the simulator,...",
+      "score": 2,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Custom dashboards can streamline fragmented toolsets during React Native development.",
+      "tldr": [
+        "A developer built a free dashboard to consolidate React Native tools.",
+        "Invites the community to test and try breaking the new tool."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "94f5cfdaf2f6",
+      "title": "POCO F1 (beryllium) in 2026: what an eight-year-old phone still gets",
+      "url": "https://dev.to/doctorfixpro/poco-f1-beryllium-in-2026-what-an-eight-year-old-phone-still-gets-1ai6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:56:47.000Z",
+      "summary": "The POCO F1 shipped in 2018 and its codename is beryllium. In this index it still has 7 builds, and...",
+      "excerpt": "The POCO F1 shipped in 2018 and its codename is beryllium. In this index it still has 7 builds, and...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Older smartphones can remain viable through custom software support years past their release.",
+      "tldr": [
+        "The 2018 POCO F1 still receives custom builds and community attention.",
+        "Demonstrates the longevity of popular budget hardware."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c83ff01ef8f5",
+      "title": "Nothing Phone (2) (Pong): flashing a custom ROM without losing what makes it a Nothing",
+      "url": "https://dev.to/doctorfixpro/nothing-phone-2-pong-flashing-a-custom-rom-without-losing-what-makes-it-a-nothing-1lfc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:49:17.000Z",
+      "summary": "The Nothing Phone (2) carries the codename Pong with a capital P, but its page on the site is...",
+      "excerpt": "The Nothing Phone (2) carries the codename Pong with a capital P, but its page on the site is...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Custom ROM flashing allows users to update hardware while retaining brand-specific software features.",
+      "tldr": [
+        "Discusses flashing custom ROMs on the Nothing Phone (2).",
+        "Explores preserving core Nothing OS features during the process."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8ec8c3b0b4ca",
+      "title": "FitoScanAI: diagnosing plant diseases on a phone, with no internet",
+      "url": "https://dev.to/jpres_tes/fitoscanai-diagnosing-plant-diseases-on-a-phone-with-no-internet-f1n",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:16:26.000Z",
+      "summary": "In 2017, only 28% of farms in Brazil had internet access, according to the national Census of...",
+      "excerpt": "In 2017, only 28% of farms in Brazil had internet access, according to the national Census of...",
+      "score": 1,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offline-first AI diagnostics bring crucial agricultural technology to areas with poor internet connectivity.",
+      "tldr": [
+        "FitoScanAI diagnoses plant diseases on mobile devices without an internet connection.",
+        "Addresses technological gaps in rural farming regions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f263a22bf669",
+      "title": "Godot 4 Safe-Area Checklist for Mobile HUDs (One MarginContainer, One Script)",
+      "url": "https://dev.to/imloveleejoycode/godot-4-safe-area-checklist-for-mobile-huds-one-margincontainer-one-script-86e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:49:41.000Z",
+      "summary": "TL;DR — Your HUD looks perfect at 16:9 in the editor, then you export to a phone and the quest text...",
+      "excerpt": "TL;DR — Your HUD looks perfect at 16:9 in the editor, then you export to a phone and the quest text...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proper safe-area management prevents mobile game UI elements from breaking across different aspect ratios.",
+      "tldr": [
+        "Offers a Godot 4 safe-area checklist for mobile HUD development.",
+        "Uses a single MarginContainer and script to fix layout clipping issues."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "44186e1eb352",
+      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
+      "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T20:32:01.000Z",
+      "summary": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to…",
+      "excerpt": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New national content mandates force major streaming platforms to alter their catalog strategies in key markets.",
+      "tldr": [
+        "Brazil signed a law requiring streaming services to feature local content quotas.",
+        "Apple TV and others must dedicate minimum catalog shares starting in 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d23593cd4eaf",
+      "title": "Counting push-ups with a phone camera is a state machine problem",
+      "url": "https://dev.to/james_hampson/counting-push-ups-with-a-phone-camera-is-a-state-machine-problem-2jii",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:54:08.000Z",
+      "summary": "A pose model gives you a list of joints for every frame: shoulder, elbow, wrist, each with a position...",
+      "excerpt": "A pose model gives you a list of joints for every frame: shoulder, elbow, wrist, each with a position...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Frame-by-frame pose estimation data can be parsed using state machines to track fitness reps.",
+      "tldr": [
+        "Uses phone camera pose models to track joint positions for push-ups.",
+        "Frames gesture recognition and rep counting as a state machine problem."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5f2f9aed02ae",
+      "title": "iOS 28: Three new iPhone features rumored for next year",
+      "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-30T19:45:59.000Z",
+      "summary": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors. more…",
+      "excerpt": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Early iOS rumors offer a preview of Apple's upcoming software strategy ahead of WWDC.",
+      "tldr": [
+        "iOS 28 is expected to be unveiled at WWDC in early June.",
+        "Early rumors highlight three new rumored iPhone features."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "362dc64e37c4",
+      "title": "Why 256 Places in Zagreb Ended Up Under One Map Pin",
+      "url": "https://dev.to/matija_2/why-256-places-in-zagreb-ended-up-under-one-map-pin-43lo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:13:43.000Z",
+      "summary": "I zoomed out until Zagreb fit on my phone. The map gave me one marker labeled 256. The number told...",
+      "excerpt": "I zoomed out until Zagreb fit on my phone. The map gave me one marker labeled 256. The number told...",
+      "score": 1,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Data clustering on mobile maps can obscure hyper-local geographic information until properly handled.",
+      "tldr": [
+        "Explores why zooming out on a map aggregated 256 Zagreb locations into one pin.",
+        "Highlights challenges in mobile map data visualization."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "7f887a7a9060",
       "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
@@ -56,7 +368,7 @@
       "publishedAt": "2026-12-30T18:06:23.000Z",
       "summary": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
       "excerpt": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "mobile"
       ],
@@ -272,7 +584,7 @@
       "publishedAt": "2026-12-30T14:11:58.000Z",
       "summary": "A rented support chat can't call your code or see what your user sees, and it keeps your conversations in its own database. Codename One now includes the whole desk: a chat…",
       "excerpt": "A rented support chat can't call your code or see what your user sees, and it keeps your conversations in its own database. Codename One now includes the whole desk: a chat component for your app, a one line script tag for any website, an agent inbox",
-      "score": 0,
+      "score": 9,
       "fields": [
         "mobile"
       ],
@@ -675,54 +987,6 @@
       "aiEnriched": true
     },
     {
-      "id": "bc6ec24c13b6",
-      "title": "One frame, eight physics steps: how x1/x2/x4/x8 speed works in a 180-second canvas flight app",
-      "url": "https://dev.to/chobonggi3/one-frame-eight-physics-steps-how-x1x2x4x8-speed-works-in-a-180-second-canvas-flight-app-4jgn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T03:22:23.000Z",
-      "summary": "One frame, eight physics steps: how x1/x2/x4/x8 speed works in a 180-second canvas flight...",
-      "excerpt": "One frame, eight physics steps: how x1/x2/x4/x8 speed works in a 180-second canvas flight...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explaining how multi-step physics and frame rates work in canvas flight apps.",
-      "tldr": [
-        "Handling x1, x2, x4, and x8 speed requires precise calculations",
-        "App logic processes multiple physics steps within a single frame"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2b401a220896",
-      "title": "round(base x 1.5^lv): the 12-slot price formula behind 168 upgrades in a one-throw flight app",
-      "url": "https://dev.to/chobonggi3/roundbase-x-15lv-the-12-slot-price-formula-behind-168-upgrades-in-a-one-throw-flight-app-2hma",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T03:20:23.000Z",
-      "summary": "round(base x 1.5^lv): the 12-slot price formula behind 168 upgrades in a one-throw flight...",
-      "excerpt": "round(base x 1.5^lv): the 12-slot price formula behind 168 upgrades in a one-throw flight...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Breaking down the mathematical formula behind 168 upgrade slots in a flight game.",
-      "tldr": [
-        "Uses a specific pricing formula based on base values and levels",
-        "Powers 168 different upgrades across 12 slots in a canvas flight app"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "50515318e31c",
       "title": "Why two videos rarely align frame-for-frame",
       "url": "https://dev.to/mirrostep/why-two-videos-rarely-align-frame-for-frame-3j7b",
@@ -743,344 +1007,6 @@
       "tldr": [
         "Comparing a user dance clip with an original video sounds simple",
         "Videos rarely align perfectly frame-for-frame from the start count"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "aca49ef75e40",
-      "title": "Mobile game controls fail in the margins, not the input mapping",
-      "url": "https://dev.to/leo_wong_12555ba8c901c8ce/mobile-game-controls-fail-in-the-margins-not-the-input-mapping-5a32",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T01:25:06.000Z",
-      "summary": "Most browser games do not fail on mobile because the developer forgot a touch event. They fail...",
-      "excerpt": "Most browser games do not fail on mobile because the developer forgot a touch event. They fail...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Browser games on mobile often fail due to margin control issues rather than input mapping.",
-      "tldr": [
-        "Most browser games do not fail due to forgotten touch events",
-        "Control failures typically happen in the margins of mobile screens"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c1ba1c61da29",
-      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
-      "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T00:14:24.000Z",
-      "summary": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has…",
-      "excerpt": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Apple is rolling out age confirmation for new Apple Accounts to comply with California legislation.",
-      "tldr": [
-        "Apple detailed plans to comply with new California age assurance laws",
-        "A new support document outlines age confirmation for new accounts"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9774ecc284a0",
-      "title": "App Store age rating: two new declarations due January 12, 2027",
-      "url": "https://dev.to/orbitkit/app-store-age-rating-two-new-declarations-due-january-12-2027-20jm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T23:29:40.000Z",
-      "summary": "Every App Store app must answer two new age rating questions, Shared Location and Dating and Relationships, by January 12, 2027. Where to answer them.",
-      "excerpt": "Every App Store app must answer two new age rating questions, Shared Location and Dating and Relationships, by January 12, 2027. Where to answer them.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "App Store developers must complete two new age rating declarations by January 2027.",
-      "tldr": [
-        "All App Store apps must answer two new age rating questions",
-        "Declarations cover Shared Location and Dating and Relationships by Jan 2027"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e0a264189185",
-      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
-      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T23:11:35.000Z",
-      "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…",
-      "excerpt": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An active AirPods Pro 3 firmware bug is consuming iPhone storage with failed repeated downloads.",
-      "tldr": [
-        "A bizarre firmware bug affects some AirPods Pro 3 devices",
-        "The bug triggers repeated failed update downloads that fill iPhone storage"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ef50b6b9d434",
-      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
-      "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T23:05:08.000Z",
-      "summary": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their…",
-      "excerpt": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Nous Research has officially launched the Hermes Mobile app on the App Store for agent control.",
-      "tldr": [
-        "Follows a public TestFlight beta that began in late October",
-        "Allows users to control their self-hosted Hermes Agent from an iPhone"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bf99360db85c",
-      "title": "Pixdesk 5.0.0 Is Now Live on Google Play: TV Mode, Real Frosted Glass Cover Launcher, and One UI 7 Fixes for Galaxy Z Flip5/6",
-      "url": "https://dev.to/11pixels/pixdesk-500-is-now-live-on-google-play-tv-mode-real-frosted-glass-cover-launcher-and-one-ui-7-2l48",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:58:33.000Z",
-      "summary": "Pixdesk 5.0.0 is now live on Google Play for Galaxy Z Flip5/6: TV Mode with QR browser remote, real frosted-glass Cover Launcher, 7 customization panels, and One UI 7 fixes.",
-      "excerpt": "Pixdesk 5.0.0 is now live on Google Play for Galaxy Z Flip5/6: TV Mode with QR browser remote, real frosted-glass Cover Launcher, 7 customization panels, and One UI 7 fixes.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Pixdesk 5.0.0 brings new TV mode and One UI 7 fixes tailored for Galaxy Z Flip devices.",
-      "tldr": [
-        "Pixdesk 5.0.0 is now live on Google Play for Galaxy Z Flip5/6.",
-        "Includes TV Mode with QR remote, frosted-glass Cover Launcher, and One UI 7 fixes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "34823cb3230b",
-      "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
-      "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T21:16:50.000Z",
-      "summary": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the…",
-      "excerpt": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations. Here are the details.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "WhatsApp is testing a centralized hub for recent media and links in its iPhone beta.",
-      "tldr": [
-        "Select users can access the feature via WhatsApp's TestFlight beta",
-        "The hub centralizes recently received photos, videos, and links"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7693981aef9e",
-      "title": "The React Native release errors that cost the most time, and what each one means",
-      "url": "https://dev.to/spark_yt_esports/the-react-native-release-errors-that-cost-the-most-time-and-what-each-one-means-549o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T21:05:41.000Z",
-      "summary": "A release error costs a solo React Native developer a day, not because it is hard, but because the...",
-      "excerpt": "A release error costs a solo React Native developer a day, not because it is hard, but because the...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Understanding frequent React Native release errors helps solo developers save troubleshooting time.",
-      "tldr": [
-        "Release errors can cost solo React Native developers a full day of work",
-        "Errors consume time primarily due to obscure messages rather than complexity"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2baae42fe18d",
-      "title": "HomeView is getting a new wall mount option with one key advantage",
-      "url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T20:13:56.000Z",
-      "summary": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently…",
-      "excerpt": "If you’ve been eyeing a wall-mounted Apple HomeView, Schneider Electric will soon launch a new mount with a key feature that has been missing from the other options currently available. Here are the details.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Schneider Electric is introducing a wall mount option for HomeView with a distinct advantage.",
-      "tldr": [
-        "HomeView is getting a new wall mount option from Schneider Electric",
-        "Includes a key feature previously missing from existing alternatives"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4c12fce3c9ef",
-      "title": "watchOS 27 has three new updates for Apple Watch faces",
-      "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T20:11:12.000Z",
-      "summary": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new. more…",
-      "excerpt": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces. Here’s what’s new.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "WatchOS 27 introduces three new updates specifically for Apple Watch faces.",
-      "tldr": [
-        "watchOS 27 features new updates for Apple Watch faces",
-        "Includes a variety of other new Apple Watch features"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "842ba9f508b9",
-      "title": "Site rápido no celular: os cortes que mais rendem para negócio pequeno",
-      "url": "https://dev.to/nbwebx/site-rapido-no-celular-os-cortes-que-mais-rendem-para-negocio-pequeno-2l7n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T20:10:00.000Z",
-      "summary": "Cliente de negócio pequeno chega pelo celular, muitas vezes com conexão fraca e pressa. Cada segundo...",
-      "excerpt": "Cliente de negócio pequeno chega pelo celular, muitas vezes com conexão fraca e pressa. Cada segundo...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines key mobile optimization strategies for small business websites under slow connections.",
-      "tldr": [
-        "Small business customers often browse on mobile with weak connections and limited time.",
-        "Identifies the most impactful website cuts to improve mobile performance."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2635e1271708",
-      "title": "How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad",
-      "url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-29T20:00:35.000Z",
-      "summary": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and…",
-      "excerpt": "You can watch the New Year’s Eve ball drop in Times Square for free on Apple TV, iPhone, and iPad. The commercial-free webcast starts at 6 p.m. ET on Thursday, December 31, and runs until 12:15 a.m. ET on January 1.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Users can stream the Times Square ball drop for free on Apple devices.",
-      "tldr": [
-        "Watch the New Year's Eve ball drop for free on Apple TV, iPhone, and iPad",
-        "Commercial-free webcast starts at 6 p.m. ET on Thursday, December 31"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e151a6d01f62",
-      "title": "How to Debug a React Native Booking App with Measure.sh",
-      "url": "https://dev.to/kathank_raithatha_57bc426/how-to-debug-a-react-native-booking-app-with-measuresh-26kg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:18:54.000Z",
-      "summary": "BookMyShow has 1,546 complaints on ConsumerComplaints.in, a public complaint board. As of December...",
-      "excerpt": "BookMyShow has 1,546 complaints on ConsumerComplaints.in, a public complaint board. As of December...",
-      "score": 6,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a guide on debugging a React Native booking app using Measure.sh.",
-      "tldr": [
-        "Focuses on debugging a React Native booking app",
-        "Mentions BookMyShow and consumer complaint data"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f216cca74753",
-      "title": "day2",
-      "url": "https://dev.to/zahra242114/day2-3fce",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-29T19:04:15.000Z",
-      "summary": "Device database package com.abccollege.trackme; import android.content.ContentValues; //...",
-      "excerpt": "Device database package com.abccollege.trackme; import android.content.ContentValues; //...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A technical snippet showcasing a device database package for Android.",
-      "tldr": [
-        "Includes Android content values and device database package details",
-        "Short developer code snippet"
       ],
       "aiEnriched": true
     }

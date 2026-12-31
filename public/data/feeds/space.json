@@ -1,29 +1,101 @@
 {
   "fieldId": "space",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "e201cb0af06c",
-    "headline": "Reflecting on 2026's Greatest Space Milestones and Cosmic Views",
-    "overview": "As 2026 comes to a close, we celebrate an unforgettable year of spaceflight, telescope breakthroughs, and stunning orbital photography. From Artemis II and major fleet achievements to striking Earth imagery, today's brief looks back at the moments that defined space exploration.",
+    "signature": "c5cebd939d11",
+    "headline": "Artemis Preps and 2026 Space Milestones in Focus",
+    "overview": "NASA advances lunar exploration preparations with critical Artemis III tanking tests while the space community reflects on a monumental year. As 2026 wraps up, we celebrate unprecedented telescope discoveries, stunning orbital photography, and milestones from Artemis II to Mars.",
     "keyPoints": [
-      "Recapping 2026's top spaceflight milestones, spanning Artemis II to deep-space missions and major telescope achievements.",
-      "NASA imagery highlights a snowy Chicago and Houston's human spaceflight hub as part of year-end features.",
-      "Historical anniversaries recall the first Earth curvature photo in 1930 and Captain Cook's 1777 solar eclipse observation.",
-      "Pop culture and gaming round out the year with new trailers and top-ranked space sci-fi releases for 2026."
+      "NASA executes critical tanking test countdown procedures to prepare astronauts for the upcoming Artemis III mission.",
+      "Year-end reviews highlight major 2026 achievements across NASA's space telescope fleet, including Hubble, Webb, and Roman.",
+      "Stunning orbital imagery captures a wintry Chicago and Houston, the home of human spaceflight, from the ISS.",
+      "Space.com's annual roundups celebrate top 2026 spaceflight photography, sci-fi games, and entertainment milestones."
     ],
     "sources": [
       {
-        "name": "Space.com",
-        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
+        "name": "NASA Breaking",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained"
       },
       {
-        "name": "NASA Breaking",
-        "url": "https://www.nasa.gov/image-article/snowy-chicago"
+        "name": "Space.com",
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
       }
     ],
-    "generatedAt": "2026-12-30T18:53:23.304Z"
+    "generatedAt": "2026-12-31T00:46:05.469Z"
   },
   "items": [
+    {
+      "id": "ee3fc58844e5",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency…",
+      "excerpt": "NASA Engineering and Safety Center (NESC) portraits and Honor Awards Ceremony photos.\n\nNESC Leadership Award\n\nIn recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.\n\nIn recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.\n\nDr. Jessica A. Gaskin\n\nIn recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.\n\nIn recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.\n\nNESC Engineering Excellence Award\n\nIn recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.\n\nIn recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.\n\nIn recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.\n\nIn recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.\n\nIn recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recognizes key technical leadership and contributions to NASA's engineering and safety assessments.",
+      "tldr": [
+        "Janelle L. Coutts received the NESC Leadership Award.",
+        "Recognized for directing chemical, materials, and thermal assessments."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1e02f576df7d",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
+      "excerpt": "NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission.\n\nBefore the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.&nbsp;\n\nArtemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.&nbsp;\n\nNASA rolled the SLS short stack on Dec. 28, from…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Prepares astronauts for the Artemis III mission through critical tanking test countdown procedures.",
+      "tldr": [
+        "Artemis III mission crew prepares for upcoming testing phases.",
+        "Involves astronauts from NASA and the European Space Agency."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "69d443f5321b",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-30T19:07:59.000Z",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial…",
+      "excerpt": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov .\n\nFlammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-ignition testing at 37% oxygen and 8.2 psi. Offgassing data are also provided. These findings support the woven fabric’s potential use for soft goods applications, although performance must be validated for the final design configuration.\n\nAn elevated oxygen environment is planned for future crewed missions to the Moon and Mars to reduce the pre-breathe time before extravehicular activities. This environment increases the cabin’s flammability risk and the need for improved fire-resistant materials. The NASA Engineering and Safety Center (NESC) developed a strategy to ensure textile materials for an elevated oxygen environment are available to the aerospace community as the building blocks for soft goods flight hardware. The strategy is being implemented by Johnson Space Center and the Moon Base Program with support from the NESC. The first phase is testing COTS textiles with high potential to meet flammability requirements in 37% oxygen and 8.2 psia.\n\nWoven fabrics are commonly used in the crew cabin for multiple applications, such as crew clothing,…",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides technical flammability test results for woven fabric used in high-oxygen environments.",
+      "tldr": [
+        "Technical Bulletin 26-11 details woven fabric use in oxygen-rich settings.",
+        "Flammability test results are available via Langley Research Center."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "91fbb12746dd",
       "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
@@ -237,54 +309,6 @@
       "tldr": [
         "Features a sediment plume swirling in Lake Skadar on the Balkan Peninsula",
         "Image naturally forms the shape of the number '2'"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cba4bfb75c83",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
-      "source": "NASA Breaking",
-      "publishedAt": "2026-12-29T21:05:59.000Z",
-      "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic…",
-      "excerpt": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.\n\nThe indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period.\n\nThe contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia. In addition, the PAAC VI contract will allow work to be performed at the vendor’s facility and other NASA locations as determined under individual task orders.\n\nFor information about NASA and agency programs, visit:\n\nJennifer Dooren Headquarters, Washington 202-358-1600 jennifer.m.dooren@nasa.gov\n\nRobert Garner Goddard Space Flight Center, Greenbelt, Md. 301-286-5687 rob.garner@nasa.gov\n\nGoddard Space Flight Center\n\nLangley Research Center",
-      "score": 0,
-      "fields": [
-        "space"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Updates NASA operations with a new support services contract award.",
-      "tldr": [
-        "NASA selected X3M Systems for the PAAC VI support contract",
-        "Contract covers program analysis and control services"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cd0dc7be7b74",
-      "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026",
-      "source": "Space.com",
-      "publishedAt": "2026-12-29T20:11:35.000Z",
-      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
-      "excerpt": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse , also known as a ring of fire in the sky.\n\nCaptain Cook was a British explorer who sailed through uncharted areas and mapped much of the South Pacific. During his third and final voyage through the Pacific Ocean, he got to see the moon block out a part of the sun .\n\nCook and his crew set sail from England in 1776 to find the Northwest Passage leading to Asia. They sailed around the southern tip of Africa and were making their way around Australia when it happened.\n\nOn the morning of Dec. 29, the moon passed in front of the sun. This created what looked like a \"ring of fire\" in the sky, or an annular solar eclipse.\n\nAn oil painting portrait of Captain James Cook with an inset showing the path of the 1777 annular eclipse across Earth, which he observed with his crew on Dec. 29, 1777 while sailing around the world. (Image credit: National Maritime Museum (UK)/Fred Espenak) Why it mattered\n\nAnnular solar eclipses, also known as \"ring of fire\" eclipses , occur when the moon passes between the Earth and sun, but at a distance too far from the Earth to completely cover the sun (a total solar eclipse ) as seen from Earth's surface.\n\nThis composite image of the annular solar eclipse was taken by Koji Kudo from Kawasaki, Japan on May 21, 2012. It shows the phases of the eclipse likely seen by Captain James Cook in 1777. (Image credit: Koji Kudo) When the moon passes over just a portion of the sun, it is called a partial solar eclipse.\n\nCaptain Cook was no stranger to observing celestial events. He even took astronomers on his…",
-      "score": 0,
-      "fields": [
-        "space"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Commemorates the historical anniversary of Captain James Cook observing a 1777 solar eclipse.",
-      "tldr": [
-        "On this day in 1777, Captain James Cook observed an annular solar eclipse",
-        "Cook was searching for the Northwest Passage at the time"
       ],
       "aiEnriched": true
     }

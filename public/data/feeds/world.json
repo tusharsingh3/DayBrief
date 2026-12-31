@@ -1,33 +1,635 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "ad836f91f320",
-    "headline": "Escalating Conflicts and Global Security Crises Define Today",
-    "overview": "Deadly strikes continue in the Russia-Ukraine war ahead of a proposed New Year ceasefire, while escalating U.S. military actions against Cuba draw international condemnation and sharp domestic divisions. Meanwhile, global security and tech fronts face severe disruption from a major Google AI code theft to deadly violence in Mozambique.",
+    "signature": "99b88827cf6c",
+    "headline": "Mideast Shipping Crisis and US Strikes on Cuba Escalate Global Tensions",
+    "overview": "Global security faces severe strains as tanker fires choke the Strait of Hormuz and direct U.S. military strikes hit Havana amid deepening Latin American confrontations. Meanwhile, ongoing conflicts see new ceasefires in Ukraine, devastating attacks in Mozambique, and critical cyber breaches at Google.",
     "keyPoints": [
-      "Russia and Ukraine exchange deadly strikes, damaging civilian infrastructure in Kyiv ahead of a planned ceasefire.",
-      "U.S. military strikes on a Havana naval facility escalate regional tensions, drawing UN condemnation and fierce debate.",
-      "A bishop reports that over 30 Christians have been brutally beheaded in Mozambique, sparking global outrage.",
-      "Google reveals a Christmas cyber-attack resulted in the theft of its cutting-edge artificial intelligence code."
+      "Tanker fires in the Strait of Hormuz escalate critical maritime threats following reported mine strikes.",
+      "U.S. military strikes on a Havana naval facility mark a major regional escalation as Trump vows a 'free Cuba'.",
+      "A bishop reports that over 30 Christians have been beheaded in Mozambique, drawing widespread condemnation.",
+      "Google reveals a Christmas cyber-attack that resulted in the theft of cutting-edge AI code."
     ],
     "sources": [
       {
-        "name": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
       },
       {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+        "name": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
       },
       {
         "name": "NPR World",
         "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
       }
     ],
-    "generatedAt": "2026-12-30T18:53:08.316Z"
+    "generatedAt": "2026-12-31T00:45:54.546Z"
   },
   "items": [
+    {
+      "id": "9ee2fe3d001c",
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T00:06:23.000Z",
+      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "excerpt": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Gadarif holds critical economic and military assets in Sudan's ongoing conflict.",
+      "tldr": [
+        "Gadarif features vital farms, grain reserves, and a strategic border location.",
+        "The area holds major economic and military importance in Sudan's war."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b4e14c2210ea",
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T00:00:45.000Z",
+      "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "excerpt": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Hong Kong marked a milestone with its largest-ever public drone display.",
+      "tldr": [
+        "Hong Kong staged a record 5,000 drones at the Victoria Harbour waterfront.",
+        "The event lit up the skies in the city's largest-ever drone show."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bdfc6f5e807e",
+      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "excerpt": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Tankers catching fire in the Strait of Hormuz escalates Mideast shipping threats.",
+      "tldr": [
+        "More tankers caught fire after hitting mines in the Strait of Hormuz.",
+        "Trump is preparing to meet his team regarding Iran combat."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0848bfa2700e",
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T23:29:19.000Z",
+      "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "excerpt": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "The Israeli president addressed rising tensions by condemning racism against Palestinian citizens.",
+      "tldr": [
+        "President Herzog spoke out against attacks on Palestinian citizens of Israel.",
+        "He emphasized that there is zero tolerance for racism in any form."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c682670ea87f",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T23:17:53.000Z",
+      "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "excerpt": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Smaller independent films gained unexpected traction in Indian cinema this year.",
+      "tldr": [
+        "Indian cinema saw many smaller films win over audiences in unexpected ways.",
+        "These quiet releases made a distinct mark throughout 2026."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a173115e2e4e",
+      "title": "Cuban dissidents and human rights groups say government is cracking down",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
+      "source": "NPR World",
+      "publishedAt": "2026-12-30T23:11:23.000Z",
+      "summary": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
+      "excerpt": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Rising political tensions highlight intensifying pressure on Cuba's government.",
+      "tldr": [
+        "Dissidents and rights groups report a government crackdown in Cuba.",
+        "President Trump stated the US is not done with Cuba and it will be free soon."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "57266011a403",
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T22:46:57.000Z",
+      "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+      "excerpt": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A dramatic comeback win shook up English football action at Villa Park.",
+      "tldr": [
+        "Liverpool overcame a 2-0 deficit to rout 10-man Aston Villa 5-2.",
+        "Mings's dismissal late in the first half helped revitalize Liverpool."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3d4b95c87bd9",
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T22:42:02.000Z",
+      "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "excerpt": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Public reactions reveal growing uncertainty in Havana following US military strikes.",
+      "tldr": [
+        "Cuban leaders rallied against US attacks and called for national unity.",
+        "Uncertainty lingers across the capital following the military action."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1a45aaad8810",
+      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T21:48:32.000Z",
+      "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "excerpt": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Sudan formally accused Ethiopia of involvement in cross-border drone strikes.",
+      "tldr": [
+        "Sudan presented the UN with evidence of drone attacks originating from Ethiopia.",
+        "Sudan's foreign minister accused Ethiopia of allowing its territory to be used."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "201de138a446",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T21:03:27.000Z",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "excerpt": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A temporary truce between Ukraine and Russia takes effect amid ongoing strikes.",
+      "tldr": [
+        "A second 48-hour ceasefire between Ukraine and Russia has taken effect.",
+        "The truce follows deadly strikes from both sides and lasts until January 1."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d65aaba50897",
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T21:02:50.000Z",
+      "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "excerpt": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Senate committee appointments expose continuing US party divisions over Israel and Gaza.",
+      "tldr": [
+        "Schumer appointed pro-Israel Democrat Fetterman to a top Senate panel.",
+        "The choice highlights ongoing Democratic party divisions over Israel and Gaza."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2375b4607ffb",
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T21:00:10.000Z",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "excerpt": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "US actions in Cuba draw scrutiny regarding broader geopolitical implications for Taiwan.",
+      "tldr": [
+        "Analysts question if the US strike on Cuba could bolster China's claims on Taiwan.",
+        "Trump appears to have thrown his weight behind Beijing on the issue."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "213457b2a5c3",
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T20:55:39.000Z",
+      "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "excerpt": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Lawmakers are demanding accountability over the detention of a US citizen in Israel.",
+      "tldr": [
+        "Democratic representatives are calling on Israel to release Hatem Mohtaseb.",
+        "The US citizen was detained without charge while visiting family."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0a6749b8cfa5",
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T20:41:40.000Z",
+      "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "excerpt": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Fatal drone attacks in Colombia heighten regional tensions involving Cuba.",
+      "tldr": [
+        "Three Colombian soldiers were killed in drone attacks blamed on a rebel group.",
+        "President de la Espriella blamed Cuba for supporting groups behind the attacks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "482d4e76cea9",
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T20:40:36.000Z",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "excerpt": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An Israeli strike in Tripoli marks a rare escalation in northern Lebanon.",
+      "tldr": [
+        "The strike marks the first attack in northern Lebanon since June.",
+        "Israel targeted a suspected Hezbollah arms shipment, though the Lebanese army found no weapons."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "87d9c6503ffd",
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T20:35:04.000Z",
+      "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "excerpt": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Greece joins a growing international trend of restricting youth social media access.",
+      "tldr": [
+        "Greece will enforce a social media ban for children under 15 starting January 1.",
+        "Several other nations have already adopted or announced similar restrictions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c6bcadcfaaa7",
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T20:26:15.000Z",
+      "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "excerpt": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Potential peace talks could signal a diplomatic path forward in the Russia-Ukraine war.",
+      "tldr": [
+        "The Kremlin says new Ukraine peace talks could take place in January.",
+        "Putin told Trump he wants a comprehensive settlement rather than a simple pause."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1adfc26dff09",
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T19:59:29.000Z",
+      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "excerpt": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Persistent instability continues to plague daily life in Lebanon's capital.",
+      "tldr": [
+        "Ali Hashem's experience highlights the cascading crises unfolding in Beirut.",
+        "The chaos reflects the difficult state Lebanon has turned into."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1c25f683d72c",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T19:59:03.000Z",
+      "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "excerpt": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "On-the-ground reporting examines the aftermath of US strikes in Havana.",
+      "tldr": [
+        "BBC's Will Grant landed in Cuba days after US strikes hit a Havana warehouse.",
+        "The US claimed the target was an attack drone facility."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d75f8752e0d9",
+      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T19:32:35.000Z",
+      "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+      "excerpt": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Israel's inclusion on UNICEF's board sparks controversy amid high child casualties in Gaza.",
+      "tldr": [
+        "Israel is set to join UNICEF’s Executive Board.",
+        "The move follows military actions resulting in over 20,000 Palestinian children killed in Gaza."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "75421979817d",
+      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T19:21:54.000Z",
+      "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+      "excerpt": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proposed remittance bans threaten a critical economic lifeline for families in Somalia.",
+      "tldr": [
+        "Trump's proposed Somalia remittance ban targets billions in financial support.",
+        "Somalia received $3.13 billion in remittances in 2025 during ongoing conflict."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2c5cebd3bc5e",
+      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T19:21:53.000Z",
+      "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+      "excerpt": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Snap faces substantial financial penalties and new mandates over teen platform safety.",
+      "tldr": [
+        "Snap agreed to pay up to $500 million to settle teen safety and usage limit claims.",
+        "Parent company Snapchat will introduce new safeguards as part of the settlement."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4ef7716b79f4",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-30T19:17:46.000Z",
+      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "excerpt": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A support group offers unique community for survivors of shark attacks.",
+      "tldr": [
+        "Dave Pearson founded Bite Club 15 years ago for shark attack survivors.",
+        "The group helps members cope with the trauma of their experiences."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cb3ce78af33b",
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T19:08:05.000Z",
+      "summary": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+      "excerpt": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Intelligence-sharing reports concerning Iran and Cuba are disputed by Netanyahu.",
+      "tldr": [
+        "Netanyahu denied knowledge of Israel intel-sharing on Iran drones in Cuba.",
+        "Reports previously claimed Israel shared data indicating Iran provided drones to Cuba."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2a4f21228957",
+      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-30T18:56:01.000Z",
+      "summary": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+      "excerpt": "Havana's state-owned cobalt and nickel reserves are among the resources Trump could target for investment.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Speculation grows over potential US economic targets in Cuba following Venezuela.",
+      "tldr": [
+        "Trump highlighted US financial gains in Venezuela, raising questions about Cuba.",
+        "Havana's cobalt and nickel reserves are noted as potential targets for investment."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "fc088c593613",
       "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
@@ -49,38 +651,6 @@
       "tldr": [
         "Vance and Rubio navigate a 2028 election tightrope following a Cuba attack.",
         "Both must balance Trump’s ambitions with a frustrated Republican base."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3347062398b1",
-      "title": "Ukrainians hope for respite ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T18:33:47.000Z",
-      "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-      "excerpt": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
-        }
-      ],
-      "whyItMatters": "A temporary New Year ceasefire offers brief relief amid an ongoing conflict marked by deadly strikes.",
-      "tldr": [
-        "Russia and Ukraine traded deadly strikes ahead of a new year ceasefire.",
-        "Ukrainians hope for a brief respite during the two-day ceasefire."
       ],
       "aiEnriched": true
     },
@@ -126,19 +696,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Snapchat's massive child safety settlement sets a major precedent for tech platform accountability.",
+      "tldr": [
+        "Snapchat owner agrees to pay up to $500m in a US child safety settlement.",
+        "The firm will introduce features like daily screen-time limits for teens."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "The Verge",
           "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
           "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
         }
-      ],
-      "whyItMatters": "Snapchat's massive child safety settlement sets a major precedent for tech platform accountability.",
-      "tldr": [
-        "Snapchat owner agrees to pay up to $500m in a US child safety settlement.",
-        "The firm will introduce features like daily screen-time limits for teens."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "e26d74fc19aa",
@@ -163,38 +733,6 @@
         "Lee's search for her son inspired the film Philomena."
       ],
       "aiEnriched": true
-    },
-    {
-      "id": "afc08a7ef38f",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T17:46:28.000Z",
-      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "excerpt": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "Deadly strikes by Russia and Ukraine coincide with a planned large-scale prisoner exchange.",
-      "tldr": [
-        "Russia and Ukraine carried out deadly strikes ahead of the new year.",
-        "A large prisoner exchange between Moscow and Kyiv was also planned."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
-        }
-      ]
     },
     {
       "id": "42ab27308bef",
@@ -271,12 +809,12 @@
     },
     {
       "id": "5170d6606da2",
-      "title": "Aston Villa vs Liverpool LIVE: Premier League",
+      "title": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
       "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
       "source": "Al Jazeera",
       "publishedAt": "2026-12-30T17:15:00.000Z",
-      "summary": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
-      "excerpt": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
+      "summary": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
+      "excerpt": "All the updates as Liverpool hit back from two goals down at Villa Park to win comfortably and move up to fourth.",
       "score": 0,
       "fields": [
         "world"
@@ -391,30 +929,6 @@
       "aiEnriched": true
     },
     {
-      "id": "75e9d3f3fd33",
-      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T16:23:27.000Z",
-      "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "excerpt": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "South Korea's regulatory block halts a massive $11b acquisition impacting the crypto market.",
-      "tldr": [
-        "South Korean regulator blocked Naver’s $11b crypto exchange purchase.",
-        "The deal would have given Naver control over stablecoin issuance and payments."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "29f7d0f631e7",
       "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
@@ -436,30 +950,6 @@
       "tldr": [
         "Cuban President Díaz-Canel states Cuba will not kneel before the empire.",
         "The remarks follow a US military attack against a shipyard in Havana."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0776528c15a7",
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T15:56:32.000Z",
-      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "excerpt": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Disarmament talks between Baghdad and Kataib Hezbollah mark a step toward centralizing state authority.",
-      "tldr": [
-        "Baghdad and Kataib Hezbollah are advancing disarmament talks.",
-        "The talks signal progress in bringing militias under state control."
       ],
       "aiEnriched": true
     },
@@ -512,333 +1002,6 @@
       "aiEnriched": true
     },
     {
-      "id": "4bf6fb45a1cc",
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T15:31:35.000Z",
-      "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "excerpt": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "Russian strikes hit Kyiv, damaging a kindergarten and high-rise buildings ahead of a planned ceasefire.",
-      "tldr": [
-        "Russian strikes in Kyiv damaged a kindergarten and high-rise buildings.",
-        "The attacks occurred ahead of a planned New Year ceasefire."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "BBC World",
-          "title": "Ukrainians hope for respite ahead of new year ceasefire",
-          "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "9f3e87d9ab2c",
-      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
-      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T15:25:56.000Z",
-      "summary": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
-      "excerpt": "Sudan's foreign minister told Al Jazeera that they have 'neutralised' the group that attacked its border with Ethiopia.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Sudan's foreign minister accused Ethiopia of allowing its territory to be used by rebel groups.",
-      "tldr": [
-        "Sudan claims Ethiopia allowed its territory to be used by rebels.",
-        "Sudan stated it neutralized the group that attacked its border."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3b925770f935",
-      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
-      "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T15:08:04.000Z",
-      "summary": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-      "excerpt": "SpiceJet has cancelled all flights from December 5 until January 21, but cofounder says talks are ongoing to save it.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "SpiceJet has extended its flight suspensions through January as its financial troubles worsen.",
-      "tldr": [
-        "SpiceJet cancelled all flights from Dec 5 until Jan 21.",
-        "Cofounder says talks remain ongoing to save the airline."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6398e1d109b4",
-      "title": "Germany questions legality of US strikes on Cuba",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T15:02:12.000Z",
-      "summary": "Germany has said the US strikes on Cuba have no basis in international law.",
-      "excerpt": "Germany has said the US strikes on Cuba have no basis in international law.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Germany has publicly questioned the legality of recent US strikes on Cuba under international law.",
-      "tldr": [
-        "Germany stated US strikes on Cuba lack a basis in international law."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "220a06dd1902",
-      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "url": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-      "excerpt": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Forty years after the disaster, an expedition returns to Chernobyl's exclusion zone amidst ongoing war.",
-      "tldr": [
-        "An expedition returned to the Chernobyl exclusion zone 40 years later.",
-        "The journey aims to preserve a disappearing culture amid war."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "badec3de3b52",
-      "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T14:26:40.000Z",
-      "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "excerpt": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Experts report that nearly two years of Trump tariffs have failed to achieve their stated economic goals.",
-      "tldr": [
-        "Experts label Trump's tariffs an 'abject failure'.",
-        "Stated goals of increased manufacturing, jobs, and tax revenue failed."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "10e6e16dd807",
-      "title": "Tourist bypasses security and parachutes from Tower of Pisa",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T14:05:55.000Z",
-      "summary": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
-      "excerpt": "A man used a standard admission ticket to enter the Leaning Tower of Pisa before",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A tourist managed to bypass security and parachute from the Leaning Tower of Pisa.",
-      "tldr": [
-        "A man used a standard admission ticket to enter the Leaning Tower.",
-        "The tourist bypassed security to parachute from the landmark."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "55698d87fd2a",
-      "title": "Which countries support US aggression towards Cuba, and why?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T14:02:56.000Z",
-      "summary": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
-      "excerpt": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Observers suggest Latin American support for US strikes on Cuba stems from transactional interests.",
-      "tldr": [
-        "Observers analyze why certain countries support US aggression toward Cuba.",
-        "Support is reportedly driven by transactional interests."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "82c6786ba338",
-      "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
-      "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T13:59:10.000Z",
-      "summary": "Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.",
-      "excerpt": "Yair Fink, a Democrats party lawmaker, says appointment of 'convicted terrorist' as head of committee 'makes no sense'.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The appointment of Ben-Gvir to head the Knesset child rights body has drawn sharp criticism.",
-      "tldr": [
-        "Ben-Gvir was appointed to head the Knesset child rights body.",
-        "Lawmakers criticized the appointment of a convicted terrorist."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "491d8a8231f0",
-      "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T13:56:46.000Z",
-      "summary": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-      "excerpt": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Israel is set to join the UNICEF executive board despite drawing outrage over child casualties.",
-      "tldr": [
-        "Israel will join UNICEF's executive board starting January 1st.",
-        "The move follows criticism over thousands of child deaths in Gaza."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "529084b7202d",
-      "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T13:51:50.000Z",
-      "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
-      "excerpt": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Experts analyze whether Cuba has the capability and will to disrupt shipping lanes as claimed by the US.",
-      "tldr": [
-        "Experts debate Cuba's potential threat to shipping lanes.",
-        "Reports suggest Cuba lacks the will to disrupt shipping despite some capability."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "93d1b29f6286",
-      "title": "Train crashes into SUV stuck on railway tracks in New York",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T13:13:07.000Z",
-      "summary": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York.",
-      "excerpt": "Footage captures the moment a train slams into an SUV stuck on a railway track in New York.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Footage captures a train crashing into an SUV that was stuck on railway tracks in New York.",
-      "tldr": [
-        "A train slammed into an SUV stuck on railway tracks in New York.",
-        "Footage captured the moment of the collision."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6221eface517",
-      "title": "Santos goalkeeper Diogenes dies aged 25 after speedboat accident in Brazil",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T13:10:22.000Z",
-      "summary": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
-      "excerpt": "Diogenes became a regular starter in 2026, making 14 ‌league appearances during the season.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "Santos goalkeeper Diogenes has died at age 25 following a speedboat accident in Brazil.",
-      "tldr": [
-        "Santos goalkeeper Diogenes died at age 25 after a speedboat accident.",
-        "He made 14 league appearances during the recent season."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "BBC Sport",
-          "title": "Santos goalkeeper and baby son die in speedboat accident",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "c1b82246105d",
       "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
       "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
@@ -859,31 +1022,6 @@
       "tldr": [
         "Oleh Tokar balances work backstage at the ballet with front-line defense.",
         "He helps hunt down Russian drones bound for Kyiv."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fd86ad8301a2",
-      "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T12:53:38.000Z",
-      "summary": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-      "excerpt": "Rising costs, inflation and the advance of AI mark 2027 as a challenging year for UK households and workers.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "A report warns that 2027 will bring fewer jobs for UK workers due to rising costs and AI advancements.",
-      "tldr": [
-        "A new report predicts 2027 will be a 'year of the machines'.",
-        "Rising costs, inflation, and AI threaten UK jobs and households."
       ],
       "aiEnriched": true
     },
@@ -913,31 +1051,6 @@
       "aiEnriched": true
     },
     {
-      "id": "ce9200d939d6",
-      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-      "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T12:49:36.000Z",
-      "summary": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "excerpt": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "German police suspect that an explosion in Leverkusen which killed eight people was deliberate.",
-      "tldr": [
-        "German police suspect an explosion killing eight in Leverkusen was deliberate.",
-        "A 56-year-old suspect is currently in critical condition."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "d85ea1cce0c1",
       "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
       "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
@@ -959,30 +1072,6 @@
       "tldr": [
         "Lawmakers question if Cuba posed an imminent threat to the U.S.",
         "A lawsuit could block federal approval of Trump's D.C. construction projects."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "441433473416",
-      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T12:23:20.000Z",
-      "summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
-      "excerpt": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Israel's inclusion on the UNICEF executive board sparks intense outrage over child violations in Gaza.",
-      "tldr": [
-        "Israel is joining the executive board of the UN children's division.",
-        "The move has sparked widespread outrage over Gaza child casualties."
       ],
       "aiEnriched": true
     },
@@ -1012,30 +1101,6 @@
       "aiEnriched": true
     },
     {
-      "id": "95d2b9882cdd",
-      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T12:18:53.000Z",
-      "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-      "excerpt": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Hezbollah supporters temporarily blocked major roads in Beirut before authorities reopened them.",
-      "tldr": [
-        "Major roads in Beirut blocked by Hezbollah supporters",
-        "Roads have since reopened following renewed protests"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "29ab55ff0eec",
       "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
       "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
@@ -1056,30 +1121,6 @@
       "tldr": [
         "President Trump justified strikes using Cuba's drone capabilities",
         "Experts have cast doubt on these claims"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "40248dc9aa9f",
-      "title": "Giant hailstones pelt Argentina during severe storm",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-30T11:59:18.000Z",
-      "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
-      "excerpt": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Giant hailstones and torrential rain battered the Argentine city of Cordoba during a severe storm.",
-      "tldr": [
-        "Giant hailstones pelted Cordoba during a severe storm",
-        "Torrential rain dumped 43mm in just 35 minutes"
       ],
       "aiEnriched": true
     },
@@ -1420,78 +1461,6 @@
       "tldr": [
         "Apocalyptic predictions about the end of the world circulated in 2026.",
         "Experts remain divided on what real threats humanity actually faces."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0641fb793c3e",
-      "title": "UN Condemns U.S. Strikes while Miami cheers",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-      "source": "NPR World",
-      "publishedAt": "2026-12-29T22:11:00.000Z",
-      "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-      "excerpt": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Underscores international condemnation and sharp domestic divisions over US military strikes on Cuba.",
-      "tldr": [
-        "The UN has condemned recent U.S. strikes on Cuba amid growing international criticism.",
-        "Reactions in Havana and Miami reveal sharply differing views on Washington's actions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "43f274b4474a",
-      "title": "Life goes on in Havana the day after",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-      "source": "NPR World",
-      "publishedAt": "2026-12-29T21:41:24.000Z",
-      "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity,…",
-      "excerpt": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.\n\n(Image credit: Eliana Aponte Tobar for NPR)",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Illustrates daily life and existing hardships in Havana following recent military actions.",
-      "tldr": [
-        "Life continues in Havana's Casablanca neighborhood the day after U.S. strikes.",
-        "Residents already struggle with severe shortages of food and electricity."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "94c9a75aeedf",
-      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-      "source": "NPR World",
-      "publishedAt": "2026-12-29T20:01:21.000Z",
-      "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-      "excerpt": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk\n\n(Image credit: Emre Çaylak for NPR)",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Points to cultural heritage loss and environmental threats caused by expanding mining in Turkey.",
-      "tldr": [
-        "An 8,000-year-old cave art site is under threat from a mining boom in western Turkey.",
-        "Open-cast mines also pose risks to local villagers' health."
       ],
       "aiEnriched": true
     }

@@ -1,33 +1,106 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-30T18:50:46.802Z",
+  "updatedAt": "2026-12-31T00:43:36.108Z",
   "brief": {
-    "signature": "16d8a0333c2c",
-    "headline": "Extreme Storms Batter the US as Breakthroughs Reshape Physics and Medicine",
-    "overview": "Severe weather grips both coasts as relentless winter storms cause fatalities and threaten California with El Niño disruptions. Meanwhile, scientific frontiers advance rapidly, featuring a potential new fundamental force in physics, brain-protecting blood markers linked to exercise, and novel Alzheimer's diagnostics.",
+    "signature": "e75dbdf0c84c",
+    "headline": "Extreme US Weather, Mars Life Hopes, and Breakthroughs in Physics",
+    "overview": "Severe winter storms and relentless flooding disrupt the US from coast to coast, highlighting escalating climate impacts. Meanwhile, cutting-edge science reveals potential new fundamental forces, hidden brain-protecting blood proteins from exercise, and promising signs that Martian life could lurk just beneath the surface.",
     "keyPoints": [
-      "Severe storms claim lives and trigger widespread disruptions across the US East Coast while California prepares for El Niño impacts.",
-      "Unusual nuclear recoil data sparks a compelling theory proposing a brand-new fundamental force in physics.",
-      "A simple blood test successfully catches three out of four diagnostic errors in Alzheimer's care.",
-      "New research reveals that blood factors may hold the secret to exercise's brain-protecting power against cognitive aging."
+      "Severe winter storms bring fatal floods and travel chaos to both the US East Coast and California.",
+      "Astrobiologists suggest potential Martian life could hide just millimeters beneath the planet's surface.",
+      "New nuclear recoil data hints at a potential fifth fundamental force of physics.",
+      "Blood compounds linked to exercise may hold the key to protecting memory and fighting cognitive aging."
     ],
     "sources": [
       {
-        "name": "Phys.org",
-        "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html"
+        "name": "BBC Science",
+        "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "name": "BBC Science",
-        "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+        "name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-unrelenting-storms-slam-california.html"
       },
       {
         "name": "ScienceDaily",
         "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm"
       }
     ],
-    "generatedAt": "2026-12-30T18:53:20.913Z"
+    "generatedAt": "2026-12-31T00:46:00.865Z"
   },
   "items": [
+    {
+      "id": "ebf12dab47a2",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T00:10:50.000Z",
+      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "excerpt": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Coastal erosion forces the relocation of the world's longest managed coastal path, highlighting climate-driven geographical shifts.",
+      "tldr": [
+        "England's record-breaking coastal path is being rerouted inland.",
+        "Natural forces and erosion are driving the necessary path relocation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b5b4a162b553",
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T21:31:57.000Z",
+      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "excerpt": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "critical",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe weather pummels California, causing floods and travel disruptions that may persist into the new year.",
+      "tldr": [
+        "A powerful storm has flooded streets and submerged vehicles in California.",
+        "Heavy rain, winds, and mountain snow threaten to continue through the holidays."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6b2c6d8393e5",
+      "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+      "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-30T20:00:02.000Z",
+      "summary": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at…",
+      "excerpt": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Microscopic tooth analysis uncovers the complex diet of an extinct South African caprin, refining our understanding of past ecosystems.",
+      "tldr": [
+        "Microscopic tooth marks reveal a mixed diet for an extinct South African caprin.",
+        "The findings challenge previous assumptions about the diet of the ancient goat relative."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b6a192f5dc11",
       "title": "A simple model could explain why some plant roots grow in waves",
@@ -166,19 +239,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "This hypothesis reshapes strategies for astrobiologists searching for extant life on Mars.",
+      "tldr": [
+        "Martian life could survive just millimeters beneath the surface.",
+        "Organisms might draw water from the air and remain dormant."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
           "source": "Phys.org",
           "title": "How life could survive Mars' harsh conditions",
           "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html"
         }
-      ],
-      "whyItMatters": "This hypothesis reshapes strategies for astrobiologists searching for extant life on Mars.",
-      "tldr": [
-        "Martian life could survive just millimeters beneath the surface.",
-        "Organisms might draw water from the air and remain dormant."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "3cb0ed9e3578",
@@ -1073,79 +1146,6 @@
       "tldr": [
         "Researchers doubled the number of known transiting exocomet systems.",
         "The discovery highlights advancements in detecting distant, small celestial objects."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "37c1b033ffb0",
-      "title": "How white dwarf magnetism could power alien habitability",
-      "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T01:20:02.000Z",
-      "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's…",
-      "excerpt": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "White dwarf magnetism could redefine traditional criteria for planetary habitability in alien star systems.",
-      "tldr": [
-        "Scientists explore how white dwarf magnetism might power alien habitability.",
-        "The criteria for planetary habitability have shifted significantly in recent decades."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "31d102868141",
-      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-29T23:18:10.000Z",
-      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often…",
-      "excerpt": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New findings reveal persistent zombie fungus corpses remaining attached to plants for months.",
-      "tldr": [
-        "The zombie fungus behind The Last of Us has a newly discovered secret.",
-        "Dead ants can remain clinging to plants for at least 10 months."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "79f53fa444ad",
-      "title": "The “impossible” LED breakthrough that could change everything",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-29T23:07:29.000Z",
-      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The…",
-      "excerpt": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Overcoming a key electronic barrier using molecular antennas could revolutionize LED technology.",
-      "tldr": [
-        "Scientists overcame a fundamental barrier in electronics.",
-        "Tiny molecular antennas enable insulating nanoparticles to emit pure light."
       ],
       "aiEnriched": true
     }
