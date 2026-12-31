@@ -7,7 +7,7 @@
       "label": "AI & ML",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "AI OR LLM OR OpenAI OR Anthropic OR Gemini OR model" },
+        { "type": "hn", "name": "Hacker News", "queries": ["AI", "LLM", "OpenAI", "Anthropic", "Gemini"] },
         { "type": "devto", "name": "Dev.to", "tag": "ai" },
         { "type": "rss", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" },
         { "type": "rss", "name": "MIT Tech Review", "url": "https://www.technologyreview.com/feed/" }
@@ -18,7 +18,7 @@
       "label": "Web & Frontend",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "React OR TypeScript OR CSS OR Vite OR Next.js OR browser" },
+        { "type": "hn", "name": "Hacker News", "queries": ["React", "TypeScript", "CSS", "Vite", "Next.js"] },
         { "type": "devto", "name": "Dev.to", "tag": "webdev" },
         { "type": "rss", "name": "Smashing Magazine", "url": "https://www.smashingmagazine.com/feed/" },
         { "type": "rss", "name": "CSS-Tricks", "url": "https://css-tricks.com/feed/" }
@@ -29,7 +29,7 @@
       "label": "Backend & APIs",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "API OR Node.js OR Go OR Rust OR microservice OR GraphQL" },
+        { "type": "hn", "name": "Hacker News", "queries": ["API", "Node.js", "Golang", "Rust", "GraphQL"] },
         { "type": "devto", "name": "Dev.to", "tag": "backend" },
         { "type": "rss", "name": "Lobsters", "url": "https://lobste.rs/rss" }
       ]
@@ -39,7 +39,7 @@
       "label": "Databases & SQL",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "Postgres OR PostgreSQL OR SQLite OR SQL OR database OR DuckDB" },
+        { "type": "hn", "name": "Hacker News", "queries": ["PostgreSQL", "Postgres", "SQLite", "DuckDB", "database"] },
         { "type": "devto", "name": "Dev.to", "tag": "database" },
         { "type": "rss", "name": "Planet PostgreSQL", "url": "https://planet.postgresql.org/rss20.xml" }
       ]
@@ -49,7 +49,7 @@
       "label": ".NET & C#",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "dotnet OR .NET OR C# OR ASP.NET OR Blazor" },
+        { "type": "hn", "name": "Hacker News", "queries": ["dotnet", ".NET", "ASP.NET", "Blazor", "C#"] },
         { "type": "devto", "name": "Dev.to", "tag": "dotnet" },
         { "type": "rss", "name": ".NET Blog", "url": "https://devblogs.microsoft.com/dotnet/feed/" }
       ]
@@ -59,7 +59,7 @@
       "label": "DevOps & Cloud",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "Kubernetes OR Docker OR AWS OR Terraform OR Vercel OR Cloudflare" },
+        { "type": "hn", "name": "Hacker News", "queries": ["Kubernetes", "Docker", "AWS", "Terraform", "Cloudflare"] },
         { "type": "devto", "name": "Dev.to", "tag": "devops" },
         { "type": "rss", "name": "Cloudflare Blog", "url": "https://blog.cloudflare.com/rss/" }
       ]
@@ -69,7 +69,7 @@
       "label": "Security",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "vulnerability OR CVE OR breach OR security OR exploit" },
+        { "type": "hn", "name": "Hacker News", "queries": ["vulnerability", "CVE", "breach", "exploit", "security"] },
         { "type": "rss", "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/" },
         { "type": "rss", "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews" }
       ]
@@ -79,7 +79,7 @@
       "label": "Mobile",
       "group": "Engineering",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "iOS OR Android OR Swift OR Flutter OR \"React Native\"" },
+        { "type": "hn", "name": "Hacker News", "queries": ["iOS", "Android", "Swift", "Flutter", "React Native"] },
         { "type": "devto", "name": "Dev.to", "tag": "mobile" },
         { "type": "rss", "name": "9to5Mac", "url": "https://9to5mac.com/feed/" }
       ]
@@ -89,7 +89,7 @@
       "label": "Design & Product",
       "group": "Product",
       "sources": [
-        { "type": "hn", "name": "Hacker News", "query": "UX OR UI OR Figma OR design OR typography" },
+        { "type": "hn", "name": "Hacker News", "queries": ["UX", "Figma", "design system", "typography"] },
         { "type": "devto", "name": "Dev.to", "tag": "ux" },
         { "type": "rss", "name": "Sidebar", "url": "https://sidebar.io/feed.xml" }
       ]

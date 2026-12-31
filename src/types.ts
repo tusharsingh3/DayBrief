@@ -2,6 +2,8 @@ export interface SourceStat {
   name: string;
   ok: boolean;
   count?: number;
+  fetchedCount?: number;
+  url?: string;
   error?: string;
 }
 
@@ -10,6 +12,7 @@ export interface FieldMeta {
   label: string;
   group: string;
   count: number;
+  feedUrl?: string;
   sources: SourceStat[];
 }
 
@@ -38,6 +41,7 @@ export interface Article {
   url: string;
   source: string;
   publishedAt: string;
+  publishedMs?: number;
   summary: string;
   excerpt?: string;
   score: number;
@@ -68,4 +72,12 @@ export interface FieldFeed {
   items: Article[];
 }
 
+export interface CustomFeedStatus {
+  status: 'loading' | 'ok' | 'error';
+  count?: number;
+  source?: string;
+  error?: string;
+}
+
 export type SortMode = 'latest' | 'top' | 'priority';
+export type WindowHoursOption = 6 | 12 | 24 | 48;
