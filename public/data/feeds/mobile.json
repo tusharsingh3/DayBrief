@@ -1,29 +1,198 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "772e5804e264",
-    "headline": "Regulatory Shifts and Technical Mandates Reshape Mobile Development",
-    "overview": "Mobile developers face critical deadlines as Google Play enforces new 16 KB page size and permission requirements, while European regulators help alternative browsers gain ground. Meanwhile, early Apple leaks and quantum-encryption demands hint at major shifts ahead for platform ecosystems.",
+    "signature": "b508d844c174",
+    "headline": "Mobile Security Breaches, Regulatory Shifts, and Hardware Leaks Shake the Ecosystem",
+    "overview": "Today's mobile landscape is dominated by critical security alerts, including a major data breach at Basecamp and HEY affecting 76,000 accounts. Meanwhile, developers face urgent updates due to upcoming Google Play requirements, and shifting global regulations like the EU's DMA continue to reshape market share and compliance standards.",
     "keyPoints": [
-      "Google Play's upcoming 16 KB page size and January 2027 permission changes force immediate Flutter manifest audits.",
-      "Europe's DMA policies have successfully helped alternative browsers like Firefox gain 8 million new users.",
-      "The NSA is pushing for post-quantum encryption, raising important security questions for consumer messaging apps like iMessage.",
-      "Fresh leaks indicate the iPhone 20 Pro will feature larger screens despite packing smaller overall physical dimensions."
+      "Basecamp and HEY disclosed a major data breach affecting 76,000 accounts caused by an accidentally published internal key.",
+      "Google Play's upcoming 16 KB page size requirement and January 2027 permission changes force immediate Flutter audits.",
+      "Mozilla reports that Europe's DMA has successfully helped Firefox gain 8 million new users.",
+      "New leaks suggest upcoming iPhone 20 Pro models will feature larger screens despite smaller overall physical dimensions."
     ],
     "sources": [
       {
-        "name": "Dev.to",
-        "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0"
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts"
       },
       {
-        "name": "9to5Mac",
-        "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users"
+        "name": "Dev.to",
+        "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0"
       }
     ],
-    "generatedAt": "2026-12-31T00:44:57.806Z"
+    "generatedAt": "2026-12-31T08:46:21.599Z"
   },
   "items": [
+    {
+      "id": "7168c1a20d25",
+      "title": "Classifying Nighttime Audio on the Device: Why Uncertain Labels Need a Correction Loop",
+      "url": "https://dev.to/airynight/classifying-nighttime-audio-on-the-device-why-uncertain-labels-need-a-correction-loop-44m8",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:44:20.000Z",
+      "summary": "A bedroom microphone hears much more than the person sleeping next to it. Depending on the building...",
+      "excerpt": "A bedroom microphone hears much more than the person sleeping next to it. Depending on the building...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores handling uncertain audio labels for reliable on-device nighttime sound classification.",
+      "tldr": [
+        "Device microphones capture complex environmental audio during sleep.",
+        "Uncertain labels require a correction loop for accurate classification."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "bab025a711e1",
+      "title": "Show dev: Seekubo — a free Android app for movies, series and vertical short dramas",
+      "url": "https://dev.to/seekubodev/show-dev-seekubo-a-free-android-app-for-movies-series-and-vertical-short-dramas-bhf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:39:47.000Z",
+      "summary": "Hi DEV! I am the developer of Seekubo, an Android app for watching movies, TV series, anime and — the...",
+      "excerpt": "Hi DEV! I am the developer of Seekubo, an Android app for watching movies, TV series, anime and — the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a new free Android app for streaming movies, series, and vertical dramas.",
+      "tldr": [
+        "Seekubo is a new free Android streaming application.",
+        "Supports movies, TV series, anime, and vertical short dramas."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3adbbd0cdfd0",
+      "title": "CRA vs GDPR for mobile apps: where the obligations overlap and where they differ",
+      "url": "https://dev.to/shipmark/cra-vs-gdpr-for-mobile-apps-where-the-obligations-overlap-and-where-they-differ-1jgo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:47:16.000Z",
+      "summary": "CRA vs GDPR for app publishers: where security duties overlap (Annex I, GDPR Art. 25, 32), how Article 14 and Article 33 reporting differ, and fines.",
+      "excerpt": "CRA vs GDPR for app publishers: where security duties overlap (Annex I, GDPR Art. 25, 32), how Article 14 and Article 33 reporting differ, and fines.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Breaks down key regulatory overlaps and differences between CRA and GDPR for app publishers.",
+      "tldr": [
+        "Compares security duties across CRA and GDPR frameworks.",
+        "Analyzes reporting differences and compliance fines for mobile apps."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1c77fd2a7b0f",
+      "title": "Why RevenueCat, App Store Connect, and Your Bank Deposit Never Match",
+      "url": "https://dev.to/younkyum/why-revenuecat-app-store-connect-and-your-bank-deposit-never-match-dc7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:07:16.000Z",
+      "summary": "If you have ever compared your RevenueCat dashboard, App Store Connect Sales and Trends, and the...",
+      "excerpt": "If you have ever compared your RevenueCat dashboard, App Store Connect Sales and Trends, and the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains the common financial discrepancies between app analytics dashboards and actual bank deposits.",
+      "tldr": [
+        "RevenueCat, App Store Connect, and bank data often diverge.",
+        "Helps developers understand tracking and payout discrepancies."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "013dfc335dfd",
+      "title": "Target API Upgrades on Android: A Planning and Testing Runbook",
+      "url": "https://dev.to/techhub_asia/target-api-upgrades-on-android-a-planning-and-testing-runbook-541e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T03:00:00.000Z",
+      "summary": "The Google Play target API level requirement moves forward regularly, so a target upgrade is...",
+      "excerpt": "The Google Play target API level requirement moves forward regularly, so a target upgrade is...",
+      "score": 5,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a practical runbook for managing mandatory target API level upgrades on Android.",
+      "tldr": [
+        "Google Play regularly enforces target API level updates.",
+        "Offers planning and testing strategies for smooth upgrades."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7e7385c92212",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T01:04:52.000Z",
+      "summary": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here…",
+      "excerpt": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "critical",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "Exposes a major data breach affecting 76,000 accounts due to an accidentally published internal key.",
+      "tldr": [
+        "37signals confirmed a data breach impacting 76,000 accounts.",
+        "An internal key was mistakenly published in public code."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a02b1878d639",
+      "title": "When the camera cannot see a joint: pose confidence and occlusion in a dance comparison",
+      "url": "https://dev.to/mirrostep/when-the-camera-cannot-see-a-joint-pose-confidence-and-occlusion-in-a-dance-comparison-3pjn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:57:39.000Z",
+      "summary": "A dance comparison app sounds like a solved problem: run pose estimation on two videos, compare the...",
+      "excerpt": "A dance comparison app sounds like a solved problem: run pose estimation on two videos, compare the...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines pose confidence and occlusion challenges in pose estimation for dance comparison apps.",
+      "tldr": [
+        "Dance comparison apps rely on accurate pose estimation.",
+        "Addresses issues when cameras fail to see joints clearly."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "24d287dfb35e",
       "title": "Why scheduled texts don't send on Android (and what I tell users to change)",
@@ -368,7 +537,7 @@
       "publishedAt": "2026-12-30T18:06:23.000Z",
       "summary": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
       "excerpt": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
-      "score": 1,
+      "score": 6,
       "fields": [
         "mobile"
       ],
@@ -601,6 +770,30 @@
       "aiEnriched": true
     },
     {
+      "id": "2a757aa35d35",
+      "title": "How to build an iOS app without a Mac on Linux or Windows, and the exact step where it stops",
+      "url": "https://dev.to/roomier/how-to-build-an-ios-app-without-a-mac-on-linux-or-windows-and-the-exact-step-where-it-stops-3kh4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T14:00:10.000Z",
+      "summary": "You can get an iPhone app from a Linux or Windows computer to TestFlight without owning a Mac. One...",
+      "excerpt": "You can get an iPhone app from a Linux or Windows computer to TestFlight without owning a Mac. One...",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details the workflow and current limitations of building and deploying iOS apps without a Mac.",
+      "tldr": [
+        "Shows how to push an iPhone app to TestFlight from Linux or Windows.",
+        "Outlines the exact steps and limitations of non-Mac development workflows."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "6cd6c830f26b",
       "title": "How to Price an App: Subscription, One-Time or Ads, and How Much to Charge",
       "url": "https://dev.to/appsupa/how-to-price-an-app-subscription-one-time-or-ads-and-how-much-to-charge-ap2",
@@ -729,7 +922,7 @@
       "publishedAt": "2026-12-30T11:00:21.000Z",
       "summary": "When Telegram open-sourced TinyASR on Hugging Face this December and switched it from GPL-3.0 to...",
       "excerpt": "When Telegram open-sourced TinyASR on Hugging Face this December and switched it from GPL-3.0 to...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "mobile"
       ],
@@ -818,30 +1011,6 @@
       "aiEnriched": true
     },
     {
-      "id": "afb2d5bc58fe",
-      "title": "How to Prevent Missing GPS Location Updates in Flutter When the Internet Disconnects",
-      "url": "https://dev.to/dhaval_prajapti/how-to-prevent-missing-gps-location-updates-in-flutter-when-the-internet-disconnects-3pmd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:18:06.000Z",
-      "summary": "Introduction A delivery driver drives into a valley with weak signal. The dashboard stops...",
-      "excerpt": "Introduction A delivery driver drives into a valley with weak signal. The dashboard stops...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Solves critical GPS tracking reliability issues during intermittent internet connectivity.",
-      "tldr": [
-        "Addresses missing GPS updates in Flutter apps during poor network signals.",
-        "Aims to keep delivery tracking functional in valley areas with weak connectivity."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "218c934be04f",
       "title": "Your AI Agent Is Building Flutter Screens Blindfolded",
       "url": "https://dev.to/obadev/your-ai-agent-is-building-flutter-screens-blindfolded-m5e",
@@ -849,7 +1018,7 @@
       "publishedAt": "2026-12-30T09:58:15.000Z",
       "summary": "Flutter has had a fix for this since 2018. Most of us just never needed it. If you use an AI coding...",
       "excerpt": "Flutter has had a fix for this since 2018. Most of us just never needed it. If you use an AI coding...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "mobile"
       ],
@@ -862,151 +1031,6 @@
       "tldr": [
         "Flutter has had a fix for a specific UI issue since 2018",
         "Developers using AI coding agents often overlook this built-in fix"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d07ddb4ae7a3",
-      "title": "Why I Built an Encrypted Android Messenger That Doesn't Need a Phone Number (VANTRA)",
-      "url": "https://dev.to/kashi_kashan/why-i-built-an-encrypted-android-messenger-that-doesnt-need-a-phone-number-vantra-2fpk",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:47:01.000Z",
-      "summary": "Every major messaging app asks for the same thing before you can send a single \"Hi\": your phone...",
-      "excerpt": "Every major messaging app asks for the same thing before you can send a single \"Hi\": your phone...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "VANTRA offers an encrypted Android messenger alternative that bypasses phone number requirements.",
-      "tldr": [
-        "Major messaging apps typically require a phone number to sign up",
-        "VANTRA is an encrypted Android messenger built without this requirement"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dd6ad712ed06",
-      "title": "Your KMP permission library can get your iOS app rejected: what ITMS-90683 taught me while building Grant",
-      "url": "https://dev.to/brewkits/your-kmp-permission-library-can-get-your-ios-app-rejected-what-itms-90683-taught-me-while-building-2131",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:42:18.000Z",
-      "summary": "Grant is the permission library I maintain for Kotlin Multiplatform. For several months, some apps...",
-      "excerpt": "Grant is the permission library I maintain for Kotlin Multiplatform. For several months, some apps...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Kotlin Multiplatform developers risk iOS app rejections due to specific permission library issues.",
-      "tldr": [
-        "Grant is a permission library maintained for Kotlin Multiplatform",
-        "Certain configurations can trigger ITMS-90683 rejection errors on iOS"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a35df6480e3c",
-      "title": "Fixing the Cold-Start Paywall Flash and Restore Bugs in RevenueCat + Expo",
-      "url": "https://dev.to/atul_tiwari/fixing-the-cold-start-paywall-flash-and-restore-bugs-in-revenuecat-expo-1ba2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:00:00.000Z",
-      "summary": "Getting RevenueCat to render a price card in a dev build takes an afternoon. The part that burns a...",
-      "excerpt": "Getting RevenueCat to render a price card in a dev build takes an afternoon. The part that burns a...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Developers can fix persistent cold-start paywall flash and restore bugs in RevenueCat and Expo.",
-      "tldr": [
-        "Rendering a price card with RevenueCat in dev builds is straightforward",
-        "Handling cold-start paywall flashes and restore bugs requires extra effort"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "10ebdebcb176",
-      "title": "AI made your first app. Now clean it like a real product",
-      "url": "https://dev.to/iexpertapp/ai-made-your-first-app-now-clean-it-like-a-real-product-4nma",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T04:56:10.000Z",
-      "summary": "I am Hamza Khan, a mobile app developer in Chakdara, Pakistan. I build Flutter, Android and iOS apps,...",
-      "excerpt": "I am Hamza Khan, a mobile app developer in Chakdara, Pakistan. I build Flutter, Android and iOS apps,...",
-      "score": 4,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A mobile developer shares insights on refining AI-generated apps into production-ready products.",
-      "tldr": [
-        "AI tools can easily generate a basic first app",
-        "Developers must still clean and structure code like a real product"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7eb7f7fea9d4",
-      "title": "KaloSnap: how my Android food diary calculates daily calories and avoids double-counting",
-      "url": "https://dev.to/dasasoft/kalosnap-how-my-android-food-diary-calculates-daily-calories-and-avoids-double-counting-28m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T04:42:11.000Z",
-      "summary": "Hi everyone, I'm Daniel, an independent Android developer from Germany. This week I released KaloSnap...",
-      "excerpt": "Hi everyone, I'm Daniel, an independent Android developer from Germany. This week I released KaloSnap...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "KaloSnap is a new Android food diary app designed to calculate calories without double-counting.",
-      "tldr": [
-        "KaloSnap was released by an independent Android developer from Germany",
-        "The app calculates daily calories while avoiding double-counting"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "50515318e31c",
-      "title": "Why two videos rarely align frame-for-frame",
-      "url": "https://dev.to/mirrostep/why-two-videos-rarely-align-frame-for-frame-3j7b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:22:16.000Z",
-      "summary": "Comparing a user's dance clip with the original sounds trivial: start both videos at the same count,...",
-      "excerpt": "Comparing a user's dance clip with the original sounds trivial: start both videos at the same count,...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Synchronizing two different video clips frame-for-frame presents unique technical challenges.",
-      "tldr": [
-        "Comparing a user dance clip with an original video sounds simple",
-        "Videos rarely align perfectly frame-for-frame from the start count"
       ],
       "aiEnriched": true
     }

@@ -1,6 +1,6 @@
 {
   "fieldId": "design-product",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
     "signature": "588ebbcf2bfb",
     "headline": "Redefining Accessibility and AI Boundaries in Modern Design",
@@ -20,6 +20,198 @@
     "generatedAt": "2026-12-31T00:45:08.941Z"
   },
   "items": [
+    {
+      "id": "f5ce0a477af4",
+      "title": "\"Two Days\" Is a Trap: The Date Bugs That Quietly Break Rental Booking Forms",
+      "url": "https://dev.to/acmeselfdrivecars/two-days-is-a-trap-the-date-bugs-that-quietly-break-rental-booking-forms-1abf",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:12:36.000Z",
+      "summary": "A customer picks up a car on Friday at 6 pm and brings it back on Sunday at 6 pm. How many days is...",
+      "excerpt": "A customer picks up a car on Friday at 6 pm and brings it back on Sunday at 6 pm. How many days is...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights common date calculation edge cases that break rental booking user interfaces.",
+      "tldr": [
+        "Rental duration calculations often fail on multi-day vehicle pickups.",
+        "Flaws in date logic quietly break booking forms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f6de28da5ed2",
+      "title": "The First Home Robot Just Moved In Without a Human Puppeteer. Design the Trust Switch Before It Touches Your Kitchen.",
+      "url": "https://dev.to/buildbyhammad/the-first-home-robot-just-moved-in-without-a-human-puppeteer-design-the-trust-switch-before-it-3ekb",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:10:01.000Z",
+      "summary": "A robot moved into a real home this week. Nobody was steering it. On 29 December, 1X delivered its...",
+      "excerpt": "A robot moved into a real home this week. Nobody was steering it. On 29 December, 1X delivered its...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Autonomous home robots operating without human puppeteers demand new trust-focused design paradigms.",
+      "tldr": [
+        "1X delivered the first home robot that operates without human steering.",
+        "Designers must establish user trust before autonomous robots enter kitchens."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7e58b8bfe345",
+      "title": "Whose to-do list does a ten-second decision belong on?",
+      "url": "https://dev.to/getwesyn/whose-to-do-list-does-a-ten-second-decision-belong-on-4d2d",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:33:02.000Z",
+      "summary": "When I ran a design team, I once forgot a task I’d assigned to myself. By the time I remembered, I...",
+      "excerpt": "When I ran a design team, I once forgot a task I’d assigned to myself. By the time I remembered, I...",
+      "score": 3,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on task delegation oversight and accountability in design team leadership.",
+      "tldr": [
+        "A former design manager shares an oversight regarding self-assigned tasks.",
+        "Highlights the importance of tracking quick decisions within team workflows."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "86c3d7db5650",
+      "title": "I Tapped “Add to Home Screen” and Got Homework",
+      "url": "https://dev.to/will_58/i-tapped-add-to-home-screen-and-got-homework-36oh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:37:07.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I asked my AI...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 I asked my AI...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores goal-setting and AI interactions through a creative personal challenge entry.",
+      "tldr": [
+        "Submitted as part of the DEV New Year Challenge for 2027 goals.",
+        "Involves an AI interaction triggered by adding an app to the home screen."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2d75a82a28c8",
+      "title": "A SaaS Dashboard Design System, From the Code: Brand, Status and Chart Colours Kept Apart",
+      "url": "https://dev.to/thekitbase/a-saas-dashboard-design-system-from-the-code-brand-status-and-chart-colours-kept-apart-53pe",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:33:45.000Z",
+      "summary": "The real design tokens behind SaaS Dashboard Pro: why the brand colour has two values, an always-dark sidebar, status colours kept apart from chart colours, contrast measured in…",
+      "excerpt": "The real design tokens behind SaaS Dashboard Pro: why the brand colour has two values, an always-dark sidebar, status colours kept apart from chart colours, contrast measured in both themes, and three places it falls short.",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates practical design token architecture for maintaining scalable SaaS dashboard color systems.",
+      "tldr": [
+        "SaaS Dashboard Pro separates brand, status, and chart colors.",
+        "Uses distinct values for brand themes and measured contrast compliance."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1485b367312b",
+      "title": "Making Travel Enquiry Forms Easier for Mobile Users in Urdu and English",
+      "url": "https://dev.to/jamal_nasir/making-travel-enquiry-forms-easier-for-mobile-users-in-urdu-and-english-58e1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T02:53:58.000Z",
+      "summary": "Disclosure: I work with AR Brand Travel, and this post shares lessons from thinking about our own...",
+      "excerpt": "Disclosure: I work with AR Brand Travel, and this post shares lessons from thinking about our own...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Optimizes mobile travel enquiry forms for multilingual users in Urdu and English.",
+      "tldr": [
+        "Shares UX lessons from AR Brand Travel's mobile enquiry forms.",
+        "Focuses on improving accessibility for Urdu and English speakers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1dcd4a6f4dd4",
+      "title": "Building a digital vehicle inspection report drivers can read without a login",
+      "url": "https://dev.to/localwebnotes/building-a-digital-vehicle-inspection-report-drivers-can-read-without-a-login-2bck",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T01:02:15.000Z",
+      "summary": "A digital inspection report only helps if a driver can open it on a phone, understand it in a minute,...",
+      "excerpt": "A digital inspection report only helps if a driver can open it on a phone, understand it in a minute,...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves field usability by designing frictionless, login-free digital vehicle inspection reports for drivers.",
+      "tldr": [
+        "Digital inspection reports must be easily viewable on mobile phones.",
+        "Drivers can access reports without requiring a login."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "77a5e005ee0d",
+      "title": "Five Arabic-first UI decisions I would make again",
+      "url": "https://dev.to/nasuhislamic/five-arabic-first-ui-decisions-i-would-make-again-26dl",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:48:12.000Z",
+      "summary": "I'm Abdelrahman Rabie Mohamed Youssef (عبد الرحمن ربيع محمد يوسف) — a designer and developer from...",
+      "excerpt": "I'm Abdelrahman Rabie Mohamed Youssef (عبد الرحمن ربيع محمد يوسف) — a designer and developer from...",
+      "score": 0,
+      "fields": [
+        "design-product"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides specialized UI/UX design insights tailored specifically for Arabic-first digital products.",
+      "tldr": [
+        "Authored by designer and developer Abdelrahman Rabie Mohamed Youssef.",
+        "Outlines five key UI decisions optimized for Arabic-first interfaces."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "90f566570c7c",
       "title": "Editing a travel plan with one sentence, without calling a model",
@@ -76,7 +268,7 @@
       "publishedAt": "2026-12-30T20:58:12.000Z",
       "summary": "UX has heuristics you can review a screen against. Agents use our products now, so here's a first set for Artificial Experience, each tied to code.",
       "excerpt": "UX has heuristics you can review a screen against. Agents use our products now, so here's a first set for Artificial Experience, each tied to code.",
-      "score": 9,
+      "score": 12,
       "fields": [
         "design-product"
       ],
@@ -172,7 +364,7 @@
       "publishedAt": "2026-12-30T19:29:52.000Z",
       "summary": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
       "excerpt": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "design-product"
       ],
@@ -281,30 +473,6 @@
       "tldr": [
         "Milestones must be designed to capture actual user attention.",
         "Insights are drawn from building a dedicated relationship counter app."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6d170e64e6a6",
-      "title": "The 200-Millisecond Wait: Designing Feedback",
-      "url": "https://dev.to/cassidyomalley29/the-200-millisecond-wait-designing-feedback-4l4g",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:39:00.000Z",
-      "summary": "The Morning Coffee Check It is 7:00 AM. Your user is rushing to the office. They tap the...",
-      "excerpt": "The Morning Coffee Check It is 7:00 AM. Your user is rushing to the office. They tap the...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Stresses the importance of a 200-millisecond feedback window when designing responsive UI experiences.",
-      "tldr": [
-        "Examines the critical 200-millisecond wait time in UI feedback design.",
-        "Focuses on accommodating users rushing through workflows."
       ],
       "aiEnriched": true
     },
@@ -454,30 +622,6 @@
       "aiEnriched": true
     },
     {
-      "id": "a0072d68a6f8",
-      "title": "Forms That People Finish: Reducing Friction on Small Business Websites",
-      "url": "https://dev.to/mklabsdigital/forms-that-people-finish-reducing-friction-on-small-business-websites-5cpg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:01:42.000Z",
-      "summary": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
-      "excerpt": "Every form on a small business website is a small negotiation. The visitor gives you their time and...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides strategies for reducing user friction to improve form completion rates on small business sites.",
-      "tldr": [
-        "Frames website forms as a negotiation for the visitor's time.",
-        "Focuses on reducing friction to help users successfully finish forms."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "29274ab51d22",
       "title": "Claude Design: read a moodboard as a list of decisions",
       "url": "https://dev.to/phongdesigns/claude-design-read-a-moodboard-as-a-list-of-decisions-546k",
@@ -594,150 +738,6 @@
       "tldr": [
         "Notes that half of couples use AI for wedding planning tasks.",
         "Highlights that couples draw the line at letting AI write personal vows."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ca8e597a0d96",
-      "title": "Add a Copy Button to Any Code Snippet With 12 Lines of JavaScript",
-      "url": "https://dev.to/tradebookinsights/add-a-copy-button-to-any-code-snippet-with-12-lines-of-javascript-49e8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:17:15.000Z",
-      "summary": "Prompt libraries, docs, and tutorial pages all share one UX problem: readers want to copy the text,...",
-      "excerpt": "Prompt libraries, docs, and tutorial pages all share one UX problem: readers want to copy the text,...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a quick, lightweight snippet to solve a common documentation UX annoyance.",
-      "tldr": [
-        "Adds a copy button to code snippets using minimal JavaScript.",
-        "Improves UX for prompt libraries, documentation, and tutorials."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "469ae4dae677",
-      "title": "Why Most Amazon A+ Content Fails on a 375px Phone Screen (and the Exact Spec Rules That Fix It)",
-      "url": "https://dev.to/abduraman_umerov/why-most-amazon-a-content-fails-on-a-375px-phone-screen-and-the-exact-spec-rules-that-fix-it-1ip0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T07:16:52.000Z",
-      "summary": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
-      "excerpt": "Most Amazon A+ modules look sharp on a 27-inch designer monitor. Then a real shopper opens the...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines specific layout rules to fix Amazon A+ content that breaks on smaller mobile screens.",
-      "tldr": [
-        "Explains why Amazon A+ modules often fail on 375px mobile screens.",
-        "Provides exact specification rules to fix mobile display issues."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4ebf0ca6740d",
-      "title": "5 UX Bugs You Can Fix in Code Before Paying for UI/UX Design Services",
-      "url": "https://dev.to/dapinderveer_singh/5-ux-bugs-you-can-fix-in-code-before-paying-for-uiux-design-services-1mjl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:51:23.000Z",
-      "summary": "Some UX problems need a designer. Plenty just need a pull request. Before you budget for UI/UX design...",
-      "excerpt": "Some UX problems need a designer. Plenty just need a pull request. Before you budget for UI/UX design...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Saves resources by fixing common UI layout bugs through direct code changes.",
-      "tldr": [
-        "Identifies five UX bugs fixable via code pull requests.",
-        "Helps teams resolve interface issues before hiring external design services."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "328219dd4afb",
-      "title": "Designing a B2B admin you can trust: 6 roles, 30 permissions, 6 approval thresholds, and 50 table specs",
-      "url": "https://dev.to/glowbeeops/designing-a-b2b-admin-you-can-trust-6-roles-x-30-permissions-6-approval-thresholds-and-50-table-4978",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T05:40:45.000Z",
-      "summary": "A B2B admin is not \"an admin screen.\" It is the answer to two questions: who can do what, and what...",
-      "excerpt": "A B2B admin is not \"an admin screen.\" It is the answer to two questions: who can do what, and what...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines a comprehensive architectural framework for complex enterprise permissions.",
-      "tldr": [
-        "Details the design requirements for a complex B2B admin system.",
-        "Manages roles, permissions, approval thresholds, and table specifications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "419d869a5bf4",
-      "title": "What do you search for when you don’t know the note exists?",
-      "url": "https://dev.to/getwesyn/what-do-you-search-for-when-you-dont-know-the-note-exists-1j0a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T05:14:16.000Z",
-      "summary": "A comment on my last post got me thinking about search. How would I know to look for a note someone...",
-      "excerpt": "A comment on my last post got me thinking about search. How would I know to look for a note someone...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines discoverability challenges when users do not know what terms to search.",
-      "tldr": [
-        "Explores discovery limitations in note-taking and search systems.",
-        "Prompted by user commentary on previous site discussions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "19050f6d1ca4",
-      "title": "Eliminating Center-Bias and Tie Artifacts in 5-Axis Aptitude Quizzes With Vanilla JS",
-      "url": "https://dev.to/z50234/eliminating-center-bias-and-tie-artifacts-in-5-axis-aptitude-quizzes-with-vanilla-js-1i3a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:36:44.000Z",
-      "summary": "Naive personality quizzes just increment a bucket counter (scores[faction] += 1). On a 5-category...",
-      "excerpt": "Naive personality quizzes just increment a bucket counter (scores[faction] += 1). On a 5-category...",
-      "score": 0,
-      "fields": [
-        "design-product"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves quiz accuracy by eliminating mathematical biases in multi-axis scoring.",
-      "tldr": [
-        "Addresses center-bias and tie artifacts in aptitude quizzes.",
-        "Uses vanilla JavaScript to improve naive bucket-counter scoring models."
       ],
       "aiEnriched": true
     }

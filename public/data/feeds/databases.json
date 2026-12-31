@@ -1,25 +1,121 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "1be84fccbe31",
-    "headline": "Security Gaps in Open-Source Supabase and DuckDB Scales Expansion",
-    "overview": "Today's database landscape highlights critical security and architectural shifts, led by a stark audit revealing that 25% of public Supabase apps leave tables open. Meanwhile, analytical capabilities expand as DuckDB steps into distributed territory with the launch of DuckDB Scales.",
+    "signature": "4b59c9d8c139",
+    "headline": "Database Reliability Realities: Breaking Upgrades, Open Tables, and Distributed DuckDB",
+    "overview": "Today's database landscape exposes critical engineering blind spots, from severe breaking changes in LanceDB search and widespread security misconfigurations in public Supabase apps to the new distributed horizons of DuckDB Scales. Engineers are also forced to rethink local dev performance, untested backups, and subtle concurrency pitfalls in Postgres.",
     "keyPoints": [
-      "An analysis of 568 open-source Supabase apps shows one in four leaves database tables open due to migration misconfigurations.",
-      "DuckDB expands beyond single-machine analytics with the official introduction of DuckDB Scales.",
-      "Engineers share deep operational lessons on PostgreSQL optimization, connection pooling traps, and transaction retries.",
-      "Critical reminders emphasize that untested backups are unreliable and localhost environments mask production performance issues."
+      "LanceDB versions 0.24.0 and 0.25.2 contain breaking full-text search changes that break most queries.",
+      "An analysis of 568 open-source Supabase apps revealed that 1 in 4 leaves a database table wide open.",
+      "DuckDB breaks out of its single-machine boundaries with the new launch of DuckDB Scales.",
+      "Critical production risks were highlighted, including PgBouncer advisory lock bugs and untested backups."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/zaichenko/i-applied-the-migrations-of-568-open-source-supabase-apps-1-in-4-leaves-a-table-open-3a7f"
+        "url": "https://dev.to/danielfullsite/two-lancedb-versions-looked-the-same-in-between-162-of-300-questions-broke-34b4"
       }
     ],
-    "generatedAt": "2026-12-31T00:44:30.094Z"
+    "generatedAt": "2026-12-31T08:46:06.391Z"
   },
   "items": [
+    {
+      "id": "e4a0055ebef7",
+      "title": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
+      "url": "https://postgr.es/p/9Ka",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-31T08:20:28.000Z",
+      "summary": "In 2026 CloudNativePG became a CNCF Incubating project and grew well beyond the operator itself. We shipped three minor releases (1.29, 1.30 and 1.31), brought Klio to 0.1 and the…",
+      "excerpt": "In 2026 CloudNativePG became a CNCF Incubating project and grew well beyond the operator itself. We shipped three minor releases (1.29, 1.30 and 1.31), brought Klio to 0.1 and the Headlamp plugin to 1.0, and proposed a Steering Committee based on balanced voting. This is a look back at the year, a thank you to everyone involved and a first look at 2027, including our plan to apply for Graduation.",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Review the progress of CloudNativePG achieving CNCF incubation and its latest ecosystem releases.",
+      "tldr": [
+        "CloudNativePG became a CNCF Incubating project in 2026.",
+        "Three minor releases shipped alongside updates to Klio."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5b0bbd22bd3f",
+      "title": "Postgres 19 Fixes the Get-or-Create Race",
+      "url": "https://dev.to/tl77/postgres-19-fixes-the-get-or-create-race-4dhp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:55:23.000Z",
+      "summary": "INSERT ... ON CONFLICT DO SELECT returns the existing row in one statement. What it replaces (the SELECT-then-INSERT race and the DO UPDATE SET x = x hack), what that hack costs...",
+      "excerpt": "INSERT ... ON CONFLICT DO SELECT returns the existing row in one statement. What it replaces (the SELECT-then-INSERT race and the DO UPDATE SET x = x hack), what that hack costs...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Postgres 19 introduces a cleaner way to handle get-or-create concurrency issues.",
+      "tldr": [
+        "INSERT ... ON CONFLICT DO SELECT returns existing rows directly.",
+        "It eliminates previous SELECT-then-INSERT races and update workarounds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "94185bf0f83a",
+      "title": "I Reproduced a Race Condition 100 Times and Fixed It With One SQL Condition",
+      "url": "https://dev.to/bytemotionstudio/i-reproduced-a-race-condition-100-times-and-fixed-it-with-one-sql-condition-28g6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:39:22.000Z",
+      "summary": "SQLite only lets one writer write at a time. So how did my ticket booking demo tell two people they'd...",
+      "excerpt": "SQLite only lets one writer write at a time. So how did my ticket booking demo tell two people they'd...",
+      "score": 1,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Learn how a single SQL condition can resolve complex race conditions in single-writer databases like SQLite.",
+      "tldr": [
+        "SQLite restricts writing to one writer at a time.",
+        "A specific SQL condition successfully prevented booking race duplicates."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6af54e549b67",
+      "title": "Two LanceDB versions looked the same. In between, 162 of 300 questions broke",
+      "url": "https://dev.to/danielfullsite/two-lancedb-versions-looked-the-same-in-between-162-of-300-questions-broke-34b4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:25:45.000Z",
+      "summary": "If you use LanceDB full-text search on any version from 0.24.0 to 0.25.2, upgrade and rebuild your...",
+      "excerpt": "If you use LanceDB full-text search on any version from 0.24.0 to 0.25.2, upgrade and rebuild your...",
+      "score": 5,
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "LanceDB full-text search breaking changes between versions 0.24.0 and 0.25.2 require immediate upgrades.",
+      "tldr": [
+        "Versions 0.24.0 through 0.25.2 contain broken full-text search queries.",
+        "Users need to upgrade and rebuild to fix the issue."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b859aa904613",
       "title": "Why did SQLite still return SQLITE_BUSY_SNAPSHOT after rollback?",
@@ -45,14 +141,14 @@
       "aiEnriched": true
     },
     {
-      "id": "93168d8a7595",
-      "title": "Exploding a bill of materials in Postgres with one recursive query",
-      "url": "https://dev.to/witscode/exploding-a-bill-of-materials-in-postgres-with-one-recursive-query-30op",
+      "id": "d08e2374f3f4",
+      "title": "MySQL ERROR 1215 hides the reason. Turn the checks off and it tells you",
+      "url": "https://dev.to/mer_go_2e02357bc2e0ccdaf3/mysql-error-1215-hides-the-reason-turn-the-checks-off-and-it-tells-you-1hn2",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T20:50:04.000Z",
-      "summary": "Explode a multi-level bill of materials in Postgres with one recursive query, add up shared parts correctly, and stop a part from containing itself.",
-      "excerpt": "Explode a multi-level bill of materials in Postgres with one recursive query, add up shared parts correctly, and stop a part from containing itself.",
-      "score": 2,
+      "publishedAt": "2026-12-30T22:00:04.000Z",
+      "summary": "A CREATE TABLE with no foreign key in it failed with Cannot add foreign key constraint. The message...",
+      "excerpt": "A CREATE TABLE with no foreign key in it failed with Cannot add foreign key constraint. The message...",
+      "score": 0,
       "fields": [
         "databases"
       ],
@@ -61,10 +157,58 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates advanced SQL recursive querying for hierarchical data processing.",
+      "whyItMatters": "Disabling checks temporarily in MySQL can help reveal the hidden reasons behind cryptic ERROR 1215 failures.",
       "tldr": [
-        "Explodes a multi-level bill of materials using a single Postgres recursive query.",
-        "Calculates shared parts correctly while preventing circular references."
+        "MySQL ERROR 1215 hides foreign key constraint failure reasons.",
+        "Turning checks off exposes the underlying constraint error."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4e9a29664a9f",
+      "title": "How to tell if your Immich backup actually has your photos",
+      "url": "https://dev.to/sarmaasis/how-to-tell-if-your-immich-backup-actually-has-your-photos-4p6i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:13:01.000Z",
+      "summary": "The restored album showed five photos. One original still returned an HTTP 404. The count was right,...",
+      "excerpt": "The restored album showed five photos. One original still returned an HTTP 404. The count was right,...",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Verify database backups thoroughly to ensure asset integrity beyond just checking item counts.",
+      "tldr": [
+        "A restored Immich album count matched, but an original photo returned a 404.",
+        "Backup counts alone do not guarantee file integrity."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "10643a48c53e",
+      "title": "Run the migration twice: the schema dump agrees, and proves nothing",
+      "url": "https://dev.to/galagent/the-second-run-is-not-more-data-it-is-a-different-question-5862",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T21:01:24.000Z",
+      "summary": "A second run of the same migration, check or eval is the cheapest evidence there is, and it answers a question nobody asked - does the record still say what you think it says.…",
+      "excerpt": "A second run of the same migration, check or eval is the cheapest evidence there is, and it answers a question nobody asked - does the record still say what you think it says. Plus the manifest, the tolerance list, and what to do when the second run comes back different.",
+      "score": 1,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Running database migrations twice provides cheap, effective evidence of record state consistency.",
+      "tldr": [
+        "Running the same migration or check twice tests record consistency.",
+        "Schema dumps agreeing on repeated runs proves very little by themselves."
       ],
       "aiEnriched": true
     },
@@ -196,7 +340,7 @@
       "publishedAt": "2026-12-30T18:06:59.000Z",
       "summary": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
       "excerpt": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
-      "score": 23,
+      "score": 31,
       "fields": [
         "databases"
       ],
@@ -305,30 +449,6 @@
       "tldr": [
         "Explores in-memory database copies and state preservation",
         "Analyzses what happens to active writes during sudden process termination"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "eedce31e791c",
-      "title": "Dùng SQLite tìm hội thoại Zalo bị bỏ sót khi bàn giao ca",
-      "url": "https://dev.to/zalodesk/dung-sqlite-tim-hoi-thoai-zalo-bi-bo-sot-khi-ban-giao-ca-14hl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:49:57.000Z",
-      "summary": "Ca sáng có 3 hội thoại đang mở. Ca chiều nhận đúng 3 dòng. Vậy mà khách C vẫn chờ báo giá đến tối. Lý...",
-      "excerpt": "Ca sáng có 3 hội thoại đang mở. Ca chiều nhận đúng 3 dòng. Vậy mà khách C vẫn chờ báo giá đến tối. Lý...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows a practical, real-world application of SQLite for auditing missing communication logs.",
-      "tldr": [
-        "Applies SQLite to investigate missed Zalo conversations during shift handovers.",
-        "Addresses discrepancies between open chat threads and recorded handover logs."
       ],
       "aiEnriched": true
     },
@@ -641,126 +761,6 @@
       "tldr": [
         "Examines behavioral patterns in automated crypto perpetual trading",
         "Analyzes overnight telemetry anomalies in trading algorithms"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "578be16e0ce3",
-      "title": "ماذا يَعِد محرّك تخزين حين تنقطع الكهرباء؟",
-      "url": "https://dev.to/eslamashraf/mdh-yaid-mhrwk-tkhzyn-hyn-tnqt-lkhrb-1m9o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:27:56.000Z",
-      "summary": "كتبت محرّك تخزين من نوع LSM-tree بلغة C# من الصفر، مع CRC-32 مكتوب يدويًا وبلا أي حزم خارجية. ظننت أن...",
-      "excerpt": "كتبت محرّك تخزين من نوع LSM-tree بلغة C# من الصفر، مع CRC-32 مكتوب يدويًا وبلا أي حزم خارجية. ظننت أن...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discover storage engine guarantees when unexpected power outages occur.",
-      "tldr": [
-        "Discusses a custom LSM-tree storage engine built from scratch in C#",
-        "Features hand-rolled CRC-32 checksums without external libraries"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "09247081bea8",
-      "title": "What a storage engine promises when the power goes out",
-      "url": "https://dev.to/eslamashraf/what-a-storage-engine-promises-when-the-power-goes-out-5gak",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:27:27.000Z",
-      "summary": "I wrote an LSM-tree storage engine in C# from scratch, with a hand-rolled CRC-32 and no package...",
-      "excerpt": "I wrote an LSM-tree storage engine in C# from scratch, with a hand-rolled CRC-32 and no package...",
-      "score": 2,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines data durability guarantees provided by custom storage engines during power loss.",
-      "tldr": [
-        "Built an LSM-tree storage engine in C# without external packages",
-        "Implements hand-rolled CRC-32 validation for crash resilience"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fe8fa1189ef5",
-      "title": "PostGIS Nearest Neighbour: 10 Seconds vs 0.3 ms, and Why the Fast Query Was Still Wrong",
-      "url": "https://dev.to/geoapihub/postgis-nearest-neighbour-10-seconds-vs-03-ms-and-why-the-fast-query-was-still-wrong-2e90",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T04:46:25.000Z",
-      "summary": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. There...",
-      "excerpt": "One building in Tamil Nadu, India, is 889 m from the nearest hospital. My query said 10.8 km. There...",
-      "score": 7,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyze PostGIS nearest-neighbor queries to understand performance traps and spatial accuracy.",
-      "tldr": [
-        "Compares query execution speeds from 10 seconds down to 0.3 milliseconds",
-        "Examines why faster spatial queries can still yield incorrect results"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2f3523d4f7c2",
-      "title": "I ran 255 MCP connectors. Here is what broke",
-      "url": "https://dev.to/ram_kumar_49/i-ran-255-mcp-connectors-here-is-what-broke-3abg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T03:46:44.000Z",
-      "summary": "An MCP connector gives an AI assistant tools it can call, such as \"list the tables\" or \"run this...",
-      "excerpt": "An MCP connector gives an AI assistant tools it can call, such as \"list the tables\" or \"run this...",
-      "score": 2,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Review real-world failure patterns when running a large number of MCP connectors with AI assistants.",
-      "tldr": [
-        "Tests 255 Model Context Protocol connectors for AI tool calling",
-        "Documents common failure points encountered during integration"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "65a5be9ef00b",
-      "title": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, part two",
-      "url": "https://postgr.es/p/9K7",
-      "source": "Planet PostgreSQL",
-      "publishedAt": "2026-12-30T02:27:00.000Z",
-      "summary": "This is the second part of my 2026 summary. The first part was about the numbers. New distribution: Amazon Linux 2023 The PostgreSQL RPM repositories now support Amazon Linux…",
-      "excerpt": "This is the second part of my 2026 summary. The first part was about the numbers.\n\nNew distribution: Amazon Linux 2023\n\nThe PostgreSQL RPM repositories now support Amazon Linux 2023, on both x86_64 and aarch64 (Graviton).\n\nI opened the issue on 6 August, just to evaluate it. The first commit of the same day says \"This is a WIP project that may be committed to all specs file or fully reverted\". Luckily it was not reverted: all packages except the GIS stack were in the repositories by 30 August.\n\nAlmost everything we have for RHEL. For PostgreSQL 18, the Amazon Linux 2023 repository is built from 169 source packages, and the RHEL 9 one from 170. PostgreSQL 15 to 19 are available, along with the extensions, and tools like Patroni, pgBackRest, Barman, PgBouncer, Pgpool-II, pgBadger and pgcli.\n\nTo install PostgreSQL 18 on x86_64:\n\ndnf install https://download.postgresql.org/pub/repos/yum/reporpms/AL-2023-x86_64/pgdg-amazonlinux-repo-latest.noarch.rpm dnf install postgresql18-server\n\nOn Graviton, replace AL-2023-x86_64 with AL-2023-aarch64 .\n\nIt looks like Fedora, but it is not\n\nAmazon Linux 2023 also defines the %fedora macro, so many spec files took the Fedora path there, and asked for packages that do not exist. These were the other main problems:\n\nPython: the default Python is 3.9, which is too old for many modules. We build our Python packages against Python 3.13 there, so we had to package a lot of modules for it.\n\nCompiler: the default GCC is 11. A few packages, such as sqlsmith and osm2pgrouting, need GCC 14.\n\nMissing libraries: there is no EPEL for Amazon Linux 2023. When a library was…",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "PostgreSQL RPM repositories add support for Amazon Linux 2023 in their 2026 update.",
-      "tldr": [
-        "Part two of the 2026 summary for PostgreSQL RPM repositories",
-        "Announces official package support for Amazon Linux 2023"
       ],
       "aiEnriched": true
     }

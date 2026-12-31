@@ -1,15 +1,15 @@
 {
   "fieldId": "dotnet",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "94b0277186eb",
-    "headline": "Modern C# Language Evolutions Meet Advanced AI Orchestration",
-    "overview": "Today's .NET landscape highlights major language advancements, including new union types and C#'s null-conditional assignment operator. Meanwhile, developers are tackling complex integrations, from choosing the right AI feature frameworks to orchestrating multi-agent systems.",
+    "signature": "e95c8b95535d",
+    "headline": "Modern C# Features, .NET 10 Migration, and AI Agent Tooling Take Center Stage",
+    "overview": "Today's top .NET developments highlight cutting-edge language features like union types, essential upgrade paths to .NET 10, and advanced C# tooling designed to support AI coding agents. Developers are also refining everyday application performance through better concurrency control and memory optimization.",
     "keyPoints": [
-      "Modern C# development welcomes union types for cleaner handling of methods returning multiple types.",
-      "C# 14 introduces the null-conditional assignment operator, impacting execution flow on the right-hand side.",
-      ".NET developers can now leverage LiveClaude v2.3.18, a C# supervisor for managing multiple AI coding agents.",
-      "New guidance helps .NET teams choose between function tools, MCP, and Skills for building AI features."
+      "Modern C# development introduces union types to cleanly handle methods returning multiple return types.",
+      "A new step-by-step guide details how to upgrade from .NET 8 to .NET 10 as older versions reach end-of-support.",
+      "LiveClaude v2.3.18 launches a C# supervisor to manage multiple AI coding agents with native TUI support.",
+      "DotNetDevMCP v0.6.0 arrives with in-memory Roslyn diagnostics to help save critical AI context tokens."
     ],
     "sources": [
       {
@@ -17,17 +17,258 @@
         "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e"
       }
     ],
-    "generatedAt": "2026-12-31T00:44:40.756Z"
+    "generatedAt": "2026-12-31T08:46:12.545Z"
   },
   "items": [
+    {
+      "id": "0668d1076eb1",
+      "title": "I kept struggling to defend my own resume in interviews, so I built PrepAI",
+      "url": "https://dev.to/rohit96na/i-kept-struggling-to-defend-my-own-resume-in-interviews-so-i-built-prepai-epa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:38:17.000Z",
+      "summary": "When I started preparing for senior full-stack interviews, I noticed a funny gap in how I was...",
+      "excerpt": "When I started preparing for senior full-stack interviews, I noticed a funny gap in how I was...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A developer built PrepAI to help prepare for senior full-stack interviews after struggling to defend their own resume.",
+      "tldr": [
+        "Built PrepAI to assist with senior full-stack interview preparation.",
+        "Addresses gaps in how resumes are defended during technical interviews."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ab82e7569519",
+      "title": "Every Batch of 1,000 Got Its Own Array",
+      "url": "https://dev.to/ssukhpinder/every-batch-of-1000-got-its-own-array-31n1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:14:19.000Z",
+      "summary": "Enumerable.Chunk() allocates a fresh array for every batch. On a throwaway-batch loop over 10 million items that was 38 MB of garbage I never needed. Here's what it costs and the…",
+      "excerpt": "Enumerable.Chunk() allocates a fresh array for every batch. On a throwaway-batch loop over 10 million items that was 38 MB of garbage I never needed. Here's what it costs and the one case where I'd hand-roll a reused buffer instead.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Enumerable.Chunk() allocates fresh arrays per batch, generating unnecessary garbage over large loops.",
+      "tldr": [
+        "Enumerable.Chunk() allocates a fresh array for every processed batch.",
+        "A loop over 10 million items generated 38 MB of unnecessary garbage."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "00aa02dbdec8",
+      "title": "Can AI keep microservice data consistent?",
+      "url": "https://dev.to/adarsh_vrao_2b17048d264d/can-ai-keep-microservice-data-consistent-3ph3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:14:01.000Z",
+      "summary": "A boy runs a toy shop with two notebooks. The shop notebook says 5 toys were sold. The store room...",
+      "excerpt": "A boy runs a toy shop with two notebooks. The shop notebook says 5 toys were sold. The store room...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores whether artificial intelligence can successfully maintain consistency across microservice data.",
+      "tldr": [
+        "Discusses the challenge of maintaining microservice data consistency using AI.",
+        "Uses a toy shop notebook analogy to illustrate state tracking problems."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7374503853d3",
+      "title": "Eight In Flight, Not Six Hundred",
+      "url": "https://dev.to/ssukhpinder/eight-in-flight-not-six-hundred-3cdc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:16:20.000Z",
+      "summary": "The default fan-out most of us write, Select plus WhenAll, is unbounded concurrency in a loop. Here is the measured difference between that, a hand-rolled SemaphoreSlim gate, and…",
+      "excerpt": "The default fan-out most of us write, Select plus WhenAll, is unbounded concurrency in a loop. Here is the measured difference between that, a hand-rolled SemaphoreSlim gate, and Parallel.ForEachAsync.",
+      "score": 2,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares unbounded concurrency loops against controlled approaches like SemaphoreSlim.",
+      "tldr": [
+        "Default patterns like Select plus WhenAll create unbounded concurrency in loops.",
+        "Measures performance differences against a hand-rolled SemaphoreSlim gate."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7d5ac34a90c3",
+      "title": "On New Year's Day Java Will Print 2026, and C# Will Print YYYY",
+      "url": "https://dev.to/stepinto/on-new-years-day-java-will-print-2026-and-c-will-print-yyyy-48mn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:33:07.000Z",
+      "summary": "2026 has 53 ISO weeks, so from 1 to 3 January 2027 a date formatted with YYYY comes out a year early in Java and Swift. The same typo in C# prints four letters, and there are…",
+      "excerpt": "2026 has 53 ISO weeks, so from 1 to 3 January 2027 a date formatted with YYYY comes out a year early in Java and Swift. The same typo in C# prints four letters, and there are still two ways to get the week wrong in .NET.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a date formatting quirk in C# where the 'YYYY' pattern differs from Java and Swift behaviors.",
+      "tldr": [
+        "Java and Swift format 'YYYY' incorrectly around ISO weeks due to a year-end typo.",
+        "Using the same typo pattern in C# prints the literal letters instead."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "674cc8ed5108",
+      "title": "Shipping DotNetDevMCP v0.6.0: In-Memory Roslyn Diagnostics and Deterministic References Over MCP",
+      "url": "https://dev.to/csa7mdm/shipping-dotnetdevmcp-v060-in-memory-roslyn-diagnostics-and-deterministic-references-over-mcp-31g4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:35:05.000Z",
+      "summary": "AI coding agents working on large .NET solutions routinely burn thousands of context tokens and...",
+      "excerpt": "AI coding agents working on large .NET solutions routinely burn thousands of context tokens and...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "DotNetDevMCP v0.6.0 introduces in-memory Roslyn diagnostics and deterministic references to save AI context tokens.",
+      "tldr": [
+        "DotNetDevMCP v0.6.0 released with in-memory Roslyn diagnostics.",
+        "Aims to reduce context token waste for AI coding agents on large solutions."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "fb71afc514a4",
+      "title": "Claude config 3.9.0: Angular Material replaces PrimeNG",
+      "url": "https://dev.to/angelodotnet/claude-config-390-angular-material-replaces-primeng-1pj5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:30:00.000Z",
+      "summary": "The previous article stopped at 3.8.0. The kit is now at 3.9.0, released on December...",
+      "excerpt": "The previous article stopped at 3.8.0. The kit is now at 3.9.0, released on December...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Claude config 3.9.0 updates its kit by replacing PrimeNG with Angular Material.",
+      "tldr": [
+        "Claude config kit updated to version 3.9.0.",
+        "Angular Material replaces PrimeNG in this release."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "71f406a79851",
+      "title": "Crash Logging from Remote PCs in VB.NET",
+      "url": "https://dev.to/solverteam_2bfcd15809a73c/crash-logging-from-remote-pcs-in-vbnet-25nc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:29:25.000Z",
+      "summary": "A billing app runs on hundreds of shop PCs you will never see. When it crashes, the shopkeeper says...",
+      "excerpt": "A billing app runs on hundreds of shop PCs you will never see. When it crashes, the shopkeeper says...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses how to handle crash logging for VB.NET applications running on remote, inaccessible shop PCs.",
+      "tldr": [
+        "Deals with tracking application crashes on remote merchant machines.",
+        "Provides solutions for remote logging in VB.NET billing software."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3ce35bfbdf8a",
+      "title": "Read Word Documents in C#: Extract Text, Images, Tables, and Metadata",
+      "url": "https://dev.to/jack_du_64a902eb1614b3933/read-word-documents-in-c-extract-text-images-tables-and-metadata-5dag",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T02:05:04.000Z",
+      "summary": "Word documents (.doc and .docx) are widely used for contracts, financial reports, product manuals,...",
+      "excerpt": "Word documents (.doc and .docx) are widely used for contracts, financial reports, product manuals,...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how to extract text, images, tables, and metadata from Word documents using C#.",
+      "tldr": [
+        "Focuses on reading .doc and .docx files programmatically in C#.",
+        "Covers extraction of text, images, tables, and document metadata."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "53bd436a719a",
+      "title": "Wire OpenRouter, RAGFlow, Firecrawl, MinerU, and GFlow into Azure",
+      "url": "https://dev.to/karleeov/wire-openrouter-ragflow-firecrawl-mineru-and-gflow-into-azure-4kbj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:49:10.000Z",
+      "summary": "A practical Azure blueprint for model routing, traceable RAG, fresh web content, table-aware PDF parsing, and MCP-based media generation.",
+      "excerpt": "A practical Azure blueprint for model routing, traceable RAG, fresh web content, table-aware PDF parsing, and MCP-based media generation.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides an Azure blueprint integrating various AI routing, RAG, and parsing tools.",
+      "tldr": [
+        "Practical Azure blueprint for model routing and traceable RAG.",
+        "Incorporates OpenRouter, RAGFlow, Firecrawl, MinerU, and GFlow."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "70b7ee2cbdb8",
       "title": "Orquestando flujos multi-agente con Microsoft Agent Framework",
       "url": "https://dev.to/drkclw/orquestando-flujos-multi-agente-con-microsoft-agent-framework-3b84",
       "source": "Dev.to",
       "publishedAt": "2026-12-31T00:40:55.000Z",
-      "summary": "Al diseñar un sistema de agentes, puede ser tentador comenzar con una arquitectura multiagente por...",
-      "excerpt": "Al diseñar un sistema de agentes, puede ser tentador comenzar con una arquitectura multiagente por...",
+      "summary": "Este artículo es parte del Diciembre de agentes 2026, para checar el resto del evento puedes ir...",
+      "excerpt": "Este artículo es parte del Diciembre de agentes 2026, para checar el resto del evento puedes ir...",
       "score": 0,
       "fields": [
         "dotnet"
@@ -165,6 +406,30 @@
       "aiEnriched": true
     },
     {
+      "id": "9785edcd9bed",
+      "title": "How to Upgrade .NET 8 to .NET 10: A Step-by-Step Guide",
+      "url": "https://dev.to/wreximinfotech/how-to-upgrade-net-8-to-net-10-a-step-by-step-guide-5ca7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T15:44:35.000Z",
+      "summary": ".NET 8 and .NET 9 reached end of support on 10 November 2026, so apps on them no longer get security...",
+      "excerpt": ".NET 8 and .NET 9 reached end of support on 10 November 2026, so apps on them no longer get security...",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a guide for upgrading to .NET 10 as older versions reach end-of-support.",
+      "tldr": [
+        ".NET 8 and .NET 9 reached end of support on November 10, 2026.",
+        "Step-by-step guide helps transition applications to .NET 10."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "8d6e6a75d000",
       "title": "The blur was working. It only looked broken.",
       "url": "https://dev.to/protagonistlabs/the-blur-was-working-it-only-looked-broken-51fc",
@@ -257,6 +522,30 @@
       "tldr": [
         "Addresses regional formatting requirements for Indian currency in business apps.",
         "Formats financial amounts into Lakh and Crore standards instead of standard commas."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "761d1990ef29",
+      "title": "GenHTTP: The Evolution of a C# Web Server from 2008 to 2026",
+      "url": "https://dev.to/kaliumhexacyanoferrat/genhttp-the-evolution-of-a-c-web-server-from-2008-to-2026-ob0",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T13:09:53.000Z",
+      "summary": "I started writing GenHTTP, a web server and application framework for C#, back in 2008 and I still...",
+      "excerpt": "I started writing GenHTTP, a web server and application framework for C#, back in 2008 and I still...",
+      "score": 6,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on the evolution of GenHTTP, a C# web server and application framework developed since 2008.",
+      "tldr": [
+        "Traces the architectural evolution of GenHTTP from 2008 to 2026.",
+        "Developed as a custom web server and application framework for C#."
       ],
       "aiEnriched": true
     },
@@ -381,6 +670,30 @@
       "aiEnriched": true
     },
     {
+      "id": "b3c131adc708",
+      "title": "UUID v4 or v7? Reading the Creation Time from a GUID",
+      "url": "https://dev.to/nesimrazon/uuid-v4-or-v7-reading-the-creation-time-from-a-guid-170l",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T09:43:46.000Z",
+      "summary": "UUID v4 is random, UUID v7 starts with a Unix timestamp. Learn to read the time from a v7 by hand, and the .NET and SQL Server byte-order traps.",
+      "excerpt": "UUID v4 is random, UUID v7 starts with a Unix timestamp. Learn to read the time from a v7 by hand, and the .NET and SQL Server byte-order traps.",
+      "score": 0,
+      "fields": [
+        "dotnet"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explains how to extract creation timestamps from UUID v7 and highlights byte-order traps in .NET and SQL Server.",
+      "tldr": [
+        "UUID v4 is random, while UUID v7 begins with a Unix timestamp.",
+        "Teaches manual time reading from v7 and platform byte-order traps."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "a2b2dcbf09fa",
       "title": "Prompts are advice: what your build can enforce on an AI agent that a Cursor rule cannot",
       "url": "https://dev.to/agentic_architect/prompts-are-advice-what-your-build-can-enforce-on-an-ai-agent-that-a-cursor-rule-cannot-44b4",
@@ -425,318 +738,6 @@
       "tldr": [
         "Covers system design patterns for handling financial transactions safely.",
         "Combines ASP.NET Core backends with React frontends to stop duplicate payments."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "32da9caaa115",
-      "title": "Build a JSON Diff Tool on Your iPhone With C# and DevFold Device Scripts",
-      "url": "https://dev.to/hovikaghajanyan/build-a-json-diff-tool-on-your-iphone-with-c-and-devfold-device-scripts-bld",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:39:38.000Z",
-      "summary": "Development in Your Pocket · Day 6 Two pods return HTTP 200 for the same order. Did the new version...",
-      "excerpt": "Development in Your Pocket · Day 6 Two pods return HTTP 200 for the same order. Did the new version...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows how to build a mobile JSON diff tool using C# and DevFold device scripts.",
-      "tldr": [
-        "Develops utility scripts using C# directly on an iPhone.",
-        "Helps compare API responses to track unexpected data changes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7164212d37ce",
-      "title": "Run a Staging Health Check on Your iPhone With Apple Shortcuts and DevFold",
-      "url": "https://dev.to/hovikaghajanyan/run-a-staging-health-check-on-your-iphone-with-apple-shortcuts-and-devfold-41j6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:38:37.000Z",
-      "summary": "Development in Your Pocket · Day 5 A deployment finishes just before a demo. Can your phone reach...",
-      "excerpt": "Development in Your Pocket · Day 5 A deployment finishes just before a demo. Can your phone reach...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Automates staging health checks on iOS using Apple Shortcuts and DevFold scripts.",
-      "tldr": [
-        "Uses Apple Shortcuts to trigger deployment health checks from a mobile device.",
-        "Verifies environment accessibility immediately after a build finishes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "271e4557ed67",
-      "title": "Tool calling, MCP or Skills: choosing the right integration for a .NET AI feature",
-      "url": "https://dev.to/velkumar_santhanaraj_9f8e/tool-calling-mcp-or-skills-choosing-the-right-integration-for-a-net-ai-feature-5548",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:34:20.000Z",
-      "summary": "A .NET team adding an AI feature now has three ways to give the model what it needs: function tools,...",
-      "excerpt": "A .NET team adding an AI feature now has three ways to give the model what it needs: function tools,...",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guides .NET developers on choosing between function tools, MCP, and Skills for AI features.",
-      "tldr": [
-        "Compares three distinct integration patterns for adding AI features in .NET.",
-        "Helps evaluate tool calling, MCP, and Skills based on project requirements."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "75fcc88cdf04",
-      "title": "SCTE-35 in C#: Read Ad Markers, Insert Them and Replace the Ads",
-      "url": "https://dev.to/roman_miniailovvisiofor/scte-35-in-c-read-ad-markers-insert-them-and-replace-the-ads-5f35",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:18:34.000Z",
-      "summary": "A TV channel often reaches its viewers through somebody else: a regional station, a cable operator, a...",
-      "excerpt": "A TV channel often reaches its viewers through somebody else: a regional station, a cable operator, a...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details how to process, read, and replace SCTE-35 ad markers programmatically in C#.",
-      "tldr": [
-        "Reads and inserts SCTE-35 ad insertion markers within C# applications.",
-        "Useful for managing video stream broadcasting and regional ad replacement."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "585b7f7219b5",
-      "title": "The Assignment That Skipped Its Own Right-Hand Side",
-      "url": "https://dev.to/ssukhpinder/the-assignment-that-skipped-its-own-right-hand-side-4bnl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:13:25.000Z",
-      "summary": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side…",
-      "excerpt": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side effects to prove it.",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores C# 14's null-conditional assignment operator and its effect on execution flow.",
-      "tldr": [
-        "C# 14 introduces null-conditional assignment to collapse standard null checks.",
-        "Skips evaluating the right-hand side entirely when the receiver is null."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fdf0222ff0fb",
-      "title": "The Assignment That Skipped Its Own Right-Hand Side",
-      "url": "https://dev.to/ssukhpinder/the-assignment-that-skipped-its-own-right-hand-side-649",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T07:15:38.000Z",
-      "summary": "C# 14 lets ?. sit on the left of an assignment. When the target is null, the write is skipped and so is the right-hand side. I measured what that actually costs.",
-      "excerpt": "C# 14 lets ?. sit on the left of an assignment. When the target is null, the write is skipped and so is the right-hand side. I measured what that actually costs.",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Measures the performance impact and syntax behavior of C# 14's null-conditional assignments.",
-      "tldr": [
-        "Examines how null-conditional operators handle left-side assignment targets.",
-        "Measures execution costs when write operations and right-hand sides are skipped."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "578be16e0ce3",
-      "title": "ماذا يَعِد محرّك تخزين حين تنقطع الكهرباء؟",
-      "url": "https://dev.to/eslamashraf/mdh-yaid-mhrwk-tkhzyn-hyn-tnqt-lkhrb-1m9o",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:27:56.000Z",
-      "summary": "كتبت محرّك تخزين من نوع LSM-tree بلغة C# من الصفر، مع CRC-32 مكتوب يدويًا وبلا أي حزم خارجية. ظننت أن...",
-      "excerpt": "كتبت محرّك تخزين من نوع LSM-tree بلغة C# من الصفر، مع CRC-32 مكتوب يدويًا وبلا أي حزم خارجية. ظننت أن...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses storage engine reliability and crash recovery guarantees written in C#.",
-      "tldr": [
-        "Implements an LSM-tree storage engine in C# from scratch without external libraries.",
-        "Includes a custom CRC-32 implementation to handle power failure scenarios."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "09247081bea8",
-      "title": "What a storage engine promises when the power goes out",
-      "url": "https://dev.to/eslamashraf/what-a-storage-engine-promises-when-the-power-goes-out-5gak",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:27:27.000Z",
-      "summary": "I wrote an LSM-tree storage engine in C# from scratch, with a hand-rolled CRC-32 and no package...",
-      "excerpt": "I wrote an LSM-tree storage engine in C# from scratch, with a hand-rolled CRC-32 and no package...",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details crash recovery and data integrity guarantees for custom C# storage engines.",
-      "tldr": [
-        "Builds a zero-dependency LSM-tree storage engine from scratch in C#.",
-        "Implements hand-rolled CRC-32 checksums to ensure data durability during power loss."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0e9ad55b373b",
-      "title": "Transactional Outbox & Strangler Fig Patterns for .NET 9 Migrations on AWS",
-      "url": "https://dev.to/pentatomicsolutions/transactional-outbox-strangler-fig-patterns-for-net-9-migrations-on-aws-4hpj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:19:12.000Z",
-      "summary": "Extracting microservices from a legacy .NET monolith fails most often for two unglamorous reasons:...",
-      "excerpt": "Extracting microservices from a legacy .NET monolith fails most often for two unglamorous reasons:...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Outlines strategies using Transactional Outbox and Strangler Fig patterns for .NET 9 cloud migrations.",
-      "tldr": [
-        "Addresses common pitfalls when extracting microservices from a legacy .NET monolith.",
-        "Leverages .NET 9 features and architectural patterns for safe AWS cloud migrations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "060b190132a3",
-      "title": "How We Replaced \"Lambda Spaghetti\" in Amazon Connect Contact Flows",
-      "url": "https://dev.to/pentatomicsolutions/how-we-replaced-lambda-spaghetti-in-amazon-connect-contact-flows-3543",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:11:42.000Z",
-      "summary": "Most enterprise Amazon Connect contact flows start clean. Six months later, they look like a circuit...",
-      "excerpt": "Most enterprise Amazon Connect contact flows start clean. Six months later, they look like a circuit...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares architectural patterns for cleaning up complex Amazon Connect contact flows.",
-      "tldr": [
-        "Replaces sprawling Lambda spaghetti code within enterprise contact flows.",
-        "Improves maintainability and structure for Amazon Connect integrations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5426742ff25a",
-      "title": "Licence Checks Without Internet in VB.NET: Signed Licence Files",
-      "url": "https://dev.to/solverteam_2bfcd15809a73c/licence-checks-without-internet-in-vbnet-signed-licence-files-57gg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T05:26:12.000Z",
-      "summary": "Many shops run billing software on PCs with patchy or no internet. Licence checks that call a server...",
-      "excerpt": "Many shops run billing software on PCs with patchy or no internet. Licence checks that call a server...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains how to implement offline software licensing checks in VB.NET using signed files.",
-      "tldr": [
-        "Uses signed license files to validate software on offline or air-gapped PCs.",
-        "Eliminates the need for continuous internet server callbacks during billing checks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dd364076918a",
-      "title": "How to Add Keyboard Shortcuts to a Specific Element in Blazor",
-      "url": "https://dev.to/j_sakamoto/how-to-add-keyboard-shortcuts-to-a-specific-element-in-blazor-mpi",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:43:56.000Z",
-      "summary": "🔰 There is something new in Blazor HotKeys2 I develop and maintain \"Blazor HotKeys2\", a...",
-      "excerpt": "🔰 There is something new in Blazor HotKeys2 I develop and maintain \"Blazor HotKeys2\", a...",
-      "score": 0,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how to scope keyboard shortcuts to specific UI elements using Blazor HotKeys2.",
-      "tldr": [
-        "Maintains and utilizes the Blazor HotKeys2 library for component-level bindings.",
-        "Shows how to target keyboard shortcuts to distinct elements in Blazor applications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f18f6b2f9f43",
-      "title": "Decoupling Computation: Selecting the Right Service Boundary for Python Interoperability",
-      "url": "https://dev.to/grantwatsondev/decoupling-computation-selecting-the-right-service-boundary-for-python-interoperability-3p14",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:28:36.000Z",
-      "summary": "Master the dotnet to python service boundary! Learn when to use gRPC, message queues, or REST for secure, isolated computation in your .NET apps.",
-      "excerpt": "Master the dotnet to python service boundary! Learn when to use gRPC, message queues, or REST for secure, isolated computation in your .NET apps.",
-      "score": 2,
-      "fields": [
-        "dotnet"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Compares integration strategies like gRPC and message queues for .NET and Python service interoperability.",
-      "tldr": [
-        "Evaluates service boundaries between .NET and Python applications.",
-        "Helps choose between gRPC, message queues, and REST for isolated computation."
       ],
       "aiEnriched": true
     }

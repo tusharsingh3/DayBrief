@@ -1,25 +1,169 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "83e3efd79fb5",
-    "headline": "Tragedy strikes football as Arsenal stretch lead and Liverpool mount comeback",
-    "overview": "The sports world mourns the tragic passing of Santos goalkeeper Diogenes Vinicius da Silva and his infant son. On the pitch, Arsenal extended their Premier League lead to six points, while Liverpool fought back to secure a dramatic 5-2 victory over Aston Villa.",
+    "signature": "da54c6f6ab73",
+    "headline": "Premier League Drama, Record-Breakers, and New Year Honors",
+    "overview": "Premier League title races heated up as Arsenal extended their lead to six points and Liverpool battled back to beat Aston Villa 5-2. Meanwhile, racing history was made as Billy Loughnane shattered a 24-year-old record, and sports stars were recognized in the New Year Honours.",
     "keyPoints": [
-      "Santos goalkeeper Diogenes Vinicius da Silva and his infant son tragically died in a speedboat accident.",
-      "Arsenal extended their lead at the top of the Premier League table to six points after beating Fulham.",
-      "Liverpool came from two goals down to claim a 5-2 victory against 10-man Aston Villa.",
-      "Lorenzo Musetti defeated Novak Djokovic to secure a high-profile Six Kings tournament victory."
+      "Arsenal extended their Premier League lead to six points after a comeback victory over Fulham.",
+      "Liverpool overcame a two-goal deficit to secure a resounding 5-2 win against 10-man Aston Villa.",
+      "Billy Loughnane broke AP McCoy's long-standing record for single-code winners in a calendar year.",
+      "England batter Asa Tribe avoided partial vision loss thanks to emergency Christmas surgery."
     ],
     "sources": [
       {
         "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-31T00:46:16.125Z"
+    "generatedAt": "2026-12-31T08:47:08.610Z"
   },
   "items": [
+    {
+      "id": "37147593405d",
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T08:05:56.000Z",
+      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "excerpt": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights upcoming young talent and potential transfer stories to watch in 2027.",
+      "tldr": [
+        "BBC Sport previews young football players to watch in 2027.",
+        "Covers upcoming wonder kids and expected transfer sagas."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1fab1885ff19",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T07:56:20.000Z",
+      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "excerpt": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a retrospective review of major football highlights from the year 2026.",
+      "tldr": [
+        "BBC pundits share their football highlights from 2026.",
+        "Reflects on a major year of global football events."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "319db2cd75c9",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T06:29:03.000Z",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers daily sports trivia and quizzes for readers to test their knowledge.",
+      "tldr": [
+        "Features daily sports quizzes including Who Am I? and Five in Five.",
+        "Designed for readers to test their sports knowledge."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c9d6a8d7259c",
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T06:23:35.000Z",
+      "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "excerpt": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "England batter Asa Tribe avoided partial vision loss thanks to emergency Christmas surgery.",
+      "tldr": [
+        "England cricketer Asa Tribe underwent emergency surgery on Christmas Eve.",
+        "The operation prevented potential loss of sight in his right eye."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c4ca5353b8fe",
+      "title": "Cricketer Woakes among New Year Honours recipients",
+      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T06:21:54.000Z",
+      "summary": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+      "excerpt": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Former England cricketer Chris Woakes is recognized in the New Year Honours list.",
+      "tldr": [
+        "Former England bowler Woakes is named among New Year Honours recipients",
+        "He is one of over 20 honourees from Coventry and Warwickshire"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6556777fa2c2",
+      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T00:58:09.000Z",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "excerpt": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Liverpool secured a 5-2 comeback win over Aston Villa despite ongoing team flaws.",
+      "tldr": [
+        "Tyrone Mings received a red card during the match.",
+        "Liverpool rallied for an improbable 5-2 comeback victory at Aston Villa."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b7ebad51ea9c",
       "title": "Who has made Troy's Premier League team of the week?",
@@ -146,8 +290,8 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T23:56:18.000Z",
-      "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in…",
-      "excerpt": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's principles of play, highlighting their ability to press as a team in the 2-0 win over Sunderland in the Premier League.",
+      "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win…",
+      "excerpt": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
       "score": 0,
       "fields": [
         "sports"
@@ -170,8 +314,8 @@
       "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T23:55:58.000Z",
-      "summary": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
-      "excerpt": "Stephen Warnock brakes down what Arsenal are doing so well that is making them so difficult to beat this season on Match of the Day.",
+      "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven…",
+      "excerpt": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
       "score": 0,
       "fields": [
         "sports"
@@ -393,8 +537,9 @@
         "sports"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Young cycling coach Caitlyn Beardsmore received a British Empire Medal.",
@@ -402,7 +547,14 @@
         "Twenty-year-old cycling coach Caitlyn Beardsmore is recognized in New Year Honours",
         "She discovered she was receiving a British Empire Medal on her birthday"
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "bb0749728ae7",
@@ -489,8 +641,9 @@
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Several notable sports stars including Olympic champions and an F1 driver received MBEs in the New Year Honours.",
@@ -498,40 +651,23 @@
         "Winter Olympic gold medallists Matt Weston and Tabby Stoecker receive MBEs",
         "Formula One driver Lando Norris is also named on the New Year Honours list"
       ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c4ca5353b8fe",
-      "title": "Cricketer Woakes among New Year Honours recipients",
-      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T22:31:25.000Z",
-      "summary": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
-      "excerpt": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Former England cricketer Chris Woakes is recognized in the New Year Honours list.",
-      "tldr": [
-        "Former England bowler Woakes is named among New Year Honours recipients",
-        "He is one of over 20 honourees from Coventry and Warwickshire"
-      ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss"
+        }
+      ]
     },
     {
       "id": "6fac7da99709",
-      "title": "MBEs for Halfpenny, North, Pritchard and Ramsey in New Year Honours",
+      "title": "Halfpenny, North, Pritchard and Ramsey made MBEs",
       "url": "https://www.bbc.co.uk/sport/articles/crgqq9nj7qxgo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T22:31:11.000Z",
-      "summary": "Ex-Wales rugby internationals Leigh Halfpenny and George North, Paralympic gold medalist Ben Pritchard and Wales footballer turned coach Aaron Ramsey are awarded MBEs.",
-      "excerpt": "Ex-Wales rugby internationals Leigh Halfpenny and George North, Paralympic gold medalist Ben Pritchard and Wales footballer turned coach Aaron Ramsey are awarded MBEs.",
+      "summary": "Rugby's Leigh Halfpenny and George North, Para-rower Ben Pritchard and Wales football great Aaron Ramsey recognised in New Year Honours.",
+      "excerpt": "Rugby's Leigh Halfpenny and George North, Para-rower Ben Pritchard and Wales football great Aaron Ramsey recognised in New Year Honours.",
       "score": 0,
       "fields": [
         "sports"
@@ -550,7 +686,7 @@
     },
     {
       "id": "d4abdb8c4657",
-      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
       "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T22:30:39.000Z",
@@ -646,7 +782,7 @@
     },
     {
       "id": "31e5b39684f0",
-      "title": "Loughnane breaks McCoy's record for most winners in a year",
+      "title": "307 winners in 2026 - Loughnane breaks McCoy's record with day to spare",
       "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T19:30:19.000Z",
@@ -713,30 +849,6 @@
       "tldr": [
         "Tom Burgess signs a one-year deal with Warrington Wolves.",
         "He will be coached by his older brother, Sam Burgess."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3d426ce85810",
-      "title": "Bristol City appoint Oxford's Ramsey as head coach",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T17:00:58.000Z",
-      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-      "excerpt": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Bristol City have appointed Oxford United boss Aaron Ramsey as their new head coach.",
-      "tldr": [
-        "Bristol City name Aaron Ramsey as their new head coach.",
-        "Ramsey moves to the role after managing Oxford United."
       ],
       "aiEnriched": true
     },
@@ -813,30 +925,6 @@
       "aiEnriched": true
     },
     {
-      "id": "6ec50ec97da7",
-      "title": "Sporting director Freedman leaves role amid Premier League return links",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T11:47:56.000Z",
-      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-      "excerpt": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Dougie Freedman departs his sporting director role in Saudi Arabia amid Premier League links.",
-      "tldr": [
-        "Dougie Freedman left his position at Saudi Arabian side Diriyah.",
-        "His departure comes amid reports linking him with a return to the Premier League."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "280b53ac3fed",
       "title": "How a South African teenager ended up playing with England's 1966 winners",
       "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
@@ -857,30 +945,6 @@
       "tldr": [
         "England's 1966 World Cup winners played as guest players in South Africa during the 1970s.",
         "The visits left a lasting impression on local teenager Colin Gie."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cec5269431c0",
-      "title": "Cardiff's Moylan living the dream amid transfer talk",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T11:15:08.000Z",
-      "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-      "excerpt": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Jack Moylan embraces his time at Cardiff City while drawing Premier League transfer attention.",
-      "tldr": [
-        "Jack Moylan states he is living the dream at Cardiff City.",
-        "He is reportedly attracting transfer interest from Premier League clubs."
       ],
       "aiEnriched": true
     },
@@ -929,54 +993,6 @@
       "tldr": [
         "Emma Raducanu feels confident in her body ahead of her return.",
         "She anticipates some physical hiccups after seven months out."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f33fbb8db9e6",
-      "title": "Santos goalkeeper and baby son die in speedboat accident",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T08:23:09.000Z",
-      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-      "excerpt": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tragic speedboat accident claims the lives of Santos goalkeeper Diogenes Vinicius da Silva and his infant son.",
-      "tldr": [
-        "Santos goalkeeper Diogenes Vinicius da Silva and his baby son died in a speedboat crash.",
-        "The fatal accident occurred east of Rio de Janeiro and claimed four lives in total."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5c6a16207b31",
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T07:43:30.000Z",
-      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-      "excerpt": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Xavier Mbuyamba rebuilds his football career at LASK following early setbacks at top European clubs.",
-      "tldr": [
-        "Xavier Mbuyamba is thriving at LASK after career hurdles.",
-        "He previously faced setbacks at Barcelona and Chelsea."
       ],
       "aiEnriched": true
     }

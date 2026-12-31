@@ -1,6 +1,6 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
     "signature": "384982dfd865",
     "headline": "Systemic Strains: From Hospital Conditions to U.S. Insurance Flaws",
@@ -29,11 +29,35 @@
   },
   "items": [
     {
+      "id": "f415461bda94",
+      "title": "MBE for campaigner who got menopause on curriculum",
+      "url": "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-31T06:31:45.000Z",
+      "summary": "Diane Danzebrink pushes for change since experiencing the \"woeful\" lack of information on menopause.",
+      "excerpt": "Diane Danzebrink pushes for change since experiencing the \"woeful\" lack of information on menopause.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights growing advocacy and recognition for integrating menopause education into school curriculums.",
+      "tldr": [
+        "Diane Danzebrink received an MBE for her menopause advocacy.",
+        "She campaigned due to a severe lack of information on the topic."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "67e88d84fce7",
-      "title": "Dignity lost as blood cancer patients isolate for weeks with just a commode",
+      "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
       "url": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
-      "publishedAt": "2026-12-30T22:31:33.000Z",
+      "publishedAt": "2026-12-31T06:08:22.000Z",
       "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
       "excerpt": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
       "score": 0,
@@ -49,6 +73,54 @@
       "tldr": [
         "Blood cancer patients isolate for weeks with just a commode.",
         "Hospital risks losing accreditation if improvements are not made."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e8bcd02a083e",
+      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-31T02:10:25.000Z",
+      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "excerpt": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides expert advice on managing hangover symptoms through dietary choices.",
+      "tldr": [
+        "Dr Andrew Scholey shares morning-after eating advice.",
+        "He is a member of the Alcohol Hangover Research Group."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1dfa0a8eb05b",
+      "title": "Can the food we eat boost our mood?",
+      "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-31T01:18:06.000Z",
+      "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+      "excerpt": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the scientifically recognized link between gut health and mental well-being.",
+      "tldr": [
+        "Examines the connection between the mind and the gut.",
+        "Investigates whether specific foods can improve mental health."
       ],
       "aiEnriched": true
     },
@@ -265,54 +337,6 @@
       "tldr": [
         "STAT is investigating costly employer-based health insurance.",
         "Eight charts illustrate flaws in the U.S. insurance system."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fa5b4f3856a2",
-      "title": "Living in my car meant I had to turn down bowel surgery",
-      "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "publishedAt": "2026-12-30T06:38:54.000Z",
-      "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
-      "excerpt": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "This case highlights the intersection of homelessness, rental market barriers, and critical medical care access.",
-      "tldr": [
-        "Sarah had to turn down bowel surgery after becoming homeless.",
-        "She lacked a guarantor for a rental property."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5576571bb537",
-      "title": "Through something utterly traumatic, I found a true passion",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Health",
-      "publishedAt": "2026-12-30T06:14:20.000Z",
-      "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
-      "excerpt": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
-      "score": 0,
-      "fields": [
-        "healthcare"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Inspirational personal accounts demonstrate finding purpose following rare disease diagnoses.",
-      "tldr": [
-        "A woman found passion after a traumatic rare disease diagnosis.",
-        "She reports feeling oddly lucky despite the ordeal."
       ],
       "aiEnriched": true
     }

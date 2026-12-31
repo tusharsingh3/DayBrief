@@ -1,29 +1,127 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "5ea7bb18bf5b",
-    "headline": "Critical Infrastructure Under Siege: Global Crypto and Enterprise Systems Breached",
-    "overview": "Today's security landscape is dominated by catastrophic infrastructure compromises and foundational cryptographic threats. From massive enterprise data exfiltration and critical Apache breaches to stealthy mobile malware and AI-driven mathematical vulnerabilities, organizations face an unprecedented wave of high-severity exploits.",
+    "signature": "b96d9932a71c",
+    "headline": "Critical Vulnerabilities and AI-Driven Crypto Threats Hit Global Infrastructure",
+    "overview": "Today's security landscape is dominated by critical system flaws and urgent warnings, from AI-accelerated cryptographic threats to massive enterprise breaches. Organizations face immediate patching demands across foundational tools, Linux distributions, and networking gear as attackers weaponize zero-days and legacy vulnerabilities alike.",
     "keyPoints": [
-      "The NSA warns that AI-driven mathematical breakthroughs now threaten foundational ECC, DSA, and Diffie-Hellman encryption.",
-      "The Apache Software Foundation suffered a major breach exposing internal systems, backups, and credentials via a public demo.",
-      "A critical Citrix NetScaler flaw allowed hackers to hijack 94 unauthorized sessions in just eight seconds.",
-      "Thousands of iPhones are infected with malware that conceals command-and-control addresses inside brand logos."
+      "NSA and CISA urge immediate upgrades after AI breakthroughs exposed critical weaknesses in foundational cryptographic systems.",
+      "A 26-year-old local privilege escalation flaw in Linux glibc grants unprivileged users root access on major distros.",
+      "The Apache Software Foundation and Zoho both disclosed major security breaches involving exposed systems and stolen data.",
+      "Hackers are aggressively exploiting zero-day flaws, including a critical Citrix NetScaler bug and a severe Vim command-execution vulnerability."
     ],
     "sources": [
       {
         "name": "BleepingComputer",
-        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography"
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
       },
       {
         "name": "The Hacker News",
-        "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
       }
     ],
-    "generatedAt": "2026-12-31T00:44:53.138Z"
+    "generatedAt": "2026-12-31T08:46:16.837Z"
   },
   "items": [
+    {
+      "id": "bd3c600038a9",
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T08:15:23.000Z",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open…",
+      "excerpt": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A critical vulnerability in the Vim text editor lets attackers execute arbitrary OS commands via crafted files.",
+      "tldr": [
+        "Vim text editor flaw impacts Linux and Unix-like systems.",
+        "Attackers can execute arbitrary OS commands when a crafted text file is opened."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d5dcffe004b1",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T02:17:50.000Z",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for…",
+      "excerpt": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.\n\nDeprecation means the agency now advises moving off the two",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "NSA and CISA urge urgent action after NIST deprecated widely used cryptographic signature algorithms.",
+      "tldr": [
+        "NIST deprecated P-256 and Ed25519 cryptographic signature algorithms.",
+        "NSA and CISA urge immediate action following AI discoveries."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f4e48ab6d466",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T01:18:44.000Z",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer…",
+      "excerpt": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\n\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Zoho confirmed a security breach where hackers stole customer data via compromised employee accounts.",
+      "tldr": [
+        "Attackers compromised two Zoho employee accounts using social engineering.",
+        "Hackers stole customer data from systems accessed via the breached accounts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "928245ecb2eb",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T01:14:13.000Z",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The…",
+      "excerpt": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "AI-assisted attackers abused the HaloPSA ticket API weeks before the Halo2Shell vulnerability disclosure.",
+      "tldr": [
+        "AI-assisted operation abused HaloPSA anonymous ticket-creation functionality.",
+        "The abuse occurred 24 days before details of Halo2Shell became public."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "96baec53a3da",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -160,10 +258,9 @@
         "security"
       ],
       "priority": "critical",
-      "priorityScore": 7,
+      "priorityScore": 3,
       "priorityReasons": [
         "high-impact keyword",
-        "2 sources",
         "ai"
       ],
       "whyItMatters": "The Apache Software Foundation suffered a major security breach exposing internal systems and backups.",
@@ -171,14 +268,7 @@
         "ASF disclosed a security breach from an early December incident.",
         "Attackers gained access to internal systems, backups, and credentials."
       ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "The Hacker News",
-          "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-        }
-      ]
+      "aiEnriched": true
     },
     {
       "id": "c7aa40407e0d",
@@ -276,112 +366,6 @@
         "The exchange stated that customer funds were not affected."
       ],
       "aiEnriched": true
-    },
-    {
-      "id": "bdc61e6feb53",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T08:14:11.000Z",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services…",
-      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "A long-standing Linux kernel bug allows remote attackers to bypass IPv6 firewall rules.",
-      "tldr": [
-        "A 12-year-old Linux kernel flaw was dubbed BunkerBuster.",
-        "Remote attackers can bypass host-based IPv6 firewalls to reach internal services."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "488180969009",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-30T07:57:59.000Z",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of…",
-      "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Thousands of iPhones are infected with malware hiding C2 addresses inside brand logos.",
-      "tldr": [
-        "An active campaign has infected thousands of iPhones with data stealers.",
-        "Command-and-control addresses were concealed within stolen brand logos."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0def7276f830",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-30T05:18:45.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and…",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\nCVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 6,
-      "priorityReasons": [
-        "critical signal",
-        "ai"
-      ],
-      "whyItMatters": "CISA flags multiple actively exploited vulnerabilities requiring immediate agency attention.",
-      "tldr": [
-        "CISA placed four vulnerabilities on its active exploitation list.",
-        "Affected products include Teclib GLPI, pluginsGLPI, and CAREL boss supervisors."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "00f96adf4335",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-30T02:38:42.000Z",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted…",
-      "excerpt": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.\n\nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.\n\nThe demo gave visitors administrator credentials for",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "An intruder breached the Apache Software Foundation through a public Syncope demo.",
-      "tldr": [
-        "An intruder accessed Apache Software Foundation internal systems and backups.",
-        "Compromised assets included stored credentials and internal infrastructure."
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "BleepingComputer",
-          "title": "Apache Software Foundation discloses breach, resets credentials",
-          "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
-        }
-      ]
     }
   ]
 }

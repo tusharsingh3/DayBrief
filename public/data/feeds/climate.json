@@ -1,15 +1,14 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "1901894eb39c",
-    "headline": "Climate Pressures Dominate: From Deadly Bear Conflicts to 2027's Economic Crossroads",
-    "overview": "As climate breakdown and food shortages fueled a surge in fatal human-bear conflicts throughout 2026, experts warn that 2027 brings a critical economic crossroads driven by mounting environmental threats and technological uncertainty. Meanwhile, amidst these rising pressures, commentators highlight simple antidotes like ocean swimming to cope with modern eco-anxiety.",
+    "signature": "722021836721",
+    "headline": "Climate Breakdown Drives Record Human-Bear Conflicts in 2026",
+    "overview": "Severe climate disruption and worsening food shortages fueled a dramatic surge in dangerous human-bear encounters throughout 2026, leading to fatal attacks and brutal culls. Amidst this climate anxiety, experts highlight natural respites like ocean swimming as a vital mental antidote.",
     "keyPoints": [
-      "Climate breakdown and severe food shortages triggered a sharp rise in human-bear conflicts and fatal attacks in 2026.",
-      "Global economic forecasts for 2027 point toward a stark choice between boom and bust amid mounting climate risks.",
-      "Uncertainty surrounding massive AI investments further complicates the fragile global financial outlook for the coming year.",
-      "Opinion pieces emphasize ocean swimming as a vital mental health antidote to navigate today's high-stress environment."
+      "Climate breakdown and severe food shortages triggered record human-bear sightings and conflicts in 2026.",
+      "The escalating crisis resulted in tragic fatal attacks and subsequent brutal wildlife culls over the past year.",
+      "Amidst rising climate-induced stress, commentators emphasize the mental health benefits of connecting with nature."
     ],
     "sources": [
       {
@@ -17,7 +16,7 @@
         "url": "https://www.theguardian.com/environment/2026/dec/30/attacks-culls-sightings-2026-year-of-the-bear-aoe"
       }
     ],
-    "generatedAt": "2026-12-30T16:11:22.197Z"
+    "generatedAt": "2026-12-31T08:47:02.927Z"
   },
   "items": [
     {
@@ -65,30 +64,6 @@
       "tldr": [
         "The year 2026 saw record bear sightings and fatal attacks.",
         "Wild food shortages and climate breakdown fueled the encounters."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9c6a4c7d9403",
-      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-      "source": "The Guardian Environment",
-      "publishedAt": "2026-12-30T08:00:15.000Z",
-      "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts…",
-      "excerpt": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real\n\nAnalysis: Five charts that underpin the UK economy in 2027\n\nRecession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried.\n\nThe closure of the strait of Hormuz sent the price of crude soaring above $100 a barrel . In the past, a sustained price move of that sort has been enough to derail the global economy.\n\nLarry Elliott is a Guardian columnist",
-      "score": 0,
-      "fields": [
-        "climate"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines global economic risks for 2027 driven by AI investment uncertainty and mounting climate threats.",
-      "tldr": [
-        "2027 poses a critical choice between economic boom and bust.",
-        "Rising climate risks compound threats of a global financial crisis."
       ],
       "aiEnriched": true
     }

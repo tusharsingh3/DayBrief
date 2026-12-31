@@ -1,25 +1,290 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "01f2a97d5a98",
-    "headline": "Token Flaws, Mail Importer Risks, and 2027 React Blueprints",
-    "overview": "Today's top web development developments spotlight critical security oversights, including uninvalidated tokens after Supabase user deletions and mail importer vulnerabilities. Meanwhile, engineers are rethinking modern stacks with updated 2027 React blueprints, image optimization techniques using Astro, and robust practices for building MCP servers.",
+    "signature": "0f422588044a",
+    "headline": "Modern C# Union Types Arrive and Security Flaws Emerge in Web Stacks",
+    "overview": "Today's developer landscape highlights major tooling shifts, including the arrival of union types in modern C# and updated 2027 React workflows. Meanwhile, critical security vulnerabilities have surfaced in NestJS ValidationPipe configurations and mail importer integrations.",
     "keyPoints": [
-      "A critical security flaw revealed that deleted Supabase users could still write data using old tokens.",
-      "Exposed vulnerabilities highlight the risks when mail importers connect to unverified external servers.",
-      "New React 2027 guides offer updated blueprints for application structuring and AI tooling integration.",
-      "Developers sharing lessons from building image-returning MCP servers and troubleshooting Nginx 504 errors."
+      "Modern C# development now officially supports union types for methods returning multiple types.",
+      "NestJS ValidationPipe exhibits security flaws that allow specific bad requests, including boolean flips.",
+      "Mail importers connecting to external servers face newly exposed structural vulnerabilities.",
+      "AI coding agents struggle with search and grep tasks because code is structurally distinct from plain text."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/lucagennaro/i-deleted-a-supabase-user-their-old-token-could-still-write-data-2fo9"
+        "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e"
       }
     ],
-    "generatedAt": "2026-12-31T00:44:04.142Z"
+    "generatedAt": "2026-12-31T08:46:00.137Z"
   },
   "items": [
+    {
+      "id": "ab82e7569519",
+      "title": "Every Batch of 1,000 Got Its Own Array",
+      "url": "https://dev.to/ssukhpinder/every-batch-of-1000-got-its-own-array-31n1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:14:19.000Z",
+      "summary": "Enumerable.Chunk() allocates a fresh array for every batch. On a throwaway-batch loop over 10 million items that was 38 MB of garbage I never needed. Here's what it costs and the…",
+      "excerpt": "Enumerable.Chunk() allocates a fresh array for every batch. On a throwaway-batch loop over 10 million items that was 38 MB of garbage I never needed. Here's what it costs and the one case where I'd hand-roll a reused buffer instead.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how Enumerable.Chunk() memory allocations can create unnecessary garbage collection pressure in loops.",
+      "tldr": [
+        "Enumerable.Chunk() allocates a fresh array for every batch processed.",
+        "A throwaway-batch loop over 10 million items created 38 MB of unnecessary garbage."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6598c96847e7",
+      "title": "Navigating the Mess: Code Is Not Text",
+      "url": "https://dev.to/thekashey/navigating-the-mess-code-is-not-text-4b08",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:45:09.000Z",
+      "summary": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
+      "excerpt": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
+      "score": 6,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines the limitations of AI coding agents when performing search and grep tasks on codebase text.",
+      "tldr": [
+        "AI agents frequently rely on grep to navigate codebase text.",
+        "Search results can mistakenly drop critical lines needed by developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "92b40b2f06c6",
+      "title": "Nobody Needs \"Tests\"",
+      "url": "https://dev.to/thekashey/nobody-needs-tests-2oaa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:33:14.000Z",
+      "summary": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
+      "excerpt": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on the true value and practical justification of writing software tests.",
+      "tldr": [
+        "The author wrote their first test at 35 simply to check a box.",
+        "A real-world refund scenario illustrates what makes a test genuinely earn its place."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7374503853d3",
+      "title": "Eight In Flight, Not Six Hundred",
+      "url": "https://dev.to/ssukhpinder/eight-in-flight-not-six-hundred-3cdc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:16:20.000Z",
+      "summary": "The default fan-out most of us write, Select plus WhenAll, is unbounded concurrency in a loop. Here is the measured difference between that, a hand-rolled SemaphoreSlim gate, and…",
+      "excerpt": "The default fan-out most of us write, Select plus WhenAll, is unbounded concurrency in a loop. Here is the measured difference between that, a hand-rolled SemaphoreSlim gate, and Parallel.ForEachAsync.",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Compares unbounded concurrency patterns with controlled mechanisms like SemaphoreSlim in .NET.",
+      "tldr": [
+        "Default fan-out using Select and WhenAll results in unbounded loop concurrency.",
+        "The article measures performance differences against hand-rolled SemaphoreSlim gates."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0df11c93153e",
+      "title": "Node.js diagnostics_channel: Instrumenting Libraries Without Monkey Patching",
+      "url": "https://dev.to/jsmanifest/nodejs-diagnosticschannel-instrumenting-libraries-without-monkey-patching-37l1",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:03:47.000Z",
+      "summary": "Learn how Node.js diagnostics_channel lets you instrument libraries and observe runtime behavior without monkey-patching or breaking consumer apps.",
+      "excerpt": "Learn how Node.js diagnostics_channel lets you instrument libraries and observe runtime behavior without monkey-patching or breaking consumer apps.",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Introduces Node.js diagnostics_channel for clean runtime instrumentation without monkey patching.",
+      "tldr": [
+        "Node.js diagnostics_channel enables library instrumentation without monkey-patching.",
+        "Helps observe runtime behavior safely without breaking consumer applications."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9fb954c2a231",
+      "title": "Why splitting a group bill still feels awkward and the 10-second fix",
+      "url": "https://dev.to/itssumitagarwal/why-splitting-a-group-bill-still-feels-awkward-and-the-10-second-fix-59m6",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T05:17:13.000Z",
+      "summary": "Nobody wants to download an app, create an account, and link a bank card just to pay $18.50 for...",
+      "excerpt": "Nobody wants to download an app, create an account, and link a bank card just to pay $18.50 for...",
+      "score": 5,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses the friction of splitting small group bills and a faster alternative workflow.",
+      "tldr": [
+        "Users dislike downloading apps and linking bank cards just to pay small amounts.",
+        "A quick 10-second fix bypasses heavy onboarding friction for bill splits."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "5f66bd00acc2",
+      "title": "Sealed 2026: my year as a developer, time-capsuled on Solana",
+      "url": "https://dev.to/gabriel_luis_azurduy/sealed-2026-my-year-as-a-developer-time-capsuled-on-solana-35h7",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T04:35:17.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents a developer's personal year-in-review archive built for a community challenge.",
+      "tldr": [
+        "Submitted as part of the DEV New Year Challenge to build a 2026 archive.",
+        "Captures a developer's personal year time-capsuled on Solana."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "be1e7c023ffe",
+      "title": "2026: The Human AI Chronicle",
+      "url": "https://dev.to/zenieverse/2026-the-human-x-ai-chronicle-a-year-of-building-across-worlds-1d4i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T04:21:27.000Z",
+      "summary": "A Year of Building Across Worlds This is a submission for the DEV New Year Challenge: Build Your...",
+      "excerpt": "A Year of Building Across Worlds This is a submission for the DEV New Year Challenge: Build Your...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores a year of building across worlds as part of a developer platform challenge.",
+      "tldr": [
+        "A submission for the DEV New Year Challenge focused on building an archive.",
+        "Chronicles a year of building across multiple digital worlds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "73419a331401",
+      "title": "Where AI for Developers Is Heading in 2027",
+      "url": "https://dev.to/itxshakil/where-ai-for-developers-is-heading-in-2027-5f0m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T03:40:00.000Z",
+      "summary": "What actually shipped in 2026 for AI-assisted development, and eight labelled predictions for 2027: coding agents, MCP, browser AI, WebMCP, CI review,",
+      "excerpt": "What actually shipped in 2026 for AI-assisted development, and eight labelled predictions for 2027: coding agents, MCP, browser AI, WebMCP, CI review,",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reviews what shipped in AI-assisted development through 2026 and outlines predictions for 2027.",
+      "tldr": [
+        "Summarizes what actually shipped for AI-assisted development in 2026.",
+        "Outlines eight predictions for 2027 covering coding agents, MCP, and browser AI."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2353809fa805",
+      "title": "FOLIO // 2026: A Zero-CDN Living Engineering Archive, Solana Memo Time Capsule & Broadsheet Poster Studio",
+      "url": "https://dev.to/nhan_cua_chung_ta/folio-2026-a-zero-cdn-living-engineering-archive-solana-memo-time-capsule-broadsheet-poster-lgn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T00:06:53.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Showcases a creative engineering archive and poster studio built for a challenge submission.",
+      "tldr": [
+        "Created as an entry for the DEV New Year Challenge 2026 archive.",
+        "Features a zero-CDN living engineering archive, Solana time capsule, and poster studio."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8c64466012f9",
+      "title": "Four seconds into 2026, a stranger wrote \"Happy New Year\" on Solana. I built my archive around it.",
+      "url": "https://dev.to/offcanon_studio/four-seconds-into-2026-a-stranger-wrote-happy-new-year-on-solana-i-built-my-archive-around-it-151c",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T23:49:39.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a unique personal archive project inspired by an early New Year interaction on Solana.",
+      "tldr": [
+        "Built as a submission for the DEV New Year Challenge archive.",
+        "Inspired by a stranger writing Happy New Year on Solana seconds into 2026."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "69850d83d995",
       "title": "Report One Job Alert as Spam and My App Can No Longer Email You a Sign-In Link",
@@ -28,7 +293,7 @@
       "publishedAt": "2026-12-30T21:37:42.000Z",
       "summary": "I recently wrote a guide to getting app emails delivered. One line in it says to look at your email...",
       "excerpt": "I recently wrote a guide to getting app emails delivered. One line in it says to look at your email...",
-      "score": 0,
+      "score": 1,
       "fields": [
         "web-frontend"
       ],
@@ -45,6 +310,30 @@
       "aiEnriched": true
     },
     {
+      "id": "e419e44f5693",
+      "title": "Modern C# Development: Union Types Are Here!",
+      "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T20:41:53.000Z",
+      "summary": "Hey lovely readers, Have you ever written a method that could return a few different things? A...",
+      "excerpt": "Hey lovely readers, Have you ever written a method that could return a few different things? A...",
+      "score": 6,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights the arrival of union types in modern C# development for methods returning multiple types.",
+      "tldr": [
+        "Addresses methods that need to return several different types.",
+        "Announces that union types have arrived in modern C# development."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "a7f82bd6f4cf",
       "title": "I forgot I had a website. ChatGPT had been sending people to it.",
       "url": "https://dev.to/mehalogen/i-forgot-i-had-a-website-chatgpt-had-been-sending-people-to-it-gho",
@@ -52,12 +341,12 @@
       "publishedAt": "2026-12-30T19:33:17.000Z",
       "summary": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
       "excerpt": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
-      "score": 7,
+      "score": 15,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -141,6 +430,30 @@
       "aiEnriched": true
     },
     {
+      "id": "59ad40bb6081",
+      "title": "I Passively Audited 452 DTC Storefronts for Apple Pay .well-known, Payment CSP & Google UCP — Here's the Data",
+      "url": "https://dev.to/checkoutlint/i-passively-audited-452-dtc-storefronts-for-apple-pay-well-known-payment-csp-google-ucp--1p4m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T18:26:42.000Z",
+      "summary": "A single Cloudflare redirect rule, Managed WAF change, or headless theme deploy can silently knock...",
+      "excerpt": "A single Cloudflare redirect rule, Managed WAF change, or headless theme deploy can silently knock...",
+      "score": 1,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Analyzes data from a passive audit of DTC storefront configurations for payment and CSP endpoints.",
+      "tldr": [
+        "Audited 452 DTC storefronts for Apple Pay .well-known, Payment CSP, and Google UCP.",
+        "Shows how minor changes can silently break checkout functionality."
+      ],
+      "aiEnriched": true
+    },
+    {
       "id": "9ce440405269",
       "title": "Your mail importer connects to servers you don't control. Here is what one can do to it.",
       "url": "https://dev.to/suststudio/your-mail-importer-connects-to-servers-you-dont-control-here-is-what-one-can-do-to-it-39f7",
@@ -189,54 +502,6 @@
       "aiEnriched": true
     },
     {
-      "id": "6451c3acbe94",
-      "title": "Fewer Bytes, Same Essence: Image Optimization with Cloudinary and Astro",
-      "url": "https://dev.to/ezequie1sc/fewer-bytes-same-essence-image-optimization-with-cloudinary-and-astro-23fk",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:22:04.000Z",
-      "summary": "What 40 images and 186 experimental samples taught me about visual fidelity, responsive delivery, and web performance with Cloudinary and Astro.",
-      "excerpt": "What 40 images and 186 experimental samples taught me about visual fidelity, responsive delivery, and web performance with Cloudinary and Astro.",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Optimizing images using Cloudinary and Astro improves web performance and visual fidelity.",
-      "tldr": [
-        "Evaluates performance insights gathered from 40 images and 186 experimental samples.",
-        "Demonstrates responsive delivery techniques for modern web applications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6cbb0434172a",
-      "title": "What 670 Real Edge Audits Across 392 Live Websites Taught Me (Before Launching on Product Hunt)",
-      "url": "https://dev.to/naza_franco/what-670-real-edge-audits-across-392-live-websites-taught-me-before-launching-on-product-hunt-197",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:02:36.000Z",
-      "summary": "Over the past five days, I ran a small zero-login edge auditing tool (GEO & Conversion X-Ray) on...",
-      "excerpt": "Over the past five days, I ran a small zero-login edge auditing tool (GEO & Conversion X-Ray) on...",
-      "score": 3,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Edge auditing provides valuable pre-launch insights for website performance and conversion.",
-      "tldr": [
-        "Analyzed data across 670 real edge audits on 392 live websites.",
-        "Utilized a zero-login edge auditing tool for GEO and Conversion X-Ray checks."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "bc6f71c038ba",
       "title": "How I made each wallpaper page take its colours from the picture",
       "url": "https://dev.to/jatinkushwah/how-i-made-each-wallpaper-page-take-its-colours-from-the-picture-d5f",
@@ -257,30 +522,6 @@
       "tldr": [
         "Solves visual clashes between web page styling and background images.",
         "Extracted adaptive color schemes directly from picture content."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0bbae1eb36a5",
-      "title": "I deleted a Supabase user. Their old token could still write data.",
-      "url": "https://dev.to/lucagennaro/i-deleted-a-supabase-user-their-old-token-could-still-write-data-2fo9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:02:19.000Z",
-      "summary": "I built a small app database on a local PostgreSQL 16, created a user called Ana, gave her some data,...",
-      "excerpt": "I built a small app database on a local PostgreSQL 16, created a user called Ana, gave her some data,...",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights a critical token invalidation flaw after user deletion.",
-      "tldr": [
-        "A deleted Supabase user's old token still wrote data",
-        "Demonstrates authorization persistence risks in database users"
       ],
       "aiEnriched": true
     },
@@ -381,54 +622,6 @@
       "aiEnriched": true
     },
     {
-      "id": "c5464896a228",
-      "title": "I built 640 browser tools that never upload your files (open source, works offline)",
-      "url": "https://dev.to/anikesh_kumar/i-built-640-browser-tools-that-never-upload-your-files-open-source-works-offline-le8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:29:04.000Z",
-      "summary": "Every time I needed to compress an image, merge a PDF or format some JSON, I landed on a site that...",
-      "excerpt": "Every time I needed to compress an image, merge a PDF or format some JSON, I landed on a site that...",
-      "score": 6,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Client-side browser tools protect user privacy by operating completely offline without file uploads.",
-      "tldr": [
-        "Offers a collection of 640 open-source browser tools for tasks like image compression and JSON formatting.",
-        "Guarantees data privacy by ensuring files are never uploaded to a server."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0d756ad64c6",
-      "title": "Browser game music with no audio files: an adaptive engine on plain Web Audio",
-      "url": "https://dev.to/towneers/browser-game-music-with-no-audio-files-an-adaptive-engine-on-plain-web-audio-3aa9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:10:00.000Z",
-      "summary": "Disclosure: we build Towneers, a free multiplayer pixel-art city life sim that runs in the browser....",
-      "excerpt": "Disclosure: we build Towneers, a free multiplayer pixel-art city life sim that runs in the browser....",
-      "score": 3,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shows how to build dynamic browser game audio without static files.",
-      "tldr": [
-        "Created an adaptive game music engine using plain Web Audio",
-        "Powers audio for a multiplayer pixel-art browser game"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "c38a58e07355",
       "title": "I rebuilt my logo maker around 784 glowing pixels ✨",
       "url": "https://dev.to/m_ahmad/i-rebuilt-my-logo-maker-around-784-glowing-pixels-141m",
@@ -461,7 +654,7 @@
       "publishedAt": "2026-12-30T10:31:31.000Z",
       "summary": "I was building a social media platform with a special algorithm that gives new voices and communities...",
       "excerpt": "I was building a social media platform with a special algorithm that gives new voices and communities...",
-      "score": 161,
+      "score": 170,
       "fields": [
         "web-frontend"
       ],
@@ -534,7 +727,7 @@
       "publishedAt": "2026-12-30T08:47:39.000Z",
       "summary": "On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog....",
       "excerpt": "On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog....",
-      "score": 10,
+      "score": 11,
       "fields": [
         "web-frontend"
       ],
@@ -547,198 +740,6 @@
       "tldr": [
         "Addresses common pitfalls of New Year resolutions that fade by February.",
         "Proposes five actionable approaches to sustain habit formation throughout the year."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0ebdfad9f332",
-      "title": "How I Built a Zero-Upload PDF Bank Statement Converter with pdf.js, Tesseract.js, and Integer-Cents Reconciliation",
-      "url": "https://dev.to/laurenyan/how-i-built-a-zero-upload-pdf-bank-statement-converter-with-pdfjs-tesseractjs-and-integer-cents-33ag",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:27:48.000Z",
-      "summary": "Every tax season and mortgage application brings the same frustration: banks only let you download...",
-      "excerpt": "Every tax season and mortgage application brings the same frustration: banks only let you download...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Local PDF and OCR processing simplifies financial document conversion while maintaining privacy.",
-      "tldr": [
-        "Combines pdf.js and Tesseract.js to convert bank statements without file uploads.",
-        "Implements integer-cents reconciliation to ensure financial data accuracy."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "585b7f7219b5",
-      "title": "The Assignment That Skipped Its Own Right-Hand Side",
-      "url": "https://dev.to/ssukhpinder/the-assignment-that-skipped-its-own-right-hand-side-4bnl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:13:25.000Z",
-      "summary": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side…",
-      "excerpt": "C# 14's null-conditional assignment collapses a two-sided null check into one operator, and skips the right-hand side entirely when the receiver is null. I counted the side effects to prove it.",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "C# 14's null-conditional assignment simplifies conditional logic by skipping right-hand execution on null receivers.",
-      "tldr": [
-        "Explores C# 14's new null-conditional assignment operator features.",
-        "Demonstrates how it collapses multi-sided null checks into a single streamlined expression."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "89ea34e94a43",
-      "title": "Six bugs we hit building an MCP server that returns images",
-      "url": "https://dev.to/nestymee/six-bugs-we-hit-building-an-mcp-server-that-returns-images-366f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:23:07.000Z",
-      "summary": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
-      "excerpt": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
-      "score": 8,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifying common failure points helps developers build more robust Model Context Protocol (MCP) servers.",
-      "tldr": [
-        "Details six specific bugs encountered while developing an image-returning MCP server.",
-        "Drawn from the development experience of the Aesty closet and outfit-building app."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1f979506b505",
-      "title": "nginx 504 after raising proxy_read_timeout: 4 reasons",
-      "url": "https://dev.to/deepboda/nginx-504-after-raising-proxyreadtimeout-4-reasons-3an1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T05:30:00.000Z",
-      "summary": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
-      "excerpt": "You raised proxy_read_timeout and still get a 504 too soon. The time it took and one line in error.log tell you which of four things is really cutting it.",
-      "score": 9,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Troubleshooting Nginx timeout errors requires looking beyond simple proxy timeout configuration changes.",
-      "tldr": [
-        "Examines why raising proxy_read_timeout can still result in premature 504 gateway errors.",
-        "Utilizes execution duration and error log entries to pinpoint the root cause."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "54f8332a953b",
-      "title": "Linux man pages lost their maintainer over money. Here's how I check who's behind a package.",
-      "url": "https://dev.to/manthanbhatt/linux-man-pages-lost-their-maintainer-over-money-heres-how-i-check-whos-behind-a-package-2f3p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T05:00:31.000Z",
-      "summary": "The person who looks after the Linux man pages has stopped because the funding ran short. A small script and five questions show who your own...",
-      "excerpt": "The person who looks after the Linux man pages has stopped because the funding ran short. A small script and five questions show who your own...",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tracking software package maintainers helps users understand the health and backing of critical Linux tools.",
-      "tldr": [
-        "Discusses recent maintenance changes for Linux man pages following funding shortages.",
-        "Presents a small script and five-question framework to identify package maintainers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a85b0ad617fe",
-      "title": "How FoodFactsMaker calculates heavy cream nutrition facts across four label formats",
-      "url": "https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-calculates-heavy-cream-nutrition-facts-across-four-label-formats-3pl3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T04:01:01.000Z",
-      "summary": "I'm the developer of FoodFactsMaker, a browser-based tool that turns a recipe (ingredients plus...",
-      "excerpt": "I'm the developer of FoodFactsMaker, a browser-based tool that turns a recipe (ingredients plus...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Automated nutrition calculation tools must adapt dynamically to various food label formatting standards.",
-      "tldr": [
-        "Focuses on how FoodFactsMaker handles heavy cream nutritional computations.",
-        "Adapts ingredient and recipe inputs across four distinct label formats."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bf1f6946aa0f",
-      "title": "JWT Time Claims Explained: exp, iat, nbf, Clock Skew and Early Expiry",
-      "url": "https://dev.to/pulkitgovrani/jwt-time-claims-explained-exp-iat-nbf-clock-skew-and-early-expiry-9cn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T03:30:00.000Z",
-      "summary": "Your tokens are configured to last 15 minutes, but some users get logged out after 2. Or a freshly...",
-      "excerpt": "Your tokens are configured to last 15 minutes, but some users get logged out after 2. Or a freshly...",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Properly managing JWT time claims and clock skew prevents unexpected user logouts and session expiration issues.",
-      "tldr": [
-        "Breaks down standard JSON Web Token time claims including exp, iat, and nbf.",
-        "Explains how clock skew impacts token validation and causes premature early expiry."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1891595c7dcf",
-      "title": "Building a BaZi Calendar Engine with VSOP87B Solar Terms and Historical IANA DST Cutoffs",
-      "url": "https://dev.to/weiguo/building-a-bazi-calendar-engine-with-vsop87b-solar-terms-and-historical-iana-dst-cutoffs-34ge",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T01:12:06.000Z",
-      "summary": "If you have ever tried to parse birth dates for Chinese Four Pillars (BaZi) or Korean Saju, you...",
-      "excerpt": "If you have ever tried to parse birth dates for Chinese Four Pillars (BaZi) or Korean Saju, you...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides technical depth on handling complex astrological calendars with precise solar terms.",
-      "tldr": [
-        "Covers parsing birth dates for Chinese BaZi and Korean Saju.",
-        "Uses VSOP87B Solar Terms and historical IANA DST cutoffs."
       ],
       "aiEnriched": true
     }

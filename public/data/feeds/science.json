@@ -1,15 +1,15 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "e75dbdf0c84c",
-    "headline": "Extreme US Weather, Mars Life Hopes, and Breakthroughs in Physics",
-    "overview": "Severe winter storms and relentless flooding disrupt the US from coast to coast, highlighting escalating climate impacts. Meanwhile, cutting-edge science reveals potential new fundamental forces, hidden brain-protecting blood proteins from exercise, and promising signs that Martian life could lurk just beneath the surface.",
+    "signature": "cca3c2daf1bb",
+    "headline": "Extreme Weather Batters the US as Breakthroughs Reshape Physics and Biology",
+    "overview": "Severe storms and relentless winter weather are causing widespread disruptions across the United States, forcing event postponements and highlighting escalating climate pressures. Meanwhile, scientific frontiers are expanding with groundbreaking discoveries in subatomic physics, quantum hardware reliability, and the biological mechanisms of exercise.",
     "keyPoints": [
-      "Severe winter storms bring fatal floods and travel chaos to both the US East Coast and California.",
-      "Astrobiologists suggest potential Martian life could hide just millimeters beneath the planet's surface.",
-      "New nuclear recoil data hints at a potential fifth fundamental force of physics.",
-      "Blood compounds linked to exercise may hold the key to protecting memory and fighting cognitive aging."
+      "Severe winter storms batter California and the US East Coast, causing floods, power cuts, and historic event postponements.",
+      "Climate pressures drive coastal erosion in England, mass fish deaths from heatwaves, and intensified wildfire risks in Chile.",
+      "Physicists discovered a new family of charm quark particles and observed nuclear recoil data hinting at a new fundamental force.",
+      "New studies suggest exercise's brain-protecting power is carried in blood, while Martian life could hide millimeters below the surface."
     ],
     "sources": [
       {
@@ -25,9 +25,154 @@
         "url": "https://www.sciencedaily.com/releases/2026/12/261219225148.htm"
       }
     ],
-    "generatedAt": "2026-12-31T00:46:00.865Z"
+    "generatedAt": "2026-12-31T08:47:01.043Z"
   },
   "items": [
+    {
+      "id": "849b13836bd0",
+      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T06:52:41.000Z",
+      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+      "excerpt": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights Northern Ireland's extreme weather extremes in 2026, including record rainfall and heatwaves.",
+      "tldr": [
+        "Northern Ireland experienced contrasting weather in 2026.",
+        "January was the wettest in almost 150 years.",
+        "The region also endured four summer heatwaves."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "19a4425e63a7",
+      "title": "Astronaut wants to inspire more girls into space",
+      "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T06:14:43.000Z",
+      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "excerpt": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Dr Rosemary Coogan aims to inspire a new generation of girls to pursue careers in space.",
+      "tldr": [
+        "Dr Rosemary Coogan is scheduled for a space mission by 2030.",
+        "She was raised in Brighton and hopes to inspire young girls."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a5c7c8ad3f3c",
+      "title": "What hit the headlines in Sussex this year?",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T06:13:34.000Z",
+      "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+      "excerpt": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Recaps the biggest local news and headlines across Sussex for the year 2026.",
+      "tldr": [
+        "A year-in-review of major stories across Sussex in 2026.",
+        "Highlights key events that made headlines locally."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "365c1c6a94f2",
+      "title": "How heatwaves are causing mass fish deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T06:10:39.000Z",
+      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+      "excerpt": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines the severe ecological threat of summer heatwaves causing mass fish deaths.",
+      "tldr": [
+        "More than half of fish death incidents occur over the summer.",
+        "Intensifying heatwaves pose rising threats to aquatic life."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "64abe42cc1cb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T02:19:56.000Z",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "excerpt": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe winter storms pose immediate risks to public safety and regional events in California.",
+      "tldr": [
+        "Southern California is under a flood watch due to incoming winter storms.",
+        "The storms are expected to bring excessive rain and powerful winds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "214b8ef804be",
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T01:20:01.000Z",
+      "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely…",
+      "excerpt": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Identifies specific invasive plants worsening wildfire risks during prolonged droughts in Chile.",
+      "tldr": [
+        "Certain invasive plants can intensify wildfires in Chile.",
+        "Climate change and droughts are raising wildfire risks."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "ebf12dab47a2",
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
@@ -122,30 +267,6 @@
       "tldr": [
         "Plant roots do not always grow straight downward.",
         "Some roots follow wavy paths and change directions frequently."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "64abe42cc1cb",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-30T18:09:22.000Z",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "excerpt": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Severe winter storms pose immediate risks to public safety and regional events in California.",
-      "tldr": [
-        "Southern California is under a flood watch due to incoming winter storms.",
-        "The storms are expected to bring excessive rain and powerful winds."
       ],
       "aiEnriched": true
     },
@@ -1050,102 +1171,6 @@
       "tldr": [
         "A new woodland project targets half a million planted trees.",
         "Lincolnshire currently has among the lowest tree coverage in the UK."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "865b5bd382a1",
-      "title": "How raising cows taught city school kids about their food",
-      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-30T07:25:07.000Z",
-      "summary": "How four city school teenagers raised calves and took them to the abattoir",
-      "excerpt": "How four city school teenagers raised calves and took them to the abattoir",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An educational project connected city teenagers directly to the realities of food production.",
-      "tldr": [
-        "City school teenagers raised calves as part of their education.",
-        "The project included taking the animals to the abattoir."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3b43994620d0",
-      "title": "What is the state of wildlife and nature in the West?",
-      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-30T06:20:43.000Z",
-      "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-      "excerpt": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Wildlife conservation in the West saw notable success stories this year, including beaver reintroductions.",
-      "tldr": [
-        "The West enjoyed several positive wildlife updates this year.",
-        "Efforts included the successful reintroduction of beavers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "19f701c64d00",
-      "title": "'The space mission that's kept me awake at night'",
-      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-30T06:05:25.000Z",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "excerpt": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Astronaut Luca Parmitano prepares for a high-profile role in NASA's upcoming Artemis mission.",
-      "tldr": [
-        "Luca Parmitano is training as pilot for NASA's 2027 Artemis launch.",
-        "The demanding mission has been a major focus of his preparation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7afcab71b306",
-      "title": "Astronomers just doubled the number of known transiting exocomet systems",
-      "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T03:20:01.000Z",
-      "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that,…",
-      "excerpt": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Astronomers significantly expanded the known catalog of transiting exocomet systems.",
-      "tldr": [
-        "Researchers doubled the number of known transiting exocomet systems.",
-        "The discovery highlights advancements in detecting distant, small celestial objects."
       ],
       "aiEnriched": true
     }

@@ -1,15 +1,15 @@
 {
   "fieldId": "space",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "c5cebd939d11",
-    "headline": "Artemis Preps and 2026 Space Milestones in Focus",
-    "overview": "NASA advances lunar exploration preparations with critical Artemis III tanking tests while the space community reflects on a monumental year. As 2026 wraps up, we celebrate unprecedented telescope discoveries, stunning orbital photography, and milestones from Artemis II to Mars.",
+    "signature": "4e09f54cb6ff",
+    "headline": "Artemis III Preps Lead Space Milestones as 2026 Rewinds",
+    "overview": "As NASA advances astronaut preparations with critical Artemis III tanking tests, the space community is looking back at a monumental year of exploration. From telescope breakthroughs and historic rocketry to striking orbital imagery of Earth, 2026 proved to be an unforgettable chapter for space science.",
     "keyPoints": [
-      "NASA executes critical tanking test countdown procedures to prepare astronauts for the upcoming Artemis III mission.",
-      "Year-end reviews highlight major 2026 achievements across NASA's space telescope fleet, including Hubble, Webb, and Roman.",
-      "Stunning orbital imagery captures a wintry Chicago and Houston, the home of human spaceflight, from the ISS.",
-      "Space.com's annual roundups celebrate top 2026 spaceflight photography, sci-fi games, and entertainment milestones."
+      "NASA is actively preparing astronauts for the Artemis III mission with critical tanking test countdown procedures.",
+      "Retrospectives celebrate 2026 as a landmark year for space telescopes, rocket launches, and stunning ISS orbital photography.",
+      "Engineering excellence was honored through the 2026 NESC awards and vital high-oxygen flammability testing.",
+      "Pop culture and gaming spotlighted major space themes, highlighted by the season two trailer for '3 Body Problem'."
     ],
     "sources": [
       {
@@ -21,9 +21,58 @@
         "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
       }
     ],
-    "generatedAt": "2026-12-31T00:46:05.469Z"
+    "generatedAt": "2026-12-31T08:47:05.979Z"
   },
   "items": [
+    {
+      "id": "835fb2c4e278",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-31T05:05:00.000Z",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…",
+      "excerpt": "APOD: 2026 December 31 – A…\n\nAstronomy Picture of the Day\n\nDiscover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nExplanation: Tonight there will be celebrations and fireworks shows in many parts of the world. A professional display may typically have tens to hundreds of fireworks per minute, or more . In contrast, today’s featured image presents a much slower display. How so? The fiery tracks in the sky shown here were caused by rocket launches on different days of the year, each one observed for about five minutes from a rooftop in Orlando , Florida , USA . There were 27 launches caught on camera during 2026 and registered in this image. To capture all of them, the photographer had to create a clever setup that protected the equipment from the weather and automatically checked the launch schedule. The foreground view shows Lake Eola , looking toward the Space Coast launch pads, a little over 80 km away. Many of these launches carried communications satellites into orbit, from where they will help friends and relatives all over the world call each other tonight to wish a happy New Year !\n\nTomorrow’s picture: the southern sky\n\nDate December 31, 2026 Credit & Copyright Steven Madow Authors & editors: Cecilia Chirenti, Robert Nemiroff, Jerry Bonnell, Keighley Rockcliffe A service of: ASD at NASA / GSFC , NASA Science Activa",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "It provides a retrospective look at the year's rocket launches through NASA's Astronomy Picture of the Day.",
+      "tldr": [
+        "NASA published the Astronomy Picture of the Day for December 31, 2026.",
+        "The feature focuses on a retrospective of a year of space launches."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9195fd108ec9",
+      "title": "Counting Down to 2027: One",
+      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one",
+      "source": "NASA Breaking",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "excerpt": "Counting Down to 2027:…\n\nRemote Sensing Technology\n\nMore Content Collections\n\nBlue Marble: Next Generation\n\n<img fetchpriority=\"high\" decoding=\"async\" width=\"1440\" height=\"1600\" src=\"https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"An elongated white cloud casts a shadow onto the green and brown land below.\" style=\"transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"eager\" srcset=\"https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&h=1600&fit=clip 1440w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=150&h=150&fit=clip 135w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=300&h=300&fit=clip 270w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=768&h=1600&fit=clip 768w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/cou",
+      "score": 0,
+      "fields": [
+        "space"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "It highlights a unique natural cloud formation resembling a number one over New Zealand.",
+      "tldr": [
+        "A long lenticular cloud formed over New Zealand's South Island.",
+        "The cloud formation naturally stretches into the shape of the number one."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "ee3fc58844e5",
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -261,54 +310,6 @@
       "tldr": [
         "Celebrates telescope milestones including Hubble's 200,000th orbit",
         "Highlights Roman's first photos and the failed Swift reboost mission"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d737b4a9684",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year",
-      "source": "NASA Breaking",
-      "publishedAt": "2026-12-30T05:05:00.000Z",
-      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the…",
-      "excerpt": "APOD: 2026 December 30 –…\n\nAstronomy Picture of the Day\n\nDiscover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\n\nGeminids Above the Road to a New Year\n\nExplanation: How does the Earth shower? Today’s composite picture captures the Geminids Meteor Shower streaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind by comets and asteroids . For the Geminids, the parent body is asteroid 3200 Phaethon . Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, the Carina Nebula and the Milky Way add a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particles from the Sun , cosmic rays from supernovas and black holes, and heaps of neutrinos from many sources . Look for more meteor showers in the New Year! The Quadrantids will peak around January 3rd with limited interference from moonlight.\n\nTomorrow’s picture: 2026 Launch Wrapped\n\nDate: December 30, 2026 Credit & Copyright: Likai Lin Authors & editors: Keighley Rockcliffe, Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti A service of: ASD at NASA / GSFC , NASA Science Activation & Michigan Tech. U.",
-      "score": 0,
-      "fields": [
-        "space"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Showcases the December 30, 2026 Astronomy Picture of the Day featuring Geminids.",
-      "tldr": [
-        "Features the Geminids meteor shower above the road for the new year",
-        "Published as NASA's Astronomy Picture of the Day for Dec. 30, 2026"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "09b185d1820e",
-      "title": "Counting Down to 2027: Two",
-      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two",
-      "source": "NASA Breaking",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "summary": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-      "excerpt": "Counting Down to 2027:…\n\nRemote Sensing Technology\n\nMore Content Collections\n\nBlue Marble: Next Generation\n\n<img fetchpriority=\"high\" decoding=\"async\" width=\"1440\" height=\"1600\" src=\"https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip\" class=\"attachment-2048x2048 size-2048x2048\" alt=\"Light green water colored by sediment swirls in the shape of a two amid darker green water. The lake is surrounded by brown land.\" style=\"transform-origin: 50% 50%; object-position: 50% 50%; object-fit: cover;\" block_context=\"nasa-block\" loading=\"eager\" srcset=\"https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip 1440w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=150&h=150&fit=clip 135w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=300&h=300&fit=clip 270w, https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=768&h=",
-      "score": 0,
-      "fields": [
-        "space"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares a satellite image resembling a number two as part of a year-end countdown.",
-      "tldr": [
-        "Features a sediment plume swirling in Lake Skadar on the Balkan Peninsula",
-        "Image naturally forms the shape of the number '2'"
       ],
       "aiEnriched": true
     }

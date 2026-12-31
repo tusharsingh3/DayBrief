@@ -1,6 +1,6 @@
 {
   "fieldId": "startups-tech",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
     "signature": "082036b8f17c",
     "headline": "FBI Probes Google AI Breach Amid Escalating 2026 Cyber Threats",
@@ -137,9 +137,10 @@
         "startups-tech"
       ],
       "priority": "high",
-      "priorityScore": 3,
+      "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
+        "3 sources",
         "ai"
       ],
       "whyItMatters": "New legislation expands CFTC bans to prohibit prediction market gambling on war and death.",
@@ -147,7 +148,19 @@
         "The White House announced the president signed a new prediction market ban.",
         "The legislation widens restrictions on specific CFTC-regulated contracts."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "BBC Business",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
     },
     {
       "id": "6fa5a4bed364",
