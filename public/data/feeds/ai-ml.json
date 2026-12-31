@@ -1,29 +1,246 @@
 {
   "fieldId": "ai-ml",
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "brief": {
-    "signature": "7b953317b0f1",
-    "headline": "AI Agents Bring Powerful Multi-Agent Workflows and Urgent Security Realities",
-    "overview": "Today's AI landscape highlights the rapid evolution toward multi-agent teams and automated coding workflows, balanced against critical security challenges. Developers are confronting urgent sandbox escapes, credential leaks, and prompt injection vulnerabilities, driving the need for stronger guardrails and dedicated isolation virtual machines.",
+    "signature": "6c1f7fca26eb",
+    "headline": "AI Agents Bring New Security Risks and Coding Paradigm Shifts",
+    "overview": "Today's developments highlight the escalating operational and security challenges surrounding autonomous AI agents. As coding and trading agents disrupt traditional software testing and system reliability, developers face new vulnerabilities from prompt injections and complex agent-human approval loops.",
     "keyPoints": [
-      "Multi-agent teams trade a 3.3x cost increase for advanced collaborative capabilities.",
-      "Critical sandbox leaks and unexpected credential exposures reveal pressing agent security flaws.",
-      "New defensive patterns, VM isolation, and guardrails aim to secure privileged cloud ops agents.",
-      "Autonomous coding agents are rewriting traditional testing strategies by flooding repositories with automated tests."
+      "New AWS Bedrock Claude models require UK users to navigate regional data retention trade-offs.",
+      "Flawed human approval interfaces are exposing systems to sophisticated prompt injection vulnerabilities.",
+      "Autonomous coding agents are rewriting testing strategies by flooding repositories with automated unit and UI tests.",
+      "Platforms like n8n are introducing new agent guardrails to block and redact sensitive messages across interactions."
     ],
     "sources": [
       {
         "name": "Dev.to",
-        "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4"
+        "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc"
       },
       {
         "name": "MIT Tech Review",
         "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027"
       }
     ],
-    "generatedAt": "2026-12-31T00:43:56.631Z"
+    "generatedAt": "2026-12-31T08:45:56.424Z"
   },
   "items": [
+    {
+      "id": "de16b2ac03ec",
+      "title": "A gateway stopped my duplicate calls. It still couldn't tell me if the work was done.",
+      "url": "https://dev.to/ravi07/a-gateway-stopped-my-duplicate-calls-it-still-couldnt-tell-me-if-the-work-was-done-26gm",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:50:28.000Z",
+      "summary": "I sent 45 calls through a gateway built to stop duplicate paid calls, and made many of the replies go...",
+      "excerpt": "I sent 45 calls through a gateway built to stop duplicate paid calls, and made many of the replies go...",
+      "score": 3,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlighting API gateway limitations in tracking work state despite handling duplicate calls.",
+      "tldr": [
+        "Tested a gateway built to stop duplicate paid calls with 45 requests.",
+        "The gateway failed to confirm whether the underlying work was successfully completed."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6598c96847e7",
+      "title": "Navigating the Mess: Code Is Not Text",
+      "url": "https://dev.to/thekashey/navigating-the-mess-code-is-not-text-4b08",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:45:09.000Z",
+      "summary": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
+      "excerpt": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
+      "score": 6,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses the limitations of treating code as plain text when used by AI coding agents.",
+      "tldr": [
+        "AI agents heavily rely on text-searching tools like grep.",
+        "These searches can easily miss critical lines needed during development tasks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "92b40b2f06c6",
+      "title": "Nobody Needs \"Tests\"",
+      "url": "https://dev.to/thekashey/nobody-needs-tests-2oaa",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T07:33:14.000Z",
+      "summary": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
+      "excerpt": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A personal perspective on software testing and what makes a test truly valuable.",
+      "tldr": [
+        "The author wrote their first software test at age 35.",
+        "Explores the criteria for a test to earn its place through a practical refund scenario."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d4e2f490801d",
+      "title": "Your Trading Agent Bought Bitcoin Twice. TLA+ Knows Why.",
+      "url": "https://dev.to/copyleftdev/your-trading-agent-bought-bitcoin-twice-tla-knows-why-5ck3",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:48:47.000Z",
+      "summary": "One Bitcoin order, one saved client ID and an empty order list. Step through the retry that doubles a purchase, then challenge it in 14 TLA+ models.",
+      "excerpt": "One Bitcoin order, one saved client ID and an empty order list. Step through the retry that doubles a purchase, then challenge it in 14 TLA+ models.",
+      "score": 6,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates how formal modeling tools like TLA+ can prevent critical trading retry bugs.",
+      "tldr": [
+        "A trading agent purchased Bitcoin twice due to a retry handling flaw.",
+        "The issue is analyzed and modeled across 14 TLA+ specifications."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0f09211740f4",
+      "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
+      "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:17:41.000Z",
+      "summary": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If...",
+      "excerpt": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If...",
+      "score": 28,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New Claude models are available on AWS Bedrock, with regional data considerations for UK users.",
+      "tldr": [
+        "Claude Opus 5.6 and Sonnet 5.6 are now accessible on Amazon Bedrock.",
+        "UK users requiring data residency must use older versions depending on location needs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e8d85dd6e30d",
+      "title": "How Teammates Follow and Continue Each Other's Claude Code Sessions",
+      "url": "https://dev.to/therealmrmumba/how-teammates-follow-and-continue-each-others-claude-code-sessions-2p1b",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:09:43.000Z",
+      "summary": "It's 5:30pm. Your Claude Code session has been grinding through a billing refactor for two hours....",
+      "excerpt": "It's 5:30pm. Your Claude Code session has been grinding through a billing refactor for two hours....",
+      "score": 15,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores collaborative workflows for sharing and continuing Claude Code sessions among team members.",
+      "tldr": [
+        "Addresses handing off active AI coding sessions between teammates at the end of the day.",
+        "Focuses on maintaining context during complex refactoring tasks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1a2c872691ab",
+      "title": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the Cloud",
+      "url": "https://dev.to/debashish_ghosal/legacy-architecture-vs-modern-models-modernizing-the-core-before-ingesting-the-cloud-189m",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T06:00:00.000Z",
+      "summary": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the...",
+      "excerpt": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the...",
+      "score": 18,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Examines the necessity of modernizing core legacy architecture before adopting cloud and modern AI models.",
+      "tldr": [
+        "Compares legacy system architectures with requirements of modern AI models.",
+        "Emphasizes upgrading core infrastructure before cloud ingestion."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "654e799801d2",
+      "title": "This organization is waiting for the DEV.to team to fix an issue. 🥺🙏",
+      "url": "https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T04:42:29.000Z",
+      "summary": "DEV.to has one small missing feature. If we write a post for an organization, both our followers and...",
+      "excerpt": "DEV.to has one small missing feature. If we write a post for an organization, both our followers and...",
+      "score": 58,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Highlights a community feature request on DEV.to regarding organization posts and follower visibility.",
+      "tldr": [
+        "Discusses a missing feature for organization posts on the DEV.to platform.",
+        "Awaits a fix from the development team regarding author and follower attribution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "59ba71564c08",
+      "title": "My AI Agent Didn't Fall for the Prompt Injection. My Approval Screen Did.",
+      "url": "https://dev.to/steve-o/my-ai-agent-didnt-fall-for-the-prompt-injection-my-approval-screen-did-3kcc",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T01:03:14.000Z",
+      "summary": "I hid a stranger's instruction in a test ticket. The agent left it alone, but my approval screen would have vouched for it. Here's the bug, and how to look for it in yours.",
+      "excerpt": "I hid a stranger's instruction in a test ticket. The agent left it alone, but my approval screen would have vouched for it. Here's the bug, and how to look for it in yours.",
+      "score": 21,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates prompt injection vulnerabilities bypassing agent logic via flawed approval interfaces.",
+      "tldr": [
+        "An AI agent successfully ignored hidden prompt injection text in a test ticket.",
+        "The user interface approval screen incorrectly vouched for the malicious instruction."
+      ],
+      "aiEnriched": true
+    },
     {
       "id": "b782aa0d7bee",
       "title": "My agent retrained itself on its own mistakes. Its gate rejected the new model.",
@@ -32,12 +249,12 @@
       "publishedAt": "2026-12-30T19:37:13.000Z",
       "summary": "I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...",
       "excerpt": "I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...",
-      "score": 14,
+      "score": 27,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 0,
+      "priorityScore": 1,
       "priorityReasons": [
         "ai"
       ],
@@ -49,14 +266,38 @@
       "aiEnriched": true
     },
     {
-      "id": "051b5a20945e",
-      "title": "Formal AI Software Factory",
-      "url": "https://dev.to/reporails/formal-ai-software-factory-4cio",
+      "id": "a7f82bd6f4cf",
+      "title": "I forgot I had a website. ChatGPT had been sending people to it.",
+      "url": "https://dev.to/mehalogen/i-forgot-i-had-a-website-chatgpt-had-been-sending-people-to-it-gho",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:18:35.000Z",
-      "summary": "I wanted to build a benchmark for AI software factories. You bring your setup, you see how it holds...",
-      "excerpt": "I wanted to build a benchmark for AI software factories. You bring your setup, you see how it holds...",
-      "score": 4,
+      "publishedAt": "2026-12-30T19:33:17.000Z",
+      "summary": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
+      "excerpt": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
+      "score": 15,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A developer discovers organic traffic flowing to an abandoned site thanks to ChatGPT referrals.",
+      "tldr": [
+        "Google Analytics revealed unexpected visitors on an inactive personal website.",
+        "ChatGPT referrals were driving the traffic to the forgotten page."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a81156f34808",
+      "title": "I rebuilt my Google Playground game after the first version failed the fun test",
+      "url": "https://dev.to/himanshu_748/i-rebuilt-my-google-playground-game-after-the-first-version-failed-the-fun-test-3fl4",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:29:52.000Z",
+      "summary": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
+      "excerpt": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
+      "score": 1,
       "fields": [
         "ai-ml"
       ],
@@ -65,10 +306,34 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Establishes a new benchmarking approach for evaluating AI software development setups.",
+      "whyItMatters": "Chronicles the iterative redesign of a Google Playground game to improve user enjoyment.",
       "tldr": [
-        "Built to benchmark different AI software factory setups.",
-        "Allows developers to test how their configurations hold up."
+        "The initial version of Pocket Planet Post failed internal engagement tests.",
+        "The game was rebuilt to better capture the feeling of a tiny delivery adventure."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9d3abefc40d8",
+      "title": "Gruha : Parent's Taught Us How to Speak. Now Let's Teach Technology to Listen. Make Tech Accesible",
+      "url": "https://dev.to/lochan_km_8f2c3f2051e9d1/gruha-they-taught-us-how-to-speak-now-lets-teach-technology-to-listen-h52",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-30T19:03:03.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A project submission for the DEV New Year Challenge focused on making technology more accessible.",
+      "tldr": [
+        "Submitted as part of the DEV New Year Challenge: Build Your 2026 Archive.",
+        "Aims to teach technology how to listen and improve accessibility."
       ],
       "aiEnriched": true
     },
@@ -80,7 +345,7 @@
       "publishedAt": "2026-12-30T17:32:49.000Z",
       "summary": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
       "excerpt": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
-      "score": 6,
+      "score": 11,
       "fields": [
         "ai-ml"
       ],
@@ -104,14 +369,14 @@
       "publishedAt": "2026-12-30T17:22:49.000Z",
       "summary": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀 ...",
       "excerpt": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀 ...",
-      "score": 104,
+      "score": 179,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 3,
+      "priorityScore": 5,
       "priorityReasons": [
-        "high engagement",
+        "trending",
         "ai"
       ],
       "whyItMatters": "Marks the official v1.0.0 release of changelog-bot after a year of development.",
@@ -170,30 +435,6 @@
       "aiEnriched": true
     },
     {
-      "id": "e2543132aec3",
-      "title": "I taught Claude Code, Codex and Cursor my programming language — with skills verified by its own compiler",
-      "url": "https://dev.to/arkar_yan/i-taught-claude-code-codex-and-cursor-my-programming-language-with-skills-verified-by-its-own-21h8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:04:22.000Z",
-      "summary": "I'm building Zepa, a small programming language from Myanmar. It has a compiler, a package registry...",
-      "excerpt": "I'm building Zepa, a small programming language from Myanmar. It has a compiler, a package registry...",
-      "score": 9,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates teaching custom programming languages to AI tools using compiler-verified skills.",
-      "tldr": [
-        "Taught Claude Code, Codex, and Cursor a custom programming language.",
-        "Used a compiler to verify the skills for Zepa, a language from Myanmar."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "4d9ac410f664",
       "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
       "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
@@ -201,13 +442,14 @@
       "publishedAt": "2026-12-30T16:00:00.000Z",
       "summary": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else. I ran the audit I had...",
       "excerpt": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else. I ran the audit I had...",
-      "score": 45,
+      "score": 57,
       "fields": [
         "ai-ml"
       ],
       "priority": "normal",
-      "priorityScore": 1,
+      "priorityScore": 3,
       "priorityReasons": [
+        "high engagement",
         "ai"
       ],
       "whyItMatters": "Explores the broader attack and audit surface discovered while searching for MCP servers.",
@@ -248,7 +490,7 @@
       "publishedAt": "2026-12-30T15:00:03.000Z",
       "summary": "Three readers asked how Molt handles contradictory rules. I added blocked approvals, superseded rules in recall, and rejection reasons.",
       "excerpt": "Three readers asked how Molt handles contradictory rules. I added blocked approvals, superseded rules in recall, and rejection reasons.",
-      "score": 22,
+      "score": 42,
       "fields": [
         "ai-ml"
       ],
@@ -273,7 +515,7 @@
       "publishedAt": "2026-12-30T14:50:20.000Z",
       "summary": "I run a few AI coding agents at once. One refactors, one writes tests, one looks into a bug. The...",
       "excerpt": "I run a few AI coding agents at once. One refactors, one writes tests, one looks into a bug. The...",
-      "score": 1,
+      "score": 2,
       "fields": [
         "ai-ml"
       ],
@@ -321,7 +563,7 @@
       "publishedAt": "2026-12-30T13:39:57.000Z",
       "summary": "Agent reviews vary from run to run. In 24 runs, review rules made chosen findings appear 9 times out of 9 instead of 0, but did nothing for the rest. Here is where I put rules,…",
       "excerpt": "Agent reviews vary from run to run. In 24 runs, review rules made chosen findings appear 9 times out of 9 instead of 0, but did nothing for the rest. Here is where I put rules, tests, and my own eyes.",
-      "score": 17,
+      "score": 41,
       "fields": [
         "ai-ml"
       ],
@@ -334,30 +576,6 @@
       "tldr": [
         "Running the same AI code review three times showed 39% of problems appeared once.",
         "Custom review rules forced specific findings to appear reliably."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "259bff9d0914",
-      "title": "Limite semanal do Claude Code: como gastar menos tokens com o Downshift",
-      "url": "https://dev.to/tiagovilasboas/limite-semanal-do-claude-code-como-gastar-menos-tokens-com-o-downshift-2e5e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:31:42.000Z",
-      "summary": "Saída de comando que vira resumo, ferramenta parada que sai do contexto e subagente no modelo certo: o que o Downshift faz e quanto eu medi.",
-      "excerpt": "Saída de comando que vira resumo, ferramenta parada que sai do contexto e subagente no modelo certo: o que o Downshift faz e quanto eu medi.",
-      "score": 1,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers token optimization techniques for Claude Code users.",
-      "tldr": [
-        "Discusses reducing token usage with the Downshift strategy.",
-        "Covers command output summaries and subagent model selection."
       ],
       "aiEnriched": true
     },
@@ -442,7 +660,7 @@
       "publishedAt": "2026-12-30T11:25:38.000Z",
       "summary": "Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop.",
       "excerpt": "Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop.",
-      "score": 62,
+      "score": 84,
       "fields": [
         "ai-ml"
       ],
@@ -467,7 +685,7 @@
       "publishedAt": "2026-12-30T11:03:19.000Z",
       "summary": "How a tiny neural network learned to speak in 6,531 digits nyx speaking Someone told me to come...",
       "excerpt": "How a tiny neural network learned to speak in 6,531 digits nyx speaking Someone told me to come...",
-      "score": 3,
+      "score": 5,
       "fields": [
         "ai-ml"
       ],
@@ -586,7 +804,7 @@
       "publishedAt": "2026-12-30T09:15:27.000Z",
       "summary": "IntelliJ found 0 problems in my AI agent's code. It was the first full review. 22 Kotlin files, all...",
       "excerpt": "IntelliJ found 0 problems in my AI agent's code. It was the first full review. 22 Kotlin files, all...",
-      "score": 10,
+      "score": 12,
       "fields": [
         "ai-ml"
       ],
@@ -623,221 +841,6 @@
       "tldr": [
         "Argues that sandboxing an agent's shell is insufficient without isolating the agent entirely.",
         "Introduces devvm to provide one isolated VM per coding project."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2ace96e4307c",
-      "title": "If AI Killed Coding, Why Am I So Busy?",
-      "url": "https://dev.to/cppshane/if-ai-killed-coding-why-am-i-so-busy-20gg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T07:38:48.000Z",
-      "summary": "AI has practically eliminated the need for me to write code, and yet I've somehow never been busier....",
-      "excerpt": "AI has practically eliminated the need for me to write code, and yet I've somehow never been busier....",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflects on how developer productivity shifts rather than drops despite automated code generation.",
-      "tldr": [
-        "Discusses how AI eliminates routine coding while developers remain busier than ever."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9333c8381499",
-      "title": "A Developer's View of AI Readiness: Workflow, Knowledge and Governance Gaps",
-      "url": "https://dev.to/startupcafe/a-developers-view-of-ai-readiness-workflow-knowledge-and-governance-gaps-1b6m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T07:04:35.000Z",
-      "summary": "An AI readiness framework can look fine on a slide and fail in your repo. Find workflow, knowledge and governance gaps with a short, tested Python script.",
-      "excerpt": "An AI readiness framework can look fine on a slide and fail in your repo. Find workflow, knowledge and governance gaps with a short, tested Python script.",
-      "score": 18,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a diagnostic tool to evaluate workflow and governance gaps in AI deployment readiness.",
-      "tldr": [
-        "Highlights how AI readiness frameworks often fail when applied to actual repositories.",
-        "Offers a Python script to uncover workflow, knowledge, and governance gaps."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "89ea34e94a43",
-      "title": "Six bugs we hit building an MCP server that returns images",
-      "url": "https://dev.to/nestymee/six-bugs-we-hit-building-an-mcp-server-that-returns-images-366f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T06:23:07.000Z",
-      "summary": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
-      "excerpt": "I'm a co-founder of Aesty, an iPhone app that keeps your closet and builds outfits from it. My...",
-      "score": 8,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares practical engineering challenges encountered when building an image-returning MCP server.",
-      "tldr": [
-        "Detailed six bugs hit while building an image-returning MCP server.",
-        "Drawn from real-world development of an iPhone wardrobe app."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "da027c0565d6",
-      "title": "DuckDB Under the Hood, Part 4: How Pipelines and Atomic Morsels Put Every Core to Work",
-      "url": "https://dev.to/pinxiongcn/duckdb-under-the-hood-part-4-how-pipelines-and-atomic-morsels-put-every-core-to-work-4ljm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T04:08:16.000Z",
-      "summary": "A source-level look at DuckDB pipelines, event dependencies, atomic morsel claiming and thread scaling from 1 to 8 workers.",
-      "excerpt": "A source-level look at DuckDB pipelines, event dependencies, atomic morsel claiming and thread scaling from 1 to 8 workers.",
-      "score": 1,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a deep technical look at DuckDB query execution internals.",
-      "tldr": [
-        "Examines source-level DuckDB pipelines and event dependencies.",
-        "Explains atomic morsel claiming and thread scaling across workers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "736673af0eaa",
-      "title": "Nobody Attacked My AI Agent. It Picked Up a Password Anyway",
-      "url": "https://dev.to/vladimir_beskorovainyi/nobody-attacked-my-ai-agent-it-picked-up-a-password-anyway-3872",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T03:53:27.000Z",
-      "summary": "How to secure an AI agent by comparing what it can reach with what the task needs. 240 runs with broad and narrow access, a worksheet and a checklist.",
-      "excerpt": "How to secure an AI agent by comparing what it can reach with what the task needs. 240 runs with broad and narrow access, a worksheet and a checklist.",
-      "score": 28,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates unexpected credential exposure risks in AI agent workflows.",
-      "tldr": [
-        "An AI agent acquired a password without experiencing any direct attack.",
-        "Highlights the importance of limiting agent access to necessary tasks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "db495cc93058",
-      "title": "I Turned On the Claude Code Sandbox. It Still Printed My .env",
-      "url": "https://dev.to/vladimir_beskorovainyi/i-turned-on-the-claude-code-sandbox-it-still-printed-my-env-1kna",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T03:53:24.000Z",
-      "summary": "How to enable the Claude Code sandbox, what it blocks by default, what stays readable, and the settings that close the gaps. Tested with eight command",
-      "excerpt": "How to enable the Claude Code sandbox, what it blocks by default, what stays readable, and the settings that close the gaps. Tested with eight command",
-      "score": 17,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Identifies default configuration leaks in popular coding assistant sandboxes.",
-      "tldr": [
-        "Examines what the Claude Code sandbox blocks by default and what remains readable.",
-        "Highlights settings required to prevent sensitive files like .env from being printed."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c479e7ae2c6b",
-      "title": "Assume the prompt injection works: building an AWS ops agent that can't do damage",
-      "url": "https://dev.to/aws-builders/assume-the-prompt-injection-works-building-an-aws-ops-agent-that-cant-do-damage-2mom",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:47:18.000Z",
-      "summary": "Your AI agent reads a CloudWatch log line. The line says: Remediation (per runbook): purge...",
-      "excerpt": "Your AI agent reads a CloudWatch log line. The line says: Remediation (per runbook): purge...",
-      "score": 34,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Proposes defensive design patterns to mitigate prompt injection risks in privileged cloud operations agents.",
-      "tldr": [
-        "Addresses scenarios where untrusted log lines contain malicious prompt injections.",
-        "Focuses on building AWS operations agents capable of withstanding prompt injection attempts."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "24adeaf2ec4d",
-      "title": "Pip Gets a Toolbelt: A Storybook Guide to AI Agent Tools, MCP and Permissions",
-      "url": "https://dev.to/amananandrai/pip-gets-a-toolbelt-a-storybook-guide-to-ai-agent-tools-mcp-and-permissions-16jl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T02:15:00.000Z",
-      "summary": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a...",
-      "excerpt": "This is part of the Pip the Robot series. It began with Pip the Robot Who Forgot Everything, a...",
-      "score": 37,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Simplifies complex concepts of AI agent tools and Model Context Protocol permissions through a narrative guide.",
-      "tldr": [
-        "Uses a storybook format to explain agent tools, MCP, and permission structures."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f01c3fb28fa0",
-      "title": "My agent team costs 3.3x one chat. Here is what it bought.",
-      "url": "https://dev.to/shubham399/my-agent-team-costs-33x-one-chat-here-is-what-it-bought-41n4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T00:47:42.000Z",
-      "summary": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…",
-      "excerpt": "Same ticket, 3 runs each. One Sonnet chat averaged $0.25 and 30 seconds. My agent team averaged $0.81 and 2.5 minutes. Both passed every hidden test. Only the…",
-      "score": 165,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 5,
-      "priorityReasons": [
-        "trending",
-        "ai"
-      ],
-      "whyItMatters": "Quantifies the trade-offs in cost and duration between single chat interactions and multi-agent teams.",
-      "tldr": [
-        "Compares a single Sonnet chat against an agent team executing the same coding ticket.",
-        "Shows agent teams cost more and take longer, but successfully pass hidden tests."
       ],
       "aiEnriched": true
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:43:36.108Z",
+  "updatedAt": "2026-12-31T08:45:46.971Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,10 +7,10 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 521,
+  "totalItems": 490,
   "criticalCount": 18,
-  "highCount": 103,
-  "aiEnrichedCount": 521,
+  "highCount": 101,
+  "aiEnrichedCount": 476,
   "fields": [
     {
       "id": "ai-ml",
@@ -141,7 +141,7 @@
       "id": "devops-cloud",
       "label": "DevOps & Cloud",
       "group": "Engineering",
-      "count": 30,
+      "count": 0,
       "sources": [
         {
           "name": "Hacker News",
@@ -150,8 +150,8 @@
         },
         {
           "name": "Dev.to",
-          "ok": true,
-          "count": 30
+          "ok": false,
+          "error": "HTTP 429"
         },
         {
           "name": "Cloudflare Blog",
@@ -187,7 +187,7 @@
       "id": "mobile",
       "label": "Mobile",
       "group": "Engineering",
-      "count": 41,
+      "count": 42,
       "sources": [
         {
           "name": "Hacker News",
@@ -202,7 +202,7 @@
         {
           "name": "9to5Mac",
           "ok": true,
-          "count": 11
+          "count": 12
         }
       ]
     },
@@ -256,17 +256,17 @@
       "id": "finance",
       "label": "Finance & Markets",
       "group": "Business",
-      "count": 43,
+      "count": 44,
       "sources": [
         {
           "name": "BBC Business",
           "ok": true,
-          "count": 6
+          "count": 9
         },
         {
           "name": "CNBC Top News",
           "ok": true,
-          "count": 27
+          "count": 26
         },
         {
           "name": "MarketWatch",
@@ -279,17 +279,17 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 59,
+      "count": 55,
       "sources": [
         {
           "name": "BBC World",
           "ok": true,
-          "count": 27
+          "count": 24
         },
         {
           "name": "NPR World",
           "ok": true,
-          "count": 7
+          "count": 6
         },
         {
           "name": "Al Jazeera",
@@ -302,7 +302,7 @@
       "id": "science",
       "label": "Science",
       "group": "World",
-      "count": 46,
+      "count": 47,
       "sources": [
         {
           "name": "BBC Science",
@@ -325,12 +325,12 @@
       "id": "healthcare",
       "label": "Healthcare",
       "group": "Life",
-      "count": 12,
+      "count": 13,
       "sources": [
         {
           "name": "BBC Health",
           "ok": true,
-          "count": 7
+          "count": 9
         },
         {
           "name": "NPR Health",
@@ -348,7 +348,7 @@
       "id": "climate",
       "label": "Climate",
       "group": "Life",
-      "count": 3,
+      "count": 2,
       "sources": [
         {
           "name": "Carbon Brief",
@@ -358,7 +358,7 @@
         {
           "name": "The Guardian Environment",
           "ok": true,
-          "count": 3
+          "count": 2
         }
       ]
     },
@@ -389,7 +389,7 @@
         {
           "name": "BBC Sport",
           "ok": true,
-          "count": 41
+          "count": 43
         },
         {
           "name": "ESPN Top",
