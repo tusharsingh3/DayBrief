@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "windowHours": 24,
   "defaultFields": [
     "ai-ml",
@@ -7,36 +7,43 @@
     "startups-tech",
     "science"
   ],
-  "totalItems": 490,
-  "criticalCount": 18,
-  "highCount": 101,
-  "aiEnrichedCount": 476,
+  "totalItems": 701,
+  "criticalCount": 24,
+  "highCount": 96,
+  "aiEnrichedCount": 288,
   "fields": [
     {
       "id": "ai-ml",
       "label": "AI & ML",
       "group": "Engineering",
-      "count": 34,
+      "count": 60,
+      "feedUrl": "/data/feeds/ai-ml.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 90,
+          "count": 45
         },
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 30
+          "fetchedCount": 30,
+          "count": 14
         },
         {
           "name": "TechCrunch AI",
           "ok": true,
-          "count": 1
+          "fetchedCount": 4,
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "count": 0
         },
         {
           "name": "MIT Tech Review",
           "ok": true,
-          "count": 3
+          "fetchedCount": 4,
+          "url": "https://www.technologyreview.com/feed/",
+          "count": 1
         }
       ]
     },
@@ -44,26 +51,33 @@
       "id": "web-frontend",
       "label": "Web & Frontend",
       "group": "Engineering",
-      "count": 30,
+      "count": 60,
+      "feedUrl": "/data/feeds/web-frontend.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 61,
+          "count": 46
         },
         {
           "name": "Dev.to",
           "ok": true,
-          "count": 30
+          "fetchedCount": 30,
+          "count": 14
         },
         {
           "name": "Smashing Magazine",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://www.smashingmagazine.com/feed/",
           "count": 0
         },
         {
           "name": "CSS-Tricks",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://css-tricks.com/feed/",
           "count": 0
         }
       ]
@@ -72,22 +86,26 @@
       "id": "backend-apis",
       "label": "Backend & APIs",
       "group": "Engineering",
-      "count": 48,
+      "count": 60,
+      "feedUrl": "/data/feeds/backend-apis.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 53,
+          "count": 44
         },
         {
           "name": "Dev.to",
-          "ok": true,
-          "count": 30
+          "ok": false,
+          "error": "HTTP 429"
         },
         {
           "name": "Lobsters",
           "ok": true,
-          "count": 18
+          "fetchedCount": 25,
+          "url": "https://lobste.rs/rss",
+          "count": 16
         }
       ]
     },
@@ -95,22 +113,26 @@
       "id": "databases",
       "label": "Databases & SQL",
       "group": "Engineering",
-      "count": 31,
+      "count": 37,
+      "feedUrl": "/data/feeds/databases.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 33,
+          "count": 32
         },
         {
           "name": "Dev.to",
-          "ok": true,
-          "count": 29
+          "ok": false,
+          "error": "HTTP 429"
         },
         {
           "name": "Planet PostgreSQL",
           "ok": true,
-          "count": 2
+          "fetchedCount": 5,
+          "url": "https://planet.postgresql.org/rss20.xml",
+          "count": 5
         }
       ]
     },
@@ -118,21 +140,25 @@
       "id": "dotnet",
       "label": ".NET & C#",
       "group": "Engineering",
-      "count": 30,
+      "count": 23,
+      "feedUrl": "/data/feeds/dotnet.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 23,
+          "count": 23
         },
         {
           "name": "Dev.to",
-          "ok": true,
-          "count": 30
+          "ok": false,
+          "error": "HTTP 429"
         },
         {
           "name": ".NET Blog",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://devblogs.microsoft.com/dotnet/feed/",
           "count": 0
         }
       ]
@@ -141,12 +167,14 @@
       "id": "devops-cloud",
       "label": "DevOps & Cloud",
       "group": "Engineering",
-      "count": 0,
+      "count": 36,
+      "feedUrl": "/data/feeds/devops-cloud.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 37,
+          "count": 36
         },
         {
           "name": "Dev.to",
@@ -156,6 +184,8 @@
         {
           "name": "Cloudflare Blog",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://blog.cloudflare.com/rss/",
           "count": 0
         }
       ]
@@ -164,22 +194,28 @@
       "id": "security",
       "label": "Security",
       "group": "Engineering",
-      "count": 14,
+      "count": 60,
+      "feedUrl": "/data/feeds/security.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 75,
+          "count": 48
         },
         {
           "name": "BleepingComputer",
           "ok": true,
-          "count": 8
+          "fetchedCount": 14,
+          "url": "https://www.bleepingcomputer.com/feed/",
+          "count": 4
         },
         {
           "name": "The Hacker News",
           "ok": true,
-          "count": 6
+          "fetchedCount": 14,
+          "url": "https://feeds.feedburner.com/TheHackersNews",
+          "count": 8
         }
       ]
     },
@@ -187,21 +223,25 @@
       "id": "mobile",
       "label": "Mobile",
       "group": "Engineering",
-      "count": 42,
+      "count": 60,
+      "feedUrl": "/data/feeds/mobile.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 64,
+          "count": 48
         },
         {
           "name": "Dev.to",
-          "ok": true,
-          "count": 30
+          "ok": false,
+          "error": "HTTP 429"
         },
         {
           "name": "9to5Mac",
           "ok": true,
+          "fetchedCount": 26,
+          "url": "https://9to5mac.com/feed/",
           "count": 12
         }
       ]
@@ -210,21 +250,25 @@
       "id": "design-product",
       "label": "Design & Product",
       "group": "Product",
-      "count": 30,
+      "count": 9,
+      "feedUrl": "/data/feeds/design-product.xml",
       "sources": [
         {
           "name": "Hacker News",
           "ok": true,
-          "count": 0
+          "fetchedCount": 9,
+          "count": 9
         },
         {
           "name": "Dev.to",
-          "ok": true,
-          "count": 30
+          "ok": false,
+          "error": "HTTP 429"
         },
         {
           "name": "Sidebar",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://sidebar.io/feed.xml",
           "count": 0
         }
       ]
@@ -233,22 +277,29 @@
       "id": "startups-tech",
       "label": "Startups & Tech",
       "group": "Business",
-      "count": 18,
+      "count": 30,
+      "feedUrl": "/data/feeds/startups-tech.xml",
       "sources": [
         {
           "name": "TechCrunch",
           "ok": true,
-          "count": 6
+          "fetchedCount": 12,
+          "url": "https://techcrunch.com/feed/",
+          "count": 12
         },
         {
           "name": "The Verge",
           "ok": true,
-          "count": 8
+          "fetchedCount": 10,
+          "url": "https://www.theverge.com/rss/index.xml",
+          "count": 10
         },
         {
           "name": "Ars Technica",
           "ok": true,
-          "count": 4
+          "fetchedCount": 8,
+          "url": "https://feeds.arstechnica.com/arstechnica/index",
+          "count": 8
         }
       ]
     },
@@ -256,21 +307,28 @@
       "id": "finance",
       "label": "Finance & Markets",
       "group": "Business",
-      "count": 44,
+      "count": 53,
+      "feedUrl": "/data/feeds/finance.xml",
       "sources": [
         {
           "name": "BBC Business",
           "ok": true,
-          "count": 9
+          "fetchedCount": 14,
+          "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+          "count": 13
         },
         {
           "name": "CNBC Top News",
           "ok": true,
-          "count": 26
+          "fetchedCount": 30,
+          "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114",
+          "count": 30
         },
         {
           "name": "MarketWatch",
           "ok": true,
+          "fetchedCount": 10,
+          "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
           "count": 10
         }
       ]
@@ -279,21 +337,28 @@
       "id": "world",
       "label": "World",
       "group": "World",
-      "count": 55,
+      "count": 60,
+      "feedUrl": "/data/feeds/world.xml",
       "sources": [
         {
           "name": "BBC World",
           "ok": true,
-          "count": 24
+          "fetchedCount": 33,
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "count": 27
         },
         {
           "name": "NPR World",
           "ok": true,
-          "count": 6
+          "fetchedCount": 10,
+          "url": "https://feeds.npr.org/1004/rss.xml",
+          "count": 8
         },
         {
           "name": "Al Jazeera",
           "ok": true,
+          "fetchedCount": 25,
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
           "count": 25
         }
       ]
@@ -302,21 +367,28 @@
       "id": "science",
       "label": "Science",
       "group": "World",
-      "count": 47,
+      "count": 60,
+      "feedUrl": "/data/feeds/science.xml",
       "sources": [
         {
           "name": "BBC Science",
           "ok": true,
-          "count": 11
+          "fetchedCount": 20,
+          "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+          "count": 17
         },
         {
           "name": "ScienceDaily",
           "ok": true,
-          "count": 7
+          "fetchedCount": 13,
+          "url": "https://www.sciencedaily.com/rss/all.xml",
+          "count": 13
         },
         {
           "name": "Phys.org",
           "ok": true,
+          "fetchedCount": 30,
+          "url": "https://phys.org/rss-feed/",
           "count": 30
         }
       ]
@@ -325,22 +397,29 @@
       "id": "healthcare",
       "label": "Healthcare",
       "group": "Life",
-      "count": 13,
+      "count": 23,
+      "feedUrl": "/data/feeds/healthcare.xml",
       "sources": [
         {
           "name": "BBC Health",
           "ok": true,
-          "count": 9
+          "fetchedCount": 12,
+          "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+          "count": 10
         },
         {
           "name": "NPR Health",
           "ok": true,
-          "count": 2
+          "fetchedCount": 5,
+          "url": "https://feeds.npr.org/1128/rss.xml",
+          "count": 5
         },
         {
           "name": "STAT News",
           "ok": true,
-          "count": 4
+          "fetchedCount": 8,
+          "url": "https://www.statnews.com/feed/",
+          "count": 8
         }
       ]
     },
@@ -348,17 +427,22 @@
       "id": "climate",
       "label": "Climate",
       "group": "Life",
-      "count": 2,
+      "count": 10,
+      "feedUrl": "/data/feeds/climate.xml",
       "sources": [
         {
           "name": "Carbon Brief",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://www.carbonbrief.org/feed/",
           "count": 0
         },
         {
           "name": "The Guardian Environment",
           "ok": true,
-          "count": 2
+          "fetchedCount": 10,
+          "url": "https://www.theguardian.com/uk/environment/rss",
+          "count": 10
         }
       ]
     },
@@ -367,16 +451,20 @@
       "label": "Space",
       "group": "World",
       "count": 12,
+      "feedUrl": "/data/feeds/space.xml",
       "sources": [
         {
           "name": "Space.com",
           "ok": true,
-          "count": 6
+          "fetchedCount": 12,
+          "url": "https://www.space.com/feeds/all",
+          "count": 12
         },
         {
           "name": "NASA Breaking",
-          "ok": true,
-          "count": 6
+          "ok": false,
+          "error": "HTTP 429",
+          "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
         }
       ]
     },
@@ -384,16 +472,21 @@
       "id": "sports",
       "label": "Sports",
       "group": "Life",
-      "count": 40,
+      "count": 48,
+      "feedUrl": "/data/feeds/sports.xml",
       "sources": [
         {
           "name": "BBC Sport",
           "ok": true,
-          "count": 43
+          "fetchedCount": 50,
+          "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+          "count": 48
         },
         {
           "name": "ESPN Top",
           "ok": true,
+          "fetchedCount": 0,
+          "url": "https://www.espn.com/espn/rss/news",
           "count": 0
         }
       ]

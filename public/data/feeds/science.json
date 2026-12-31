@@ -1,6 +1,6 @@
 {
   "fieldId": "science",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "cca3c2daf1bb",
     "headline": "Extreme Weather Batters the US as Breakthroughs Reshape Physics and Biology",
@@ -28,6 +28,298 @@
     "generatedAt": "2026-12-31T08:47:01.043Z"
   },
   "items": [
+    {
+      "id": "f7024f5cf80c",
+      "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+      "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T17:20:03.000Z",
+      "summary": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved…",
+      "excerpt": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "Ars Technica",
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel"
+        }
+      ]
+    },
+    {
+      "id": "e59a9fabb748",
+      "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-31T17:11:49.000Z",
+      "summary": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery…",
+      "excerpt": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday chemical exposures as breast cancer rates climb, particularly among younger women.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "cf859278a3b6",
+      "title": "BBC Inside Science",
+      "url": "https://www.bbc.co.uk/sounds/play/m0035v13?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "summary": "What does 2027 have in store for science?",
+      "excerpt": "What does 2027 have in store for science?",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "cd7d7e59a16e",
+      "title": "A cry of anger can sound like fear from one culture to another",
+      "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T16:40:01.000Z",
+      "summary": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward…",
+      "excerpt": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "118bb11811c8",
+      "title": "Wildcats breed in England for first time in a century",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T16:30:59.000Z",
+      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "excerpt": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "The Guardian Environment",
+          "title": "Wildcats breed in English countryside for first time in more than a century",
+          "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century"
+        }
+      ]
+    },
+    {
+      "id": "e9c700122645",
+      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+      "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T16:00:01.000Z",
+      "summary": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than…",
+      "excerpt": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "64abe42cc1cb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T14:48:18.000Z",
+      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "excerpt": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Severe winter storms pose immediate risks to public safety and regional events in California.",
+      "tldr": [
+        "Southern California is under a flood watch due to incoming winter storms.",
+        "The storms are expected to bring excessive rain and powerful winds."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "156fb179bc16",
+      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+      "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T14:40:01.000Z",
+      "summary": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos…",
+      "excerpt": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "afd61bf6be4e",
+      "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-31T14:14:30.000Z",
+      "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden…",
+      "excerpt": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that could point to new treatment opportunities.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3107503c5639",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T13:29:33.000Z",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "excerpt": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Dozens killed after avalanche buries village in Kashmir",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "1f055eaa6771",
+      "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+      "url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T13:20:02.000Z",
+      "summary": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves…",
+      "excerpt": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent alloys, these grooves become so deep that even a microscope cannot show where they end. How such \"bottomless\" grooves form is an old puzzle.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c998674d292d",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T12:34:04.000Z",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "excerpt": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e0d335fc166b",
+      "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+      "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+      "source": "Phys.org",
+      "publishedAt": "2026-12-31T12:20:01.000Z",
+      "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space…",
+      "excerpt": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "310ce83ab8e2",
+      "title": "Yellow weather warning for icy surfaces across NI on NYE",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-31T11:20:21.000Z",
+      "summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+      "excerpt": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "17b1e1f185cd",
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-31T10:27:35.000Z",
+      "summary": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable…",
+      "excerpt": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable natural compounds that have long been difficult to obtain.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "695000c0a345",
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-31T09:07:41.000Z",
+      "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land…",
+      "excerpt": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "849b13836bd0",
       "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
@@ -114,7 +406,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -126,28 +418,22 @@
       "aiEnriched": true
     },
     {
-      "id": "64abe42cc1cb",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Science",
-      "publishedAt": "2026-12-31T02:19:56.000Z",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "excerpt": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "id": "96b73c2568f6",
+      "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080228.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-31T04:05:50.000Z",
+      "summary": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the…",
+      "excerpt": "Scientists have discovered rare DNA molecules capable of identifying elusive “zombie cells” linked to aging and numerous diseases. The breakthrough in mouse cells could pave the way for therapies that selectively target these problematic cells in humans.",
       "score": 0,
       "fields": [
         "science"
       ],
-      "priority": "high",
-      "priorityScore": 0,
+      "priority": "normal",
+      "priorityScore": 3,
       "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Severe winter storms pose immediate risks to public safety and regional events in California.",
-      "tldr": [
-        "Southern California is under a flood watch due to incoming winter storms.",
-        "The storms are expected to bring excessive rain and powerful winds."
-      ],
-      "aiEnriched": true
+        "high-impact keyword"
+      ]
     },
     {
       "id": "214b8ef804be",
@@ -162,7 +448,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -186,7 +472,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 3,
+      "priorityScore": 4,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
@@ -211,7 +497,7 @@
         "science"
       ],
       "priority": "critical",
-      "priorityScore": 0,
+      "priorityScore": 7,
       "priorityReasons": [
         "ai"
       ],
@@ -283,7 +569,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -331,7 +617,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -399,36 +685,12 @@
       "aiEnriched": true
     },
     {
-      "id": "8cbeb30fe2b4",
-      "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-      "source": "ScienceDaily",
-      "publishedAt": "2026-12-30T15:20:12.000Z",
-      "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to…",
-      "excerpt": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Non-destructive detection of quantum device flaws can significantly improve hardware reliability.",
-      "tldr": [
-        "Tiny magnetic whirlwinds can expose hidden flaws in quantum devices.",
-        "This non-destructive method could improve quantum technology manufacturing."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "0f78cfd67e44",
       "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
       "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html",
       "source": "Phys.org",
       "publishedAt": "2026-12-30T15:20:02.000Z",
-      "summary": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony,…",
+      "summary": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony…",
       "excerpt": "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the constant pinging calls reverberating back and forth across the canopy.",
       "score": 0,
       "fields": [
@@ -459,7 +721,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -531,7 +793,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -596,7 +858,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
       "source": "ScienceDaily",
       "publishedAt": "2026-12-30T14:13:57.000Z",
-      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail.…",
+      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail…",
       "excerpt": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
       "score": 0,
       "fields": [
@@ -651,7 +913,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -668,7 +930,7 @@
       "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
       "source": "Phys.org",
       "publishedAt": "2026-12-30T13:40:04.000Z",
-      "summary": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth.…",
+      "summary": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth…",
       "excerpt": "Studying protoplanets, also called planetary embryos or \"baby\" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach us about planetary formation and evolution?",
       "score": 0,
       "fields": [
@@ -699,7 +961,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -771,7 +1033,7 @@
         "science"
       ],
       "priority": "critical",
-      "priorityScore": 0,
+      "priorityScore": 7,
       "priorityReasons": [
         "ai"
       ],
@@ -788,7 +1050,7 @@
       "url": "https://phys.org/news/2026-12-machines-proof.html",
       "source": "Phys.org",
       "publishedAt": "2026-12-30T13:00:01.000Z",
-      "summary": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G.…",
+      "summary": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G…",
       "excerpt": "In January 1913, a clerk at the Madras Port Trust sent a letter to Cambridge. Enclosed were pages of extraordinary mathematical formulas, many without proofs. Their recipient, G. H. Hardy, soon realized that the author had seen something in mathematics that most people could not.",
       "score": 0,
       "fields": [
@@ -812,14 +1074,14 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
       "source": "ScienceDaily",
       "publishedAt": "2026-12-30T12:56:44.000Z",
-      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong.…",
+      "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong…",
       "excerpt": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -891,7 +1153,7 @@
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -939,7 +1201,7 @@
         "science"
       ],
       "priority": "critical",
-      "priorityScore": 0,
+      "priorityScore": 7,
       "priorityReasons": [
         "ai"
       ],
@@ -983,91 +1245,19 @@
       ]
     },
     {
-      "id": "cca49ff0c1c2",
-      "title": "How do descendants of refugees fare?",
-      "url": "https://phys.org/news/2026-12-descendants-refugees-fare.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T12:00:02.000Z",
-      "summary": "Refugees move to a country under traumatic circumstances, typically with few resources. After arriving, refugees may experience inequality for many years. But how do their…",
-      "excerpt": "Refugees move to a country under traumatic circumstances, typically with few resources. After arriving, refugees may experience inequality for many years. But how do their children and grandchildren fare?",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines the long-term socioeconomic outcomes for the descendants of refugees.",
-      "tldr": [
-        "Refugees typically arrive in new countries under traumatic and resource-poor conditions.",
-        "Explores how their descendants fare after experiencing initial inequality."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4259382a72a7",
-      "title": "Astronauts successfully replace cooling pump on ISS: NASA",
-      "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T11:40:04.000Z",
-      "summary": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
-      "excerpt": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Astronauts successfully executed a critical spacewalk to replace a cooling pump on the ISS.",
-      "tldr": [
-        "Two spacewalking astronauts completed the installation of a new cooling pump.",
-        "NASA confirmed the successful operation on the International Space Station."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "02d89e7ad73e",
-      "title": "As Paraguay River rises, locals ask themselves: Stay or go?",
-      "url": "https://phys.org/news/2026-12-paraguay-river-locals-stay.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T11:40:01.000Z",
-      "summary": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call…",
-      "excerpt": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call to evacuate, others are hanging tough.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Rising river waters force difficult evacuation decisions for residents in Alberdi, Paraguay.",
-      "tldr": [
-        "Rising waters on the Paraguay River threaten to cut off the town of Alberdi.",
-        "Residents face difficult choices about whether to stay or heed evacuation calls."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "f00be4f38e90",
       "title": "How low should your blood pressure go? Researchers make the case for going lower",
       "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
       "source": "ScienceDaily",
       "publishedAt": "2026-12-30T11:38:12.000Z",
-      "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect.…",
+      "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect…",
       "excerpt": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level.",
       "score": 0,
       "fields": [
         "science"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -1075,78 +1265,6 @@
       "tldr": [
         "Targeting systolic blood pressure below 120 mm Hg offers preventative benefits.",
         "Lower targets could prevent more heart attacks, strokes, and heart failure."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "813c5b0da04c",
-      "title": "In Antarctica, an ice pilot takes on the frozen ocean",
-      "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T11:20:01.000Z",
-      "summary": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville…",
-      "excerpt": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Documents an icebreaker's challenging journey through massive Antarctic waves to resupply a station.",
-      "tldr": [
-        "The French icebreaker L'Astrolabe navigated seas with waves up to 12 meters high.",
-        "The vessel successfully neared Antarctica's Dumont d'Urville station with cargo."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a4415335c44b",
-      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
-      "url": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T11:00:04.000Z",
-      "summary": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
-      "excerpt": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Another jaguar roaming into Arizona offers fresh hope for the endangered species returning to the US Southwest.",
-      "tldr": [
-        "A new jaguar crossed into southern Arizona from Mexico.",
-        "The sighting boosts hopes for reestablishing an enduring US presence."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "37046f940ac1",
-      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
-      "url": "https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html",
-      "source": "Phys.org",
-      "publishedAt": "2026-12-30T10:38:01.000Z",
-      "summary": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
-      "excerpt": "Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.",
-      "score": 0,
-      "fields": [
-        "science"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A study highlights the diverse array of critter species cohabiting in domestic human spaces.",
-      "tldr": [
-        "Scientists found 2,000 critter species sharing our homes.",
-        "Species include ladybugs, spiders, and occasionally an alligator."
       ],
       "aiEnriched": true
     },
@@ -1173,6 +1291,72 @@
         "Lincolnshire currently has among the lowest tree coverage in the UK."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "865b5bd382a1",
+      "title": "How raising cows taught city school kids about their food",
+      "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T07:25:07.000Z",
+      "summary": "How four city school teenagers raised calves and took them to the abattoir",
+      "excerpt": "How four city school teenagers raised calves and took them to the abattoir",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "19f701c64d00",
+      "title": "'The space mission that's kept me awake at night'",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Science",
+      "publishedAt": "2026-12-30T06:05:25.000Z",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "excerpt": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "31d102868141",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-29T23:18:10.000Z",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often…",
+      "excerpt": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "79f53fa444ad",
+      "title": "The “impossible” LED breakthrough that could change everything",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+      "source": "ScienceDaily",
+      "publishedAt": "2026-12-29T23:07:29.000Z",
+      "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The…",
+      "excerpt": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+      "score": 0,
+      "fields": [
+        "science"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
     }
   ]
 }

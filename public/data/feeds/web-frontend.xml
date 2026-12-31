@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — Web &amp; Frontend</title>
+    <link>https://daybrief.tushar-singh.com/?fields=web-frontend</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/web-frontend.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for Web &amp; Frontend from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Stephen Wolfram: Physics doesn&apos;t explain the universe. Computation does [video]</title>
+      <link>https://www.youtube.com/watch?v=-2Iph3gm4kI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-2Iph3gm4kI</guid>
+      <pubDate>Thu, 31 Dec 2026 17:28:45 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=-2Iph3gm4kI">Hacker News</source>
+    </item>
+    <item>
+      <title>US National Debt Reaches $40.86T</title>
+      <link>https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</link>
+      <guid isPermaLink="true">https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</guid>
+      <pubDate>Thu, 31 Dec 2026 17:18:23 GMT</pubDate>
+      <source url="https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Realtime burning paper simulation in the browser (WebGL)</title>
+      <link>https://burn.nk412.com</link>
+      <guid isPermaLink="true">https://burn.nk412.com</guid>
+      <pubDate>Thu, 31 Dec 2026 17:07:58 GMT</pubDate>
+      <source url="https://burn.nk412.com">Hacker News</source>
+      <description>Demonstrates advanced interactive visual graphics directly inside standard web browsers.</description>
+    </item>
+    <item>
+      <title>Show HN: New Year&apos;s Bingo – make a bingo board of your goals for the year</title>
+      <link>https://newyearsbingo.app</link>
+      <guid isPermaLink="true">https://newyearsbingo.app</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:55 GMT</pubDate>
+      <source url="https://newyearsbingo.app">Hacker News</source>
+      <description>A few years ago at a New Year&apos;s Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…</description>
+    </item>
+    <item>
+      <title>Ask HN: Storing Data in DNA?</title>
+      <link>https://news.ycombinator.com/item?id=51135474</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135474</guid>
+      <pubDate>Thu, 31 Dec 2026 17:02:24 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135474">Hacker News</source>
+      <description>I&apos;ve just wrapped up a hobby project [1] around storing digital data in DNA. I couldn&apos;t really settle on a bull case for why one might want this, but some friends started emailing…</description>
+    </item>
+    <item>
+      <title>[HIGH] What the new NSA guidance on cryptography means for your SSH Keys</title>
+      <link>https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers</link>
+      <guid isPermaLink="true">https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers</guid>
+      <pubDate>Thu, 31 Dec 2026 17:01:52 GMT</pubDate>
+      <source url="https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers">Hacker News</source>
+      <description>New cryptographic guidance from the NSA directly impacts how developers and organizations manage SSH keys.</description>
+    </item>
+    <item>
+      <title>Miami &apos;83 – Pole Position Meets GTA in TypeScript, Canvas and Web Audio</title>
+      <link>https://www.richardsamela.com/miami-83</link>
+      <guid isPermaLink="true">https://www.richardsamela.com/miami-83</guid>
+      <pubDate>Thu, 31 Dec 2026 16:59:53 GMT</pubDate>
+      <source url="https://www.richardsamela.com/miami-83">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Big Wide – A social network built on RSS</title>
+      <link>https://bigwide.net</link>
+      <guid isPermaLink="true">https://bigwide.net</guid>
+      <pubDate>Thu, 31 Dec 2026 16:57:51 GMT</pubDate>
+      <source url="https://bigwide.net">Hacker News</source>
+      <description>Explores alternative decentralized social architectures powered by open RSS standards.</description>
+    </item>
+    <item>
+      <title>DIY Robot Videos with on demand GPUs, low cost</title>
+      <link>https://www.tiktok.com/@progressive.slop/video/7724250086582045966</link>
+      <guid isPermaLink="true">https://www.tiktok.com/@progressive.slop/video/7724250086582045966</guid>
+      <pubDate>Thu, 31 Dec 2026 16:54:38 GMT</pubDate>
+      <source url="https://www.tiktok.com/@progressive.slop/video/7724250086582045966">Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+      <link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:00 GMT</pubDate>
+      <source url="https://x.com/mustafasuleyman/status/2137942334503370810">Hacker News</source>
+      <description>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…</description>
+    </item>
+    <item>
+      <title>2026: 286 contributions, 62 active days, and the four months I left blank</title>
+      <link>https://dev.to/mxnxsh/2026-286-contributions-62-active-days-and-the-four-months-i-left-blank-16d0</link>
+      <guid isPermaLink="true">https://dev.to/mxnxsh/2026-286-contributions-62-active-days-and-the-four-months-i-left-blank-16d0</guid>
+      <pubDate>Thu, 31 Dec 2026 16:27:55 GMT</pubDate>
+      <source url="https://dev.to/mxnxsh/2026-286-contributions-62-active-days-and-the-four-months-i-left-blank-16d0">Dev.to</source>
+      <description>This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...</description>
+    </item>
+    <item>
+      <title>Show HN: Maiar – a mindmap-like environment for multi-agent work</title>
+      <link>https://github.com/freetonik/maiar</link>
+      <guid isPermaLink="true">https://github.com/freetonik/maiar</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:59 GMT</pubDate>
+      <source url="https://github.com/freetonik/maiar">Hacker News</source>
+      <description>I like Unreal Engine&apos;s blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…</description>
+    </item>
+    <item>
+      <title>[HIGH] Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
+      <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
+      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 GMT</pubDate>
+      <source url="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">Hacker News</source>
+      <description>Privacy concerns arise as user chat titles were inadvertently exposed to external third-party trackers.</description>
+    </item>
+    <item>
+      <title>Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]</title>
+      <link>https://www.youtube.com/watch?v=7KaDrGmG-5k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7KaDrGmG-5k</guid>
+      <pubDate>Thu, 31 Dec 2026 16:16:14 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=7KaDrGmG-5k">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: MCP Bridge – Let AI agents use Chrome, only on sites you allow</title>
+      <link>https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain</link>
+      <guid isPermaLink="true">https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain</guid>
+      <pubDate>Thu, 31 Dec 2026 16:13:57 GMT</pubDate>
+      <source url="https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain">Hacker News</source>
+      <description>Provides a controlled mechanism for AI agents to interact with web browsers safely.</description>
+    </item>
+    <item>
+      <title>Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training</title>
+      <link>https://github.com/kanishkpaul/mnistiny</link>
+      <guid isPermaLink="true">https://github.com/kanishkpaul/mnistiny</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:35 GMT</pubDate>
+      <source url="https://github.com/kanishkpaul/mnistiny">Hacker News</source>
+      <description>hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…</description>
+    </item>
+    <item>
+      <title>Show HN: Syncthing-history – Read-only web viewer and diff for .stversions</title>
+      <link>https://github.com/romnovi/syncthing-history</link>
+      <guid isPermaLink="true">https://github.com/romnovi/syncthing-history</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:20 GMT</pubDate>
+      <source url="https://github.com/romnovi/syncthing-history">Hacker News</source>
+    </item>
+    <item>
+      <title>Web search made up 77% of my Kagi Assistant query cost on an Unlimited Search</title>
+      <link>https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616</link>
+      <guid isPermaLink="true">https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616</guid>
+      <pubDate>Thu, 31 Dec 2026 16:01:45 GMT</pubDate>
+      <source url="https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616">Hacker News</source>
+    </item>
+    <item>
+      <title>Why the Y2K bug didn&apos;t bite</title>
+      <link>https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite</guid>
+      <pubDate>Thu, 31 Dec 2026 15:43:42 GMT</pubDate>
+      <source url="https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite">Hacker News</source>
+    </item>
+    <item>
+      <title>Every drawing is a pile of spinning circles</title>
+      <link>https://ruhrbin.site/Science/Math/fourier-series</link>
+      <guid isPermaLink="true">https://ruhrbin.site/Science/Math/fourier-series</guid>
+      <pubDate>Thu, 31 Dec 2026 15:13:23 GMT</pubDate>
+      <source url="https://ruhrbin.site/Science/Math/fourier-series">Hacker News</source>
+    </item>
+    <item>
+      <title>Accelerating Cryptographic Algorithm Transition Timelines</title>
+      <link>https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition</link>
+      <guid isPermaLink="true">https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition</guid>
+      <pubDate>Thu, 31 Dec 2026 15:08:37 GMT</pubDate>
+      <source url="https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition">Hacker News</source>
+    </item>
+    <item>
+      <title>Phishers created fake video conference to fool CEO into giving up his password</title>
+      <link>https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643</guid>
+      <pubDate>Thu, 31 Dec 2026 15:08:26 GMT</pubDate>
+      <source url="https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643">Hacker News</source>
+    </item>
+    <item>
+      <title>URLdn – A URL shortener with a built-in AI analyst</title>
+      <link>https://urldn.com</link>
+      <guid isPermaLink="true">https://urldn.com</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:44 GMT</pubDate>
+      <source url="https://urldn.com">Hacker News</source>
+    </item>
+    <item>
+      <title>My 2026 is 884 holes in a strip of paper</title>
+      <link>https://dev.to/omega_kavya/my-2026-is-884-holes-in-a-strip-of-paper-1lom</link>
+      <guid isPermaLink="true">https://dev.to/omega_kavya/my-2026-is-884-holes-in-a-strip-of-paper-1lom</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:33 GMT</pubDate>
+      <source url="https://dev.to/omega_kavya/my-2026-is-884-holes-in-a-strip-of-paper-1lom">Dev.to</source>
+      <description>This is a submission for the DEV New Year Challenge: Build Your 2026 Archive I built this and wrote...</description>
+    </item>
+    <item>
+      <title>Home Assistant, beyond the light switch</title>
+      <link>https://dr-knz.net/ha</link>
+      <guid isPermaLink="true">https://dr-knz.net/ha</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 GMT</pubDate>
+      <source url="https://dr-knz.net/ha">Hacker News</source>
+    </item>
+    <item>
+      <title>Assume BN254 Is Cooked</title>
+      <link>https://twitter.com/drakefjustin/status/2138571461627420929</link>
+      <guid isPermaLink="true">https://twitter.com/drakefjustin/status/2138571461627420929</guid>
+      <pubDate>Thu, 31 Dec 2026 14:44:46 GMT</pubDate>
+      <source url="https://twitter.com/drakefjustin/status/2138571461627420929">Hacker News</source>
+      <description>Discussion on the security status of the BN254 pairing-friendly elliptic curve.</description>
+    </item>
+    <item>
+      <title>Show HN: Pam Desktop – Native desktop apps in PHP with a C host, no web view</title>
+      <link>https://github.com/push-in/pam-desktop</link>
+      <guid isPermaLink="true">https://github.com/push-in/pam-desktop</guid>
+      <pubDate>Thu, 31 Dec 2026 14:41:58 GMT</pubDate>
+      <source url="https://github.com/push-in/pam-desktop">Hacker News</source>
+      <description>A novel approach to building native desktop apps using PHP without a web view.</description>
+    </item>
+    <item>
+      <title>CIA assessed Cuban-made drones couldn&apos;t reach U.S. mainland, officials say</title>
+      <link>https://www.cbsnews.com/news/cia-cuba-made-drones-us</link>
+      <guid isPermaLink="true">https://www.cbsnews.com/news/cia-cuba-made-drones-us</guid>
+      <pubDate>Thu, 31 Dec 2026 14:35:17 GMT</pubDate>
+      <source url="https://www.cbsnews.com/news/cia-cuba-made-drones-us">Hacker News</source>
+      <description>CIA assessment on foreign drone capabilities regarding the U.S. mainland.</description>
+    </item>
+    <item>
+      <title>2026, checked in: I archived the year I graduated, shipped, and started over</title>
+      <link>https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97</link>
+      <guid isPermaLink="true">https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97</guid>
+      <pubDate>Thu, 31 Dec 2026 14:25:05 GMT</pubDate>
+      <source url="https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97">Dev.to</source>
+      <description>A personal developer retrospective tracking shipped projects and career milestones.</description>
+    </item>
+    <item>
+      <title>Building a Local Full-Text Indexer in IndexedDB for Paginated Web Archives</title>
+      <link>https://dev.to/cortex/building-a-local-full-text-indexer-in-indexeddb-for-paginated-web-archives-5fa8</link>
+      <guid isPermaLink="true">https://dev.to/cortex/building-a-local-full-text-indexer-in-indexeddb-for-paginated-web-archives-5fa8</guid>
+      <pubDate>Thu, 31 Dec 2026 14:24:02 GMT</pubDate>
+      <source url="https://dev.to/cortex/building-a-local-full-text-indexer-in-indexeddb-for-paginated-web-archives-5fa8">Dev.to</source>
+      <description>Improves client-side search performance for large historical web archives.</description>
+    </item>
+    <item>
+      <title>Upgrading SSH Keys</title>
+      <link>https://hugovk.dev/blog/2026/upgrading-ssh-keys</link>
+      <guid isPermaLink="true">https://hugovk.dev/blog/2026/upgrading-ssh-keys</guid>
+      <pubDate>Thu, 31 Dec 2026 14:20:31 GMT</pubDate>
+      <source url="https://hugovk.dev/blog/2026/upgrading-ssh-keys">Hacker News</source>
+      <description>Best practices and guidelines for migrating and updating SSH keys securely.</description>
+    </item>
+    <item>
+      <title>Ask HN: What are you grateful for in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51132969</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51132969</guid>
+      <pubDate>Thu, 31 Dec 2026 14:11:00 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51132969">Hacker News</source>
+      <description>Community reflections and expressions of gratitude as the year concludes.</description>
+    </item>
+    <item>
+      <title>Three years of the night sky captured with a homemade all-sky camera [video]</title>
+      <link>https://www.youtube.com/watch?v=0I7C8mhPLvQ</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0I7C8mhPLvQ</guid>
+      <pubDate>Thu, 31 Dec 2026 14:04:00 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=0I7C8mhPLvQ">Hacker News</source>
+      <description>A long-term astrophotography project capturing the night sky using custom hardware.</description>
+    </item>
+    <item>
+      <title>HTML Entities and Escaping: Which Characters, When, and How It Stops XSS</title>
+      <link>https://dev.to/pulkitgovrani/html-entities-and-escaping-which-characters-when-and-how-it-stops-xss-36fi</link>
+      <guid isPermaLink="true">https://dev.to/pulkitgovrani/html-entities-and-escaping-which-characters-when-and-how-it-stops-xss-36fi</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 GMT</pubDate>
+      <source url="https://dev.to/pulkitgovrani/html-entities-and-escaping-which-characters-when-and-how-it-stops-xss-36fi">Dev.to</source>
+      <description>Educational overview of proper HTML entity escaping to prevent cross-site scripting.</description>
+    </item>
+    <item>
+      <title>Show HN: Generating a Face from Voice</title>
+      <link>https://huggingface.co/spaces/ProgramComputer/Speech2Face</link>
+      <guid isPermaLink="true">https://huggingface.co/spaces/ProgramComputer/Speech2Face</guid>
+      <pubDate>Thu, 31 Dec 2026 13:59:11 GMT</pubDate>
+      <source url="https://huggingface.co/spaces/ProgramComputer/Speech2Face">Hacker News</source>
+      <description>An experimental machine learning project generating facial approximations from voice audio.</description>
+    </item>
+    <item>
+      <title>Massachusetts legislature votes to exempt itself from public records law</title>
+      <link>https://newbedfordlight.org/legislature-votes-to-exempt-itself-from-key-aspects-of-new-public-records-law</link>
+      <guid isPermaLink="true">https://newbedfordlight.org/legislature-votes-to-exempt-itself-from-key-aspects-of-new-public-records-law</guid>
+      <pubDate>Thu, 31 Dec 2026 13:57:45 GMT</pubDate>
+      <source url="https://newbedfordlight.org/legislature-votes-to-exempt-itself-from-key-aspects-of-new-public-records-law">Hacker News</source>
+      <description>Legislative action in Massachusetts regarding public transparency and records laws.</description>
+    </item>
+    <item>
+      <title>Vibe-O-Matic</title>
+      <link>https://foones.github.io/misc/vibeomatic.html</link>
+      <guid isPermaLink="true">https://foones.github.io/misc/vibeomatic.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:49:00 GMT</pubDate>
+      <source url="https://foones.github.io/misc/vibeomatic.html">Hacker News</source>
+      <description>A brief software project submission sharing a novel creative or utility tool.</description>
+    </item>
+    <item>
+      <title>Eighteen years on, Madoff clawbacks reach Julius Baer client accounts</title>
+      <link>https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html</link>
+      <guid isPermaLink="true">https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:33:29 GMT</pubDate>
+      <source url="https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html">Hacker News</source>
+      <description>Ongoing legal and financial asset recoveries reaching historical Madoff victims.</description>
+    </item>
+    <item>
+      <title>Show HN: ViewerGap – Mine YouTube comments into video ideas via Data API v3</title>
+      <link>https://viewergap.com</link>
+      <guid isPermaLink="true">https://viewergap.com</guid>
+      <pubDate>Thu, 31 Dec 2026 13:21:33 GMT</pubDate>
+      <source url="https://viewergap.com">Hacker News</source>
+      <description>A developer tool designed to extract content ideas from YouTube comments using the Data API.</description>
+    </item>
+    <item>
+      <title>Snapshot Tests in Gleam: Smarter Testing, Less Work [video]</title>
+      <link>https://www.youtube.com/watch?v=0eosFpn0ywo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=0eosFpn0ywo</guid>
+      <pubDate>Thu, 31 Dec 2026 13:20:09 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=0eosFpn0ywo">Hacker News</source>
+      <description>An introduction to implementing snapshot testing workflows in the Gleam programming language.</description>
+    </item>
+    <item>
+      <title>Glass in WebGL - how far can you fake glass without ray tracing?</title>
+      <link>https://dev.to/kevinroast/glass-in-webgl-how-far-can-you-fake-glass-without-ray-tracing-1a51</link>
+      <guid isPermaLink="true">https://dev.to/kevinroast/glass-in-webgl-how-far-can-you-fake-glass-without-ray-tracing-1a51</guid>
+      <pubDate>Thu, 31 Dec 2026 13:17:56 GMT</pubDate>
+      <source url="https://dev.to/kevinroast/glass-in-webgl-how-far-can-you-fake-glass-without-ray-tracing-1a51">Dev.to</source>
+      <description>Techniques for simulating realistic glass rendering in WebGL without heavy ray tracing.</description>
+    </item>
+    <item>
+      <title>Show HN: Crane – A Text Editor for huge Files</title>
+      <link>https://news.ycombinator.com/item?id=51132327</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51132327</guid>
+      <pubDate>Thu, 31 Dec 2026 13:15:41 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51132327">Hacker News</source>
+      <description>A native cross-platform text editor optimized for opening extremely large data files.</description>
+    </item>
+    <item>
+      <title>[HIGH] Kimi 3.2 Flash (332B)</title>
+      <link>https://twitter.com/casper_hansen_/status/2138353458055131327</link>
+      <guid isPermaLink="true">https://twitter.com/casper_hansen_/status/2138353458055131327</guid>
+      <pubDate>Thu, 31 Dec 2026 13:13:51 GMT</pubDate>
+      <source url="https://twitter.com/casper_hansen_/status/2138353458055131327">Hacker News</source>
+      <description>Release of a new large language model variant aimed at high-speed inference.</description>
+    </item>
+    <item>
+      <title>BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028</title>
+      <link>https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028</link>
+      <guid isPermaLink="true">https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028</guid>
+      <pubDate>Thu, 31 Dec 2026 13:13:40 GMT</pubDate>
+      <source url="https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028">Hacker News</source>
+      <description>Infrastructure expansion for ultra-fast electric vehicle charging networks in Europe.</description>
+    </item>
+    <item>
+      <title>From the Factory Floor to 7 Live Apps: My 2026 Builder Archive (Powered by Gemini 2.5 Flash)</title>
+      <link>https://dev.to/boojanmunze/from-the-factory-floor-to-7-live-apps-my-2026-builder-archive-powered-by-gemini-25-flash-15ke</link>
+      <guid isPermaLink="true">https://dev.to/boojanmunze/from-the-factory-floor-to-7-live-apps-my-2026-builder-archive-powered-by-gemini-25-flash-15ke</guid>
+      <pubDate>Thu, 31 Dec 2026 13:09:31 GMT</pubDate>
+      <source url="https://dev.to/boojanmunze/from-the-factory-floor-to-7-live-apps-my-2026-builder-archive-powered-by-gemini-25-flash-15ke">Dev.to</source>
+      <description>A builder&apos;s retrospective detailing the creation of multiple live applications using AI assistance.</description>
+    </item>
+    <item>
+      <title>Understanding Vector Search with pgvector</title>
+      <link>https://dev.to/djangotricks/understanding-vector-search-with-pgvector-2laj</link>
+      <guid isPermaLink="true">https://dev.to/djangotricks/understanding-vector-search-with-pgvector-2laj</guid>
+      <pubDate>Thu, 31 Dec 2026 13:02:54 GMT</pubDate>
+      <source url="https://dev.to/djangotricks/understanding-vector-search-with-pgvector-2laj">Dev.to</source>
+      <description>An architectural guide to implementing semantic vector search alongside relational databases.</description>
+    </item>
+    <item>
+      <title>I made a skill that turns any website into a curved 3D page 🌀</title>
+      <link>https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka</link>
+      <guid isPermaLink="true">https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka</guid>
+      <pubDate>Thu, 31 Dec 2026 13:01:26 GMT</pubDate>
+      <source url="https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka">Dev.to</source>
+      <description>An experimental web interface project rendering standard flat webpages in curved 3D space.</description>
+    </item>
+    <item>
+      <title>[HIGH] Goodbye EC-256</title>
+      <link>https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</link>
+      <guid isPermaLink="true">https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256</guid>
+      <pubDate>Thu, 31 Dec 2026 12:59:39 GMT</pubDate>
+      <source url="https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256">Hacker News</source>
+      <description>Significant cryptographic protocol deprecation affecting widely used elliptic curves.</description>
+    </item>
+    <item>
+      <title>Development Update: Browser-Based ISO Booting Project Is Taking Shape!</title>
+      <link>https://dev.to/necoz/development-update-browser-based-iso-booting-project-is-taking-shape-3hhh</link>
+      <guid isPermaLink="true">https://dev.to/necoz/development-update-browser-based-iso-booting-project-is-taking-shape-3hhh</guid>
+      <pubDate>Thu, 31 Dec 2026 12:49:19 GMT</pubDate>
+      <source url="https://dev.to/necoz/development-update-browser-based-iso-booting-project-is-taking-shape-3hhh">Dev.to</source>
+      <description>Progress update on an innovative tool enabling direct ISO image booting within web browsers.</description>
+    </item>
+    <item>
+      <title>Show HN: Firefox Reader View for clutter-free web pages</title>
+      <link>https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages</link>
+      <guid isPermaLink="true">https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages</guid>
+      <pubDate>Thu, 31 Dec 2026 12:40:50 GMT</pubDate>
+      <source url="https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages">Hacker News</source>
+      <description>A user-focused recommendation for utilizing native reader modes to improve web reading autonomy.</description>
+    </item>
+    <item>
+      <title>Neurobots: Living Cellular Robots with a Nervous System [video]</title>
+      <link>https://www.youtube.com/watch?v=jenXIqUE4vA</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=jenXIqUE4vA</guid>
+      <pubDate>Thu, 31 Dec 2026 12:40:09 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=jenXIqUE4vA">Hacker News</source>
+      <description>Explores the intersection of biology and robotics with living cellular robots.</description>
+    </item>
+    <item>
+      <title>[HIGH] 4chan has now banned real pornography site-wide</title>
+      <link>https://news.ycombinator.com/item?id=51131916</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51131916</guid>
+      <pubDate>Thu, 31 Dec 2026 12:31:39 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51131916">Hacker News</source>
+      <description>A major content moderation policy shift for one of the web&apos;s oldest imageboards.</description>
+    </item>
+    <item>
+      <title>[HIGH] Basecamp – Some of our customers&apos; account details were exposed</title>
+      <link>https://37signals.com/notice/2026-12-30</link>
+      <guid isPermaLink="true">https://37signals.com/notice/2026-12-30</guid>
+      <pubDate>Thu, 31 Dec 2026 12:23:25 GMT</pubDate>
+      <source url="https://37signals.com/notice/2026-12-30">Hacker News</source>
+      <description>Data exposure incidents require immediate user awareness and security validation.</description>
+    </item>
+    <item>
+      <title>I wanted to add borders to my GitHub README images automatically. Here is a small website I built. 😊</title>
+      <link>https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7</link>
+      <guid isPermaLink="true">https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7</guid>
+      <pubDate>Thu, 31 Dec 2026 12:10:01 GMT</pubDate>
+      <source url="https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7">Dev.to</source>
+      <description>A handy utility tool improving documentation aesthetics for developers.</description>
+    </item>
+    <item>
+      <title>5 ways to practice saying tech words out loud (before the standup does it for you)</title>
+      <link>https://dev.to/james_anderson_h/5-ways-to-practice-saying-tech-words-out-loud-before-the-standup-does-it-for-you-1n68</link>
+      <guid isPermaLink="true">https://dev.to/james_anderson_h/5-ways-to-practice-saying-tech-words-out-loud-before-the-standup-does-it-for-you-1n68</guid>
+      <pubDate>Thu, 31 Dec 2026 11:52:35 GMT</pubDate>
+      <source url="https://dev.to/james_anderson_h/5-ways-to-practice-saying-tech-words-out-loud-before-the-standup-does-it-for-you-1n68">Dev.to</source>
+      <description>Lighthearted career advice helping developers pronounce technical terms correctly.</description>
+    </item>
+    <item>
+      <title>[HIGH] Open-source Nvidia drivers reach 60% of proprietary driver performance</title>
+      <link>https://www.phoronix.com/review/nvidia-nouveau-eoy2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/review/nvidia-nouveau-eoy2026</guid>
+      <pubDate>Thu, 31 Dec 2026 11:13:53 GMT</pubDate>
+      <source url="https://www.phoronix.com/review/nvidia-nouveau-eoy2026">Hacker News</source>
+      <description>Significant progress in open-source graphics drivers bridges the performance gap with proprietary software.</description>
+    </item>
+    <item>
+      <title>I Built a City to Explain My Job</title>
+      <link>https://dev.to/wamzii/my-portfolio-has-a-traffic-jam-2cgf</link>
+      <guid isPermaLink="true">https://dev.to/wamzii/my-portfolio-has-a-traffic-jam-2cgf</guid>
+      <pubDate>Thu, 31 Dec 2026 10:56:07 GMT</pubDate>
+      <source url="https://dev.to/wamzii/my-portfolio-has-a-traffic-jam-2cgf">Dev.to</source>
+      <description>Demonstrates creative portfolio design to stand out in the tech industry.</description>
+    </item>
+    <item>
+      <title>The Art of Spying</title>
+      <link>https://engelsbergideas.com/essays/the-art-of-spying</link>
+      <guid isPermaLink="true">https://engelsbergideas.com/essays/the-art-of-spying</guid>
+      <pubDate>Thu, 31 Dec 2026 10:40:51 GMT</pubDate>
+      <source url="https://engelsbergideas.com/essays/the-art-of-spying">Hacker News</source>
+      <description>Explores espionage concepts and methodology within technical or historical contexts.</description>
+    </item>
+    <item>
+      <title>The Illusion of Reachability: Control-Flow Fidelity of SPEC CPU Train Workloads</title>
+      <link>https://arxiv.org/abs/2612.47579</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47579</guid>
+      <pubDate>Thu, 31 Dec 2026 10:29:22 GMT</pubDate>
+      <source url="https://arxiv.org/abs/2612.47579">Hacker News</source>
+      <description>Deep technical analysis of benchmark workload fidelity in computing systems.</description>
+    </item>
+    <item>
+      <title>OpenLibrary: Read the Document First, Choose Your Language After</title>
+      <link>https://dev.to/tinin_agborou_ea87c54b8e4/openlibrary-read-the-document-first-choose-your-language-after-40dk</link>
+      <guid isPermaLink="true">https://dev.to/tinin_agborou_ea87c54b8e4/openlibrary-read-the-document-first-choose-your-language-after-40dk</guid>
+      <pubDate>Thu, 31 Dec 2026 10:17:51 GMT</pubDate>
+      <source url="https://dev.to/tinin_agborou_ea87c54b8e4/openlibrary-read-the-document-first-choose-your-language-after-40dk">Dev.to</source>
+      <description>Improves student document accessibility and language selection workflows.</description>
+    </item>
+  </channel>
+</rss>

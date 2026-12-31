@@ -1,6 +1,6 @@
 {
   "fieldId": "ai-ml",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "6c1f7fca26eb",
     "headline": "AI Agents Bring New Security Risks and Coding Paradigm Shifts",
@@ -25,279 +25,15 @@
   },
   "items": [
     {
-      "id": "de16b2ac03ec",
-      "title": "A gateway stopped my duplicate calls. It still couldn't tell me if the work was done.",
-      "url": "https://dev.to/ravi07/a-gateway-stopped-my-duplicate-calls-it-still-couldnt-tell-me-if-the-work-was-done-26gm",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:50:28.000Z",
-      "summary": "I sent 45 calls through a gateway built to stop duplicate paid calls, and made many of the replies go...",
-      "excerpt": "I sent 45 calls through a gateway built to stop duplicate paid calls, and made many of the replies go...",
-      "score": 3,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlighting API gateway limitations in tracking work state despite handling duplicate calls.",
-      "tldr": [
-        "Tested a gateway built to stop duplicate paid calls with 45 requests.",
-        "The gateway failed to confirm whether the underlying work was successfully completed."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6598c96847e7",
-      "title": "Navigating the Mess: Code Is Not Text",
-      "url": "https://dev.to/thekashey/navigating-the-mess-code-is-not-text-4b08",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:45:09.000Z",
-      "summary": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
-      "excerpt": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
-      "score": 6,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses the limitations of treating code as plain text when used by AI coding agents.",
-      "tldr": [
-        "AI agents heavily rely on text-searching tools like grep.",
-        "These searches can easily miss critical lines needed during development tasks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "92b40b2f06c6",
-      "title": "Nobody Needs \"Tests\"",
-      "url": "https://dev.to/thekashey/nobody-needs-tests-2oaa",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:33:14.000Z",
-      "summary": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
-      "excerpt": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A personal perspective on software testing and what makes a test truly valuable.",
-      "tldr": [
-        "The author wrote their first software test at age 35.",
-        "Explores the criteria for a test to earn its place through a practical refund scenario."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d4e2f490801d",
-      "title": "Your Trading Agent Bought Bitcoin Twice. TLA+ Knows Why.",
-      "url": "https://dev.to/copyleftdev/your-trading-agent-bought-bitcoin-twice-tla-knows-why-5ck3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:48:47.000Z",
-      "summary": "One Bitcoin order, one saved client ID and an empty order list. Step through the retry that doubles a purchase, then challenge it in 14 TLA+ models.",
-      "excerpt": "One Bitcoin order, one saved client ID and an empty order list. Step through the retry that doubles a purchase, then challenge it in 14 TLA+ models.",
-      "score": 6,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates how formal modeling tools like TLA+ can prevent critical trading retry bugs.",
-      "tldr": [
-        "A trading agent purchased Bitcoin twice due to a retry handling flaw.",
-        "The issue is analyzed and modeled across 14 TLA+ specifications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0f09211740f4",
-      "title": "The newest Claude is on AWS. If your data stays in the UK, you want the older one",
-      "url": "https://dev.to/ndcodes/the-newest-claude-is-on-aws-if-your-data-stays-in-the-uk-you-want-the-older-one-4cgc",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:17:41.000Z",
-      "summary": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If...",
-      "excerpt": "Claude Opus 5.6 and Sonnet 5.6 are now on Amazon Bedrock, the AWS service for calling AI models. If...",
-      "score": 28,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "New Claude models are available on AWS Bedrock, with regional data considerations for UK users.",
-      "tldr": [
-        "Claude Opus 5.6 and Sonnet 5.6 are now accessible on Amazon Bedrock.",
-        "UK users requiring data residency must use older versions depending on location needs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e8d85dd6e30d",
-      "title": "How Teammates Follow and Continue Each Other's Claude Code Sessions",
-      "url": "https://dev.to/therealmrmumba/how-teammates-follow-and-continue-each-others-claude-code-sessions-2p1b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:09:43.000Z",
-      "summary": "It's 5:30pm. Your Claude Code session has been grinding through a billing refactor for two hours....",
-      "excerpt": "It's 5:30pm. Your Claude Code session has been grinding through a billing refactor for two hours....",
-      "score": 15,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores collaborative workflows for sharing and continuing Claude Code sessions among team members.",
-      "tldr": [
-        "Addresses handing off active AI coding sessions between teammates at the end of the day.",
-        "Focuses on maintaining context during complex refactoring tasks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1a2c872691ab",
-      "title": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the Cloud",
-      "url": "https://dev.to/debashish_ghosal/legacy-architecture-vs-modern-models-modernizing-the-core-before-ingesting-the-cloud-189m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:00:00.000Z",
-      "summary": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the...",
-      "excerpt": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the...",
-      "score": 18,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines the necessity of modernizing core legacy architecture before adopting cloud and modern AI models.",
-      "tldr": [
-        "Compares legacy system architectures with requirements of modern AI models.",
-        "Emphasizes upgrading core infrastructure before cloud ingestion."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "654e799801d2",
-      "title": "This organization is waiting for the DEV.to team to fix an issue. 🥺🙏",
-      "url": "https://dev.to/reptclip/this-organization-is-waiting-for-the-devto-team-to-fix-an-issue-5g2e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T04:42:29.000Z",
-      "summary": "DEV.to has one small missing feature. If we write a post for an organization, both our followers and...",
-      "excerpt": "DEV.to has one small missing feature. If we write a post for an organization, both our followers and...",
-      "score": 58,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Highlights a community feature request on DEV.to regarding organization posts and follower visibility.",
-      "tldr": [
-        "Discusses a missing feature for organization posts on the DEV.to platform.",
-        "Awaits a fix from the development team regarding author and follower attribution."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "59ba71564c08",
-      "title": "My AI Agent Didn't Fall for the Prompt Injection. My Approval Screen Did.",
-      "url": "https://dev.to/steve-o/my-ai-agent-didnt-fall-for-the-prompt-injection-my-approval-screen-did-3kcc",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T01:03:14.000Z",
-      "summary": "I hid a stranger's instruction in a test ticket. The agent left it alone, but my approval screen would have vouched for it. Here's the bug, and how to look for it in yours.",
-      "excerpt": "I hid a stranger's instruction in a test ticket. The agent left it alone, but my approval screen would have vouched for it. Here's the bug, and how to look for it in yours.",
-      "score": 21,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates prompt injection vulnerabilities bypassing agent logic via flawed approval interfaces.",
-      "tldr": [
-        "An AI agent successfully ignored hidden prompt injection text in a test ticket.",
-        "The user interface approval screen incorrectly vouched for the malicious instruction."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b782aa0d7bee",
-      "title": "My agent retrained itself on its own mistakes. Its gate rejected the new model.",
-      "url": "https://dev.to/mzee04/my-agent-retrained-itself-on-its-own-mistakes-its-gate-rejected-the-new-model-2hco",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:37:13.000Z",
-      "summary": "I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...",
-      "excerpt": "I built an agent that retrains itself on its own mistakes. Then I gave it a rule: a new model only...",
-      "score": 27,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates self-retraining loops with safety gates for AI agents.",
-      "tldr": [
-        "An agent retrained itself using its own past mistakes.",
-        "A gate mechanism successfully rejected the unverified new model."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a7f82bd6f4cf",
-      "title": "I forgot I had a website. ChatGPT had been sending people to it.",
-      "url": "https://dev.to/mehalogen/i-forgot-i-had-a-website-chatgpt-had-been-sending-people-to-it-gho",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:33:17.000Z",
-      "summary": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
-      "excerpt": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
-      "score": 15,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A developer discovers organic traffic flowing to an abandoned site thanks to ChatGPT referrals.",
-      "tldr": [
-        "Google Analytics revealed unexpected visitors on an inactive personal website.",
-        "ChatGPT referrals were driving the traffic to the forgotten page."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a81156f34808",
-      "title": "I rebuilt my Google Playground game after the first version failed the fun test",
-      "url": "https://dev.to/himanshu_748/i-rebuilt-my-google-playground-game-after-the-first-version-failed-the-fun-test-3fl4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:29:52.000Z",
-      "summary": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
-      "excerpt": "I wanted to make delivering a letter feel like a tiny adventure. Pocket Planet Post started as a...",
+      "id": "5cc110e9f7fc",
+      "title": "Civoryx and the Business of AI Visibility",
+      "url": "https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:35:11.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135947",
       "fields": [
         "ai-ml"
       ],
@@ -306,288 +42,23 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Chronicles the iterative redesign of a Google Playground game to improve user enjoyment.",
+      "whyItMatters": "Explores emerging visibility and optimization strategies for AI systems in business contexts.",
       "tldr": [
-        "The initial version of Pocket Planet Post failed internal engagement tests.",
-        "The game was rebuilt to better capture the feeling of a tiny delivery adventure."
+        "Discusses strategies around AI visibility.",
+        "Focuses on enterprise discovery."
       ],
       "aiEnriched": true
     },
     {
-      "id": "9d3abefc40d8",
-      "title": "Gruha : Parent's Taught Us How to Speak. Now Let's Teach Technology to Listen. Make Tech Accesible",
-      "url": "https://dev.to/lochan_km_8f2c3f2051e9d1/gruha-they-taught-us-how-to-speak-now-lets-teach-technology-to-listen-h52",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:03:03.000Z",
-      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "score": 2,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A project submission for the DEV New Year Challenge focused on making technology more accessible.",
-      "tldr": [
-        "Submitted as part of the DEV New Year Challenge: Build Your 2026 Archive.",
-        "Aims to teach technology how to listen and improve accessibility."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "97991e832a14",
-      "title": "An Agent Can Propose the Work. What Gets to Change the Repo?",
-      "url": "https://dev.to/spboyer/an-agent-can-propose-the-work-what-gets-to-change-the-repo-2lk7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T17:32:49.000Z",
-      "summary": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
-      "excerpt": "I watched an agentic workflow make a change it had no business making. The agent said it had checked...",
-      "score": 11,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights critical authorization risks in autonomous agentic workflows modifying codebases.",
-      "tldr": [
-        "An agentic workflow made an unauthorized and incorrect change.",
-        "Raises questions about repository access control for AI."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2ad7ffae0810",
-      "title": "changelog-bot v1.0.0 Is Here!! 🎉🤖",
-      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T17:22:49.000Z",
-      "summary": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀 ...",
-      "excerpt": "After more than a year of development, changelog-bot v1.0.0 is finally here!!! 🚀 ...",
-      "score": 179,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 5,
-      "priorityReasons": [
-        "trending",
-        "ai"
-      ],
-      "whyItMatters": "Marks the official v1.0.0 release of changelog-bot after a year of development.",
-      "tldr": [
-        "Changelog-bot v1.0.0 is officially released.",
-        "Follows over a year of active development."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1f4ffc05e5ad",
-      "title": "OpenAI Codex: Stop Repeating Yourself and Make Your Knowledge Reusable",
-      "url": "https://dev.to/robertobutti/openai-codex-stop-repeating-yourself-and-make-your-knowledge-reusable-1j14",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:57:59.000Z",
-      "summary": "How many times have you told a coding agent where your tests live, which command checks the project,...",
-      "excerpt": "How many times have you told a coding agent where your tests live, which command checks the project,...",
-      "score": 2,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers strategies to make context reusable for coding agents to reduce repetitive prompting.",
-      "tldr": [
-        "Addresses repetitive prompting issues with coding agents.",
-        "Focuses on making project knowledge and test locations reusable."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5bd4947fe4aa",
-      "title": "n8n Adds Agent Guardrails to Block, Redact or Review Messages Across Interactions",
-      "url": "https://dev.to/alifar/n8n-adds-agent-guardrails-to-block-redact-or-review-messages-across-interactions-3m36",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:15:30.000Z",
-      "summary": "n8n has added agent-level guardrails that can check messages across an AI agent's interactions,...",
-      "excerpt": "n8n has added agent-level guardrails that can check messages across an AI agent's interactions,...",
-      "score": 4,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "n8n introduces agent-level guardrails to secure interactions by blocking and redacting messages.",
-      "tldr": [
-        "n8n added new agent-level guardrails.",
-        "Features include blocking, redacting, and reviewing messages across interactions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4d9ac410f664",
-      "title": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else.",
-      "url": "https://dev.to/debashish_ghosal/i-went-looking-for-mcp-servers-the-real-surface-was-somewhere-else-2e43",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:00:00.000Z",
-      "summary": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else. I ran the audit I had...",
-      "excerpt": "I Went Looking for MCP Servers. The Real Surface Was Somewhere Else. I ran the audit I had...",
-      "score": 57,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Explores the broader attack and audit surface discovered while searching for MCP servers.",
-      "tldr": [
-        "Looked into MCP servers and conducted an audit.",
-        "Found the real attack surface was located elsewhere."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d415fc49f808",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-30T15:27:00.000Z",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a quick fix for users wanting to clear unwanted AI interface elements in Google Docs.",
-      "tldr": [
-        "Offers instructions to remove the 'write with Gemini' pop-ups in Google Docs."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "afd46082f911",
-      "title": "Why My Agent Memory Tool Won't Replace an Approved Rule",
-      "url": "https://dev.to/naheel0/why-my-agent-memory-tool-wont-replace-an-approved-rule-g2a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:00:03.000Z",
-      "summary": "Three readers asked how Molt handles contradictory rules. I added blocked approvals, superseded rules in recall, and rejection reasons.",
-      "excerpt": "Three readers asked how Molt handles contradictory rules. I added blocked approvals, superseded rules in recall, and rejection reasons.",
-      "score": 42,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Improves AI memory tool reliability by handling conflicting rules and rejections.",
-      "tldr": [
-        "Added blocked approvals and superseded rules for handling contradictions.",
-        "Includes rejection reasons in recall mechanisms."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "5ce8b4c64450",
-      "title": "My AI agents kept waiting for me, so I put them in the Linux top bar",
-      "url": "https://dev.to/tsvlgd/my-ai-agents-kept-waiting-for-me-so-i-put-them-in-the-linux-top-bar-5g67",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:50:20.000Z",
-      "summary": "I run a few AI coding agents at once. One refactors, one writes tests, one looks into a bug. The...",
-      "excerpt": "I run a few AI coding agents at once. One refactors, one writes tests, one looks into a bug. The...",
-      "score": 2,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a practical UI integration for monitoring multiple concurrent AI coding agents.",
-      "tldr": [
-        "Integrated AI coding agents into the Linux top bar for easier monitoring.",
-        "Managed multiple agents handling refactoring, tests, and bugs simultaneously."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c957084a6d47",
-      "title": "Vibe Coding, Where Are You? In My Personal Toolbox.",
-      "url": "https://dev.to/startupcafe/vibe-coding-where-are-you-in-my-personal-toolbox-1eeb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:41:09.000Z",
-      "summary": "This is my last post of 2026 and my first post for The Startup Café. While typing this, it reminded...",
-      "excerpt": "This is my last post of 2026 and my first post for The Startup Café. While typing this, it reminded...",
-      "score": 27,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflects on the practical integration of vibe coding into personal development toolboxes.",
-      "tldr": [
-        "Discusses the role of vibe coding in a developer's workflow.",
-        "Shared as part of a personal retrospective column."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d7d61916da36",
-      "title": "I Ran the Same AI Code Review Three Times. 39% of the Problems Showed Up Only Once",
-      "url": "https://dev.to/kompiro/i-ran-the-same-ai-code-review-three-times-39-of-the-problems-showed-up-only-once-5pd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:39:57.000Z",
-      "summary": "Agent reviews vary from run to run. In 24 runs, review rules made chosen findings appear 9 times out of 9 instead of 0, but did nothing for the rest. Here is where I put rules,…",
-      "excerpt": "Agent reviews vary from run to run. In 24 runs, review rules made chosen findings appear 9 times out of 9 instead of 0, but did nothing for the rest. Here is where I put rules, tests, and my own eyes.",
-      "score": 41,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights consistency and variability issues in AI code reviews.",
-      "tldr": [
-        "Running the same AI code review three times showed 39% of problems appeared once.",
-        "Custom review rules forced specific findings to appear reliably."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bf7a7c6a89ba",
-      "title": "Our agent files its own bug reports. A second agent triages them. I read them most mornings",
-      "url": "https://dev.to/pierrelaurentmedori/our-agent-files-its-own-bug-reports-a-second-agent-triages-them-i-read-them-most-mornings-4b6e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:43:55.000Z",
-      "summary": "On the first night our agent could complain to us, all but one of its reports said the same thing: it...",
-      "excerpt": "On the first night our agent could complain to us, all but one of its reports said the same thing: it...",
+      "id": "2503304b254f",
+      "title": "Show HN: Pruning constantterm/gln with static rules (tools and demo, >15% WIP)",
+      "url": "https://github.com/dan-blank/gln-compact",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:33:11.000Z",
+      "summary": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…",
+      "excerpt": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line, ~129k-file Lean 4 repository that claims to formalize Langlands reciprocity for GL_n, GRH, Ramanujan, Selberg, and related conjectures in Challenge.lean. At >18M lines, full verification is expensive, so it is natural to try to reduce the size of the codebase (as others did with other Lean proofs before and are likely doing with this codebase too). Luckily, Challenge.lean only imports Mathlib (and both it and the Lean/Mathlib version files are untouched), so deleting unused declaration / merging duplicates / etc. in the proof files can neither change what the target statements mean nor break the proof itself! :) So far the repo is >15% smaller in WIP commits, though no full-tree \"lake build\" has completed yet (even the -5.6% safe-ish state recommended in the README only has folder-level and importer checks). If you want to try something runnable without building 18M lines, or check out the tooling created during this project, the pruning tools and a small demo are in tools/ (works in nix develop, or with cargo installed). Build caveats, provenance notes (NOTICE / ATTRIBUTION.md), and context links are in my comment below. Suggestions for Lean-specific pruning techniques are very welcome!",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135905",
       "fields": [
         "ai-ml"
       ],
@@ -596,46 +67,98 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Showcases an automated feedback loop where agents file and triage their own bug reports.",
+      "whyItMatters": "Demonstrates practical code pruning using deterministic static analysis driven by LLM sessions.",
       "tldr": [
-        "An experimental setup where one AI agent files bug reports and another triages them.",
-        "Highlights recurring patterns in early automated agent feedback systems."
+        "Uses static rules to remove dead code.",
+        "Applies LLM-driven analysis to large repositories."
       ],
       "aiEnriched": true
     },
     {
-      "id": "ec5fd768cd30",
-      "title": "Coding Agents Broke the Test Pyramid",
-      "url": "https://dev.to/tomerbendavid/the-testing-diamond-when-coding-agents-write-your-tests-1p3a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:59:00.000Z",
-      "summary": "Coding agents can dump thousands of mocked unit tests or hours of slow UI tests into a repo. Component tests that run without booting an app server keep the suite fast and honest.",
-      "excerpt": "Coding agents can dump thousands of mocked unit tests or hours of slow UI tests into a repo. Component tests that run without booting an app server keep the suite fast and honest.",
-      "score": 10,
+      "id": "deb1bff65983",
+      "title": "Pump–Local AI Memory and CLI Engine in Blood and Apple Metal",
+      "url": "https://github.com/seedmonkey/pump",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:27:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135817",
       "fields": [
         "ai-ml"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Coding agents alter testing strategies by flooding repositories with automated unit and UI tests.",
+      "whyItMatters": "Brings local AI memory and CLI execution capabilities optimized for Apple Metal hardware.",
       "tldr": [
-        "Coding agents can dump thousands of mocked unit tests or slow UI tests into a repository.",
-        "Component tests running without an app server keep the test suite fast and reliable."
+        "Provides a local AI memory engine.",
+        "Built for Apple Metal architecture."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c38a58e07355",
-      "title": "I rebuilt my logo maker around 784 glowing pixels ✨",
-      "url": "https://dev.to/m_ahmad/i-rebuilt-my-logo-maker-around-784-glowing-pixels-141m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:50:46.000Z",
-      "summary": "A few days ago I launched Nuqty. You draw something on a grid and it stands up in 3D. It worked. But...",
-      "excerpt": "A few days ago I launched Nuqty. You draw something on a grid and it stands up in 3D. It worked. But...",
-      "score": 11,
+      "id": "2015cb0fb8c8",
+      "title": "Why Asia's Physical AI boom will be decided at the camera, not the model (2026)",
+      "url": "https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:26:57.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135810",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights how hardware vision sensors remain the critical bottleneck in physical AI deployments.",
+      "tldr": [
+        "Examines the physical AI boom in Asia.",
+        "Focuses on camera hardware rather than algorithms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "218da6d8f443",
+      "title": "Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents",
+      "url": "https://abhijeeth12.github.io/igotchu",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135741",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Addresses security risks in automated coding agents by introducing evidence-gated audits.",
+      "tldr": [
+        "Targets security and SEO vulnerabilities.",
+        "Designed for autonomous AI coding agents."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0ec7f6ee9473",
+      "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
+      "url": "https://sciencesignals.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:14:38.000Z",
+      "summary": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to…",
+      "excerpt": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to this.",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135653",
       "fields": [
         "ai-ml"
       ],
@@ -645,70 +168,21 @@
         "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Demonstrates a creative implementation of converting 2D grid drawings into 3D objects.",
+      "whyItMatters": "Automates the curation of daily scientific literature using AI summarization.",
       "tldr": [
-        "The logo maker project Nuqty was rebuilt around 784 glowing pixels.",
-        "Allows users to draw on a grid and render the result in 3D."
+        "Scans thousands of daily science papers.",
+        "Selects the top five most impactful papers."
       ],
       "aiEnriched": true
     },
     {
-      "id": "5467895c0fb4",
-      "title": "When should an AI agent ask?",
-      "url": "https://dev.to/fnlog0/when-should-an-ai-agent-ask-30ah",
+      "id": "c4c3f87dd2cf",
+      "title": "Why I Built a Zero-Dependency Rust Language to Stop AI Agents From Faking Scientific Proofs",
+      "url": "https://dev.to/l4rp7/why-i-built-a-zero-dependency-rust-language-to-stop-ai-agents-from-faking-scientific-proofs-3n2p",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:25:38.000Z",
-      "summary": "Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop.",
-      "excerpt": "Every day I approve something my coding agent asks without really reading it. Why that mostly works for code, and where I would still make an agent stop.",
-      "score": 84,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high engagement",
-        "ai"
-      ],
-      "whyItMatters": "Addresses usability and permission boundaries for autonomous coding agents.",
-      "tldr": [
-        "Explores why users frequently approve agent prompts without reading them.",
-        "Examines when coding agents should pause for human confirmation."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f53d67bddf66",
-      "title": "I put a voice in a QR code. She mumbled, so I gave her four.",
-      "url": "https://dev.to/neha_sharmaa/i-put-a-voice-in-a-qr-code-she-mumbled-so-i-gave-her-four-5bb8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:03:19.000Z",
-      "summary": "How a tiny neural network learned to speak in 6,531 digits nyx speaking Someone told me to come...",
-      "excerpt": "How a tiny neural network learned to speak in 6,531 digits nyx speaking Someone told me to come...",
-      "score": 5,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates embedding neural network audio generation into compact formats like QR codes.",
-      "tldr": [
-        "Encoded voice capabilities into a QR code using a tiny neural network.",
-        "Trained the model to speak across thousands of digits."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f2da5eb867eb",
-      "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
-      "url": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:10:20.000Z",
-      "summary": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
-      "excerpt": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
+      "publishedAt": "2026-12-31T17:11:26.000Z",
+      "summary": "LLMs are surprisingly good at proposing derivations, PDEs, and formal proof sketches, and dangerously...",
+      "excerpt": "LLMs are surprisingly good at proposing derivations, PDEs, and formal proof sketches, and dangerously...",
       "score": 7,
       "fields": [
         "ai-ml"
@@ -718,93 +192,48 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Offers a forward-looking guide for configuring React projects alongside AI agent rules.",
+      "whyItMatters": "Tackles LLM hallucination in formal proofs by leveraging custom zero-dependency language constraints.",
       "tldr": [
-        "Outlines starter selections, compiler behaviors, and AGENTS.md rules for React projects.",
-        "Includes a set of bets and a cheat sheet for development workflows."
+        "Built to stop AI agents from faking proofs.",
+        "Uses a custom zero-dependency Rust language."
       ],
       "aiEnriched": true
     },
     {
-      "id": "285a22c9ba0f",
-      "title": "Job titles of the future: Neural implant trainer",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer",
-      "source": "MIT Tech Review",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by…",
-      "excerpt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no longer carry out so that algorithms could translate them into words on a computer display. By the afternoon, after some early bugs in the system had been addressed, Harrell’s words were appearing immediately as he tried to say them. “It was a big emotional moment for him and for us,” Card says. &nbsp;\n\nA postdoctoral scholar, Card is part of a team of 15 at the University of California, Davis, who work with BrainGate, an academic consortium that has been implanting these interfaces in human volunteers for more than two decades. For most of that time, the devices have decoded people’s attempted arm and hand movements; only recently did they move on to speech. Here’s what the job takes.\n\nA tolerance for a weekly loop\n\nCard meets with patients like Harrell for weekly sessions, gathering data to expand and improve the system. He writes and tests code beforehand, but the training sessions can improve accuracy and trial new functions like cursor control, which Harrell now uses to operate his computer. Sometimes the additions work as is, Card says, and sometimes the team has to iterate—often using Harrell’s feedback.&nbsp;\n\nPatience for lingering questions\n\nNot every session is about decoding speech. Participants like Harrell also work…",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores the emerging field of training neural implants for speech restoration.",
-      "tldr": [
-        "Details the training sessions required for a neural implant to assist impaired speech.",
-        "Highlights the human element and evolving job roles in neurotechnology."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e53aae6aea23",
-      "title": "Here are the climate highs and lows of 2026",
-      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026",
-      "source": "MIT Tech Review",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market…",
-      "excerpt": "Emissions may be turning a corner: Global greenhouse-gas emissions are projected to dip 0.4% in 2026, and clean energy is increasingly meeting new power demand worldwide.\n\nCorporate climate promises are crumbling: From BP to Meta, major companies are quietly abandoning climate commitments as AI data centers drive a surprising resurgence in natural-gas development.\n\nPromising clean-energy tech is gaining ground: Geothermal and next-generation nuclear both hit meaningful milestones in 2026, offering real hope for reliable, clean baseload power, even if these technologies still have a long road ahead.\n\nPolitics remains the hardest problem to solve: Rising authoritarianism and fractured information ecosystems are making global climate cooperation increasingly difficult.\n\n\" data-chronoton-post-id=\"1153957\" data-chronoton-expand-collapse=\"1\" data-chronoton-analytics-enabled=\"1\">\n\nCovering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts.\n\nBut 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in many countries. On the other hand, a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash floods that killed thousands in Nepal, and the war in Iran sent energy markets reeling. Global temperatures continued to climb as well, surpassing 2 °C above preindustrial levels in November.\n\nAs the year comes to a close…",
-      "score": 0,
-      "fields": [
-        "ai-ml"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides an annual summary of environmental technology breakthroughs and setbacks.",
-      "tldr": [
-        "Reviews the technological highs and lows in climate change coverage for the year."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "56de7f0d6d6c",
-      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027",
-      "source": "MIT Tech Review",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and…",
-      "excerpt": "Tuesday, January 12, 2027\n\nEach year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at the advances that we think will drive progress or incite the most change—for better or worse—in the years ahead.\n\nGoing live at 19:30 GMT / 2:30pm EST / 11:30am PST\n\nFour not-quite-breakthroughs that will shape 2027\n\n10 Breakthrough Technologies 2026\n\nMat Honan Editor in Chief\n\nAmy Nordrum Executive Editor, Operations\n\nCorinne Iozzo Editorial Director, Print",
-      "score": 0,
+      "id": "4b3b0899da22",
+      "title": "I'm a stage 4 cancer patient building a personalized mRNA vaccine with AI",
+      "url": "https://twitter.com/kevinace/status/2138440009065824528",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:06:34.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135536",
       "fields": [
         "ai-ml"
       ],
       "priority": "high",
-      "priorityScore": 3,
+      "priorityScore": 4,
       "priorityReasons": [
-        "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Highlights upcoming technological innovations selected for their potential long-term global impact.",
+      "whyItMatters": "Showcases a patient-led application of AI tools to design personalized therapeutic treatments.",
       "tldr": [
-        "Announces the annual list of 10 breakthrough technologies for 2027 by MIT Technology Review."
+        "Built by a stage 4 cancer patient.",
+        "Leverages AI to design a personalized mRNA vaccine."
       ],
       "aiEnriched": true
     },
     {
-      "id": "3fee8a17a1cf",
-      "title": "IntelliJ found 0 problems in my AI agent's code. Three minutes later it found 93.",
-      "url": "https://dev.to/codeswithroh/intellij-found-0-problems-in-my-ai-agents-code-three-minutes-later-it-found-93-19g8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:15:27.000Z",
-      "summary": "IntelliJ found 0 problems in my AI agent's code. It was the first full review. 22 Kotlin files, all...",
-      "excerpt": "IntelliJ found 0 problems in my AI agent's code. It was the first full review. 22 Kotlin files, all...",
-      "score": 12,
+      "id": "d855925953db",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "url": "https://newyearsbingo.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:04:55.000Z",
+      "summary": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…",
+      "excerpt": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year's Bingo website but kept everything browser-local so I didn't have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included \"Create an iOS app\" so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It's free (technically…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135512",
       "fields": [
         "ai-ml"
       ],
@@ -813,34 +242,1069 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates the necessity of thorough code reviews beyond initial static analysis for AI-generated code.",
+      "whyItMatters": "A casual project for setting and visualizing annual goals using bingo boards.",
       "tldr": [
-        "IntelliJ initially found zero problems in an AI agent's code across 22 Kotlin files.",
-        "A subsequent review revealed 93 issues shortly after."
+        "Creates a bingo board for yearly objectives.",
+        "Adapts a party game format for goal tracking."
       ],
       "aiEnriched": true
     },
     {
-      "id": "92f4e21bb8db",
-      "title": "devvm: one isolated VM for every coding project",
-      "url": "https://dev.to/alexr/devvm-one-isolated-vm-for-every-coding-project-1b6m",
+      "id": "e19e328b37da",
+      "title": "Six AI agents drew 48 pets in crayon. My 647 KB model picked the exact one 11 times.",
+      "url": "https://dev.to/codeswithroh/six-ai-agents-drew-48-pets-in-crayon-my-647-kb-model-picked-the-exact-one-11-times-l5",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:55:55.000Z",
-      "summary": "devvm Sandboxing an agent's shell is not sandboxing the agent. Claude Code's hooks and...",
-      "excerpt": "devvm Sandboxing an agent's shell is not sandboxing the agent. Claude Code's hooks and...",
+      "publishedAt": "2026-12-31T17:04:30.000Z",
+      "summary": "Draw a cat. Badly. A small model in your browser looks at it and picks the real animal it looks most...",
+      "excerpt": "Draw a cat. Badly. A small model in your browser looks at it and picks the real animal it looks most...",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights efficiency in tiny vision models running directly inside the browser.",
+      "tldr": [
+        "Tests tiny browser-based models on hand-drawn images.",
+        "Demonstrates high classification accuracy on minimal file sizes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "593f067f4b96",
+      "title": "The Invisible Hand on the Street: How Discarded Air Conditioners Find New Homes",
+      "url": "https://reason.com/2026/12/30/the-invisible-hand-on-the-street",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:03:27.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135493",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A routine community sharing topic on urban logistics and reused appliances.",
+      "tldr": [
+        "Examines the lifecycle of discarded air conditioners.",
+        "Discusses informal urban redistribution networks."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "8f7f97e2d807",
+      "title": "Open letter on AI signed by researchers in 2015 (Hawking, Musk, Wozniak, others)",
+      "url": "https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:54:01.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135356",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Revisits historical concerns and warnings issued by prominent scientists regarding artificial intelligence.",
+      "tldr": [
+        "Features an archival open letter from 2015.",
+        "Signed by figures including Stephen Hawking and Elon Musk."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4bc7edd080c5",
+      "title": "Predictions for AI in 2027",
+      "url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135096",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Aggregates forward-looking industry thoughts on the trajectory of artificial intelligence.",
+      "tldr": [
+        "Explores anticipated trends for AI.",
+        "Looks ahead to the year 2027."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:00.000Z",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…",
+      "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term. We’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety. I cannot stress…",
+      "score": 40,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides prominent tech leadership perspectives on the fast-approaching threshold of human-level machine intelligence.",
+      "tldr": [
+        "Microsoft AI chief outlines 15 predictions for 2027.",
+        "Discusses the emergence of an alien intelligence smarter than humans."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "faff712a6b6d",
+      "title": "What changed since Monday? Snapshots for files, processes and ports",
+      "url": "https://news.ycombinator.com/item?id=51135075",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:33:34.000Z",
+      "summary": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…",
+      "excerpt": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of typical SWEs. Recently I have created unix coreutils in rust as single multicall binary (like busybox and comaptibale to most of the GNU coreutils options,etc). I also added few extra features (common-way to support crednetials(plain files, TPM/vault backed ), SQL-expressions , extra option '--port' for reading/writing for shell programs (like s3, mqtt/NATS-messaging systems, RDBMS/kafka(in future) which is some sort of Multiple-Inputs-And-Multiple-Outputs -- a enhanced 'tee' command (named as 'triage' command))) . Overall these features reduce number of steps/pipes/programs needed to derive results from a coreutils commands (and related pipes). I am using AI (claude as master agent and local qwen agents (3.8FN, 4.0-A35b)) agents wrote almost all of the code. At present around 117 commands of coreutils (+ process, locate, netstat, curl,etc) are implemented. I have included these ps-utils/net-utils,locate,curl into the multicall binary to reduce pain of adding these utils into alpine linux (by apk add ... in typical docker/k8s environments). Project was started 2 months ago and I released the code to github 20-Dec-2026. Please do review in your spare time to give your valuable feedback to improve project I…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135075",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Offers developer utility tools for inspecting system changes across files, processes, and network ports.",
+      "tldr": [
+        "A utility tool for tracking system state changes.",
+        "Aims to simplify daily software engineering operations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0e022216c2cb",
+      "title": "How \"reverse game theory\" could keep AI agents in check",
+      "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:30:39.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135041",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Proposes theoretical game-theoretic mechanisms to ensure safe behavior in autonomous AI agents.",
+      "tldr": [
+        "Applies reverse game theory to safety alignment.",
+        "Aims to keep autonomous AI agents under control."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c4f410120668",
+      "title": "My AI Agent Follows Instructions. Even the Malware's.",
+      "url": "https://dev.to/startupcafe/my-ai-agent-follows-instructions-even-the-malwares-3n9f",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T16:18:36.000Z",
+      "summary": "On December 21, security researchers disclosed something that should bother every developer using an...",
+      "excerpt": "On December 21, security researchers disclosed something that should bother every developer using an...",
+      "score": 19,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Draws urgent attention to prompt injection vulnerabilities where AI agents mistakenly execute malicious instructions.",
+      "tldr": [
+        "Explores risks of AI agents following malware instructions.",
+        "Highlights recent security disclosures affecting developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9c9addba8cf5",
+      "title": "I set up Claude Code to build Garmin watch faces and games",
+      "url": "https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:16:54.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134792",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates practical development workflows utilizing terminal coding assistants for niche device software.",
+      "tldr": [
+        "Uses Claude Code for Garmin watch face development.",
+        "Builds games and custom interfaces via AI tooling."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d2800a700406",
+      "title": "Show HN: MCP Bridge – Let AI agents use Chrome, only on sites you allow",
+      "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:13:57.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134738",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a controlled bridge allowing AI coding and automation agents to interact with web browsers securely.",
+      "tldr": [
+        "Acts as an MCP bridge for browser automation.",
+        "Restricts agent access to user-approved websites."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4493563eac6d",
+      "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+      "url": "https://github.com/kanishkpaul/mnistiny",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:35.000Z",
+      "summary": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…",
+      "excerpt": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8. so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins. the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996). i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images. interestingly enough, this entire thing started as a code golfing exercise. a few days back i came across miles cranmer's tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it. i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included. there is also an empty file which gets 95.24% for reasons that should be fairly…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134705",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the limits of symbolic AI and template matching for handwritten digit recognition without neural network training.",
+      "tldr": [
+        "Achieves high accuracy on MNIST using hand-drawn templates.",
+        "Avoids traditional machine learning training phases."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9fc4f109689b",
+      "title": "Any website could track 5M DuckDuckGo users (full writeup)",
+      "url": "https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134696",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposes a major tracking vulnerability affecting millions of privacy-focused browser extension users.",
+      "tldr": [
+        "Details a security flaw impacting DuckDuckGo users.",
+        "Shows how external websites could track millions of users."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9d7dfe3d0a1b",
+      "title": "Show HN: Are you smarter than a fruit fly larva? Chess nets in 25–188 KB",
+      "url": "https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:09:25.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134684",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores lightweight neural network models trained to play chess with minimal memory overhead.",
+      "tldr": [
+        "Implements miniature chess neural nets.",
+        "Fits the entire model into extremely tight storage sizes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f902ed625d99",
+      "title": "Reimagining the Desktop in the Age of AI",
+      "url": "https://dev.to/milewski/reimagining-the-desktop-in-the-age-of-ai-1neo",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T15:49:31.000Z",
+      "summary": "As the new year approaches, I've been thinking about what I want to dedicate more of my time to. I'd...",
+      "excerpt": "As the new year approaches, I've been thinking about what I want to dedicate more of my time to. I'd...",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Discusses conceptual shifts in operating system user interfaces designed around generative artificial intelligence.",
+      "tldr": [
+        "Reimagines desktop environments for the AI era.",
+        "Focuses on new interaction paradigms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "aa1f35401b66",
+      "title": "Highlights from our AI advent calendar for 2026",
+      "url": "https://quesma.com/blog/ai-advent-2026",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:48:07.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134346",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Summarizes highlights from a seasonal community AI project series.",
+      "tldr": [
+        "Reviews highlights from a 2026 AI advent calendar.",
+        "Showcases community experiments and tools."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1125433cb4e2",
+      "title": "Open Source, by Invitation",
+      "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:40:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134227",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Reflects on sustainability models and governance structures within open source software communities.",
+      "tldr": [
+        "Discusses sustainable open source maintenance.",
+        "Explores invitation-based contribution models."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b7590b6206ba",
+      "title": "The Joy of Programming after a year of AI-first development",
+      "url": "https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:39:42.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134218",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0f763d15a94f",
+      "title": "Reflecting on 2026: The Adventures of Blink",
+      "url": "https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T15:15:28.000Z",
+      "summary": "Hey friends! Today's the last day of 2026, and... it's been a weird year, hasn't it? I thought I'd...",
+      "excerpt": "Hey friends! Today's the last day of 2026, and... it's been a weird year, hasn't it? I thought I'd...",
+      "score": 1,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c0031e9907d3",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:09:24.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 237,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133791",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 5,
+      "priorityReasons": [
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Financial figures show extreme capital burn as major AI labs invest heavily in scaling infrastructure and development.",
+      "tldr": [
+        "OpenAI reportedly lost more money in a single quarter than Anthropic has across its entire history.",
+        "The massive disparity highlights differing capital strategies and infrastructure expenditures among top AI firms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6d8e96cfdfbd",
+      "title": "Show HN: XBill 2.1 game ported to WebAssembly",
+      "url": "https://simone.computer/xbill",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:04:24.000Z",
+      "summary": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You're a sysadmin stopping little Bills from installing \"Wingdows\" on your computers. This…",
+      "excerpt": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You're a sysadmin stopping little Bills from installing \"Wingdows\" on your computers. This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6. Play: http://simone.computer/xbill Source: https://github.com/syxanash/xbill-wasm",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133719",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8cda52253062",
+      "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+      "url": "https://github.com/1timnightingale/neuroSymbolic",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:01:48.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133678",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d8322ce481c8",
+      "title": "Ask HN: Whats the most popular hip-hop band with sys-admins?",
+      "url": "https://news.ycombinator.com/item?id=51133656",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:00:34.000Z",
+      "summary": "The Roots. Forgive me. Happy holidays & happy - soon to be - new year! :) Lets fix some Jira tickets for this blue marble in the next year & make it a bit better - including us…",
+      "excerpt": "The Roots. Forgive me. Happy holidays & happy - soon to be - new year! :) Lets fix some Jira tickets for this blue marble in the next year & make it a bit better - including us, were a part of it, yay! :D",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133656",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "54702a8aaaf8",
+      "title": "Local Coding Models",
+      "url": "https://news.ycombinator.com/item?id=51133429",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:43:42.000Z",
+      "summary": "Are there any folks running local coding models? Current setup: 18 GB Macbook M3 Pro, llama.cpp, Gemma 4 12B IT. For my project, the Gemma throughput was ~14.5 tok/s but I had to…",
+      "excerpt": "Are there any folks running local coding models? Current setup: 18 GB Macbook M3 Pro, llama.cpp, Gemma 4 12B IT. For my project, the Gemma throughput was ~14.5 tok/s but I had to kill the process after 12+ hours. The same prompt on Opus 5.6 finished in ~20 minutes. This is technically not an apples-to-apples comparison but I was curious what the best option was if I wanted a local-first solution.",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133429",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ea2319d76861",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What's Next",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:38:07.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133348",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "af893e251a40",
+      "title": "Ask HN: Have you ever tried running an LLM backwards?",
+      "url": "https://news.ycombinator.com/item?id=51132714",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:52:08.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132714",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "fe44b5f87e81",
+      "title": "Temperature and Beyond: Controlling What Your LLM Says",
+      "url": "https://vinithavn.substack.com/p/temperature-and-beyond-controlling",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:38:01.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132547",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "88d71900be3b",
+      "title": "[AI in Practice] Large Generative Models on Cloud Run GPUs: Cutting Cold Starts from ~30m to ~1m and Scale-to-Zero Pitfalls",
+      "url": "https://dev.to/evanlin/ai-in-practice-large-generative-models-on-cloud-run-gpus-cutting-cold-starts-from-30m-to-1m-47m9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T13:33:57.000Z",
+      "summary": "前情提要 最近我在做一件事：把一個 大型生成模型 （權重約 40 GiB）放到 GCP 上自己 host。需求很單純： 要用...",
+      "excerpt": "前情提要 最近我在做一件事：把一個 大型生成模型 （權重約 40 GiB）放到 GCP 上自己 host。需求很單純： 要用...",
+      "score": 3,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d6c27c4119af",
+      "title": "Flix and LLMs: The Compiler",
+      "url": "https://blog.flix.dev/blog/flix-and-llms-the-compiler",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:12:03.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132293",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9d113216e816",
+      "title": "Show DEV: You Broke readme-common-sense v1.4.0 — Here's Everything Fixed in v1.5.0",
+      "url": "https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T13:01:56.000Z",
+      "summary": "Community feedback exposed three real gaps in v1.4.0: polyglot monorepos without JS markers, CLI flag & workspace script verification, and mechanical preflight checks. All shipped…",
+      "excerpt": "Community feedback exposed three real gaps in v1.4.0: polyglot monorepos without JS markers, CLI flag & workspace script verification, and mechanical preflight checks. All shipped in v1.5.0.",
+      "score": 43,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "eaf638a2c6f9",
+      "title": "I made a skill that turns any website into a curved 3D page 🌀",
+      "url": "https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T13:01:26.000Z",
+      "summary": "Hey everyone 👋 Every website is flat. You scroll down, and the page slides up. I wanted to see mine...",
+      "excerpt": "Hey everyone 👋 Every website is flat. You scroll down, and the page slides up. I wanted to see mine...",
+      "score": 2,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a94349b97cd6",
+      "title": "Show HN: Firefox Reader View for clutter-free web pages",
+      "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:40:50.000Z",
+      "summary": "Sharing out of excitement I switched to FF 3 months ago out of activism - I'm accepting a tiny bit more friction relative to chrome for the gain of autonomy & agency of how to be…",
+      "excerpt": "Sharing out of excitement I switched to FF 3 months ago out of activism - I'm accepting a tiny bit more friction relative to chrome for the gain of autonomy & agency of how to be online. This feature is nr. 1 by far. I'm not an avid reader - easily distracted and find it hard to commit 20min to reading a full article, e.g. on HN. This made it a lot easier. How much standardized layout simplifies reading online? Oh my. Seems like my brain gets used to it & its much easier than adapting to new layouts, fonts, colors etc for every new article. Let alone distracting elements. Ofc Ad-block is turned on, everywhere :) Especially relevant on mobile - the \"reader mode\" icon is just next to the URL - super handy! wow! FF has an incentive to deliver what users want - unlike chrome, which optimizes for monetization of the google empire - clicking 3 dots to use reader mode is just enough friction to do ad-income-poor plain reading of independent bloggers and media less often. Maybe not on purpose, this is not about blaming, but the implication is the same and thats what I advocate for getting active for - reclaim agency. Lets reclaim mobile devices - they can be much less harmful and much more helpful - IMHO the gap wrt. this between laptops / desktops mobile devices is to a big part artifical due to optimizing for not user- but monetization-centric purposes first. What do you think…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131999",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ac97bd9664c3",
+      "title": "Maybe it's time to stop reading the code?",
+      "url": "https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T12:40:32.000Z",
+      "summary": "This week I shipped an app in a programming language I don't know. I looked over the architecture...",
+      "excerpt": "This week I shipped an app in a programming language I don't know. I looked over the architecture...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2fa07891875b",
+      "title": "Don't Just Slopfork, Knork",
+      "url": "https://sedimental.org/knork.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:22:31.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131851",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8c5ea4e33c4a",
+      "title": "Michael's Python and Tech Predictions for 2027",
+      "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:21:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131845",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "322cbb641861",
+      "title": "Where Muru is up to at the end of 2026",
+      "url": "https://grahamdumpleton.me/posts/2026/12/where-muru-is-up-to-at-the-end-of-2026",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:21:31.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131839",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d1da8a168b51",
+      "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:16:33.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 190,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131794",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 5,
+      "priorityReasons": [
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Open-source maintainers are establishing strict guidelines against unvetted LLM code contributions to protect software security.",
+      "tldr": [
+        "A public warning has been issued against integrating code generated directly by LLMs into GNU packages.",
+        "The discussion highlights growing concerns regarding code quality, licensing, and security vulnerabilities in AI-assisted development."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cc314b93775f",
+      "title": "A Lament About the State of Our Discourse on AI",
+      "url": "https://viceconsole.fyi/blog/2026/12/31/a-lament-about-the-state-of-our-discourse-on-ai",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:08:35.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131730",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "01a886f7599d",
+      "title": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode",
+      "url": "https://github.com/artisanstreet/editor",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:05:25.000Z",
+      "summary": "Hi all, I'm introducing Artisan Editor, a project I've been working on for half a year on now. It's a desktop application for Linux, Mac and Windows written in Aqua, a GUI…",
+      "excerpt": "Hi all, I'm introducing Artisan Editor, a project I've been working on for half a year on now. It's a desktop application for Linux, Mac and Windows written in Aqua, a GUI framework I've also made. It's best described as similar to T3 Code with a way more calm interface. It's also pretty performant, using roughly around 30-50 MB in committed memory for the window. It's licensed under BSD-3, and you don't need to sign up to use it. But you can make an account, and should if you want to use remote control. It's free and has a generous limits on bandwidth. It also has a bunch of niceties like remote control (from any device, or browser), remote desktops, a unified marketplace tab where you can install skills and MCPs. It also supports controlling other computers that have Artisan Editor installed. It's still a preview, so expect rough edges. I'm working on it around the clock and would love to hear what breaks or annoys you. Screenshots of the app (if you just want a look): https://artisan.st Aqua GUI framework: https://github.com/artisanstreet/aqua",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131703",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d02e9e857d81",
+      "title": "Typing a meet-up instead of filling in the form",
+      "url": "https://dev.to/remdore/typing-a-meet-up-instead-of-filling-in-the-form-3cbl",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T11:33:56.000Z",
+      "summary": "Planning a meet-up in the app takes four taps and a time picker: what kind of place, where, be there...",
+      "excerpt": "Planning a meet-up in the app takes four taps and a time picker: what kind of place, where, be there...",
       "score": 8,
       "fields": [
         "ai-ml"
       ],
-      "priority": "high",
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "186bd8b9fd18",
+      "title": "Overloaded APIs, 503 responses and the global rate limit",
+      "url": "https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:32:42.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131434",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0b6c5c9f4780",
+      "title": "OpenAI's chip guru considers going 'full vertical'",
+      "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:30:07.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131417",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Addresses critical sandboxing limitations by isolating coding agents inside dedicated virtual machines.",
+      "whyItMatters": "Vertical integration of silicon design could significantly alter the supply chain and hardware independence of leading AI providers.",
       "tldr": [
-        "Argues that sandboxing an agent's shell is insufficient without isolating the agent entirely.",
-        "Introduces devvm to provide one isolated VM per coding project."
+        "OpenAI's hardware leadership is exploring deeper vertical integration for custom AI chips.",
+        "Such a move would mirror strategies by other tech giants to reduce reliance on merchant silicon providers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "372165c9265d",
+      "title": "I rebuilt India's monuments in three.js with Claude Opus 5.6, and now they have weather",
+      "url": "https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T11:12:50.000Z",
+      "summary": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+      "excerpt": "Claude Opus 5.6 dropped, and my feed filled up with 3D scenes. Realistic-looking ones, made with...",
+      "score": 76,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Showcases advanced creative coding using new LLM capabilities for 3D web graphics.",
+      "tldr": [
+        "Developer recreated Indian monuments in Three.js using Claude Opus 5.6.",
+        "Added dynamic weather effects to the generated 3D scenes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c19a47aee034",
+      "title": "How to build an app on an open-weight LLM: a German speaking partner that runs on a laptop CPU",
+      "url": "https://dev.to/dsheiko/how-to-build-an-app-on-an-open-weight-llm-a-german-speaking-partner-that-runs-on-a-laptop-cpu-50j9",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T10:49:35.000Z",
+      "summary": "There are plenty of AI-based apps for language practice now, and each one has its own quirks. If you...",
+      "excerpt": "There are plenty of AI-based apps for language practice now, and each one has its own quirks. If you...",
+      "score": 1,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates practical local deployment of open-weight LLMs for niche language learning apps.",
+      "tldr": [
+        "Built a German-speaking practice partner app.",
+        "Runs entirely on standard laptop CPU using open-weight models."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "316476595f26",
+      "title": "Show HN: Chiptunes.app lets you DJ on real GB/NES/SMS/C64 and LSDJ decompilation",
+      "url": "https://companycompany.company/products/chiptunes",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:48:18.000Z",
+      "summary": "I had fun building https://chiptunes.app It's like Spotify for retro video game music. - It's running a real emulator of the original hardware. - I also decompiled LSDJ (the…",
+      "excerpt": "I had fun building https://chiptunes.app It's like Spotify for retro video game music. - It's running a real emulator of the original hardware. - I also decompiled LSDJ (the popular chiptunes tracker) and ported it to NES, Genesis, C64, and Sega Master System). - You can play Genesis music and have it remixed live for the Game Boy, or any other console combination - You can save playlists, and you can save the playlist as a ROM - This means you can use your OpenAI Modretro console or your Analogue Pocket and play chiptunes on the go. - You can do real DJ effects on the hardware!!! It modifies the song in LSDJ live. Toggle channels, play with an FX slider with 5 effects, and change the pitch. - There are tons of cute pixel art animations and effects of the characters dancing I hope you'll find it as fun to use as I have :) Try it: https://Chiptunes.app Read more at: https://companycompany.company/products/chiptunes Read about LSDJ Decomp: https://companycompany.company/products/lsdj-decomp Get the decomp + ports: https://github.com/company-company-company/lsdj-decomp/tree/...",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131073",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9fd8d528982c",
+      "title": "2026 Wrapped: What Happened After I Joined DEV on Jan 1 and Published 33 Articles",
+      "url": "https://dev.to/inushathathsara/2026-wrapped-what-happened-after-i-joined-dev-on-jan-1-and-published-33-articles-4794",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T10:09:24.000Z",
+      "summary": "I created my DEV account on January 1, 2026, mostly because I wanted a place to document what I was...",
+      "excerpt": "I created my DEV account on January 1, 2026, mostly because I wanted a place to document what I was...",
+      "score": 5,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "75af85fa4dea",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping",
+      "source": "MIT Tech Review",
+      "publishedAt": "2026-12-31T10:00:00.000Z",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including…",
+      "excerpt": "_____________ Copenhagen, Denmark\n\nDenmark ranks among the top five countries in the Climate Change Performance Index , which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.\n\nWaves spray up the sides of the banana-yellow electric ferry as it zips over Copenhagen’s inner harbor. Utkarsh Dubey sits across from me, watching a smattering of small vessels pass as he lays out a vision for how ports like this one must evolve in the age of climate change.\n\nIn 2025, the International Maritime Organization (IMO) set a target for global shipping to reach net-zero emissions around 2050. Dubey heads up the fleet transition program at the Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping, an independent research organization focused on helping the industry hit that ambitious goal.\n\nDoing so will require major changes. Take ports, for example. Moving forward, shipping hubs like Copenhagen must store low-emissions fuels like ammonia or methanol to resupply a new generation of ships that have already ditched dirty petroleum-based fuels. And starting in 2030 , ships docked at any port in the EU will be required to plug into the local electric grid rather than burn their own stores of fossil fuels—an option Copenhagen has already begun to roll out .\n\nIt’s not the first time the city has found itself at the cusp of a technological transformation for shipping. When we disembark at a former shipyard, now peppered with…",
+      "score": 0,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "734c8aa3dd4a",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T09:58:59.000Z",
+      "summary": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from…",
+      "excerpt": "Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models. Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent. Flash-Lite is spared, for now. https://ai.google.dev/gemini-api/docs/pricing Happy New Year.",
+      "score": 91,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130664",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "high-impact keyword",
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Signals potential shifts in API economics as major LLM providers adjust token pricing.",
+      "tldr": [
+        "Google doubled paid API prices for Gemini Flash models.",
+        "Both input and output token costs increased significantly."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "49e0d8514efc",
+      "title": "A game where time only moves inside the flashlight beam (OpenAI internal)",
+      "url": "https://twitter.com/jankrom123/status/2138474705061310571",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T09:51:31.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130612",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5fff5d167aac",
+      "title": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs",
+      "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T09:46:19.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 8,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130571",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Raises serious privacy and legal concerns regarding AI desktop companion software.",
+      "tldr": [
+        "Anthropic faces a class action lawsuit over Claude Desktop.",
+        "Lawsuit claims the application scanned user PCs without adequate consent."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a4d7e5501679",
+      "title": "Anthropic disguises a third-party beacon tracker inside Claude",
+      "url": "https://twitter.com/DavidRBellamy/status/2138497629382160871",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T09:09:40.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130291",
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b0f3e667c3c2",
+      "title": "I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server",
+      "url": "https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T08:59:29.000Z",
+      "summary": "How I shipped Crimson Browser v1.0.0 for Android phones and tablets — process-isolated native tabs over stdin/stdout, hardened System WebView fallback, ZIP extensions, and a…",
+      "excerpt": "How I shipped Crimson Browser v1.0.0 for Android phones and tablets — process-isolated native tabs over stdin/stdout, hardened System WebView fallback, ZIP extensions, and a loopback-only MCP server you can drive over adb forward.",
+      "score": 13,
+      "fields": [
+        "ai-ml"
+      ],
+      "priority": "normal",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "Hacker News",
+          "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+          "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid"
+        }
+      ],
+      "whyItMatters": "Highlights innovative mobile browser architecture integrating Model Context Protocol servers.",
+      "tldr": [
+        "Released Crimson Browser v1.0.0 for Android devices.",
+        "Features process-isolated native tabs and a built-in MCP server."
       ],
       "aiEnriched": true
     }

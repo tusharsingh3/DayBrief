@@ -1,34 +1,73 @@
 {
   "fieldId": "web-frontend",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
-    "signature": "0f422588044a",
-    "headline": "Modern C# Union Types Arrive and Security Flaws Emerge in Web Stacks",
-    "overview": "Today's developer landscape highlights major tooling shifts, including the arrival of union types in modern C# and updated 2027 React workflows. Meanwhile, critical security vulnerabilities have surfaced in NestJS ValidationPipe configurations and mail importer integrations.",
+    "signature": "0cba890047d7",
+    "headline": "Web & Frontend Brief: Major Cryptographic Shifts and Privacy Concerns",
+    "overview": "Recent developments highlight significant security updates, including new NSA cryptographic guidance affecting SSH keys and the deprecation of the EC-256 protocol. Meanwhile, privacy concerns emerged after Claude inadvertently exposed plaintext chat titles to third-party trackers, and hardware enthusiasts saw open-source Nvidia drivers hit 60 percent of proprietary performance.",
     "keyPoints": [
-      "Modern C# development now officially supports union types for methods returning multiple types.",
-      "NestJS ValidationPipe exhibits security flaws that allow specific bad requests, including boolean flips.",
-      "Mail importers connecting to external servers face newly exposed structural vulnerabilities.",
-      "AI coding agents struggle with search and grep tasks because code is structurally distinct from plain text."
+      "New NSA cryptographic guidance impacts how developers and organizations manage SSH keys.",
+      "Claude faced privacy scrutiny after sending plaintext chat titles to a third-party tracker.",
+      "Open-source Nvidia graphics drivers reached 60 percent of proprietary driver performance.",
+      "Major content moderation shifts occurred as 4chan banned real pornography site-wide."
     ],
     "sources": [
       {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51131916"
+      },
+      {
         "name": "Dev.to",
-        "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e"
+        "url": "https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7"
       }
     ],
-    "generatedAt": "2026-12-31T08:46:00.137Z"
+    "generatedAt": "2026-12-31T17:37:00.975Z"
   },
   "items": [
     {
-      "id": "ab82e7569519",
-      "title": "Every Batch of 1,000 Got Its Own Array",
-      "url": "https://dev.to/ssukhpinder/every-batch-of-1000-got-its-own-array-31n1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T08:14:19.000Z",
-      "summary": "Enumerable.Chunk() allocates a fresh array for every batch. On a throwaway-batch loop over 10 million items that was 38 MB of garbage I never needed. Here's what it costs and the…",
-      "excerpt": "Enumerable.Chunk() allocates a fresh array for every batch. On a throwaway-batch loop over 10 million items that was 38 MB of garbage I never needed. Here's what it costs and the one case where I'd hand-roll a reused buffer instead.",
-      "score": 0,
+      "id": "b201530aa731",
+      "title": "Stephen Wolfram: Physics doesn't explain the universe. Computation does [video]",
+      "url": "https://www.youtube.com/watch?v=-2Iph3gm4kI",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:28:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135835",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "79c4586d67bb",
+      "title": "US National Debt Reaches $40.86T",
+      "url": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:18:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135704",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5f6e1b0bec4a",
+      "title": "Show HN: Realtime burning paper simulation in the browser (WebGL)",
+      "url": "https://burn.nk412.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:07:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135554",
       "fields": [
         "web-frontend"
       ],
@@ -37,119 +76,429 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights how Enumerable.Chunk() memory allocations can create unnecessary garbage collection pressure in loops.",
+      "whyItMatters": "Demonstrates advanced interactive visual graphics directly inside standard web browsers.",
       "tldr": [
-        "Enumerable.Chunk() allocates a fresh array for every batch processed.",
-        "A throwaway-batch loop over 10 million items created 38 MB of unnecessary garbage."
+        "A new Show HN project highlights a realtime burning paper simulation.",
+        "The simulation is built using WebGL for high performance."
       ],
       "aiEnriched": true
     },
     {
-      "id": "6598c96847e7",
-      "title": "Navigating the Mess: Code Is Not Text",
-      "url": "https://dev.to/thekashey/navigating-the-mess-code-is-not-text-4b08",
+      "id": "d855925953db",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "url": "https://newyearsbingo.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:04:55.000Z",
+      "summary": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…",
+      "excerpt": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year's Bingo website but kept everything browser-local so I didn't have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included \"Create an iOS app\" so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It's free (technically…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135512",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8093e7aba610",
+      "title": "Ask HN: Storing Data in DNA?",
+      "url": "https://news.ycombinator.com/item?id=51135474",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:02:24.000Z",
+      "summary": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing…",
+      "excerpt": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing me reasons they are bullish on it. Curious what you all think about this. [1] https://lnkd.in/p/eiRWuqzJ",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135474",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a371a3e2fd40",
+      "title": "What the new NSA guidance on cryptography means for your SSH Keys",
+      "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:01:52.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135466",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New cryptographic guidance from the NSA directly impacts how developers and organizations manage SSH keys.",
+      "tldr": [
+        "The NSA has released updated guidance concerning modern cryptographic standards.",
+        "Developers must evaluate existing SSH key configurations to maintain compliance."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "187b6cf9d18e",
+      "title": "Miami '83 – Pole Position Meets GTA in TypeScript, Canvas and Web Audio",
+      "url": "https://www.richardsamela.com/miami-83",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:59:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135435",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "88b3472d137c",
+      "title": "Show HN: Big Wide – A social network built on RSS",
+      "url": "https://bigwide.net",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:57:51.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135410",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores alternative decentralized social architectures powered by open RSS standards.",
+      "tldr": [
+        "Big Wide is a novel social network implementation built on top of RSS feeds.",
+        "It attempts to bypass traditional walled gardens for content distribution."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "84a10cc54b78",
+      "title": "DIY Robot Videos with on demand GPUs, low cost",
+      "url": "https://www.tiktok.com/@progressive.slop/video/7724250086582045966",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:54:38.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135362",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:00.000Z",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…",
+      "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term. We’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety. I cannot stress…",
+      "score": 40,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "0c079029b198",
+      "title": "2026: 286 contributions, 62 active days, and the four months I left blank",
+      "url": "https://dev.to/mxnxsh/2026-286-contributions-62-active-days-and-the-four-months-i-left-blank-16d0",
       "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:45:09.000Z",
-      "summary": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
-      "excerpt": "Agents love to grep. Watch one search grow to three lines, look perfectly clean, and lose exactly the lines you needed.",
+      "publishedAt": "2026-12-31T16:27:55.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b5cd0f478a86",
+      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+      "url": "https://github.com/freetonik/maiar",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:59.000Z",
+      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…",
+      "excerpt": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/etc. on the right. Just as an experiment, I made Maiar - a mindmap-like visual canvas, where prompts, outputs, files, artifacts, etc. are all nodes, that can fork, merge, inter-connect, be grouped, and more. Here is a video overview: https://www.youtube.com/watch?v=9C2wIZ6R-ck It's not a software product or a service, just a MVP to explore these ideas.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134895",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f276823a4d4f",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 24,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134890",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Privacy concerns arise as user chat titles were inadvertently exposed to external third-party trackers.",
+      "tldr": [
+        "Claude sent plaintext chat titles to a third-party tracker via a cloaked subdomain.",
+        "The incident highlights ongoing challenges with third-party data leakage in AI chat platforms."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "35ad351240a6",
+      "title": "Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]",
+      "url": "https://www.youtube.com/watch?v=7KaDrGmG-5k",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:16:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134780",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d2800a700406",
+      "title": "Show HN: MCP Bridge – Let AI agents use Chrome, only on sites you allow",
+      "url": "https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:13:57.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134738",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a controlled mechanism for AI agents to interact with web browsers safely.",
+      "tldr": [
+        "MCP Bridge is a new tool enabling AI agents to utilize Chrome.",
+        "Access is strictly restricted to user-approved domains for enhanced security."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4493563eac6d",
+      "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+      "url": "https://github.com/kanishkpaul/mnistiny",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:35.000Z",
+      "summary": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…",
+      "excerpt": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8. so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins. the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996). i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images. interestingly enough, this entire thing started as a code golfing exercise. a few days back i came across miles cranmer's tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it. i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included. there is also an empty file which gets 95.24% for reasons that should be fairly…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134705",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8368dc34d5d2",
+      "title": "Show HN: Syncthing-history – Read-only web viewer and diff for .stversions",
+      "url": "https://github.com/romnovi/syncthing-history",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:05:20.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134613",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1206f08950ec",
+      "title": "Web search made up 77% of my Kagi Assistant query cost on an Unlimited Search",
+      "url": "https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:01:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134545",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "aa4afc5222a0",
+      "title": "Why the Y2K bug didn't bite",
+      "url": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:43:42.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134280",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9cade19a5c0c",
+      "title": "Every drawing is a pile of spinning circles",
+      "url": "https://ruhrbin.site/Science/Math/fourier-series",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:13:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133846",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "94069e35cc18",
+      "title": "Accelerating Cryptographic Algorithm Transition Timelines",
+      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:08:37.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133779",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a802799fec9a",
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:08:26.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133776",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "58045d57342b",
+      "title": "URLdn – A URL shortener with a built-in AI analyst",
+      "url": "https://urldn.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:00:44.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133659",
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines the limitations of AI coding agents when performing search and grep tasks on codebase text.",
-      "tldr": [
-        "AI agents frequently rely on grep to navigate codebase text.",
-        "Search results can mistakenly drop critical lines needed by developers."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "92b40b2f06c6",
-      "title": "Nobody Needs \"Tests\"",
-      "url": "https://dev.to/thekashey/nobody-needs-tests-2oaa",
+      "id": "e869a57a0a9a",
+      "title": "My 2026 is 884 holes in a strip of paper",
+      "url": "https://dev.to/omega_kavya/my-2026-is-884-holes-in-a-strip-of-paper-1lom",
       "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:33:14.000Z",
-      "summary": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
-      "excerpt": "I wrote my first test at 35, to tick a box. What it takes for a test to earn its place, shown on one refund that pays twice.",
-      "score": 0,
+      "publishedAt": "2026-12-31T15:00:33.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive I built this and wrote...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive I built this and wrote...",
+      "score": 3,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reflects on the true value and practical justification of writing software tests.",
-      "tldr": [
-        "The author wrote their first test at 35 simply to check a box.",
-        "A real-world refund scenario illustrates what makes a test genuinely earn its place."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "7374503853d3",
-      "title": "Eight In Flight, Not Six Hundred",
-      "url": "https://dev.to/ssukhpinder/eight-in-flight-not-six-hundred-3cdc",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:16:20.000Z",
-      "summary": "The default fan-out most of us write, Select plus WhenAll, is unbounded concurrency in a loop. Here is the measured difference between that, a hand-rolled SemaphoreSlim gate, and…",
-      "excerpt": "The default fan-out most of us write, Select plus WhenAll, is unbounded concurrency in a loop. Here is the measured difference between that, a hand-rolled SemaphoreSlim gate, and Parallel.ForEachAsync.",
-      "score": 2,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Compares unbounded concurrency patterns with controlled mechanisms like SemaphoreSlim in .NET.",
-      "tldr": [
-        "Default fan-out using Select and WhenAll results in unbounded loop concurrency.",
-        "The article measures performance differences against hand-rolled SemaphoreSlim gates."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0df11c93153e",
-      "title": "Node.js diagnostics_channel: Instrumenting Libraries Without Monkey Patching",
-      "url": "https://dev.to/jsmanifest/nodejs-diagnosticschannel-instrumenting-libraries-without-monkey-patching-37l1",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:03:47.000Z",
-      "summary": "Learn how Node.js diagnostics_channel lets you instrument libraries and observe runtime behavior without monkey-patching or breaking consumer apps.",
-      "excerpt": "Learn how Node.js diagnostics_channel lets you instrument libraries and observe runtime behavior without monkey-patching or breaking consumer apps.",
-      "score": 2,
+      "id": "e60b7534b921",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:51:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 108,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133521",
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Introduces Node.js diagnostics_channel for clean runtime instrumentation without monkey patching.",
-      "tldr": [
-        "Node.js diagnostics_channel enables library instrumentation without monkey-patching.",
-        "Helps observe runtime behavior safely without breaking consumer applications."
-      ],
-      "aiEnriched": true
+        "high engagement"
+      ]
     },
     {
-      "id": "9fb954c2a231",
-      "title": "Why splitting a group bill still feels awkward and the 10-second fix",
-      "url": "https://dev.to/itssumitagarwal/why-splitting-a-group-bill-still-feels-awkward-and-the-10-second-fix-59m6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T05:17:13.000Z",
-      "summary": "Nobody wants to download an app, create an account, and link a bank card just to pay $18.50 for...",
-      "excerpt": "Nobody wants to download an app, create an account, and link a bank card just to pay $18.50 for...",
-      "score": 5,
+      "id": "d06aa7abcb03",
+      "title": "Assume BN254 Is Cooked",
+      "url": "https://twitter.com/drakefjustin/status/2138571461627420929",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:44:46.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133441",
       "fields": [
         "web-frontend"
       ],
@@ -158,19 +507,69 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Discusses the friction of splitting small group bills and a faster alternative workflow.",
+      "whyItMatters": "Discussion on the security status of the BN254 pairing-friendly elliptic curve.",
       "tldr": [
-        "Users dislike downloading apps and linking bank cards just to pay small amounts.",
-        "A quick 10-second fix bypasses heavy onboarding friction for bill splits."
+        "Explores security concerns and implications surrounding the BN254 curve.",
+        "Highlights potential weaknesses relevant to cryptographic implementations."
       ],
       "aiEnriched": true
     },
     {
-      "id": "5f66bd00acc2",
-      "title": "Sealed 2026: my year as a developer, time-capsuled on Solana",
-      "url": "https://dev.to/gabriel_luis_azurduy/sealed-2026-my-year-as-a-developer-time-capsuled-on-solana-35h7",
+      "id": "a625a29766fc",
+      "title": "Show HN: Pam Desktop – Native desktop apps in PHP with a C host, no web view",
+      "url": "https://github.com/push-in/pam-desktop",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:41:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133413",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A novel approach to building native desktop apps using PHP without a web view.",
+      "tldr": [
+        "Combines PHP with a C host to run native desktop applications.",
+        "Bypasses traditional web view overhead for desktop UI development."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "25b85c453052",
+      "title": "CIA assessed Cuban-made drones couldn't reach U.S. mainland, officials say",
+      "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:35:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133299",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "CIA assessment on foreign drone capabilities regarding the U.S. mainland.",
+      "tldr": [
+        "Officials state Cuban-made drones lack the range to reach the U.S. mainland.",
+        "Provides insight into national security intelligence evaluations."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "459d87174c3b",
+      "title": "2026, checked in: I archived the year I graduated, shipped, and started over",
+      "url": "https://dev.to/7amed3li/2026-checked-in-i-archived-the-year-i-graduated-shipped-and-started-over-5g97",
       "source": "Dev.to",
-      "publishedAt": "2026-12-31T04:35:17.000Z",
+      "publishedAt": "2026-12-31T14:25:05.000Z",
       "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
       "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
       "score": 0,
@@ -182,21 +581,120 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Presents a developer's personal year-in-review archive built for a community challenge.",
+      "whyItMatters": "A personal developer retrospective tracking shipped projects and career milestones.",
       "tldr": [
-        "Submitted as part of the DEV New Year Challenge to build a 2026 archive.",
-        "Captures a developer's personal year time-capsuled on Solana."
+        "Part of the DEV New Year Challenge to archive annual achievements.",
+        "Reflects on graduation, shipping software, and starting anew."
       ],
       "aiEnriched": true
     },
     {
-      "id": "be1e7c023ffe",
-      "title": "2026: The Human AI Chronicle",
-      "url": "https://dev.to/zenieverse/2026-the-human-x-ai-chronicle-a-year-of-building-across-worlds-1d4i",
+      "id": "63070232b421",
+      "title": "Building a Local Full-Text Indexer in IndexedDB for Paginated Web Archives",
+      "url": "https://dev.to/cortex/building-a-local-full-text-indexer-in-indexeddb-for-paginated-web-archives-5fa8",
       "source": "Dev.to",
-      "publishedAt": "2026-12-31T04:21:27.000Z",
-      "summary": "A Year of Building Across Worlds This is a submission for the DEV New Year Challenge: Build Your...",
-      "excerpt": "A Year of Building Across Worlds This is a submission for the DEV New Year Challenge: Build Your...",
+      "publishedAt": "2026-12-31T14:24:02.000Z",
+      "summary": "The concrete failure when searching long web archives Try finding a specific paragraph you...",
+      "excerpt": "The concrete failure when searching long web archives Try finding a specific paragraph you...",
+      "score": 3,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Improves client-side search performance for large historical web archives.",
+      "tldr": [
+        "Implements a local full-text indexer using IndexedDB.",
+        "Addresses performance bottlenecks when searching through paginated web content."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f467265f8f4a",
+      "title": "Upgrading SSH Keys",
+      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:20:31.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 8,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133089",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Best practices and guidelines for migrating and updating SSH keys securely.",
+      "tldr": [
+        "Focuses on modernizing cryptographic keys used for secure shell access.",
+        "Helps administrators maintain robust server security standards."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "930be26d9b1c",
+      "title": "Ask HN: What are you grateful for in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51132969",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:11:00.000Z",
+      "summary": "With 2026 wrapping up, what are you grateful for this year?",
+      "excerpt": "With 2026 wrapping up, what are you grateful for this year?",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132969",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Community reflections and expressions of gratitude as the year concludes.",
+      "tldr": [
+        "Hacker News community thread sharing personal and professional highlights.",
+        "Encourages positive reflection on the past year."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cacdbf855678",
+      "title": "Three years of the night sky captured with a homemade all-sky camera [video]",
+      "url": "https://www.youtube.com/watch?v=0I7C8mhPLvQ",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:04:00.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132871",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A long-term astrophotography project capturing the night sky using custom hardware.",
+      "tldr": [
+        "Utilizes a homemade all-sky camera to record three years of night skies.",
+        "Showcases DIY engineering combined with timelapse video production."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7901b65a3c3c",
+      "title": "HTML Entities and Escaping: Which Characters, When, and How It Stops XSS",
+      "url": "https://dev.to/pulkitgovrani/html-entities-and-escaping-which-characters-when-and-how-it-stops-xss-36fi",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "summary": "Somebody signs up with the display name , and the welcome page runs...",
+      "excerpt": "Somebody signs up with the display name , and the welcome page runs...",
       "score": 0,
       "fields": [
         "web-frontend"
@@ -206,22 +704,23 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explores a year of building across worlds as part of a developer platform challenge.",
+      "whyItMatters": "Educational overview of proper HTML entity escaping to prevent cross-site scripting.",
       "tldr": [
-        "A submission for the DEV New Year Challenge focused on building an archive.",
-        "Chronicles a year of building across multiple digital worlds."
+        "Explains which characters require escaping in web applications.",
+        "Demonstrates how correct encoding stops common XSS vulnerabilities."
       ],
       "aiEnriched": true
     },
     {
-      "id": "73419a331401",
-      "title": "Where AI for Developers Is Heading in 2027",
-      "url": "https://dev.to/itxshakil/where-ai-for-developers-is-heading-in-2027-5f0m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T03:40:00.000Z",
-      "summary": "What actually shipped in 2026 for AI-assisted development, and eight labelled predictions for 2027: coding agents, MCP, browser AI, WebMCP, CI review,",
-      "excerpt": "What actually shipped in 2026 for AI-assisted development, and eight labelled predictions for 2027: coding agents, MCP, browser AI, WebMCP, CI review,",
-      "score": 0,
+      "id": "ab70c0585460",
+      "title": "Show HN: Generating a Face from Voice",
+      "url": "https://huggingface.co/spaces/ProgramComputer/Speech2Face",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:59:11.000Z",
+      "summary": "Takes 6 second of voice and guesses a front-facing face I made it intending to be used by the CIA, FBI, NSA, etc.. Early training runs collapsed and yet reached top-10 accuracy of…",
+      "excerpt": "Takes 6 second of voice and guesses a front-facing face I made it intending to be used by the CIA, FBI, NSA, etc.. Early training runs collapsed and yet reached top-10 accuracy of 5,000 2% of the time Guessing alone on traits such as gender, ethnicity, and age fared better at 4%",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132805",
       "fields": [
         "web-frontend"
       ],
@@ -230,22 +729,23 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Reviews what shipped in AI-assisted development through 2026 and outlines predictions for 2027.",
+      "whyItMatters": "An experimental machine learning project generating facial approximations from voice audio.",
       "tldr": [
-        "Summarizes what actually shipped for AI-assisted development in 2026.",
-        "Outlines eight predictions for 2027 covering coding agents, MCP, and browser AI."
+        "Takes short voice snippets to predict a front-facing portrait.",
+        "Highlights early training hurdles and accuracy metrics in generative modeling."
       ],
       "aiEnriched": true
     },
     {
-      "id": "2353809fa805",
-      "title": "FOLIO // 2026: A Zero-CDN Living Engineering Archive, Solana Memo Time Capsule & Broadsheet Poster Studio",
-      "url": "https://dev.to/nhan_cua_chung_ta/folio-2026-a-zero-cdn-living-engineering-archive-solana-memo-time-capsule-broadsheet-poster-lgn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T00:06:53.000Z",
-      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "score": 0,
+      "id": "34c526af1337",
+      "title": "Massachusetts legislature votes to exempt itself from public records law",
+      "url": "https://newbedfordlight.org/legislature-votes-to-exempt-itself-from-key-aspects-of-new-public-records-law",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:57:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132787",
       "fields": [
         "web-frontend"
       ],
@@ -254,22 +754,23 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Showcases a creative engineering archive and poster studio built for a challenge submission.",
+      "whyItMatters": "Legislative action in Massachusetts regarding public transparency and records laws.",
       "tldr": [
-        "Created as an entry for the DEV New Year Challenge 2026 archive.",
-        "Features a zero-CDN living engineering archive, Solana time capsule, and poster studio."
+        "State lawmakers vote to exempt the legislature from public records requirements.",
+        "Raises transparency concerns among advocacy groups and citizens."
       ],
       "aiEnriched": true
     },
     {
-      "id": "8c64466012f9",
-      "title": "Four seconds into 2026, a stranger wrote \"Happy New Year\" on Solana. I built my archive around it.",
-      "url": "https://dev.to/offcanon_studio/four-seconds-into-2026-a-stranger-wrote-happy-new-year-on-solana-i-built-my-archive-around-it-151c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T23:49:39.000Z",
-      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "score": 0,
+      "id": "f256c117a384",
+      "title": "Vibe-O-Matic",
+      "url": "https://foones.github.io/misc/vibeomatic.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:49:00.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132671",
       "fields": [
         "web-frontend"
       ],
@@ -278,21 +779,96 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights a unique personal archive project inspired by an early New Year interaction on Solana.",
+      "whyItMatters": "A brief software project submission sharing a novel creative or utility tool.",
       "tldr": [
-        "Built as a submission for the DEV New Year Challenge archive.",
-        "Inspired by a stranger writing Happy New Year on Solana seconds into 2026."
+        "Introduces a new application focused on environment or mood adjustments.",
+        "Serves as a lightweight community showcase project."
       ],
       "aiEnriched": true
     },
     {
-      "id": "69850d83d995",
-      "title": "Report One Job Alert as Spam and My App Can No Longer Email You a Sign-In Link",
-      "url": "https://dev.to/nabeelbaghoor/report-one-job-alert-as-spam-and-my-app-can-no-longer-email-you-a-sign-in-link-21oj",
+      "id": "6a074d4db53f",
+      "title": "Eighteen years on, Madoff clawbacks reach Julius Baer client accounts",
+      "url": "https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:33:29.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132505",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Ongoing legal and financial asset recoveries reaching historical Madoff victims.",
+      "tldr": [
+        "Madoff clawbacks reach client accounts at Julius Baer after 18 years.",
+        "Marks another milestone in asset recovery from the historic Ponzi scheme."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "355574f52423",
+      "title": "Show HN: ViewerGap – Mine YouTube comments into video ideas via Data API v3",
+      "url": "https://viewergap.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:21:33.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132383",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A developer tool designed to extract content ideas from YouTube comments using the Data API.",
+      "tldr": [
+        "Mines video comment sections to surface potential content topics.",
+        "Leverages YouTube Data API v3 for automated comment analysis."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9458c6d9803d",
+      "title": "Snapshot Tests in Gleam: Smarter Testing, Less Work [video]",
+      "url": "https://www.youtube.com/watch?v=0eosFpn0ywo",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:20:09.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132369",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An introduction to implementing snapshot testing workflows in the Gleam programming language.",
+      "tldr": [
+        "Demonstrates smarter testing strategies with minimal boilerplate.",
+        "Aims to improve developer efficiency and test maintenance in Gleam."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e41ada5c57b9",
+      "title": "Glass in WebGL - how far can you fake glass without ray tracing?",
+      "url": "https://dev.to/kevinroast/glass-in-webgl-how-far-can-you-fake-glass-without-ray-tracing-1a51",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:37:42.000Z",
-      "summary": "I recently wrote a guide to getting app emails delivered. One line in it says to look at your email...",
-      "excerpt": "I recently wrote a guide to getting app emails delivered. One line in it says to look at your email...",
+      "publishedAt": "2026-12-31T13:17:56.000Z",
+      "summary": "Phoria2 is my 3D library built for WebGL2. It's mostly for charts and dashboards, math and science...",
+      "excerpt": "Phoria2 is my 3D library built for WebGL2. It's mostly for charts and dashboards, math and science...",
       "score": 1,
       "fields": [
         "web-frontend"
@@ -302,46 +878,196 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights common email deliverability pitfalls tied to spam reporting.",
+      "whyItMatters": "Techniques for simulating realistic glass rendering in WebGL without heavy ray tracing.",
       "tldr": [
-        "Reporting a job alert email as spam blocked sign-in links",
-        "Discusses strategies for reliable app email delivery"
+        "Part of the Phoria2 3D library for WebGL2 dashboards and charts.",
+        "Explores rendering workarounds to achieve glass effects efficiently."
       ],
       "aiEnriched": true
     },
     {
-      "id": "e419e44f5693",
-      "title": "Modern C# Development: Union Types Are Here!",
-      "url": "https://dev.to/lovelacecoding/modern-c-development-union-types-are-here-3j2e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T20:41:53.000Z",
-      "summary": "Hey lovely readers, Have you ever written a method that could return a few different things? A...",
-      "excerpt": "Hey lovely readers, Have you ever written a method that could return a few different things? A...",
-      "score": 6,
+      "id": "115371c53c7f",
+      "title": "Show HN: Crane – A Text Editor for huge Files",
+      "url": "https://news.ycombinator.com/item?id=51132327",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:15:41.000Z",
+      "summary": "Hi, I've been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA/FASTQ and…",
+      "excerpt": "Hi, I've been working on Crane - a native, cross-platform text editor for files that are too big for most editors (e.g. multi-GB logs, CSV, JSON and SQL dumps, FASTA/FASTQ and others...). It's written in C++23 and uses its own UI library (so not Qt or Electron). It's now approaching v1.0 but still officially in beta (currently free, no signups or e-mails required) and has basic required features from any text editor (i.e. syntax highlighting for multiple file formats, search/replace, vim mode, minimap among others) - it simply performs them on huge files. Some more techy details on how it works on the hood: * Files are memory-mapped and the underlying data structure is a piece table, so open-to-first paint is pretty much instant. The line index builds in the background and you can scroll, search and edit while it does. Currently, editing or any mutating operation is only possible once the file has finished loading. * Search, highlighting, the minimap and save are performed on immutable snapshots, so none of them block typing. * Regex search uses RE2 with a PCRE2 fallback. The search is parallelized, naturally. A demo video I posted on my X is at https://x.com/hangrydeveloper/status/2113182353887478220 for those interested. There are also other posts showing some screenshots and details. I hope some of you might find this interesting and useful and perhaps give it a try (signed…",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132327",
       "fields": [
         "web-frontend"
       ],
-      "priority": "high",
+      "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights the arrival of union types in modern C# development for methods returning multiple types.",
+      "whyItMatters": "A native cross-platform text editor optimized for opening extremely large data files.",
       "tldr": [
-        "Addresses methods that need to return several different types.",
-        "Announces that union types have arrived in modern C# development."
+        "Designed specifically for multi-GB log, CSV, JSON, and SQL dumps.",
+        "Solves memory and performance issues standard text editors face with huge files."
       ],
       "aiEnriched": true
     },
     {
-      "id": "a7f82bd6f4cf",
-      "title": "I forgot I had a website. ChatGPT had been sending people to it.",
-      "url": "https://dev.to/mehalogen/i-forgot-i-had-a-website-chatgpt-had-been-sending-people-to-it-gho",
+      "id": "f198a53ac9f7",
+      "title": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:13:51.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 143,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132311",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Release of a new large language model variant aimed at high-speed inference.",
+      "tldr": [
+        "Introduces the Kimi 3.2 Flash model with 332 billion parameters.",
+        "Focuses on delivering fast processing capabilities for AI applications."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "73945ea9131d",
+      "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+      "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:13:40.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132307",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Infrastructure expansion for ultra-fast electric vehicle charging networks in Europe.",
+      "tldr": [
+        "BYD plans to deploy 300 five-minute EV flash chargers across Spain.",
+        "Project aims for completion by the year 2028."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6ba43230defd",
+      "title": "From the Factory Floor to 7 Live Apps: My 2026 Builder Archive (Powered by Gemini 2.5 Flash)",
+      "url": "https://dev.to/boojanmunze/from-the-factory-floor-to-7-live-apps-my-2026-builder-archive-powered-by-gemini-25-flash-15ke",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:33:17.000Z",
-      "summary": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
-      "excerpt": "Last week I opened Google Analytics and found visitors on a site I had stopped thinking about. It...",
-      "score": 15,
+      "publishedAt": "2026-12-31T13:09:31.000Z",
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A builder's retrospective detailing the creation of multiple live applications using AI assistance.",
+      "tldr": [
+        "Highlights building seven live apps powered by Gemini 2.5 Flash.",
+        "Submitted as part of the DEV New Year Challenge archive."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b5943f29b322",
+      "title": "Understanding Vector Search with pgvector",
+      "url": "https://dev.to/djangotricks/understanding-vector-search-with-pgvector-2laj",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T13:02:54.000Z",
+      "summary": "In a usual full-text search, you search by keywords or phrases. If you look for \"my messages end up...",
+      "excerpt": "In a usual full-text search, you search by keywords or phrases. If you look for \"my messages end up...",
+      "score": 0,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An architectural guide to implementing semantic vector search alongside relational databases.",
+      "tldr": [
+        "Compares traditional keyword searches with vector embeddings via pgvector.",
+        "Helps developers handle similarity-based queries in PostgreSQL."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "eaf638a2c6f9",
+      "title": "I made a skill that turns any website into a curved 3D page 🌀",
+      "url": "https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T13:01:26.000Z",
+      "summary": "Hey everyone 👋 Every website is flat. You scroll down, and the page slides up. I wanted to see mine...",
+      "excerpt": "Hey everyone 👋 Every website is flat. You scroll down, and the page slides up. I wanted to see mine...",
+      "score": 2,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "An experimental web interface project rendering standard flat webpages in curved 3D space.",
+      "tldr": [
+        "Transforms traditional vertical scrolling websites into curved 3D layouts.",
+        "Demonstrates creative frontend styling and layout manipulation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "542fd7638eb1",
+      "title": "Goodbye EC-256",
+      "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:59:39.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 78,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132170",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Significant cryptographic protocol deprecation affecting widely used elliptic curves.",
+      "tldr": [
+        "Marks the phasing out and deprecation of the EC-256 curve.",
+        "Prompts security teams to transition to more modern cryptographic standards."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "879eb62a8ff2",
+      "title": "Development Update: Browser-Based ISO Booting Project Is Taking Shape!",
+      "url": "https://dev.to/necoz/development-update-browser-based-iso-booting-project-is-taking-shape-3hhh",
+      "source": "Dev.to",
+      "publishedAt": "2026-12-31T12:49:19.000Z",
+      "summary": "A quick update on my upcoming project: Boot ISO Images Directly in Your Browser! The initial...",
+      "excerpt": "A quick update on my upcoming project: Boot ISO Images Directly in Your Browser! The initial...",
+      "score": 42,
       "fields": [
         "web-frontend"
       ],
@@ -350,94 +1076,23 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates unexpected traffic generation from AI chatbots.",
+      "whyItMatters": "Progress update on an innovative tool enabling direct ISO image booting within web browsers.",
       "tldr": [
-        "An abandoned website unexpectedly gained visitors",
-        "ChatGPT was actively directing users to the forgotten site"
+        "Development continues on a browser-based ISO booting project.",
+        "Aims to allow users to run operating system images directly inside web clients."
       ],
       "aiEnriched": true
     },
     {
-      "id": "595422bcedb1",
-      "title": "I fit my 2026 into one sentence with exactly 365 letters",
-      "url": "https://dev.to/mehalogen/i-fit-my-2026-into-one-sentence-with-exactly-365-letters-4b8i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:08:55.000Z",
-      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "excerpt": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Showcases a creative submission for a developer challenge.",
-      "tldr": [
-        "Summarized the year 2026 in a single sentence",
-        "The sentence contains exactly 365 letters"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c311bf33e069",
-      "title": "From a Smartphone to Google Gemini 4 Sprints: My 2026 Journey & 2027 Goals",
-      "url": "https://dev.to/saklain_khan_b775cd44ca3b/from-a-smartphone-to-google-gemini-4-sprints-my-2026-journey-2027-goals-5gk9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:45:46.000Z",
-      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 —...",
-      "excerpt": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 —...",
-      "score": 0,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A personal reflection on AI tool usage and development goals for the coming years.",
-      "tldr": [
-        "Written as a submission for the DEV New Year Challenge focusing on 2027 goals.",
-        "Explores experiences using a smartphone alongside Google Gemini 4 sprints."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0ffd94a17ee7",
-      "title": "4 bad requests that NestJS ValidationPipe lets through (one turns false into true)",
-      "url": "https://dev.to/sumago/4-bad-requests-that-nestjs-validationpipe-lets-through-one-turns-false-into-true-469l",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:29:20.000Z",
-      "summary": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
-      "excerpt": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
-      "score": 3,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes validation security flaws in NestJS ValidationPipe.",
-      "tldr": [
-        "Identifies four bad requests let through by ValidationPipe",
-        "One specific flaw converts boolean false into true"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "59ad40bb6081",
-      "title": "I Passively Audited 452 DTC Storefronts for Apple Pay .well-known, Payment CSP & Google UCP — Here's the Data",
-      "url": "https://dev.to/checkoutlint/i-passively-audited-452-dtc-storefronts-for-apple-pay-well-known-payment-csp-google-ucp--1p4m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:26:42.000Z",
-      "summary": "A single Cloudflare redirect rule, Managed WAF change, or headless theme deploy can silently knock...",
-      "excerpt": "A single Cloudflare redirect rule, Managed WAF change, or headless theme deploy can silently knock...",
+      "id": "a94349b97cd6",
+      "title": "Show HN: Firefox Reader View for clutter-free web pages",
+      "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:40:50.000Z",
+      "summary": "Sharing out of excitement I switched to FF 3 months ago out of activism - I'm accepting a tiny bit more friction relative to chrome for the gain of autonomy & agency of how to be…",
+      "excerpt": "Sharing out of excitement I switched to FF 3 months ago out of activism - I'm accepting a tiny bit more friction relative to chrome for the gain of autonomy & agency of how to be online. This feature is nr. 1 by far. I'm not an avid reader - easily distracted and find it hard to commit 20min to reading a full article, e.g. on HN. This made it a lot easier. How much standardized layout simplifies reading online? Oh my. Seems like my brain gets used to it & its much easier than adapting to new layouts, fonts, colors etc for every new article. Let alone distracting elements. Ofc Ad-block is turned on, everywhere :) Especially relevant on mobile - the \"reader mode\" icon is just next to the URL - super handy! wow! FF has an incentive to deliver what users want - unlike chrome, which optimizes for monetization of the google empire - clicking 3 dots to use reader mode is just enough friction to do ad-income-poor plain reading of independent bloggers and media less often. Maybe not on purpose, this is not about blaming, but the implication is the same and thats what I advocate for getting active for - reclaim agency. Lets reclaim mobile devices - they can be much less harmful and much more helpful - IMHO the gap wrt. this between laptops / desktops mobile devices is to a big part artifical due to optimizing for not user- but monetization-centric purposes first. What do you think…",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131999",
       "fields": [
         "web-frontend"
       ],
@@ -446,240 +1101,222 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Analyzes data from a passive audit of DTC storefront configurations for payment and CSP endpoints.",
+      "whyItMatters": "A user-focused recommendation for utilizing native reader modes to improve web reading autonomy.",
       "tldr": [
-        "Audited 452 DTC storefronts for Apple Pay .well-known, Payment CSP, and Google UCP.",
-        "Shows how minor changes can silently break checkout functionality."
+        "Highlights the benefits of Firefox Reader View for distraction-free browsing.",
+        "Emphasizes user autonomy and reduced digital friction."
       ],
       "aiEnriched": true
     },
     {
-      "id": "9ce440405269",
-      "title": "Your mail importer connects to servers you don't control. Here is what one can do to it.",
-      "url": "https://dev.to/suststudio/your-mail-importer-connects-to-servers-you-dont-control-here-is-what-one-can-do-to-it-39f7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:18:32.000Z",
-      "summary": "We recently built an importer for Stacwise, our email and productivity suite: you point it at your...",
-      "excerpt": "We recently built an importer for Stacwise, our email and productivity suite: you point it at your...",
-      "score": 3,
+      "id": "3361ccd42fbf",
+      "title": "Neurobots: Living Cellular Robots with a Nervous System [video]",
+      "url": "https://www.youtube.com/watch?v=jenXIqUE4vA",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:40:09.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131992",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores the intersection of biology and robotics with living cellular robots.",
+      "tldr": [
+        "Features living cellular robots integrated with a nervous system.",
+        "Demonstrates novel biological computing and robotics concepts."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1808b015ce3e",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:31:39.000Z",
+      "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually…",
+      "excerpt": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards. We will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content.",
+      "score": 778,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131916",
       "fields": [
         "web-frontend"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 5,
       "priorityReasons": [
+        "trending",
         "ai"
       ],
-      "whyItMatters": "Exposes potential vulnerabilities when mail importers connect to external servers.",
+      "whyItMatters": "A major content moderation policy shift for one of the web's oldest imageboards.",
       "tldr": [
-        "Mail importers connect to external servers outside your control",
-        "Explores security implications and potential attack vectors"
+        "4chan updated Global Rule 5 to ban real pornography site-wide.",
+        "Images or videos of identifiable people in the nude or sexual acts are prohibited."
       ],
       "aiEnriched": true
     },
     {
-      "id": "56b70a564e6c",
-      "title": "Detecting design token drift in CI before a pull request merges",
-      "url": "https://dev.to/alexandersstudi/detecting-design-token-drift-in-ci-before-a-pull-request-merges-248",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:30:39.000Z",
-      "summary": "I was looking at a failed GitHub Actions run on Monday morning. A frontend developer had pushed a...",
-      "excerpt": "I was looking at a failed GitHub Actions run on Monday morning. A frontend developer had pushed a...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Catching design token drift early in CI prevents UI inconsistencies before code merges.",
-      "tldr": [
-        "Addresses failed GitHub Actions runs caused by frontend design changes.",
-        "Focuses on automated detection of design token drift during pull requests."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bc6f71c038ba",
-      "title": "How I made each wallpaper page take its colours from the picture",
-      "url": "https://dev.to/jatinkushwah/how-i-made-each-wallpaper-page-take-its-colours-from-the-picture-d5f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:34:22.000Z",
-      "summary": "On a wallpaper site, the page can easily fight the picture. Put a pink sunset and a snowy night on...",
-      "excerpt": "On a wallpaper site, the page can easily fight the picture. Put a pink sunset and a snowy night on...",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Dynamic color extraction helps background interfaces complement featured images seamlessly.",
-      "tldr": [
-        "Solves visual clashes between web page styling and background images.",
-        "Extracted adaptive color schemes directly from picture content."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f857379c2724",
-      "title": "How was 2026 for software engineering? A short chronicle to wrap up the year",
-      "url": "https://dev.to/jeandevbr/how-was-2026-for-software-engineering-a-short-chronicle-to-wrap-up-the-year-48oo",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:01:53.000Z",
-      "summary": "The other morning, I watched a young programmer order coffee, type a few lines to an invisible...",
-      "excerpt": "The other morning, I watched a young programmer order coffee, type a few lines to an invisible...",
-      "score": 6,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A reflective look back at how software engineering practices evolved throughout the past year.",
-      "tldr": [
-        "Chronicles changes and trends observed in software engineering during 2026.",
-        "Reflects on shifting developer workflows and modern tooling interactions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "736e56c33a70",
-      "title": "Instagram Trial Reels through the API: strangers first, followers later",
-      "url": "https://dev.to/publora/instagram-trial-reels-through-the-api-strangers-first-followers-later-5gg9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:04.000Z",
-      "summary": "Instagram has a kind of Reel made for testing: the Trial Reel. Meta's content publishing docs define...",
-      "excerpt": "Instagram has a kind of Reel made for testing: the Trial Reel. Meta's content publishing docs define...",
-      "score": 5,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understanding Meta's API documentation helps developers utilize Trial Reels effectively.",
-      "tldr": [
-        "Explores Instagram's Trial Reels feature designed for testing content performance.",
-        "Examines publishing documentation regarding visibility to strangers versus followers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "cd289ad4d95c",
-      "title": "CSS Keyframe Animations: A Practical Guide With prefers-reduced-motion",
-      "url": "https://dev.to/pulkitgovrani/css-keyframe-animations-a-practical-guide-with-prefers-reduced-motion-52l0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "summary": "CSS transitions handle \"from state A to state B when something changes\". The moment you want a loop,...",
-      "excerpt": "CSS transitions handle \"from state A to state B when something changes\". The moment you want a loop,...",
+      "id": "d99ffba43443",
+      "title": "Basecamp – Some of our customers' account details were exposed",
+      "url": "https://37signals.com/notice/2026-12-30",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:23:25.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131859",
       "fields": [
         "web-frontend"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
+      "priority": "high",
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Proper implementation of prefers-reduced-motion ensures accessible CSS keyframe animations.",
+      "whyItMatters": "Data exposure incidents require immediate user awareness and security validation.",
       "tldr": [
-        "Contrasts CSS transitions with continuous keyframe animation loops.",
-        "Provides practical implementation guidelines incorporating accessibility considerations."
+        "Basecamp disclosed a security incident exposing some customer account details.",
+        "Users should monitor accounts for potential impacts."
       ],
       "aiEnriched": true
     },
     {
-      "id": "22f9f30eb3fa",
-      "title": "9 Real Production Bugs We Caught Auditing a Cloudflare Workers AI Gateway",
-      "url": "https://dev.to/arshia/9-real-production-bugs-we-caught-auditing-a-cloudflare-workers-ai-gateway-56ml",
+      "id": "331324ee6bec",
+      "title": "I wanted to add borders to my GitHub README images automatically. Here is a small website I built. 😊",
+      "url": "https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:33:15.000Z",
-      "summary": "Real diffs from auditing Wireseal on Cloudflare Workers + Neon Hyperdrive: postgres.js Date binds, SSE receipt races, JSON redaction, and Durable Object cooldown drift.",
-      "excerpt": "Real diffs from auditing Wireseal on Cloudflare Workers + Neon Hyperdrive: postgres.js Date binds, SSE receipt races, JSON redaction, and Durable Object cooldown drift.",
-      "score": 1,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Real-world debugging insights improve reliability in Cloudflare Workers and database integrations.",
-      "tldr": [
-        "Examines bugs found during audits of Wireseal on Cloudflare Workers and Neon Hyperdrive.",
-        "Covers specific issues like postgres.js Date binds, SSE races, and JSON redaction."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c38a58e07355",
-      "title": "I rebuilt my logo maker around 784 glowing pixels ✨",
-      "url": "https://dev.to/m_ahmad/i-rebuilt-my-logo-maker-around-784-glowing-pixels-141m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:50:46.000Z",
-      "summary": "A few days ago I launched Nuqty. You draw something on a grid and it stands up in 3D. It worked. But...",
-      "excerpt": "A few days ago I launched Nuqty. You draw something on a grid and it stands up in 3D. It worked. But...",
-      "score": 11,
+      "publishedAt": "2026-12-31T12:10:01.000Z",
+      "summary": "First, I'll explain why I wanted borders. Without a border: As you can see, the background color...",
+      "excerpt": "First, I'll explain why I wanted borders. Without a border: As you can see, the background color...",
+      "score": 114,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
       "priorityScore": 3,
       "priorityReasons": [
-        "high-impact keyword",
+        "high engagement",
         "ai"
       ],
-      "whyItMatters": "Interactive rendering techniques can enhance simple 2D user creations into 3D grid assets.",
+      "whyItMatters": "A handy utility tool improving documentation aesthetics for developers.",
       "tldr": [
-        "Rebuilt a custom logo maker called Nuqty around glowing pixel rendering.",
-        "Transforms 2D grid drawings into standalone 3D visualizations."
+        "A newly built website automatically adds borders to GitHub README images.",
+        "Solves contrast issues against changing background colors."
       ],
       "aiEnriched": true
     },
     {
-      "id": "c5c2cfa419d2",
-      "title": "Day 37 of Building CrowdWide — Another Social Platform? Yeah, I Know What You're Thinking. 💀",
-      "url": "https://dev.to/startupcafe/day-37-of-building-crowdwide-another-social-platform-yeah-i-know-what-youre-thinking-3ej0",
+      "id": "cc10eeaea95d",
+      "title": "5 ways to practice saying tech words out loud (before the standup does it for you)",
+      "url": "https://dev.to/james_anderson_h/5-ways-to-practice-saying-tech-words-out-loud-before-the-standup-does-it-for-you-1n68",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:31:31.000Z",
-      "summary": "I was building a social media platform with a special algorithm that gives new voices and communities...",
-      "excerpt": "I was building a social media platform with a special algorithm that gives new voices and communities...",
-      "score": 170,
+      "publishedAt": "2026-12-31T11:52:35.000Z",
+      "summary": "You've typed nginx a thousand times. Then someone asks you a question on a call, and you have to say...",
+      "excerpt": "You've typed nginx a thousand times. Then someone asks you a question on a call, and you have to say...",
+      "score": 21,
       "fields": [
         "web-frontend"
       ],
       "priority": "normal",
-      "priorityScore": 5,
+      "priorityScore": 1,
       "priorityReasons": [
-        "trending",
         "ai"
       ],
-      "whyItMatters": "Building a community-focused social platform offers valuable lessons in custom recommendation algorithms.",
+      "whyItMatters": "Lighthearted career advice helping developers pronounce technical terms correctly.",
       "tldr": [
-        "Shares ongoing progress updates on Day 37 of developing the CrowdWide social platform.",
-        "Focuses on algorithmic designs meant to highlight new voices and emerging communities."
+        "Offers tips on practicing technical vocabulary out loud.",
+        "Aims to build confidence before daily engineering standups."
       ],
       "aiEnriched": true
     },
     {
-      "id": "573fd5119163",
-      "title": "Parsing Unreal Engine 5 GVAS Saves in the Browser & Taming 1,250-Pin Leaflet Maps",
-      "url": "https://dev.to/dawnwalkerwiki/parsing-unreal-engine-5-gvas-saves-in-the-browser-taming-1250-pin-leaflet-maps-345n",
+      "id": "44202b2c567b",
+      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:13:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 23,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131300",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Significant progress in open-source graphics drivers bridges the performance gap with proprietary software.",
+      "tldr": [
+        "Open-source Nvidia drivers now achieve 60% of proprietary performance.",
+        "Marks a major milestone for open-source Linux graphics support."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "c152b7c287fc",
+      "title": "I Built a City to Explain My Job",
+      "url": "https://dev.to/wamzii/my-portfolio-has-a-traffic-jam-2cgf",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:18:49.000Z",
-      "summary": "Building browser tools for a modern Unreal Engine 5 RPG runs into two stubborn engineering problems...",
-      "excerpt": "Building browser tools for a modern Unreal Engine 5 RPG runs into two stubborn engineering problems...",
+      "publishedAt": "2026-12-31T10:56:07.000Z",
+      "summary": "Most portfolios are a grid of cards. Mine has buses, hawkers and a man shouting that there is one...",
+      "excerpt": "Most portfolios are a grid of cards. Mine has buses, hawkers and a man shouting that there is one...",
+      "score": 8,
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Demonstrates creative portfolio design to stand out in the tech industry.",
+      "tldr": [
+        "Developer built an interactive city model instead of a standard card grid portfolio.",
+        "Features animated elements like buses and hawkers to explain their job."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "06cb454de862",
+      "title": "The Art of Spying",
+      "url": "https://engelsbergideas.com/essays/the-art-of-spying",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:40:51.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 8,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130998",
+      "fields": [
+        "web-frontend"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Explores espionage concepts and methodology within technical or historical contexts.",
+      "tldr": [
+        "Discusses techniques and principles behind spying.",
+        "Sparks technical and tactical discussions among readers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6e8170ac8ed0",
+      "title": "The Illusion of Reachability: Control-Flow Fidelity of SPEC CPU Train Workloads",
+      "url": "https://arxiv.org/abs/2612.47579",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:29:22.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130906",
       "fields": [
         "web-frontend"
       ],
@@ -688,22 +1325,22 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Client-side parsers and optimized map rendering solve heavy performance hurdles in browser RPGs.",
+      "whyItMatters": "Deep technical analysis of benchmark workload fidelity in computing systems.",
       "tldr": [
-        "Tackles parsing Unreal Engine 5 GVAS save files directly inside the browser.",
-        "Addresses performance challenges when rendering complex 1,250-pin Leaflet maps."
+        "Examines control-flow fidelity of SPEC CPU train workloads.",
+        "Highlights nuances in benchmark reachability and performance testing."
       ],
       "aiEnriched": true
     },
     {
-      "id": "f2da5eb867eb",
-      "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
-      "url": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
+      "id": "d8e41ec3d30e",
+      "title": "OpenLibrary: Read the Document First, Choose Your Language After",
+      "url": "https://dev.to/tinin_agborou_ea87c54b8e4/openlibrary-read-the-document-first-choose-your-language-after-40dk",
       "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:10:20.000Z",
-      "summary": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
-      "excerpt": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
-      "score": 7,
+      "publishedAt": "2026-12-31T10:17:51.000Z",
+      "summary": "The problem we wanted to solve As a student, I often find the right course document,...",
+      "excerpt": "The problem we wanted to solve As a student, I often find the right course document,...",
+      "score": 0,
       "fields": [
         "web-frontend"
       ],
@@ -712,34 +1349,10 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Provides an updated blueprint for structuring React applications and configuring AI tooling in 2027.",
+      "whyItMatters": "Improves student document accessibility and language selection workflows.",
       "tldr": [
-        "Outlines proper starter selection and compiler behavior for React in 2027.",
-        "Includes AGENTS.md rule configurations for AI assistants and a practical cheat sheet."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "264408fb01aa",
-      "title": "5 ways to build a habit in 2027 (that's still alive in February)",
-      "url": "https://dev.to/james_anderson_h/5-ways-to-build-a-habit-in-2027-thats-still-alive-in-february-2cem",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:47:39.000Z",
-      "summary": "On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog....",
-      "excerpt": "On January 1st, the plan is to read every day, go to the gym, learn Rust and finally write that blog....",
-      "score": 11,
-      "fields": [
-        "web-frontend"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Practical strategies can help maintain newly formed personal habits long after the initial start date.",
-      "tldr": [
-        "Addresses common pitfalls of New Year resolutions that fade by February.",
-        "Proposes five actionable approaches to sustain habit formation throughout the year."
+        "Introduces an OpenLibrary approach focusing on document content first.",
+        "Allows users to choose their preferred language after loading material."
       ],
       "aiEnriched": true
     }

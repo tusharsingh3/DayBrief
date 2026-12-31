@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — DevOps &amp; Cloud</title>
+    <link>https://daybrief.tushar-singh.com/?fields=devops-cloud</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/devops-cloud.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for DevOps &amp; Cloud from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Show HN: Pruning constantterm/gln with static rules (tools and demo, &gt;15% WIP)</title>
+      <link>https://github.com/dan-blank/gln-compact</link>
+      <guid isPermaLink="true">https://github.com/dan-blank/gln-compact</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:11 GMT</pubDate>
+      <source url="https://github.com/dan-blank/gln-compact">Hacker News</source>
+      <description>I&apos;m using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…</description>
+    </item>
+    <item>
+      <title>Position w/o Positional Embeddings: A Directional Mechanism in Nope Transformers</title>
+      <link>https://arxiv.org/abs/2612.41896</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41896</guid>
+      <pubDate>Thu, 31 Dec 2026 17:32:07 GMT</pubDate>
+      <source url="https://arxiv.org/abs/2612.41896">Hacker News</source>
+    </item>
+    <item>
+      <title>Why Asia&apos;s Physical AI boom will be decided at the camera, not the model (2026)</title>
+      <link>https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921</link>
+      <guid isPermaLink="true">https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921</guid>
+      <pubDate>Thu, 31 Dec 2026 17:26:57 GMT</pubDate>
+      <source url="https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921">Hacker News</source>
+    </item>
+    <item>
+      <title>Most frontier labs are tracking you, and you cannot stop them</title>
+      <link>https://awfulaitools.com/blog</link>
+      <guid isPermaLink="true">https://awfulaitools.com/blog</guid>
+      <pubDate>Thu, 31 Dec 2026 17:22:05 GMT</pubDate>
+      <source url="https://awfulaitools.com/blog">Hacker News</source>
+    </item>
+    <item>
+      <title>America&apos;s Deceptive War on Iran</title>
+      <link>https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran</guid>
+      <pubDate>Thu, 31 Dec 2026 17:12:23 GMT</pubDate>
+      <source url="https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: New Year&apos;s Bingo – make a bingo board of your goals for the year</title>
+      <link>https://newyearsbingo.app</link>
+      <guid isPermaLink="true">https://newyearsbingo.app</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:55 GMT</pubDate>
+      <source url="https://newyearsbingo.app">Hacker News</source>
+      <description>A few years ago at a New Year&apos;s Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…</description>
+    </item>
+    <item>
+      <title>Ask HN: Storing Data in DNA?</title>
+      <link>https://news.ycombinator.com/item?id=51135474</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135474</guid>
+      <pubDate>Thu, 31 Dec 2026 17:02:24 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135474">Hacker News</source>
+      <description>I&apos;ve just wrapped up a hobby project [1] around storing digital data in DNA. I couldn&apos;t really settle on a bull case for why one might want this, but some friends started emailing…</description>
+    </item>
+    <item>
+      <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+      <link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:00 GMT</pubDate>
+      <source url="https://x.com/mustafasuleyman/status/2137942334503370810">Hacker News</source>
+      <description>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…</description>
+    </item>
+    <item>
+      <title>What changed since Monday? Snapshots for files, processes and ports</title>
+      <link>https://news.ycombinator.com/item?id=51135075</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135075</guid>
+      <pubDate>Thu, 31 Dec 2026 16:33:34 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135075">Hacker News</source>
+      <description>Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…</description>
+    </item>
+    <item>
+      <title>Ask HN: How effective are SBOMs and CBOMs</title>
+      <link>https://news.ycombinator.com/item?id=51134960</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51134960</guid>
+      <pubDate>Thu, 31 Dec 2026 16:25:59 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51134960">Hacker News</source>
+      <description>SBOMs and CBOMs do big corporations and banks maintain them? how effective are they in keeping a track and preventing potential hacks, would love to know what you guys think</description>
+    </item>
+    <item>
+      <title>Show HN: Maiar – a mindmap-like environment for multi-agent work</title>
+      <link>https://github.com/freetonik/maiar</link>
+      <guid isPermaLink="true">https://github.com/freetonik/maiar</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:59 GMT</pubDate>
+      <source url="https://github.com/freetonik/maiar">Hacker News</source>
+      <description>I like Unreal Engine&apos;s blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…</description>
+    </item>
+    <item>
+      <title>Ask HN: What books did you like in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51134773</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51134773</guid>
+      <pubDate>Thu, 31 Dec 2026 16:15:49 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51134773">Hacker News</source>
+      <description>&amp;/Or What books would you recommend for 2027?</description>
+    </item>
+    <item>
+      <title>Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training</title>
+      <link>https://github.com/kanishkpaul/mnistiny</link>
+      <guid isPermaLink="true">https://github.com/kanishkpaul/mnistiny</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:35 GMT</pubDate>
+      <source url="https://github.com/kanishkpaul/mnistiny">Hacker News</source>
+      <description>hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…</description>
+    </item>
+    <item>
+      <title>Any website could track 5M DuckDuckGo users (full writeup)</title>
+      <link>https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</link>
+      <guid isPermaLink="true">https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:12 GMT</pubDate>
+      <source url="https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Milvus confirms credential stealer in its &quot;latest&quot; Docker images</title>
+      <link>https://milvus.io/blog/milvus-docker-images-security-advisory.md</link>
+      <guid isPermaLink="true">https://milvus.io/blog/milvus-docker-images-security-advisory.md</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:09 GMT</pubDate>
+      <source url="https://milvus.io/blog/milvus-docker-images-security-advisory.md">Hacker News</source>
+      <description>A credential stealer was confirmed in official Milvus Docker images, posing an active security risk to deployments.</description>
+    </item>
+    <item>
+      <title>Bracket Abstraction over Combinator Graphs</title>
+      <link>https://www.krook.dev/posts/graphbracket/post.html</link>
+      <guid isPermaLink="true">https://www.krook.dev/posts/graphbracket/post.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:03:37 GMT</pubDate>
+      <source url="https://www.krook.dev/posts/graphbracket/post.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Web search made up 77% of my Kagi Assistant query cost on an Unlimited Search</title>
+      <link>https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616</link>
+      <guid isPermaLink="true">https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616</guid>
+      <pubDate>Thu, 31 Dec 2026 16:01:45 GMT</pubDate>
+      <source url="https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616">Hacker News</source>
+    </item>
+    <item>
+      <title>Why the Y2K bug didn&apos;t bite</title>
+      <link>https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite</guid>
+      <pubDate>Thu, 31 Dec 2026 15:43:42 GMT</pubDate>
+      <source url="https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite">Hacker News</source>
+    </item>
+    <item>
+      <title>Finding 404 errors in Cloudflare analytics and fixing them in Astro</title>
+      <link>https://kgolubic.com/posts/finding-404s-in-cloudflare-analytics</link>
+      <guid isPermaLink="true">https://kgolubic.com/posts/finding-404s-in-cloudflare-analytics</guid>
+      <pubDate>Thu, 31 Dec 2026 15:26:30 GMT</pubDate>
+      <source url="https://kgolubic.com/posts/finding-404s-in-cloudflare-analytics">Hacker News</source>
+      <description>A practical guide on leveraging Cloudflare analytics to identify 404 errors and resolve them in Astro websites.</description>
+    </item>
+    <item>
+      <title>Meta&apos;s Billion-Dollar Push to Gobble Up the Books</title>
+      <link>https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4</link>
+      <guid isPermaLink="true">https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4</guid>
+      <pubDate>Thu, 31 Dec 2026 15:17:40 GMT</pubDate>
+      <source url="https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4">Hacker News</source>
+    </item>
+    <item>
+      <title>The year that AI broke mathematics</title>
+      <link>https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics</guid>
+      <pubDate>Thu, 31 Dec 2026 15:06:03 GMT</pubDate>
+      <source url="https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Anthropic Claude Desktop Privacy Class Action Complaint</title>
+      <link>https://www.hallattorneys.com/dockets/anthropic</link>
+      <guid isPermaLink="true">https://www.hallattorneys.com/dockets/anthropic</guid>
+      <pubDate>Thu, 31 Dec 2026 05:56:02 GMT</pubDate>
+      <source url="https://www.hallattorneys.com/dockets/anthropic">Hacker News</source>
+      <description>Anthropic faces a privacy class action complaint regarding the Claude Desktop application, raising compliance and data handling concerns.</description>
+    </item>
+    <item>
+      <title>Show HN: WebSite Locker – a local attention ledger, browser tab to router DNS</title>
+      <link>https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg</link>
+      <guid isPermaLink="true">https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg</guid>
+      <pubDate>Thu, 31 Dec 2026 04:35:50 GMT</pubDate>
+      <source url="https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Realdetector MCP – Reality check and injection firewall for AI agents</title>
+      <link>https://realdetector.ai/agents</link>
+      <guid isPermaLink="true">https://realdetector.ai/agents</guid>
+      <pubDate>Thu, 31 Dec 2026 04:04:47 GMT</pubDate>
+      <source url="https://realdetector.ai/agents">Hacker News</source>
+      <description>Realdetector MCP introduces a new reality check and injection firewall tool for securing AI agent workflows.</description>
+    </item>
+    <item>
+      <title>Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers</title>
+      <link>https://github.com/zacalex/ios-ota-deploy</link>
+      <guid isPermaLink="true">https://github.com/zacalex/ios-ota-deploy</guid>
+      <pubDate>Thu, 31 Dec 2026 01:44:35 GMT</pubDate>
+      <source url="https://github.com/zacalex/ios-ota-deploy">Hacker News</source>
+      <description>iOS-OTA-Deploy simplifies iOS over-the-air installations using Cloudflare Workers without requiring a VPN.</description>
+    </item>
+    <item>
+      <title>Kubepier – Open-Source Kubernetes IDE with Multi-Cluster Management</title>
+      <link>https://kubepier.com.br</link>
+      <guid isPermaLink="true">https://kubepier.com.br</guid>
+      <pubDate>Wed, 30 Dec 2026 22:40:01 GMT</pubDate>
+      <source url="https://kubepier.com.br">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: I built a private unified video memory across my MacBook, iPhone and Pi</title>
+      <link>https://news.ycombinator.com/item?id=51124486</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51124486</guid>
+      <pubDate>Wed, 30 Dec 2026 21:15:59 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51124486">Hacker News</source>
+      <description>Hello, I&apos;m Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit ( https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built... )…</description>
+    </item>
+    <item>
+      <title>Is my Cloudflare Tunnel slowing down my NAS?</title>
+      <link>https://varunbarad.com/blog/tunnel-tester.html</link>
+      <guid isPermaLink="true">https://varunbarad.com/blog/tunnel-tester.html</guid>
+      <pubDate>Wed, 30 Dec 2026 20:21:13 GMT</pubDate>
+      <source url="https://varunbarad.com/blog/tunnel-tester.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Small and fast back end framework in blood</title>
+      <link>https://github.com/DarthBenro008/moskito</link>
+      <guid isPermaLink="true">https://github.com/DarthBenro008/moskito</guid>
+      <pubDate>Wed, 30 Dec 2026 18:51:59 GMT</pubDate>
+      <source url="https://github.com/DarthBenro008/moskito">Hacker News</source>
+      <description>Was checking out blood and ended up building a backend framework thats very small and fast, you can run it on cloudflare workers from Day0 and beats most backend frameworks out…</description>
+    </item>
+    <item>
+      <title>Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</title>
+      <link>https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput</link>
+      <guid isPermaLink="true">https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput</guid>
+      <pubDate>Wed, 30 Dec 2026 17:59:38 GMT</pubDate>
+      <source url="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput">Hacker News</source>
+    </item>
+    <item>
+      <title>Cloudflare R2 Backup Storage Gets 23% More Expensive for Web Hosts</title>
+      <link>https://webhosting.today/2026/12/30/cloudflare-r2-backup-storage-gets-23-more-expensive-for-web-hosts</link>
+      <guid isPermaLink="true">https://webhosting.today/2026/12/30/cloudflare-r2-backup-storage-gets-23-more-expensive-for-web-hosts</guid>
+      <pubDate>Wed, 30 Dec 2026 15:36:58 GMT</pubDate>
+      <source url="https://webhosting.today/2026/12/30/cloudflare-r2-backup-storage-gets-23-more-expensive-for-web-hosts">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Pawbar, a status bar made of kitty windows</title>
+      <link>https://pawbar.codelif.in</link>
+      <guid isPermaLink="true">https://pawbar.codelif.in</guid>
+      <pubDate>Wed, 30 Dec 2026 09:56:11 GMT</pubDate>
+      <source url="https://pawbar.codelif.in">Hacker News</source>
+      <description>Hello, umm so this is pawbar ( https://github.com/nekorg/pawbar ), a status bar made completely of kitty windows (yes the terminal) I have been working on this for the past 2…</description>
+    </item>
+    <item>
+      <title>Show HN: Self-hosted archive for all your AI chats, instantly searchable</title>
+      <link>https://github.com/ameesme/fiche</link>
+      <guid isPermaLink="true">https://github.com/ameesme/fiche</guid>
+      <pubDate>Tue, 29 Dec 2026 19:53:18 GMT</pubDate>
+      <source url="https://github.com/ameesme/fiche">Hacker News</source>
+      <description>For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them…</description>
+    </item>
+    <item>
+      <title>2027 AI Inference Benchmark: OpenRouter vs. Baseten, Modal, Cloudflare, Keln</title>
+      <link>https://keln.ai/blog/ai-inference-provider-benchmark-2027</link>
+      <guid isPermaLink="true">https://keln.ai/blog/ai-inference-provider-benchmark-2027</guid>
+      <pubDate>Tue, 29 Dec 2026 19:50:42 GMT</pubDate>
+      <source url="https://keln.ai/blog/ai-inference-provider-benchmark-2027">Hacker News</source>
+    </item>
+    <item>
+      <title>Mailcow: SOGo flaw exposes every mailbox without a login; exploited</title>
+      <link>https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b</link>
+      <guid isPermaLink="true">https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b</guid>
+      <pubDate>Tue, 29 Dec 2026 18:39:28 GMT</pubDate>
+      <source url="https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Tilted Pint, a browser tribute to 1983&apos;s arcade game Ice Cold Beer</title>
+      <link>https://tiltedpint.com</link>
+      <guid isPermaLink="true">https://tiltedpint.com</guid>
+      <pubDate>Tue, 29 Dec 2026 17:51:57 GMT</pubDate>
+      <source url="https://tiltedpint.com">Hacker News</source>
+      <description>A few months ago I discovered Taito&apos;s 1983 mechanical arcade game Ice Cold Beer at a barcade with friends, and I couldn&apos;t stop thinking about it for weeks. There&apos;s something so…</description>
+    </item>
+  </channel>
+</rss>

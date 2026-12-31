@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — Mobile</title>
+    <link>https://daybrief.tushar-singh.com/?fields=mobile</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/mobile.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for Mobile from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Show HN: Pruning constantterm/gln with static rules (tools and demo, &gt;15% WIP)</title>
+      <link>https://github.com/dan-blank/gln-compact</link>
+      <guid isPermaLink="true">https://github.com/dan-blank/gln-compact</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:11 GMT</pubDate>
+      <source url="https://github.com/dan-blank/gln-compact">Hacker News</source>
+      <description>I&apos;m using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…</description>
+    </item>
+    <item>
+      <title>Position w/o Positional Embeddings: A Directional Mechanism in Nope Transformers</title>
+      <link>https://arxiv.org/abs/2612.41896</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41896</guid>
+      <pubDate>Thu, 31 Dec 2026 17:32:07 GMT</pubDate>
+      <source url="https://arxiv.org/abs/2612.41896">Hacker News</source>
+    </item>
+    <item>
+      <title>Most frontier labs are tracking you, and you cannot stop them</title>
+      <link>https://awfulaitools.com/blog</link>
+      <guid isPermaLink="true">https://awfulaitools.com/blog</guid>
+      <pubDate>Thu, 31 Dec 2026 17:22:05 GMT</pubDate>
+      <source url="https://awfulaitools.com/blog">Hacker News</source>
+    </item>
+    <item>
+      <title>A task AGI RSI plan</title>
+      <link>https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan</link>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan</guid>
+      <pubDate>Thu, 31 Dec 2026 17:21:34 GMT</pubDate>
+      <source url="https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents</title>
+      <link>https://abhijeeth12.github.io/igotchu</link>
+      <guid isPermaLink="true">https://abhijeeth12.github.io/igotchu</guid>
+      <pubDate>Thu, 31 Dec 2026 17:21:17 GMT</pubDate>
+      <source url="https://abhijeeth12.github.io/igotchu">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Science Signals – AI finds the 5 most important science papers daily</title>
+      <link>https://sciencesignals.com</link>
+      <guid isPermaLink="true">https://sciencesignals.com</guid>
+      <pubDate>Thu, 31 Dec 2026 17:14:38 GMT</pubDate>
+      <source url="https://sciencesignals.com">Hacker News</source>
+      <description>I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I&apos;ve really been enjoying waking up to…</description>
+    </item>
+    <item>
+      <title>America&apos;s Deceptive War on Iran</title>
+      <link>https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran</guid>
+      <pubDate>Thu, 31 Dec 2026 17:12:23 GMT</pubDate>
+      <source url="https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] iOS 27.4 features and later: Here’s what Apple has announced is coming</title>
+      <link>https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming</guid>
+      <pubDate>Thu, 31 Dec 2026 17:10:35 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming">9to5Mac</source>
+      <description>Apple previewed forthcoming software capabilities slated for upcoming iOS updates.</description>
+    </item>
+    <item>
+      <title>Show HN: New Year&apos;s Bingo – make a bingo board of your goals for the year</title>
+      <link>https://newyearsbingo.app</link>
+      <guid isPermaLink="true">https://newyearsbingo.app</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:55 GMT</pubDate>
+      <source url="https://newyearsbingo.app">Hacker News</source>
+      <description>A few years ago at a New Year&apos;s Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…</description>
+    </item>
+    <item>
+      <title>Miami &apos;83 – Pole Position Meets GTA in TypeScript, Canvas and Web Audio</title>
+      <link>https://www.richardsamela.com/miami-83</link>
+      <guid isPermaLink="true">https://www.richardsamela.com/miami-83</guid>
+      <pubDate>Thu, 31 Dec 2026 16:59:53 GMT</pubDate>
+      <source url="https://www.richardsamela.com/miami-83">Hacker News</source>
+    </item>
+    <item>
+      <title>DIY Robot Videos with on demand GPUs, low cost</title>
+      <link>https://www.tiktok.com/@progressive.slop/video/7724250086582045966</link>
+      <guid isPermaLink="true">https://www.tiktok.com/@progressive.slop/video/7724250086582045966</guid>
+      <pubDate>Thu, 31 Dec 2026 16:54:38 GMT</pubDate>
+      <source url="https://www.tiktok.com/@progressive.slop/video/7724250086582045966">Hacker News</source>
+    </item>
+    <item>
+      <title>Open letter on AI signed by researchers in 2015 (Hawking, Musk, Wozniak, others)</title>
+      <link>https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter</link>
+      <guid isPermaLink="true">https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter</guid>
+      <pubDate>Thu, 31 Dec 2026 16:54:01 GMT</pubDate>
+      <source url="https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter">Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+      <link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:00 GMT</pubDate>
+      <source url="https://x.com/mustafasuleyman/status/2137942334503370810">Hacker News</source>
+      <description>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…</description>
+    </item>
+    <item>
+      <title>What changed since Monday? Snapshots for files, processes and ports</title>
+      <link>https://news.ycombinator.com/item?id=51135075</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135075</guid>
+      <pubDate>Thu, 31 Dec 2026 16:33:34 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135075">Hacker News</source>
+      <description>Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…</description>
+    </item>
+    <item>
+      <title>Tell HN: Happy New Year 2027 from before the Singularity</title>
+      <link>https://news.ycombinator.com/item?id=51135055</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135055</guid>
+      <pubDate>Thu, 31 Dec 2026 16:31:50 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135055">Hacker News</source>
+      <description>Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see…</description>
+    </item>
+    <item>
+      <title>Show HN: Maiar – a mindmap-like environment for multi-agent work</title>
+      <link>https://github.com/freetonik/maiar</link>
+      <guid isPermaLink="true">https://github.com/freetonik/maiar</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:59 GMT</pubDate>
+      <source url="https://github.com/freetonik/maiar">Hacker News</source>
+      <description>I like Unreal Engine&apos;s blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…</description>
+    </item>
+    <item>
+      <title>Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
+      <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
+      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 GMT</pubDate>
+      <source url="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]</title>
+      <link>https://www.youtube.com/watch?v=7KaDrGmG-5k</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=7KaDrGmG-5k</guid>
+      <pubDate>Thu, 31 Dec 2026 16:16:14 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=7KaDrGmG-5k">Hacker News</source>
+    </item>
+    <item>
+      <title>I made a robot cover band Muscles play simulated instruments and voice boxes</title>
+      <link>https://neuronsforpeace.com</link>
+      <guid isPermaLink="true">https://neuronsforpeace.com</guid>
+      <pubDate>Thu, 31 Dec 2026 16:15:16 GMT</pubDate>
+      <source url="https://neuronsforpeace.com">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training</title>
+      <link>https://github.com/kanishkpaul/mnistiny</link>
+      <guid isPermaLink="true">https://github.com/kanishkpaul/mnistiny</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:35 GMT</pubDate>
+      <source url="https://github.com/kanishkpaul/mnistiny">Hacker News</source>
+      <description>hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…</description>
+    </item>
+    <item>
+      <title>Any website could track 5M DuckDuckGo users (full writeup)</title>
+      <link>https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</link>
+      <guid isPermaLink="true">https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:12 GMT</pubDate>
+      <source url="https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack">Hacker News</source>
+    </item>
+    <item>
+      <title>Isn&apos;t It Sublime?</title>
+      <link>https://blue-continuum.com/isnt-it-sublime</link>
+      <guid isPermaLink="true">https://blue-continuum.com/isnt-it-sublime</guid>
+      <pubDate>Thu, 31 Dec 2026 16:08:10 GMT</pubDate>
+      <source url="https://blue-continuum.com/isnt-it-sublime">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Apple Card is moving to Chase soon, here’s what we know</title>
+      <link>https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know</guid>
+      <pubDate>Thu, 31 Dec 2026 16:08:00 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know">9to5Mac</source>
+      <description>The transition of the Apple Card to Chase marks a major shift in the product&apos;s financial backing.</description>
+    </item>
+    <item>
+      <title>iCloud+ has new perk in iOS 27 if you pay for more storage</title>
+      <link>https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage</guid>
+      <pubDate>Thu, 31 Dec 2026 16:07:38 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage">9to5Mac</source>
+      <description>Apple is adding extra value to its paid cloud subscription tiers with new features.</description>
+    </item>
+    <item>
+      <title>[CRITICAL] D0wnp0ur: An exploit kit that uses hacked websites to attack iPhones on iOS 27</title>
+      <link>https://d0wnp0ur.com</link>
+      <guid isPermaLink="true">https://d0wnp0ur.com</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:27 GMT</pubDate>
+      <source url="https://d0wnp0ur.com">Hacker News</source>
+      <description>A newly reported exploit kit actively targets iPhones running current iOS versions via compromised websites.</description>
+    </item>
+    <item>
+      <title>What Claude collects beyond your conversations: A macOS endpoint audit</title>
+      <link>https://github.com/markjacksonfishing/markjacksonfishing/blob/main/blog/claude-sift-mac-audit.md</link>
+      <guid isPermaLink="true">https://github.com/markjacksonfishing/markjacksonfishing/blob/main/blog/claude-sift-mac-audit.md</guid>
+      <pubDate>Thu, 31 Dec 2026 15:27:58 GMT</pubDate>
+      <source url="https://github.com/markjacksonfishing/markjacksonfishing/blob/main/blog/claude-sift-mac-audit.md">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change</title>
+      <link>https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change</guid>
+      <pubDate>Thu, 31 Dec 2026 15:25:28 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change">9to5Mac</source>
+      <description>Early hardware leaks outline major structural and design changes for upcoming flagship mobile devices.</description>
+    </item>
+    <item>
+      <title>[CRITICAL] ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 GMT</pubDate>
+      <source url="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">Hacker News</source>
+      <description>Unintended local file uploads in desktop AI apps raise major privacy and security concerns for users.</description>
+    </item>
+    <item>
+      <title>Home Assistant, beyond the light switch</title>
+      <link>https://dr-knz.net/ha</link>
+      <guid isPermaLink="true">https://dr-knz.net/ha</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 GMT</pubDate>
+      <source url="https://dr-knz.net/ha">Hacker News</source>
+    </item>
+    <item>
+      <title>iPhone users now getting new payout from $95 million Siri settlement</title>
+      <link>https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement</guid>
+      <pubDate>Thu, 31 Dec 2026 14:25:16 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement">9to5Mac</source>
+      <description>Affected users are receiving follow-up payments from a major historical privacy settlement.</description>
+    </item>
+    <item>
+      <title>9to5Mac Product of the Year: iPhone Duo</title>
+      <link>https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo</guid>
+      <pubDate>Thu, 31 Dec 2026 13:42:15 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo">9to5Mac</source>
+      <description>Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and…</description>
+    </item>
+    <item>
+      <title>I Ported ZuneHD to Android</title>
+      <link>https://github.com/Tiptup300/pavo-recomp</link>
+      <guid isPermaLink="true">https://github.com/Tiptup300/pavo-recomp</guid>
+      <pubDate>Thu, 31 Dec 2026 13:24:45 GMT</pubDate>
+      <source url="https://github.com/Tiptup300/pavo-recomp">Hacker News</source>
+    </item>
+    <item>
+      <title>The Peanut Butter Experiment</title>
+      <link>https://ambrook.com/offrange/crops/the-peanut-butter-experiment</link>
+      <guid isPermaLink="true">https://ambrook.com/offrange/crops/the-peanut-butter-experiment</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:14 GMT</pubDate>
+      <source url="https://ambrook.com/offrange/crops/the-peanut-butter-experiment">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Firefox Reader View for clutter-free web pages</title>
+      <link>https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages</link>
+      <guid isPermaLink="true">https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages</guid>
+      <pubDate>Thu, 31 Dec 2026 12:40:50 GMT</pubDate>
+      <source url="https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages">Hacker News</source>
+      <description>Sharing out of excitement I switched to FF 3 months ago out of activism - I&apos;m accepting a tiny bit more friction relative to chrome for the gain of autonomy &amp; agency of how to be…</description>
+    </item>
+    <item>
+      <title>What was the biggest news of 2026?</title>
+      <link>https://economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks</link>
+      <guid isPermaLink="true">https://economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks</guid>
+      <pubDate>Thu, 31 Dec 2026 11:50:26 GMT</pubDate>
+      <source url="https://economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks">Hacker News</source>
+    </item>
+    <item>
+      <title>WinDroid – Run unmodified Windows 10 Mobile natively on Android</title>
+      <link>https://github.com/WindySha/WinDroid</link>
+      <guid isPermaLink="true">https://github.com/WindySha/WinDroid</guid>
+      <pubDate>Thu, 31 Dec 2026 11:04:14 GMT</pubDate>
+      <source url="https://github.com/WindySha/WinDroid">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Jump-Kick – VS Code-style command palette for Firefox tabs</title>
+      <link>https://github.com/gsluthra/jump-kick</link>
+      <guid isPermaLink="true">https://github.com/gsluthra/jump-kick</guid>
+      <pubDate>Thu, 31 Dec 2026 10:54:00 GMT</pubDate>
+      <source url="https://github.com/gsluthra/jump-kick">Hacker News</source>
+      <description>Hello all. I realized that often when I am sharing my screen, the tabs I want to show are usually harder to find, and I end up clicking on a few tabs before I find the ones I…</description>
+    </item>
+    <item>
+      <title>SwiftUI Canvas not redrawing? Read your Observable state inside the closure</title>
+      <link>https://onibaku.co.uk/blog/swiftui-canvas-not-redrawing-observable</link>
+      <guid isPermaLink="true">https://onibaku.co.uk/blog/swiftui-canvas-not-redrawing-observable</guid>
+      <pubDate>Thu, 31 Dec 2026 10:25:22 GMT</pubDate>
+      <source url="https://onibaku.co.uk/blog/swiftui-canvas-not-redrawing-observable">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <guid isPermaLink="true">https://github.com/DavidBellamy/claude-sift-beacon-evidence</guid>
+      <pubDate>Thu, 31 Dec 2026 08:50:46 GMT</pubDate>
+      <source url="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Hacker News</source>
+      <description>Telemetry leaks involving unencrypted sensitive metadata require immediate security scrutiny.</description>
+    </item>
+    <item>
+      <title>An EDSL for AI Systems to Build Agentic Clusters Using Declarative Workflows</title>
+      <link>https://github.com/ghetea-patrick/murf</link>
+      <guid isPermaLink="true">https://github.com/ghetea-patrick/murf</guid>
+      <pubDate>Thu, 31 Dec 2026 07:57:14 GMT</pubDate>
+      <source url="https://github.com/ghetea-patrick/murf">Hacker News</source>
+    </item>
+    <item>
+      <title>Chromium, The open-source web browser Google Chrome is built from, is in F-Droid</title>
+      <link>https://f-droid.org/packages/org.chromium.chrome.fdroid</link>
+      <guid isPermaLink="true">https://f-droid.org/packages/org.chromium.chrome.fdroid</guid>
+      <pubDate>Thu, 31 Dec 2026 07:49:12 GMT</pubDate>
+      <source url="https://f-droid.org/packages/org.chromium.chrome.fdroid">Hacker News</source>
+      <description>Open-source browser builds reaching alternative app stores expand options for privacy-focused users.</description>
+    </item>
+    <item>
+      <title>Landline users to be moved on to emergency backups as BT switches off copper</title>
+      <link>https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt</link>
+      <guid isPermaLink="true">https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt</guid>
+      <pubDate>Thu, 31 Dec 2026 07:26:06 GMT</pubDate>
+      <source url="https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt">Hacker News</source>
+    </item>
+    <item>
+      <title>RawBeat – Local-First Biometric Telemetry (macOS/Android, SQLite, WebGL2)</title>
+      <link>https://github.com/rahullkyadav1988-sys/rawbeat</link>
+      <guid isPermaLink="true">https://github.com/rahullkyadav1988-sys/rawbeat</guid>
+      <pubDate>Thu, 31 Dec 2026 06:12:14 GMT</pubDate>
+      <source url="https://github.com/rahullkyadav1988-sys/rawbeat">Hacker News</source>
+    </item>
+    <item>
+      <title>Blood Studio – native Android IDE for the Blood programming language</title>
+      <link>https://github.com/BestoLK/blood-studio-releases</link>
+      <guid isPermaLink="true">https://github.com/BestoLK/blood-studio-releases</guid>
+      <pubDate>Thu, 31 Dec 2026 05:48:10 GMT</pubDate>
+      <source url="https://github.com/BestoLK/blood-studio-releases">Hacker News</source>
+    </item>
+    <item>
+      <title>Claude sending plain-text chat titles to Sift Science</title>
+      <link>https://twitter.com/DavidRBellamy/status/2138458339247833340</link>
+      <guid isPermaLink="true">https://twitter.com/DavidRBellamy/status/2138458339247833340</guid>
+      <pubDate>Thu, 31 Dec 2026 04:22:46 GMT</pubDate>
+      <source url="https://twitter.com/DavidRBellamy/status/2138458339247833340">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Basecamp and HEY maker discloses data breach affecting 76,000 accounts</title>
+      <link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts</guid>
+      <pubDate>Thu, 31 Dec 2026 01:04:52 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts">9to5Mac</source>
+      <description>Exposes a major data breach affecting 76,000 accounts due to an accidentally published internal key.</description>
+    </item>
+    <item>
+      <title>Show HN: A catalogue and marketplace for old computers, consoles and games</title>
+      <link>https://retrotechcollector.app</link>
+      <guid isPermaLink="true">https://retrotechcollector.app</guid>
+      <pubDate>Thu, 31 Dec 2026 00:02:38 GMT</pubDate>
+      <source url="https://retrotechcollector.app">Hacker News</source>
+      <description>I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to…</description>
+    </item>
+    <item>
+      <title>Yaruo-AA-Base: Language Models for Shift_JIS ASCII Art</title>
+      <link>https://github.com/7ucina/yaruo-aa-base</link>
+      <guid isPermaLink="true">https://github.com/7ucina/yaruo-aa-base</guid>
+      <pubDate>Wed, 30 Dec 2026 23:50:21 GMT</pubDate>
+      <source url="https://github.com/7ucina/yaruo-aa-base">Hacker News</source>
+    </item>
+    <item>
+      <title>What Are Humans Worth in a Post-AI World?</title>
+      <link>https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai</link>
+      <guid isPermaLink="true">https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai</guid>
+      <pubDate>Wed, 30 Dec 2026 23:47:53 GMT</pubDate>
+      <source url="https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai">Hacker News</source>
+    </item>
+    <item>
+      <title>Trump designates site of Tulsa race massacre as a national monument</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument</link>
+      <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument</guid>
+      <pubDate>Wed, 30 Dec 2026 23:12:03 GMT</pubDate>
+      <source url="https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Mozilla says Europe’s DMA helped Firefox gain 8 million users</title>
+      <link>https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users</guid>
+      <pubDate>Wed, 30 Dec 2026 23:09:50 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users">9to5Mac</source>
+      <description>EU regulatory policies are actively shifting market share toward alternative browsers like Firefox.</description>
+    </item>
+    <item>
+      <title>[HIGH] Where iMessage stands as the NSA pushes for post-quantum encryption</title>
+      <link>https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning</guid>
+      <pubDate>Wed, 30 Dec 2026 22:56:06 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning">9to5Mac</source>
+      <description>NSA pushes for quantum-resistant encryption algorithms, raising questions for consumer messaging platforms.</description>
+    </item>
+    <item>
+      <title>Kubepier – Open-Source Kubernetes IDE with Multi-Cluster Management</title>
+      <link>https://kubepier.com.br</link>
+      <guid isPermaLink="true">https://kubepier.com.br</guid>
+      <pubDate>Wed, 30 Dec 2026 22:40:01 GMT</pubDate>
+      <source url="https://kubepier.com.br">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: I built a private unified video memory across my MacBook, iPhone and Pi</title>
+      <link>https://news.ycombinator.com/item?id=51124486</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51124486</guid>
+      <pubDate>Wed, 30 Dec 2026 21:15:59 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51124486">Hacker News</source>
+      <description>Hello, I&apos;m Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit ( https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built... )…</description>
+    </item>
+    <item>
+      <title>B.C. municipality calls on province to switch to year-round standard time</title>
+      <link>https://globalnews.ca/news/12202982/bc-municipality-province-switch-to-year-round-standard-time</link>
+      <guid isPermaLink="true">https://globalnews.ca/news/12202982/bc-municipality-province-switch-to-year-round-standard-time</guid>
+      <pubDate>Wed, 30 Dec 2026 20:37:29 GMT</pubDate>
+      <source url="https://globalnews.ca/news/12202982/bc-municipality-province-switch-to-year-round-standard-time">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Apple TV to face new Brazilian content requirements starting in 2027</title>
+      <link>https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027</guid>
+      <pubDate>Wed, 30 Dec 2026 20:32:01 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027">9to5Mac</source>
+      <description>New national content mandates force major streaming platforms to alter their catalog strategies in key markets.</description>
+    </item>
+    <item>
+      <title>Show HN: Muter – automatically detect ads and mute commercials during live TV</title>
+      <link>https://github.com/pkamb/Muter</link>
+      <guid isPermaLink="true">https://github.com/pkamb/Muter</guid>
+      <pubDate>Wed, 30 Dec 2026 20:05:34 GMT</pubDate>
+      <source url="https://github.com/pkamb/Muter">Hacker News</source>
+      <description>In my family we watch a lot of football. We yell &quot;Muter!&quot; when a commercial comes on. Whoever is closest to the remote, it&apos;s their job to press the mute button. I&apos;ve wanted to…</description>
+    </item>
+    <item>
+      <title>[HIGH] iOS 28: Three new iPhone features rumored for next year</title>
+      <link>https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year</guid>
+      <pubDate>Wed, 30 Dec 2026 19:45:59 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year">9to5Mac</source>
+      <description>Early iOS rumors offer a preview of Apple&apos;s upcoming software strategy ahead of WWDC.</description>
+    </item>
+    <item>
+      <title>Show HN: SandroDB my own toy relational database written in Rust</title>
+      <link>https://sandrodb.thyago.dev</link>
+      <guid isPermaLink="true">https://sandrodb.thyago.dev</guid>
+      <pubDate>Wed, 30 Dec 2026 19:41:55 GMT</pubDate>
+      <source url="https://sandrodb.thyago.dev">Hacker News</source>
+      <description>What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database…</description>
+    </item>
+    <item>
+      <title>Apple Wallet’s Digital ID feature now more useful in these US states</title>
+      <link>https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states</guid>
+      <pubDate>Wed, 30 Dec 2026 18:26:34 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states">9to5Mac</source>
+      <description>Apple Wallet&apos;s Digital ID feature expands utility across major US states in iOS 26.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,6 +1,6 @@
 {
   "fieldId": "security",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "b96d9932a71c",
     "headline": "Critical Vulnerabilities and AI-Driven Crypto Threats Hit Global Infrastructure",
@@ -25,8 +25,967 @@
   },
   "items": [
     {
+      "id": "5cc110e9f7fc",
+      "title": "Civoryx and the Business of AI Visibility",
+      "url": "https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:35:11.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135947",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "af3ccf68442c",
+      "title": "Show HN: Made a new year wish you have to light yourself",
+      "url": "https://anikalplabs.vercel.app/wish",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:33:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135907",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2503304b254f",
+      "title": "Show HN: Pruning constantterm/gln with static rules (tools and demo, >15% WIP)",
+      "url": "https://github.com/dan-blank/gln-compact",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:33:11.000Z",
+      "summary": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…",
+      "excerpt": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line, ~129k-file Lean 4 repository that claims to formalize Langlands reciprocity for GL_n, GRH, Ramanujan, Selberg, and related conjectures in Challenge.lean. At >18M lines, full verification is expensive, so it is natural to try to reduce the size of the codebase (as others did with other Lean proofs before and are likely doing with this codebase too). Luckily, Challenge.lean only imports Mathlib (and both it and the Lean/Mathlib version files are untouched), so deleting unused declaration / merging duplicates / etc. in the proof files can neither change what the target statements mean nor break the proof itself! :) So far the repo is >15% smaller in WIP commits, though no full-tree \"lake build\" has completed yet (even the -5.6% safe-ish state recommended in the README only has folder-level and importer checks). If you want to try something runnable without building 18M lines, or check out the tooling created during this project, the pruning tools and a small demo are in tools/ (works in nix develop, or with cargo installed). Build caveats, provenance notes (NOTICE / ATTRIBUTION.md), and context links are in my comment below. Suggestions for Lean-specific pruning techniques are very welcome!",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135905",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b201530aa731",
+      "title": "Stephen Wolfram: Physics doesn't explain the universe. Computation does [video]",
+      "url": "https://www.youtube.com/watch?v=-2Iph3gm4kI",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:28:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135835",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "218da6d8f443",
+      "title": "Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents",
+      "url": "https://abhijeeth12.github.io/igotchu",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135741",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "79c4586d67bb",
+      "title": "US National Debt Reaches $40.86T",
+      "url": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:18:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135704",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0ec7f6ee9473",
+      "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
+      "url": "https://sciencesignals.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:14:38.000Z",
+      "summary": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to…",
+      "excerpt": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to this.",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135653",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "becd0db6a158",
+      "title": "America's Deceptive War on Iran",
+      "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:12:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135628",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f3a648fed63c",
+      "title": "France's ID agency suspends services after data breach",
+      "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:07:16.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135547",
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "France's official ID agency has been forced to suspend digital services due to a confirmed data breach.",
+      "tldr": [
+        "France's ID agency suspended online services following a security breach.",
+        "Investigation and mitigation efforts are currently underway."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "7e7385c92212",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:06:52.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 10,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129367",
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal",
+        "ai"
+      ],
+      "whyItMatters": "Basecamp and HEY disclosed a significant data breach impacting tens of thousands of user accounts.",
+      "tldr": [
+        "Data breach impacts 76,000 user accounts at Basecamp and HEY.",
+        "Users are advised to remain vigilant for targeted phishing and credential reuse."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d855925953db",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "url": "https://newyearsbingo.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:04:55.000Z",
+      "summary": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…",
+      "excerpt": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year's Bingo website but kept everything browser-local so I didn't have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included \"Create an iOS app\" so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It's free (technically…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135512",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8093e7aba610",
+      "title": "Ask HN: Storing Data in DNA?",
+      "url": "https://news.ycombinator.com/item?id=51135474",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:02:24.000Z",
+      "summary": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing…",
+      "excerpt": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing me reasons they are bullish on it. Curious what you all think about this. [1] https://lnkd.in/p/eiRWuqzJ",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135474",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f773fab7f646",
+      "title": "Find and read content on images of bank checks, pure Go no deps",
+      "url": "https://github.com/Arrayscape/checkreader",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:58:15.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135415",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0da21465f344",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:39:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 42,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135159",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:00.000Z",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…",
+      "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term. We’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety. I cannot stress…",
+      "score": 40,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "faff712a6b6d",
+      "title": "What changed since Monday? Snapshots for files, processes and ports",
+      "url": "https://news.ycombinator.com/item?id=51135075",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:33:34.000Z",
+      "summary": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…",
+      "excerpt": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of typical SWEs. Recently I have created unix coreutils in rust as single multicall binary (like busybox and comaptibale to most of the GNU coreutils options,etc). I also added few extra features (common-way to support crednetials(plain files, TPM/vault backed ), SQL-expressions , extra option '--port' for reading/writing for shell programs (like s3, mqtt/NATS-messaging systems, RDBMS/kafka(in future) which is some sort of Multiple-Inputs-And-Multiple-Outputs -- a enhanced 'tee' command (named as 'triage' command))) . Overall these features reduce number of steps/pipes/programs needed to derive results from a coreutils commands (and related pipes). I am using AI (claude as master agent and local qwen agents (3.8FN, 4.0-A35b)) agents wrote almost all of the code. At present around 117 commands of coreutils (+ process, locate, netstat, curl,etc) are implemented. I have included these ps-utils/net-utils,locate,curl into the multicall binary to reduce pain of adding these utils into alpine linux (by apk add ... in typical docker/k8s environments). Project was started 2 months ago and I released the code to github 20-Dec-2026. Please do review in your spare time to give your valuable feedback to improve project I…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135075",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2381e7688068",
+      "title": "Tell HN: Happy New Year 2027 from before the Singularity",
+      "url": "https://news.ycombinator.com/item?id=51135055",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:31:50.000Z",
+      "summary": "Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see…",
+      "excerpt": "Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see what happens (damn how i miss the weekly HN frustrations over every new JS framework) and yes, still finding something to criticize in every HN post. Happy 2027, HN!",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135055",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0e022216c2cb",
+      "title": "How \"reverse game theory\" could keep AI agents in check",
+      "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:30:39.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135041",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b5cd0f478a86",
+      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+      "url": "https://github.com/freetonik/maiar",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:59.000Z",
+      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…",
+      "excerpt": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/etc. on the right. Just as an experiment, I made Maiar - a mindmap-like visual canvas, where prompts, outputs, files, artifacts, etc. are all nodes, that can fork, merge, inter-connect, be grouped, and more. Here is a video overview: https://www.youtube.com/watch?v=9C2wIZ6R-ck It's not a software product or a service, just a MVP to explore these ideas.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134895",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f276823a4d4f",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 24,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134890",
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Claude chat titles were inadvertently transmitted in plaintext to third-party analytics via a cloaked subdomain.",
+      "tldr": [
+        "Claude sent plaintext chat titles to third-party trackers.",
+        "Data leakage occurred through a cloaked subdomain configuration."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1d9d3ce1c083",
+      "title": "I've been buying unbanned Claude accounts for days. Here's what they're for",
+      "url": "https://chinatter.com/p/v2ex-1268945",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:16:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134795",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "74c5ab93f175",
+      "title": "I made a robot cover band Muscles play simulated instruments and voice boxes",
+      "url": "https://neuronsforpeace.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:15:16.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134760",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "02131063d595",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T16:14:11.000Z",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "excerpt": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "Anthropic confirms cyberattacks targeting its infrastructure alongside a major breach of Google Gemini models.",
+      "tldr": [
+        "Anthropic confirmed facing unsuccessful cyberattacks recently.",
+        "The attacks coincided with a separate breach where hackers stole code from Google Gemini models."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4493563eac6d",
+      "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+      "url": "https://github.com/kanishkpaul/mnistiny",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:35.000Z",
+      "summary": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…",
+      "excerpt": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8. so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins. the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996). i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images. interestingly enough, this entire thing started as a code golfing exercise. a few days back i came across miles cranmer's tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it. i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included. there is also an empty file which gets 95.24% for reasons that should be fairly…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134705",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9fc4f109689b",
+      "title": "Any website could track 5M DuckDuckGo users (full writeup)",
+      "url": "https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134696",
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A critical vulnerability potentially allowed external websites to track millions of DuckDuckGo users.",
+      "tldr": [
+        "A full writeup details how any website could track 5 million DuckDuckGo users.",
+        "Highlights privacy risks in browser extensions or traffic handling."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "9d7dfe3d0a1b",
+      "title": "Show HN: Are you smarter than a fruit fly larva? Chess nets in 25–188 KB",
+      "url": "https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:09:25.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134684",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2a8c2c0c7b9e",
+      "title": "Who Even Used Google+?",
+      "url": "https://exiledfan.substack.com/p/who-even-used-google",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:09:16.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134681",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ff194cafad69",
+      "title": "D0wnp0ur: An exploit kit that uses hacked websites to attack iPhones on iOS 27",
+      "url": "https://d0wnp0ur.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:05:27.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134617",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "4a88678f3ef6",
+      "title": "Milvus confirms credential stealer in its \"latest\" Docker images",
+      "url": "https://milvus.io/blog/milvus-docker-images-security-advisory.md",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:05:09.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134609",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "fbb3d92c68a2",
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities",
+      "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:53:05.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134431",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e5e990ce7872",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T15:49:47.000Z",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "excerpt": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal"
+      ]
+    },
+    {
+      "id": "bde0a1934a20",
+      "title": "Discovering D0wnp0ur: A New iOS 27 Exploit Kit in the Wild",
+      "url": "https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:28:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134067",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "96396d344e9c",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T15:17:26.000Z",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform…",
+      "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal"
+      ]
+    },
+    {
+      "id": "a802799fec9a",
+      "title": "Phishers created fake video conference to fool CEO into giving up his password",
+      "url": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:08:26.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133776",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "399793517ef3",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+      "source": "BleepingComputer",
+      "publishedAt": "2026-12-31T14:45:30.000Z",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "excerpt": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 10,
+      "priorityReasons": [
+        "critical signal",
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "The Hacker News",
+          "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        }
+      ]
+    },
+    {
+      "id": "25b85c453052",
+      "title": "CIA assessed Cuban-made drones couldn't reach U.S. mainland, officials say",
+      "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:35:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133299",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f0ba959db74a",
+      "title": "Digging Up the Root of Trust: A History of Hardware Security",
+      "url": "https://bobacon.substack.com/p/digging-up-the-root-of-trust-a-history",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:10:47.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132965",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "16f56bddf66b",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:05:40.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132902",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "ab70c0585460",
+      "title": "Show HN: Generating a Face from Voice",
+      "url": "https://huggingface.co/spaces/ProgramComputer/Speech2Face",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:59:11.000Z",
+      "summary": "Takes 6 second of voice and guesses a front-facing face I made it intending to be used by the CIA, FBI, NSA, etc.. Early training runs collapsed and yet reached top-10 accuracy of…",
+      "excerpt": "Takes 6 second of voice and guesses a front-facing face I made it intending to be used by the CIA, FBI, NSA, etc.. Early training runs collapsed and yet reached top-10 accuracy of 5,000 2% of the time Guessing alone on traits such as gender, ethnicity, and age fared better at 4%",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132805",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2aacc60e9c24",
+      "title": "Kevin Buzzard explains different \"Riemann Hypotheses\"",
+      "url": "https://leanprover.zulipchat.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:35:26.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132524",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "6a074d4db53f",
+      "title": "Eighteen years on, Madoff clawbacks reach Julius Baer client accounts",
+      "url": "https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:33:29.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132505",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1808b015ce3e",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:31:39.000Z",
+      "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually…",
+      "excerpt": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards. We will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content.",
+      "score": 778,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131916",
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 5,
+      "priorityReasons": [
+        "trending"
+      ]
+    },
+    {
+      "id": "c925fe82a2ab",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T11:54:01.000Z",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows…",
+      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.\n\n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post.\n\n\"We took",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "44202b2c567b",
+      "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+      "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:13:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 23,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131300",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "2b1dcd35845f",
+      "title": "Show HN: A short, interactive intro to systems thinking",
+      "url": "https://erkanerol.github.io/systems-thinking",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:56:46.000Z",
+      "summary": "I made this to explain the basics of systems thinking through one small company: feedback loops, delays, limits, overshoot, tipping points and leverage points.",
+      "excerpt": "I made this to explain the basics of systems thinking through one small company: feedback loops, delays, limits, overshoot, tipping points and leverage points.",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131131",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "6e8170ac8ed0",
+      "title": "The Illusion of Reachability: Control-Flow Fidelity of SPEC CPU Train Workloads",
+      "url": "https://arxiv.org/abs/2612.47579",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:29:22.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130906",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5b1680f78963",
+      "title": "Apache Software Foundation Security Notice",
+      "url": "https://infra.apache.org/blog/security-notice-2026.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T09:43:26.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130550",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5070fce5e97a",
+      "title": "How to Play Go: Rules Explained – Beginner Tutorial on Go Game, Baduk, Weiqi [video]",
+      "url": "https://www.youtube.com/watch?v=oZTdT8MQexk",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T08:53:06.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130196",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e18599940cbb",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T08:51:31.000Z",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected…",
+      "excerpt": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.\n\nThere is no evidence that the incident had any material impact, with no source code, customer or",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        }
+      ]
+    },
+    {
+      "id": "1ac00fd23408",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T08:48:35.000Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and…",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\nCVE-2026-107101 (CVSS score: 9.2) - An",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "high",
+      "priorityScore": 6,
+      "priorityReasons": [
+        "critical signal"
+      ]
+    },
+    {
+      "id": "8654d6b121a8",
+      "title": "Tell HN: Security Incident at Zoho",
+      "url": "https://news.ycombinator.com/item?id=51130131",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T08:43:54.000Z",
+      "summary": "Another day, another breach. This time Zoho who provide email and CRM services among other things. Two employees fell victim to social engineering attack. Even in the edge of AI…",
+      "excerpt": "Another day, another breach. This time Zoho who provide email and CRM services among other things. Two employees fell victim to social engineering attack. Even in the edge of AI, old social engineering still works. One can say that AI has improved the effectiveness of social engineering. We are writing to inform you about a security incident involving information we hold about you as a Zoho customer. *The data you store in your Zoho applications, and the passwords and tokens used to access them, are unaffected. You can continue using our services as usual.* Please take a few minutes to read this notice. It explains what happened and what to do. ### What happened Two Zoho employees fell victim to a social engineering attack, resulting in the compromise of their work accounts. One of those accounts was used to copy information from the system where we keep our customer records. We have completely shut off that access. ### What information was exposed The copied information may include: - Your name, job title, email address, phone number, company name, and address - Details of your Zoho subscription, renewals, invoices, payments, and contracts - Records of your interactions with our sales and support teams ### What was not exposed - The data you store in your Zoho applications - Card numbers and bank account numbers - Your Zoho credentials, such as password hashes or tokens",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130131",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "b0f0f1532c1e",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News",
+      "publishedAt": "2026-12-31T08:34:19.000Z",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the…",
+      "excerpt": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.\n\nTo that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "score": 0,
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
       "id": "bd3c600038a9",
-      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
       "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
       "source": "BleepingComputer",
       "publishedAt": "2026-12-31T08:15:23.000Z",
@@ -37,7 +996,7 @@
         "security"
       ],
       "priority": "critical",
-      "priorityScore": 3,
+      "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
@@ -48,6 +1007,59 @@
         "Attackers can execute arbitrary OS commands when a crafted text file is opened."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "002e942b5bca",
+      "title": "An iOS zero-click radio proximity exploit odyssey (2020)",
+      "url": "https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T06:29:55.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129344",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "b3538801d607",
+      "title": "AI Security Tool",
+      "url": "https://grrrds.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T03:57:18.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128442",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d6cd79d815f4",
+      "title": "CS Junior Here",
+      "url": "https://news.ycombinator.com/item?id=51128050",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T03:03:37.000Z",
+      "summary": "Hi, I'm a CS junior from India, and I have some doubts. I've explored domains like robotics and ML. Which skills should I learn to get a job that pays well and is AI-proof? Also…",
+      "excerpt": "Hi, I'm a CS junior from India, and I have some doubts. I've explored domains like robotics and ML. Which skills should I learn to get a job that pays well and is AI-proof? Also, is LeetCode a must even in this AI era? I'll be graduating in 2028.",
+      "score": 11,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128050",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "d5dcffe004b1",
@@ -62,7 +1074,7 @@
         "security"
       ],
       "priority": "critical",
-      "priorityScore": 3,
+      "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
@@ -73,6 +1085,23 @@
         "NSA and CISA urge immediate action following AI discoveries."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "e9f002e30d4f",
+      "title": "GitHub Actions degraded overnight due to emergency security fix",
+      "url": "https://twitter.com/Vlad_GitHub/status/2138433630821396500",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T01:43:46.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51127412",
+      "fields": [
+        "security"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "f4e48ab6d466",
@@ -87,8 +1116,9 @@
         "security"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "2 sources",
         "ai"
       ],
       "whyItMatters": "Zoho confirmed a security breach where hackers stole customer data via compromised employee accounts.",
@@ -96,7 +1126,14 @@
         "Attackers compromised two Zoho employee accounts using social engineering.",
         "Hackers stole customer data from systems accessed via the breached accounts."
       ],
-      "aiEnriched": true
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "BleepingComputer",
+          "title": "Zoho confirms data breach after hackers compromise employee accounts",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts"
+        }
+      ]
     },
     {
       "id": "928245ecb2eb",
@@ -111,7 +1148,7 @@
         "security"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -119,251 +1156,6 @@
       "tldr": [
         "AI-assisted operation abused HaloPSA anonymous ticket-creation functionality.",
         "The abuse occurred 24 days before details of Halo2Shell became public."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "96baec53a3da",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T22:47:28.000Z",
-      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps…",
-      "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "AI-driven mathematical breakthroughs threaten foundational encryption algorithms used globally.",
-      "tldr": [
-        "NSA warns that AI discoveries endanger ECC, DSA, and Diffie-Hellman encryption.",
-        "Widely used cryptographic methods face emerging mathematical risks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3c46abc65a77",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T16:31:42.000Z",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit…",
-      "excerpt": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes customers to sophisticated financial fraud using legitimate reservation details.",
-      "tldr": [
-        "Princess Cruises customers are targeted by a new phishing campaign.",
-        "Attackers use real reservation data and company emails to deceive victims.",
-        "The campaign aims to trick recipients into sharing credit card details."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e022e78f222a",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T15:26:18.000Z",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "excerpt": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Fake IT support campaigns are rapidly exfiltrating enterprise data using custom malware variants.",
-      "tldr": [
-        "Attackers used SynkLoader malware variants in fake IT support campaigns.",
-        "Over 43GB of data was exfiltrated from a single organization in 80 minutes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "88041659ff8a",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-30T15:18:58.000Z",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.…",
-      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Mass exploitation of a critical Citrix NetScaler flaw compromises numerous endpoints in seconds.",
-      "tldr": [
-        "A campaign targeted thousands of Citrix NetScaler endpoints using an auth bypass.",
-        "Attackers obtained 94 unauthorized sessions in just 8 seconds."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d134f9abde12",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-30T15:07:26.000Z",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass…",
-      "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\nCVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "UniFi routers and gateways require immediate patches for critical authentication bypass flaws.",
-      "tldr": [
-        "UniFi released security updates addressing 10 flaws in UniFi OS.",
-        "Critical bugs could expose sensitive information and bypass authentication."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d21997aa0a22",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T13:58:29.000Z",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "excerpt": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "The Apache Software Foundation suffered a major security breach exposing internal systems and backups.",
-      "tldr": [
-        "ASF disclosed a security breach from an early December incident.",
-        "Attackers gained access to internal systems, backups, and credentials."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c7aa40407e0d",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T13:10:18.000Z",
-      "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the…",
-      "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Educational webinar highlights modern browser-based attacks that bypass standard password protection.",
-      "tldr": [
-        "BleepingComputer and Nord Security are hosting a live webinar.",
-        "The session explores browser-based attacks beyond traditional password theft."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "86ce1c0c4739",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T12:51:52.000Z",
-      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.…",
-      "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A decades-old local privilege escalation flaw in glibc gives unprivileged users root access on major Linux distros.",
-      "tldr": [
-        "A 26-year-old local privilege escalation flaw affects the GNU C Library.",
-        "Unprivileged attackers can gain root access on default installations."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1f9dbd873b93",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "publishedAt": "2026-12-30T11:42:48.000Z",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from…",
-      "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A new macOS information stealer masquerades as a browser update to harvest sensitive user data.",
-      "tldr": [
-        "RPG Stealer poses as a Google Chrome updater on macOS.",
-        "The malware can harvest passwords and hijack browser sessions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e50b63582a22",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
-      "source": "BleepingComputer",
-      "publishedAt": "2026-12-30T09:16:32.000Z",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "score": 0,
-      "fields": [
-        "security"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Coinbase confirms customer funds were safe following a security incident on Christmas Day.",
-      "tldr": [
-        "Coinbase experienced a crypto theft incident on Christmas Day.",
-        "The exchange stated that customer funds were not affected."
       ],
       "aiEnriched": true
     }

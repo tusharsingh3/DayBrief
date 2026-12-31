@@ -1,6 +1,6 @@
 {
   "fieldId": "world",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "adbf05bd5bd1",
     "headline": "Global Turmoil: Severe Weather, Cyber Breaches, and Policy Shifts Shake the Globe",
@@ -29,35 +29,706 @@
   },
   "items": [
     {
-      "id": "214d16d03af4",
-      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-31T08:35:33.000Z",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "id": "8b8cd508a126",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "source": "NPR World",
+      "publishedAt": "2026-12-31T17:24:51.000Z",
+      "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort…",
+      "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.\n\n(Image credit: Demetrios Ioannou for NPR)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2be14665fe19",
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T17:06:28.000Z",
+      "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "excerpt": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
       "score": 0,
       "fields": [
         "world"
       ],
       "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "Hacker News",
+          "title": "Construct in 2026: Year in Review",
+          "url": "https://www.construct.net/en/blogs/construct-official-blog-1/construct-2026-year-review-1907"
+        }
+      ]
+    },
+    {
+      "id": "b5c05be538b6",
+      "title": "What’s next for the global economy in 2027?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "excerpt": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4f88a98238ab",
+      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T16:58:52.000Z",
+      "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+      "excerpt": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5955bfb85151",
+      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T16:33:09.000Z",
+      "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+      "excerpt": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7b9ad0ea3679",
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T16:12:15.000Z",
+      "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+      "excerpt": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "fd6efd7998f2",
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T16:05:31.000Z",
+      "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "excerpt": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "3 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "id": "2c1593c82207",
+      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T16:03:24.000Z",
+      "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
+      "excerpt": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "c3def43dd99e",
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T15:49:08.000Z",
+      "summary": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+      "excerpt": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "badc2bed2315",
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T15:44:30.000Z",
+      "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "excerpt": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "754d3ce54265",
+      "title": "US unemployment claims rise slightly as states recover from system breaches",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T15:36:57.000Z",
+      "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+      "excerpt": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "228565cdf83c",
+      "title": "Why has the US banned Chinese cars?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T15:16:36.000Z",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "excerpt": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "201de138a446",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T14:55:56.000Z",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "excerpt": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "3 sources",
+        "ai"
+      ],
+      "whyItMatters": "A temporary truce between Ukraine and Russia takes effect amid ongoing strikes.",
+      "tldr": [
+        "A second 48-hour ceasefire between Ukraine and Russia has taken effect.",
+        "The truce follows deadly strikes from both sides and lasts until January 1."
+      ],
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+        }
+      ]
+    },
+    {
+      "id": "64abe42cc1cb",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T14:48:18.000Z",
+      "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "excerpt": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
       "priorityScore": 0,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Cubans face heightened uncertainty and anxiety regarding their future following recent US airstrikes.",
+      "whyItMatters": "Severe winter storms threaten public safety and disrupt major events in southern California.",
       "tldr": [
-        "US airstrikes on Cuba have left residents worried about future developments.",
-        "Citizens question whether the military action will bring any improvements to their lives."
+        "Southern California is under a flood watch due to incoming winter storms.",
+        "Excessive rain and powerful winds put New Year's parade plans at risk."
       ],
       "aiEnriched": true
     },
     {
+      "id": "9355f5b98a1c",
+      "title": "New report on Epstein abuses at his Zorro Ranch: Key takeaways",
+      "url": "https://www.aljazeera.com/features/2026/12/31/new-report-on-epstein-abuses-at-his-zorro-ranch-key-takeaways?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T13:55:28.000Z",
+      "summary": "Revelations include that Epstein exploited sex offender registry loopholes.",
+      "excerpt": "Revelations include that Epstein exploited sex offender registry loopholes.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0fe143c7181e",
+      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T13:48:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a794d30b137d",
+      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T13:42:20.000Z",
+      "summary": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
+      "excerpt": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "CNBC Top News",
+          "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+        }
+      ]
+    },
+    {
+      "id": "3107503c5639",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T13:29:33.000Z",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "excerpt": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Dozens killed after avalanche buries village in Kashmir",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "c2774e20d121",
+      "title": "Dozens killed after avalanche buries village in Kashmir",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T13:28:38.000Z",
+      "summary": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+      "excerpt": "At least 65 people have been killed after an avalanche buried a remote village in Kashmir’s Gurez Valley.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "4 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "NPR World",
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+        },
+        {
+          "source": "BBC Science",
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "2e86033ab1c8",
+      "title": "Protests rock Indian city over ‘AI-generated exam paper’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/protests-rock-indian-city-over-ai-generated-exam?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T13:28:29.000Z",
+      "summary": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
+      "excerpt": "Hundreds of aspiring teachers are protesting in India's Prayagraj over allegations of AI-generated question papers.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "28858f802e79",
+      "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T13:19:06.000Z",
+      "summary": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
+      "excerpt": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "8a2a7ea26570",
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T12:59:41.000Z",
+      "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+      "excerpt": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "fea2c35370b9",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T12:33:17.000Z",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "excerpt": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1448d8ae42c3",
+      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T12:29:02.000Z",
+      "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
+      "excerpt": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "54ef77b7b814",
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "source": "NPR World",
+      "publishedAt": "2026-12-31T12:23:21.000Z",
+      "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "excerpt": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.\n\n(Image credit: Benjamin Fanjoy)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "026ab7ddcd9e",
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T12:12:55.000Z",
+      "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+      "excerpt": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "925d8856be63",
+      "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T11:31:33.000Z",
+      "summary": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "excerpt": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7f907e6a871e",
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T11:29:04.000Z",
+      "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "excerpt": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "cd6612c0db7e",
+      "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T11:28:13.000Z",
+      "summary": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+      "excerpt": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "307b2171c948",
+      "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T11:18:21.000Z",
+      "summary": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+      "excerpt": "The Trump administration claims to be in talks with Cuba's leaders, but won't be drawn on who.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "6cbe4322e63f",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "source": "NPR World",
+      "publishedAt": "2026-12-31T11:13:35.000Z",
+      "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.\n\n(Image credit: Ishtiyaq Rasool)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Dozens killed after avalanche buries village in Kashmir",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "9a6fa192484f",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T11:08:35.000Z",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "excerpt": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "798d89d9370d",
+      "title": "What happened to the year of peacemaking?",
+      "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T11:01:45.000Z",
+      "summary": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
+      "excerpt": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1e6b3f29fffb",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T10:52:37.000Z",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "excerpt": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "2 sources",
+        "ai"
+      ],
+      "whyItMatters": "The death of a journalist in a hotel drone strike underscores the perilous environment for reporters in Sudan.",
+      "tldr": [
+        "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel.",
+        "The attack occurred amid multiple reported explosions across Gedaref city."
+      ],
+      "aiEnriched": true,
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "id": "95d2cbd54fe9",
+      "title": "Photos: New Year 2027 celebrations around the world",
+      "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T10:38:07.000Z",
+      "summary": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+      "excerpt": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "97525aedf290",
-      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-31T08:27:19.000Z",
+      "publishedAt": "2026-12-31T10:26:02.000Z",
       "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
       "excerpt": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
       "score": 0,
@@ -77,13 +748,59 @@
       "aiEnriched": true
     },
     {
-      "id": "7d526d18cb8e",
-      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T08:06:57.000Z",
-      "summary": "",
-      "excerpt": "",
+      "id": "05b936ca1803",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T10:11:44.000Z",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "excerpt": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9ef3835bb9c0",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "source": "NPR World",
+      "publishedAt": "2026-12-31T09:56:52.000Z",
+      "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for…",
+      "excerpt": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.\n\n(Image credit: Efrem Lukatsky)",
+      "score": 0,
+      "fields": [
+        "world"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "3 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "Al Jazeera",
+          "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+        },
+        {
+          "source": "BBC World",
+          "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "214d16d03af4",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "publishedAt": "2026-12-31T08:35:33.000Z",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "excerpt": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
       "score": 0,
       "fields": [
         "world"
@@ -94,91 +811,19 @@
         "2 sources",
         "ai"
       ],
+      "whyItMatters": "Cubans face heightened uncertainty and anxiety regarding their future following recent US airstrikes.",
+      "tldr": [
+        "US airstrikes on Cuba have left residents worried about future developments.",
+        "Citizens question whether the military action will bring any improvements to their lives."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
         {
-          "source": "BBC World",
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+          "source": "Al Jazeera",
+          "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
         }
-      ],
-      "whyItMatters": "The death of a journalist in active conflict zones highlights mounting dangers for media workers.",
-      "tldr": [
-        "Al Jazeera cameraman Eltayib Hassan was killed in a strike in Sudan.",
-        "The network is mourning the loss of its journalist."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "813f5664078f",
-      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:55:36.000Z",
-      "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-      "excerpt": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The rise of AI detection tools is causing internal friction and divisions within literary circles.",
-      "tldr": [
-        "Online sleuths and AI-detection tools are flagging numerous short stories and poems.",
-        "The trend has sparked divisions and upheaval across the literary world."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1d54f63a0fcc",
-      "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
-      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:46:48.000Z",
-      "summary": "Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.",
-      "excerpt": "Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Severe weather and avalanches in Kashmir have caused at least 25 fatalities, including military personnel.",
-      "tldr": [
-        "The heaviest snowfall in decades triggered deadly avalanches in Kashmir.",
-        "At least 25 people have died, including four Indian army personnel."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d2276d4b9455",
-      "title": "Who can hold the US accountable for the Havana strike?",
-      "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:24:23.000Z",
-      "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-      "excerpt": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "This opinion piece questions the UN's ability to hold permanent Security Council members accountable for military strikes.",
-      "tldr": [
-        "The commentary discusses accountability regarding the recent Havana strike.",
-        "It argues the UN must prevent the misuse of veto power as a license for impunity."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
       "id": "4cde75a1bd59",
@@ -195,10 +840,21 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "3 sources",
+        "4 sources",
         "ai"
       ],
+      "whyItMatters": "A major new US law bans Chinese cars, marking a significant protectionist and national security policy shift.",
+      "tldr": [
+        "President Trump signed legislation to ban Chinese cars from the US market.",
+        "The major policy action is driven by national security and domestic job concerns."
+      ],
+      "aiEnriched": true,
       "relatedSources": [
+        {
+          "source": "Hacker News",
+          "title": "Trump signs bill banning Chinese autos for at least 15 years",
+          "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+        },
         {
           "source": "The Verge",
           "title": "Trump signs ban on prediction market gambling involving war and death",
@@ -209,603 +865,23 @@
           "title": "Trump signs legislation to ban Chinese cars through at least 2042",
           "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
         }
-      ],
-      "whyItMatters": "A major new US law bans Chinese cars, marking a significant protectionist and national security policy shift.",
-      "tldr": [
-        "President Trump signed legislation to ban Chinese cars from the US market.",
-        "The major policy action is driven by national security and domestic job concerns."
-      ],
-      "aiEnriched": true
+      ]
     },
     {
-      "id": "82a69608fc22",
-      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-      "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:17:31.000Z",
-      "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-      "excerpt": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A major bus crash in eastern Turkiye has resulted in dozens of casualties.",
-      "tldr": [
-        "A bus plunged off a highway in Erzurum province and overturned.",
-        "At least 23 people were killed and 25 others injured in the accident."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9a70c5bfbe67",
-      "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-      "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:14:10.000Z",
-      "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
-      "excerpt": "Sudanese families want to return home, reopen businesses and get their children back to school.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Protracted conflict in Sudan continues to dash civilian hopes for stability and a return to normalcy as 2027 begins.",
-      "tldr": [
-        "Hopes for unity continue to fade on the streets of Sudan.",
-        "Displaced families express desires to return home, reopen businesses, and school their children."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3d27d261fa2c",
-      "title": "Man United end year on a high as confidence returns with back-to-back wins",
-      "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:10:20.000Z",
-      "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
-      "excerpt": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Manchester United has climbed to 15th place after securing back-to-back wins.",
-      "tldr": [
-        "Wins over Sunderland and Nottingham Forest boosted team confidence.",
-        "The club ended the year on a high after previously struggling at the bottom."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "bd554ab7be2d",
-      "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T07:07:48.000Z",
-      "summary": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
-      "excerpt": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Peruvian shamans held a traditional ceremony calling for peace and warning of natural disasters.",
-      "tldr": [
-        "Shamans in Peru gathered to urge peace, notably between the US and Cuba.",
-        "They also warned of potential natural disasters heading into 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f13af7b9f2a0",
-      "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-      "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:56:22.000Z",
-      "summary": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
-      "excerpt": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Al Jazeera recaps the top sports highlights across multiple disciplines from the past 12 months.",
-      "tldr": [
-        "The review covers major moments in football, basketball, athletics, and Formula 1.",
-        "Featured highlights include Cape Verde, Antonelli, and the Valkyries."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "68c4022f83fb",
-      "title": "Trump signs order banning money transfers to Somalia from or through US",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:53:03.000Z",
-      "summary": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
-      "excerpt": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Banning money transfers to Somalia threatens a vital lifeline that accounts for nearly a quarter of its GDP.",
-      "tldr": [
-        "President Trump signed an order banning money transfers to Somalia from or through the US.",
-        "Remittances represent nearly a quarter of Somalia's total GDP."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "201de138a446",
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "id": "c5f17a58665f",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "publishedAt": "2026-12-31T06:49:42.000Z",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "excerpt": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A temporary truce between Ukraine and Russia takes effect amid ongoing strikes.",
-      "tldr": [
-        "A second 48-hour ceasefire between Ukraine and Russia has taken effect.",
-        "The truce follows deadly strikes from both sides and lasts until January 1."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9e7193202d97",
-      "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-      "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:48:30.000Z",
-      "summary": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-      "excerpt": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "B’Tselem reports high Palestinian casualty and West Bank demolition figures for 2026.",
-      "tldr": [
-        "Israeli forces killed 1,535 Palestinians in 2026, averaging one death every six hours.",
-        "Demolitions in the occupied West Bank reached a 20-year high."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3963456e5ef4",
-      "title": "Why is Palestine uniting football’s fiercest rivals?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:44:51.000Z",
-      "summary": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-      "excerpt": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
+      "publishedAt": "2026-12-31T06:48:52.000Z",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "excerpt": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
       "score": 0,
       "fields": [
         "world"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The plight of Palestine is unexpectedly uniting fierce football rivalries across the globe.",
-      "tldr": [
-        "Football fans in cities from Istanbul to Santiago are finding common ground.",
-        "The solidarity centers around the ongoing situation in Palestine."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "01c23240da13",
-      "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-      "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:35:08.000Z",
-      "summary": "The world is at war. But that’s not the whole story.",
-      "excerpt": "The world is at war. But that’s not the whole story.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A war researcher offers a perspective finding reasons for optimism despite global conflicts.",
-      "tldr": [
-        "The author studies war for a living while reflecting on the current global state.",
-        "The piece explores reasons to remain hopeful about the year 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1e6b3f29fffb",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-31T06:32:41.000Z",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "excerpt": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss"
-        }
-      ],
-      "whyItMatters": "The death of a journalist in a hotel drone strike underscores the perilous environment for reporters in Sudan.",
-      "tldr": [
-        "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone strike on a hotel.",
-        "The attack occurred amid multiple reported explosions across Gedaref city."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "08256bd1fe41",
-      "title": "Cuba is no Venezuela",
-      "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:28:33.000Z",
-      "summary": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
-      "excerpt": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "This analysis argues that US policies toward Cuba cannot simply replicate past actions in Venezuela.",
-      "tldr": [
-        "An opinion piece evaluates the geopolitical differences between Cuba and Venezuela.",
-        "It suggests the Trump administration will struggle to repeat the Venezuelan scenario in Havana."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c74071aca5d6",
-      "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:24:18.000Z",
-      "summary": "",
-      "excerpt": "",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Brazil has formally rejected US assertions regarding Cuba's drone capabilities.",
-      "tldr": [
-        "Brazil's president has publicly dismissed US claims about Cuba's drone programme."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7d679721b22e",
-      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-      "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T06:01:34.000Z",
-      "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
-      "excerpt": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "relatedSources": [
-        {
-          "source": "BBC Sport",
-          "title": "Cycling coach, 20, recognised in New Year Honours",
-          "url": "https://www.bbc.co.uk/news/articles/cmd9929jkljjo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "whyItMatters": "Notable sports figures, including F1 champion Lando Norris, were recognized in the UK's honours list.",
-      "tldr": [
-        "Lando Norris received an MBE for services to motorsport and charity after winning his first F1 title.",
-        "Olympic champions were also recognized in the UK’s New Year Honours list."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "60681a4a72ba",
-      "title": "AI in 2027: What experts and investment banks predict",
-      "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:52:50.000Z",
-      "summary": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
-      "excerpt": "AI spending is set to keep surging in 2027, with more AI agents at work and bigger security threats.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Investment banks and experts predict continued high AI spending and rising security threats in 2027.",
-      "tldr": [
-        "AI spending is projected to keep surging throughout 2027.",
-        "Predictions point to increased deployment of AI agents alongside growing security threats."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e3a405086cca",
-      "title": "Brazilian footballer Diogenes dies in speedboat accident",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:17:32.000Z",
-      "summary": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby.",
-      "excerpt": "Brazilian goalkeeper Diogenes Vinicius has died after a speedboat accident, along with his mother and 11-month-old baby.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "A tragic speedboat accident has claimed the lives of a Brazilian footballer and his family.",
-      "tldr": [
-        "Brazilian goalkeeper Diogenes Vinicius died in a speedboat accident.",
-        "His mother and 11-month-old baby were also killed in the incident."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "36342a12f1a7",
-      "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-      "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T05:07:34.000Z",
-      "summary": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
-      "excerpt": "Washington's departure comes just three years after rejoining the UN agency in part to counter China's influence.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The US exit from UNESCO leaves significant unpaid dues and impacts international cultural diplomacy.",
-      "tldr": [
-        "Washington has officially exited UNESCO while leaving $757m unpaid.",
-        "The departure comes just three years after rejoining to counter Chinese influence."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f72bce026c28",
-      "title": "Antonio Guterres bids farewell as the UN Secretary-General",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T04:54:22.000Z",
-      "summary": "",
-      "excerpt": "",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Antonio Guterres concludes his tenure at the head of the United Nations.",
-      "tldr": [
-        "Antonio Guterres has formally bid farewell as the UN Secretary-General."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d6e45ab42898",
-      "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
-      "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T04:28:35.000Z",
-      "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
-      "excerpt": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Displaced Yemenis face compounding hardships as local host communities lack resources to support them.",
-      "tldr": [
-        "The displacement crisis in Yemen is worsening as conflict escalates.",
-        "Host communities lack the necessary resources to support fleeing families."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f67b1456b783",
-      "title": "Israeli president condemns racist attacks against Arab minority",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T03:05:58.000Z",
-      "summary": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-      "excerpt": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Israeli President Isaac Herzog has spoken out against racist attacks targeting Palestinian citizens.",
-      "tldr": [
-        "Isaac Herzog condemned racist attacks directed at the Arab minority in Israel.",
-        "The condemnation addresses the treatment of Palestinian citizens of Israel."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e414d5883d1d",
-      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T03:03:33.000Z",
-      "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-      "excerpt": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights the conclusion of UNIFIL's mission and its planned withdrawal timeline from Lebanon.",
-      "tldr": [
-        "UNIFIL mission praised by Guterres as mandate concludes.",
-        "Complete withdrawal from Lebanon is set for the end of 2027."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "686b23e7f8dc",
-      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T02:33:12.000Z",
-      "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-      "excerpt": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Draws international attention to ongoing deadly conflict and calls for peace talks in Papua.",
-      "tldr": [
-        "Recent riots have resulted in at least 62 deaths in Papua.",
-        "Papuan leaders are calling for peace talks to end decades of violence."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1497b9879a6f",
-      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T02:27:02.000Z",
-      "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-      "excerpt": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Maintains Bolsonaro's lengthy prison sentence amid legal challenges in Brazil's Supreme Court.",
-      "tldr": [
-        "Justice Alexandre de Moraes denied the sentence reduction request.",
-        "The request sought to lower the sentence from 27 to 22 years."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "64abe42cc1cb",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-31T02:19:56.000Z",
-      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "excerpt": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Severe winter storms threaten public safety and disrupt major events in southern California.",
-      "tldr": [
-        "Southern California is under a flood watch due to incoming winter storms.",
-        "Excessive rain and powerful winds put New Year's parade plans at risk."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
       "id": "b8248b618db0",
@@ -820,7 +896,7 @@
         "world"
       ],
       "priority": "critical",
-      "priorityScore": 0,
+      "priorityScore": 7,
       "priorityReasons": [
         "ai"
       ],
@@ -844,7 +920,7 @@
         "world"
       ],
       "priority": "critical",
-      "priorityScore": 0,
+      "priorityScore": 7,
       "priorityReasons": [
         "ai"
       ],
@@ -1093,7 +1169,7 @@
         "world"
       ],
       "priority": "high",
-      "priorityScore": 3,
+      "priorityScore": 4,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
@@ -1191,7 +1267,7 @@
         "world"
       ],
       "priority": "high",
-      "priorityScore": 3,
+      "priorityScore": 4,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
@@ -1216,7 +1292,7 @@
         "world"
       ],
       "priority": "critical",
-      "priorityScore": 3,
+      "priorityScore": 7,
       "priorityReasons": [
         "high-impact keyword",
         "ai"
@@ -1241,7 +1317,7 @@
         "world"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -1273,129 +1349,6 @@
       "tldr": [
         "Joseph Menconi shot dead in his car on the French Riviera",
         "Ambush occurred near the Promenade de la Croisette in Cannes"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d269b609a337",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T11:30:30.000Z",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "excerpt": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Police are investigating a German building collapse that left eight people dead, including a child.",
-      "tldr": [
-        "Eight people killed in a German building collapse",
-        "Victims include a seven-year-old girl",
-        "Police reviewing footage showing a prior glow in the structure"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7b91e58084be",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T10:47:35.000Z",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "critical",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Google suffered a Christmas cyber-attack resulting in the theft of cutting-edge AI code.",
-      "tldr": [
-        "Google reports cutting-edge AI code stolen in Christmas hack",
-        "Breach aligns with a broader rise in AI-linked cyber-attacks"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b5b52b40622d",
-      "title": "Five moments that defined the U.S.-Cuba relationship",
-      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-      "source": "NPR World",
-      "publishedAt": "2026-12-30T10:45:00.000Z",
-      "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-      "excerpt": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says\n\n(Image credit: Rebecca Blackwell/AP Photo/Rebecca Blackwell)",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Historians warn that recent U.S. strikes in Havana regress bilateral relations back to 1960s conflict eras.",
-      "tldr": [
-        "U.S.-Cuba relations pushed back to early 1960s conflict era",
-        "Escalation follows recent U.S. military strikes in Havana"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b6f303853ed2",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "publishedAt": "2026-12-30T10:28:38.000Z",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "excerpt": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "The surviving co-pilot of a recent Nigerian plane crash has died, bringing total crew fatalities to five.",
-      "tldr": [
-        "Surviving co-pilot of Nigeria plane crash dies in hospital",
-        "All five crew members are now dead as investigations continue"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dbb6a063a374",
-      "title": "Historian shares what Cubans want for the island's future",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
-      "source": "NPR World",
-      "publishedAt": "2026-12-30T09:42:29.000Z",
-      "summary": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
-      "excerpt": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
-      "score": 0,
-      "fields": [
-        "world"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Historian Ada Ferrer discusses the future desires of Cubans and Cuban Americans amid rising tensions.",
-      "tldr": [
-        "Pulitzer Prize-winning historian shares insights on Cuba's future",
-        "Discussion explores what Cubans and Cuban Americans want"
       ],
       "aiEnriched": true
     }

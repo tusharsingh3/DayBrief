@@ -1,6 +1,6 @@
 {
   "fieldId": "healthcare",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "384982dfd865",
     "headline": "Systemic Strains: From Hospital Conditions to U.S. Insurance Flaws",
@@ -28,6 +28,86 @@
     "generatedAt": "2026-12-31T00:46:02.928Z"
   },
   "items": [
+    {
+      "id": "1061733a6597",
+      "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-31T10:50:55.000Z",
+      "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+      "excerpt": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b2a40a11be93",
+      "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+      "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31T09:30:00.000Z",
+      "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+      "excerpt": "A baby is being born — but instead of the head coming out first, feet dangle from the mother’s body.\n\nIt’s a dummy model, but the sight is jarring. In real life, most obstetricians would panic.\n\nBut it’s no big deal for Beth Hardiman, who believes she is the last hospital-based doctor in the Boston area to welcome pregnant women with breech, or “head-up,” babies, trying to give birth without cesarean section surgery.\n\nContinue to STAT+ to read the full story&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8f94f601eb77",
+      "title": "Opinion: The most-read First Opinions of 2026",
+      "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31T09:30:00.000Z",
+      "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
+      "excerpt": "In mid-October, it became clear which First Opinion would be the most read of 2026. In an essay for STAT, Theranos whistleblower Tyler Shultz described the surreal experience of watching “You Can See Everything,” Nathan Fielder’s documentary about Elizabeth Holmes. At one point, Shultz writes, “my wife had to squeeze my arm to prevent me from jumping out of my seat in the theater.” Each weekend since the film’s release, STAT has seen a spike in traffic to Shultz’s piece, as those who have seen the movie search for insight on what they just experienced.\n\nThe most read free and STAT+ First Opinions are widely varied in topic. In front of the paywall, readers were drawn to strong essays about the political moment, but also first-person experiences on starting medical school at 69 (still floored by that one), losing a husband to suicide, and psychedelics. Behind the paywall, essays about China dominated. Other popular STAT+ First Opinions looked at what comes next for research and for our troubled health care delivery system.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "64ad8f8ecdce",
+      "title": "STAT+: The top medical advances of 2026",
+      "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31T09:30:00.000Z",
+      "summary": "By any measure, 2026 was a banner year for medical innovation.",
+      "excerpt": "By any measure, 2026 was a banner year for medical innovation.\n\nIt was not, as some commentators have argued, the best year in the war against cancer in recent memory — 2001 (the approval of Gleevec ) and 2014 (the approval of Keytruda ) were better — but it ranks. And it saw the highest number of new drug approvals ever, which, while not a perfect measure of innovation, is a valuable yardstick. So here is a look back at the highlights, pharmaceutical and not, from this illustrious annum.\n\nMy credentials: I’ve covered medical innovation for almost three decades, and I believe I’ll care about each of these advances 10 years from now.\n\nContinue to STAT+ to read the full story&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b0f4fda3f745",
+      "title": "3 trends to watch in trust in science",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues",
+      "source": "STAT News",
+      "publishedAt": "2026-12-31T09:30:00.000Z",
+      "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+      "excerpt": "Since the Covid-19 pandemic, the scientific enterprise has become increasingly preoccupied with the question of how to rebuild trust. Organizations like the National Academies of Sciences, Engineering, and Medicine and the World Health Organization have started initiatives to explore this question, as have foundations and advocacy groups. Trump administration officials insist, too, that one of their lodestars is rebuilding trust in America’s public health organizations.\n\nThe effort is needed. The United States remains more divided on trust issues than peer nations, and Americans’ complicated relationship with “trusting the science” manifests in many things, from whether parents vaccinate their children to which french fries they prefer.\n\nRead the rest&hellip;",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "f415461bda94",
       "title": "MBE for campaigner who got menopause on curriculum",
@@ -65,7 +145,7 @@
         "healthcare"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -82,8 +162,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Health",
       "publishedAt": "2026-12-31T02:10:25.000Z",
-      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
-      "excerpt": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "summary": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
+      "excerpt": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
       "score": 0,
       "fields": [
         "healthcare"
@@ -125,6 +205,22 @@
       "aiEnriched": true
     },
     {
+      "id": "2128ad3113e1",
+      "title": "With few federal or state rules on kratom, counties make their own",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-30T22:16:49.000Z",
+      "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on…",
+      "excerpt": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "d530874f0a1b",
       "title": "Adult obesity has risen in past decade - survey",
       "url": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss",
@@ -137,7 +233,7 @@
         "healthcare"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -209,7 +305,7 @@
         "healthcare"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -257,7 +353,7 @@
         "healthcare"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -329,7 +425,7 @@
         "healthcare"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -339,6 +435,70 @@
         "Eight charts illustrate flaws in the U.S. insurance system."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "fa5b4f3856a2",
+      "title": "Living in my car meant I had to turn down bowel surgery",
+      "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-30T06:38:54.000Z",
+      "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+      "excerpt": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5576571bb537",
+      "title": "Through something utterly traumatic, I found a true passion",
+      "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Health",
+      "publishedAt": "2026-12-30T06:14:20.000Z",
+      "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+      "excerpt": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f02bbaf44f97",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-29T22:08:49.000Z",
+      "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "excerpt": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b936925e9d82",
+      "title": "The last working day for Link, the hospital dog",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+      "source": "NPR Health",
+      "publishedAt": "2026-12-29T21:46:35.000Z",
+      "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+      "excerpt": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+      "score": 0,
+      "fields": [
+        "healthcare"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

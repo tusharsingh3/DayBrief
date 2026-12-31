@@ -1,6 +1,6 @@
 {
   "fieldId": "climate",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "722021836721",
     "headline": "Climate Breakdown Drives Record Human-Bear Conflicts in 2026",
@@ -20,13 +20,135 @@
   },
   "items": [
     {
+      "id": "e6dfd82bb15b",
+      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T15:38:06.000Z",
+      "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices…",
+      "excerpt": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly\n\nAs wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes.\n\nSolar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "770f3a03487f",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T14:49:08.000Z",
+      "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño…",
+      "excerpt": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram\n\nMore than 50 farmers in India have threatened to kill themselves as El Niño devastates crops.\n\nThe record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremes globally, has had an impact around the world. The UN has previously predicted it could push 50 million people into acute hunger before the end of 2027.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "aecf05f941d0",
+      "title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T13:30:45.000Z",
+      "summary": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the…",
+      "excerpt": "With Cop31 stalled, legal action is proving more effective in holding polluters to account\n\nThe Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. But while international climate diplomacy may have stalled, litigation has not, now surpassing 3,500 cases filed globally.\n\nThis tactic is proving effective in holding governments, and some corporate polluters, to account. In the past year there had been legal action against datacentres, while courts around the world have resoundingly rejected arguments that full climate effects need not be assessed when making decisions about polluting projects.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5cfc569d352c",
+      "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+      "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T12:00:50.000Z",
+      "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the…",
+      "excerpt": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape\n\nThe snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, wincing from a recent motorcycle accident. Now he cannot stop beaming as he points out a volcano and repeats with gallows humour over the Cessna 206 ’s radio: “How many times, Kris?”\n\n“Too many,” replies Kris Tompkins, the 76-year-old American woman sitting a row behind him.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "046da2f4f624",
+      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T10:00:48.000Z",
+      "summary": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war The Oceania is swaying…",
+      "excerpt": "Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the second world war\n\nThe Oceania is swaying gently on the Baltic Sea, off the Danish island of Bornholm. The crew and scientists onboard are preparing to study chemical weapons dumped at sea after the second world war and their long-term impact on the ecosystem. A probe stands ready to be submerged, as does a sediment tray swaying from a crane.\n\nThen someone spots two white contrails cutting across the sky. “Jamming is under way,” a distorted voice announces from the bridge through a loudspeaker. The ship’s GPS malfunctions and the Institute of Oceanology of the Polish Academy of Sciences’ plans are put on hold.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f67c61625a5c",
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T07:00:45.000Z",
+      "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the…",
+      "excerpt": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild\n\nWildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago.\n\nThe wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the end of 2025, produced kittens this summer and appear to be thriving in woods within the ancient hunting Forest of Selwood, with images captured on trailcams.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "2 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC Science",
+          "title": "Wildcats breed in England for first time in a century",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "736f3b5c1499",
+      "title": "Country diary: Every time I come home, the slate heaps are a little bit smaller | Eben Muse",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-31T05:30:41.000Z",
+      "summary": "Dyffryn Nantlle, Gwynedd: The tips are part of our history and our landscape, but the slate is in demand Mountains, to most, are timeless, unchanging. But where I grew up, they…",
+      "excerpt": "Dyffryn Nantlle, Gwynedd: The tips are part of our history and our landscape, but the slate is in demand\n\nMountains, to most, are timeless, unchanging. But where I grew up, they haven’t been static for generations – in fact, they’ve been visibly shrinking.\n\nOur skyline at home is defined by Moel Tryfan and the Cors y Bryniau (bog of the hills) quarry. Once the site of a turbary for peat cutting, this was later the most militant unionist slate quarry in north Wales.\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
       "id": "3f7db6b6a6ed",
       "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
       "source": "The Guardian Environment",
       "publishedAt": "2026-12-30T14:00:25.000Z",
       "summary": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small Want to know the difference between an early morning ocean dip in…",
-      "excerpt": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small\n\nWant to know the difference between an early morning ocean dip in Australia versus New Zealand? It’s the involuntary vocal sounds upon entry that tell you instantly which side of the Tasman you are on.\n\nBut regardless of whether it is on the high-pitched squally side or the one that currently feels a bit like a warm bath, the end result is the same. A post-dunk feeling of relaxation, a flood of endorphins from the experience and skin tingling, alive from the flush of charged ions that have just washed over it.",
+      "excerpt": "The cool water triggers something ancient in all of us – and connects us with other creatures great and small\n\nWant to know the difference between an early morning ocean dip in Australia versus New Zealand? It’s the involuntary vocal sounds upon entry that tell you instantly which side of the Tasman you are on.\n\nBut regardless of whether it is on the high-pitched squally side or the one that currently feels a bit like a warm bath, the end result is the same. A post-dunk feeling of relaxation, a flood of endorphins from the experience and skin tingling, alive from the flush of charged ions that have just washed over it.\n\nContinue reading...",
       "score": 0,
       "fields": [
         "climate"
@@ -50,13 +172,13 @@
       "source": "The Guardian Environment",
       "publishedAt": "2026-12-30T13:00:21.000Z",
       "summary": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival Officially, 2026 was the year of the…",
-      "excerpt": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival\n\nOfficially, 2026 was the year of the horse; in reality it seemed more like the year of the bear. From a record number of black bear sightings in Colorado, to a fatal grizzly attack in Canada, to huge culls in Russia and Japan, bears commanded our attention across the globe as they were driven out of forests by hunger and heat, all too often colliding with humans.\n\nEncounters ranged from winsome to deadly. Take, for example, the two young bears that wandered into a Colorado man’s home while he was using the toilet . (Luckily, the bears quickly left via the front door.) But on other occasions, bears seriously injured people – or worse.",
+      "excerpt": "A surge in bear encounters caused by wild food shortages and climate breakdown brings into sharp focus apex predators’ struggle for survival\n\nOfficially, 2026 was the year of the horse; in reality it seemed more like the year of the bear. From a record number of black bear sightings in Colorado, to a fatal grizzly attack in Canada, to huge culls in Russia and Japan, bears commanded our attention across the globe as they were driven out of forests by hunger and heat, all too often colliding with humans.\n\nEncounters ranged from winsome to deadly. Take, for example, the two young bears that wandered into a Colorado man’s home while he was using the toilet . (Luckily, the bears quickly left via the front door.) But on other occasions, bears seriously injured people – or worse.\n\nContinue reading...",
       "score": 0,
       "fields": [
         "climate"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -66,6 +188,22 @@
         "Wild food shortages and climate breakdown fueled the encounters."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "9c6a4c7d9403",
+      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
+      "source": "The Guardian Environment",
+      "publishedAt": "2026-12-30T08:00:15.000Z",
+      "summary": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real Analysis: Five charts…",
+      "excerpt": "Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is all too real\n\nAnalysis: Five charts that underpin the UK economy in 2027\n\nRecession alarm bells started to clang when the US and Israel attacked Iran at the end of February. Anybody who knew anything about the history of the Middle East understood the potential economic consequences of an oil shock – and they had every reason to be worried.\n\nThe closure of the strait of Hormuz sent the price of crude soaring above $100 a barrel . In the past, a sustained price move of that sort has been enough to derail the global economy.\n\nLarry Elliott is a Guardian columnist\n\nContinue reading...",
+      "score": 0,
+      "fields": [
+        "climate"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

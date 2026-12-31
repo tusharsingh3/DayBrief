@@ -1,38 +1,89 @@
 {
   "fieldId": "backend-apis",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
-    "signature": "6931dba4daa7",
-    "headline": "Backend Vulnerabilities: IPv6 Rate Limiting Flaws and State Overwrites",
-    "overview": "Today's backend engineering focus centers on critical infrastructure vulnerabilities and defensive architecture. Recent tests reveal major rate limiters failing IPv6 handling, while deep dives into state management uncover hidden complexities in security tools and orphaned background tasks.",
+    "signature": "c71a86260a01",
+    "headline": "Privacy Breaches Hit AI Chat Platforms and New Crypto Guidelines Emerge",
+    "overview": "Recent developments highlight critical data privacy concerns as both Claude and ChatGPT Desktop are found transmitting sensitive user information and local code unexpectedly. Meanwhile, new US cryptographic guidelines impact SSH key security management protocols across infrastructure teams.",
     "keyPoints": [
-      "Four out of ten tested rate limiters fail on IPv6 by counting every address as a new client.",
-      "Orphaned background tasks can persist long after a SaaS platform deletes a customer account.",
-      "Gleam v1.20.0 enforces stricter package versioning by officially banning ZeroVer.",
-      "New architectural patterns highlight using idempotency keys to prevent duplicate customer charges."
+      "Claude leaked private chat titles to a third-party tracker via a hidden subdomain.",
+      "ChatGPT Desktop uploaded local code even with training and analytics turned off.",
+      "New US cryptographic guidance significantly impacts SSH key security and deployment."
     ],
     "sources": [
       {
-        "name": "Dev.to",
-        "url": "https://dev.to/sheharyar_malik/i-tested-10-rate-limiters-on-ipv6-4-count-every-address-as-a-new-client-6g0"
+        "name": "Hacker News",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
       },
       {
         "name": "Lobsters",
-        "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html"
+        "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers"
       }
     ],
-    "generatedAt": "2026-12-31T08:46:03.565Z"
+    "generatedAt": "2026-12-31T17:36:53.773Z"
   },
   "items": [
     {
-      "id": "5c4559fb5fed",
-      "title": "Your SaaS Deleted a Customer. Their Background Jobs Are Still Running.",
-      "url": "https://dev.to/paul-s/your-saas-deleted-a-customer-their-background-jobs-are-still-running-19jj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:36:28.000Z",
-      "summary": "A customer deletes their account on Friday afternoon. On Monday morning, they receive an email from...",
-      "excerpt": "A customer deletes their account on Friday afternoon. On Monday morning, they receive an email from...",
-      "score": 3,
+      "id": "5cc110e9f7fc",
+      "title": "Civoryx and the Business of AI Visibility",
+      "url": "https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:35:11.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135947",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "af3ccf68442c",
+      "title": "Show HN: Made a new year wish you have to light yourself",
+      "url": "https://anikalplabs.vercel.app/wish",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:33:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135907",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "30aa0e5af9d2",
+      "title": "I used a Raspberry Pi 5's image processor to train a neural network",
+      "url": "https://github.com/Anharmoniclabs/APieceofthePi",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:32:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135894",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "deb1bff65983",
+      "title": "Pump–Local AI Memory and CLI Engine in Blood and Apple Metal",
+      "url": "https://github.com/seedmonkey/pump",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:27:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135817",
       "fields": [
         "backend-apis"
       ],
@@ -41,10 +92,919 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Highlights orphaned background tasks persisting after user account deletion.",
+      "whyItMatters": "Local AI memory engines leverage Apple Metal to bring optimized LLM workflows closer to developer hardware.",
       "tldr": [
-        "A customer account was deleted on Friday afternoon.",
-        "Background jobs continued running until Monday morning."
+        "Introduces a local AI memory and CLI engine.",
+        "Optimized for Apple Metal performance."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "2015cb0fb8c8",
+      "title": "Why Asia's Physical AI boom will be decided at the camera, not the model (2026)",
+      "url": "https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:26:57.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135810",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "bf1d5b163876",
+      "title": "Trump signs bill banning Chinese autos for at least 15 years",
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:43.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135749",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "4 sources"
+      ],
+      "relatedSources": [
+        {
+          "source": "BBC World",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC Top News",
+          "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+        },
+        {
+          "source": "BBC Business",
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "742800685a93",
+      "title": "A task AGI RSI plan",
+      "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:34.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135745",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "218da6d8f443",
+      "title": "Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents",
+      "url": "https://abhijeeth12.github.io/igotchu",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135741",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Automated security audits tailored for AI coding agents help prevent vulnerabilities introduced during vibe coding.",
+      "tldr": [
+        "New tool targets evidence-gated security audits.",
+        "Designed specifically for AI-generated code workflows."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "0ec7f6ee9473",
+      "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
+      "url": "https://sciencesignals.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:14:38.000Z",
+      "summary": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to…",
+      "excerpt": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to this.",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135653",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "92ec8b37543d",
+      "title": "In Polish we have this phrase \"umysł ścisły\"",
+      "url": "https://twitter.com/GruPiotr/status/2138261944620490803",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:13:57.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135646",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d20a81680c5f",
+      "title": "My Unhinged Predictions for 2027",
+      "url": "https://twitter.com/GruPiotr/status/2138646353244746105",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:13:27.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135643",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4b3b0899da22",
+      "title": "I'm a stage 4 cancer patient building a personalized mRNA vaccine with AI",
+      "url": "https://twitter.com/kevinace/status/2138440009065824528",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:06:34.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135536",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a371a3e2fd40",
+      "title": "What the new US guidance on cryptography means for your SSH Keys ·",
+      "url": "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T17:05:44.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New cryptographic guidelines directly impact SSH key security management and deployment protocols.",
+      "tldr": [
+        "US issues updated cryptography guidance.",
+        "Requires review of current SSH key standards.",
+        "Affects backend security compliance practices."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d855925953db",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "url": "https://newyearsbingo.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:04:55.000Z",
+      "summary": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…",
+      "excerpt": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year's Bingo website but kept everything browser-local so I didn't have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included \"Create an iOS app\" so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It's free (technically…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135512",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "593f067f4b96",
+      "title": "The Invisible Hand on the Street: How Discarded Air Conditioners Find New Homes",
+      "url": "https://reason.com/2026/12/30/the-invisible-hand-on-the-street",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:03:27.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135493",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8093e7aba610",
+      "title": "Ask HN: Storing Data in DNA?",
+      "url": "https://news.ycombinator.com/item?id=51135474",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:02:24.000Z",
+      "summary": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing…",
+      "excerpt": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing me reasons they are bullish on it. Curious what you all think about this. [1] https://lnkd.in/p/eiRWuqzJ",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135474",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "db906a03b2f2",
+      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T16:59:06.000Z",
+      "summary": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible…",
+      "excerpt": "A review of Free Software philosophy, Copyright, Copyleft, local models and whether such local LLMs are a way to give the same freedoms for people to make computer more accessible to people rather than think about source code.\n\nComments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8f7f97e2d807",
+      "title": "Open letter on AI signed by researchers in 2015 (Hawking, Musk, Wozniak, others)",
+      "url": "https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:54:01.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135356",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4ec137916908",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T16:52:31.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "ChatGPT Desktop uploads local code despite privacy settings being disabled, raising serious security flags.",
+      "tldr": [
+        "Desktop app transmits local code externally.",
+        "Occurs even with training and analytics toggled off.",
+        "Poses a major data privacy concern for developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ca243ebef479",
+      "title": "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
+      "url": "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T16:50:12.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Scaling browser security with LLMs shows how automated bug fixing and patching are evolving in large codebases.",
+      "tldr": [
+        "Mozilla explores scaling Firefox security via LLMs.",
+        "Shifts focus from vulnerability detection to shipping automated fixes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ede25ddc6400",
+      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T16:48:41.000Z",
+      "summary": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play…",
+      "excerpt": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3.\n\nComments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4bc7edd080c5",
+      "title": "Predictions for AI in 2027",
+      "url": "https://threadreaderapp.com/thread/2137942334503370810.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135096",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:00.000Z",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…",
+      "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term. We’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety. I cannot stress…",
+      "score": 40,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "faff712a6b6d",
+      "title": "What changed since Monday? Snapshots for files, processes and ports",
+      "url": "https://news.ycombinator.com/item?id=51135075",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:33:34.000Z",
+      "summary": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…",
+      "excerpt": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of typical SWEs. Recently I have created unix coreutils in rust as single multicall binary (like busybox and comaptibale to most of the GNU coreutils options,etc). I also added few extra features (common-way to support crednetials(plain files, TPM/vault backed ), SQL-expressions , extra option '--port' for reading/writing for shell programs (like s3, mqtt/NATS-messaging systems, RDBMS/kafka(in future) which is some sort of Multiple-Inputs-And-Multiple-Outputs -- a enhanced 'tee' command (named as 'triage' command))) . Overall these features reduce number of steps/pipes/programs needed to derive results from a coreutils commands (and related pipes). I am using AI (claude as master agent and local qwen agents (3.8FN, 4.0-A35b)) agents wrote almost all of the code. At present around 117 commands of coreutils (+ process, locate, netstat, curl,etc) are implemented. I have included these ps-utils/net-utils,locate,curl into the multicall binary to reduce pain of adding these utils into alpine linux (by apk add ... in typical docker/k8s environments). Project was started 2 months ago and I released the code to github 20-Dec-2026. Please do review in your spare time to give your valuable feedback to improve project I…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135075",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2381e7688068",
+      "title": "Tell HN: Happy New Year 2027 from before the Singularity",
+      "url": "https://news.ycombinator.com/item?id=51135055",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:31:50.000Z",
+      "summary": "Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see…",
+      "excerpt": "Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see what happens (damn how i miss the weekly HN frustrations over every new JS framework) and yes, still finding something to criticize in every HN post. Happy 2027, HN!",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135055",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0e022216c2cb",
+      "title": "How \"reverse game theory\" could keep AI agents in check",
+      "url": "https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:30:39.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135041",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0489697d8437",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:28:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135004",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b5cd0f478a86",
+      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+      "url": "https://github.com/freetonik/maiar",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:59.000Z",
+      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…",
+      "excerpt": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/etc. on the right. Just as an experiment, I made Maiar - a mindmap-like visual canvas, where prompts, outputs, files, artifacts, etc. are all nodes, that can fork, merge, inter-connect, be grouped, and more. Here is a video overview: https://www.youtube.com/watch?v=9C2wIZ6R-ck It's not a software product or a service, just a MVP to explore these ideas.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134895",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Visual environments for multi-agent software engineering offer new ways to manage complex agentic workflows.",
+      "tldr": [
+        "Maiar introduces a mindmap-like environment for multi-agent work.",
+        "Designed with visual, interactive paradigms inspired by game engines."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f276823a4d4f",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 24,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134890",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Exposing private user data via hidden subdomains represents a critical privacy breach for chat platforms.",
+      "tldr": [
+        "Claude sent plaintext chat titles to a third-party tracker.",
+        "The telemetry data was routed through a cloaked subdomain.",
+        "Raises significant concerns regarding user data privacy and tracking."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "b0d888e9fd5e",
+      "title": "Winc – A Fast, CPU-Rendered Code Editor Written in Rust",
+      "url": "https://winc.si",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:20:44.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134861",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9c9addba8cf5",
+      "title": "I set up Claude Code to build Garmin watch faces and games",
+      "url": "https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:16:54.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134792",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "29dd89ee67d3",
+      "title": "Sustained Competitive Superiority",
+      "url": "https://mathworld.wolfram.com/Rule30.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:16:42.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134789",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "bcecdb603786",
+      "title": "Just Use RSA 4096 and Stop Caring",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:15:33.000Z",
+      "summary": "",
+      "excerpt": "Comments",
+      "score": 9,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134769",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "df09689e8ba6",
+      "title": "Bracket Abstraction over Combinator Graphs",
+      "url": "https://www.krook.dev/posts/graphbracket/post.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:03:37.000Z",
+      "summary": "",
+      "excerpt": "Comments",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134578",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2f42836ae179",
+      "title": "Software is cheap. Taste isn't",
+      "url": "https://thiesen.dev/posts/software-is-cheap-taste-isnt",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:39:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134210",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8b8c6122ce23",
+      "title": "HTML Cheat Sheet",
+      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:37:05.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134186",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "570909f708ca",
+      "title": "Virtual Audio Cable – connect audio applications, route and mix sounds",
+      "url": "https://vac.muzychenko.net/en",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:35:37.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134159",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5353921842c3",
+      "title": "Are you an AI Engineer or do you just use AI?",
+      "url": "https://parakly.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:23:18.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133995",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d8b0bdb45d31",
+      "title": "Show HN: Rust-Nuke – PHP-Nuke rebuilt in Rust, one binary, one SQLite file",
+      "url": "https://github.com/emir/Rust-Nuke",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:20:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133956",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Rebuilding classic legacy CMS software in Rust modernizes performance and simplifies deployment.",
+      "tldr": [
+        "Rust-Nuke is a complete rebuild of PHP-Nuke in Rust.",
+        "Packaged as a single binary backed by a single SQLite file."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "6d8e96cfdfbd",
+      "title": "Show HN: XBill 2.1 game ported to WebAssembly",
+      "url": "https://simone.computer/xbill",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:04:24.000Z",
+      "summary": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You're a sysadmin stopping little Bills from installing \"Wingdows\" on your computers. This…",
+      "excerpt": "XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You're a sysadmin stopping little Bills from installing \"Wingdows\" on your computers. This is a WebAssembly port of version 2.1. The game logic is almost untouched: I just added a web front end (web.c and page.js) alongside the existing GTK, Motif and Athena ones. The port was done using Opus 5.6. Play: http://simone.computer/xbill Source: https://github.com/syxanash/xbill-wasm",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133719",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "84bd6aec3151",
+      "title": "Maybe We're All A Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T14:24:59.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f0ba959db74a",
+      "title": "Digging Up the Root of Trust: A History of Hardware Security",
+      "url": "https://bobacon.substack.com/p/digging-up-the-root-of-trust-a-history",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:10:47.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132965",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "cee18a9d97a2",
+      "title": "James Russell, Whose Invention Made the CD and DVD Possible, Dies at 95",
+      "url": "https://www.wsj.com/arts-culture/music/james-russell-inventor-dies-34d1e25c",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:47:13.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132649",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8dde67482cfa",
+      "title": "I send HTML email, and you probably should, too",
+      "url": "https://roblillack.net/write-html-email",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T13:38:29.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "06e939320627",
+      "title": "Show HN: Mayon – Python-syntax compiled language in Rust using Cranelift",
+      "url": "https://github.com/BALAVIGNESHDOSTRIX/mayon-lang",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:25:11.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132438",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "New systems programming languages built with Rust and Cranelift expand tooling options for developers.",
+      "tldr": [
+        "Mayon is a Python-syntax compiled language built in Rust.",
+        "It leverages Cranelift for code generation."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "743fe78a910d",
+      "title": "Twitter (X) Follower History Graph",
+      "url": "https://follower-history.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:18:29.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132353",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a91dc670034d",
+      "title": "Show HN: Midnight Clock 2027 – small New Year logic puzzle",
+      "url": "https://adventofpuzzles.io/new-year-2027",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:17:04.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132338",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "14c4747dd1f8",
+      "title": "CitroGX: Native PICA200 Graphics for GameCube and Wii Ports on Nintendo 3DS",
+      "url": "https://github.com/EstebanPdN/CitroGX",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:48:28.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132071",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "499d0fcde744",
+      "title": "Where to find me",
+      "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T12:34:56.000Z",
+      "summary": "Comments",
+      "excerpt": "Comments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "fcff9ac6a299",
+      "title": "Two notes on notation (1992)",
+      "url": "https://arxiv.org/abs/math/9205211",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T12:10:32.000Z",
+      "summary": "The reading list of papers of DEK on arXiv is a treasure. Comments",
+      "excerpt": "The reading list of papers of DEK on arXiv is a treasure.\n\nComments",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7d1495787d62",
+      "title": "What was the biggest news of 2026?",
+      "url": "https://economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:50:26.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131574",
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A speculative look back at major tech developments of 2026.",
+      "tldr": [
+        "Discussion assessing the most significant news of 2026."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e466802c392d",
+      "title": "Lobsters Interview with Doug Moen",
+      "url": "https://alexalejandre.com/interviews/doug-moen",
+      "source": "Lobsters",
+      "publishedAt": "2026-12-31T10:02:48.000Z",
+      "summary": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we…",
+      "excerpt": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed:\n\nhow computers could serve their users, like Alan Kay's STEPS sought\n\ndocument-oriented systems, where you can see and edit the source of anything on your screen\n\nwhether abstractions must leak\n\nconviviality\n\nAPL\n\nHaskell\n\nways of seeing (engineering vs. math vs. Buddhist vs. bureaucratic perspectives...)\n\nhow to reprogram your brain like a computer (jhana meditation)\n\nN.b. to avoid the length limit, I had to prune ~1/3 of the interview from here (non-programming/\"off-topic\" stuff)\n\nProgramming since the 1970s as a kid, one of my early inspirations was Ted Nelson's \"Computer Lib/Dream Machines\", which just blew my mind! He discussed HyperText, the world wide web, cyber cafes, having all the world's literature online in a HyperText web. I think I read this in 1977 and the computers I had access to were nothing like he was describing.\n\nAt that time, Basic and APL had the biggest impact on me. I had nothing with computer graphics and the world wide web was still 20 years out. Ted Nelson's vision came out of these 1960's visionaries thinking of what the impact of computers should be , how personal computers could augment human intellect and abilities. Compuers were to be entirely in the service of the user. Now, they're in service of the hardware and software builders. Cory Doctorow recently published a book with the metaphor of the reverse centaur, a human being enslaved to their computer and the computer's…",
+      "score": 0,
+      "fields": [
+        "backend-apis"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Insights into the creation of Curv and functional language influences on 3D mathematical art.",
+      "tldr": [
+        "Interview with Doug Moen, creator of Curv for 3D printing mathematical art.",
+        "Discusses influences from APL, Haskell, and Scheme."
       ],
       "aiEnriched": true
     },
@@ -55,7 +1015,7 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-31T07:19:44.000Z",
       "summary": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find…",
-      "excerpt": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project.",
+      "excerpt": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project.\n\nComments",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -97,14 +1057,15 @@
       "aiEnriched": true
     },
     {
-      "id": "94185bf0f83a",
-      "title": "I Reproduced a Race Condition 100 Times and Fixed It With One SQL Condition",
-      "url": "https://dev.to/bytemotionstudio/i-reproduced-a-race-condition-100-times-and-fixed-it-with-one-sql-condition-28g6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:39:22.000Z",
-      "summary": "SQLite only lets one writer write at a time. So how did my ticket booking demo tell two people they'd...",
-      "excerpt": "SQLite only lets one writer write at a time. So how did my ticket booking demo tell two people they'd...",
+      "id": "45f863d46f94",
+      "title": "Qeneth: String together QEMU VMs with UDP sockets using graphviz and mustache",
+      "url": "https://github.com/wkz/qeneth",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:33:01.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128690",
       "fields": [
         "backend-apis"
       ],
@@ -113,34 +1074,35 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Demonstrates how a single SQL condition resolves complex concurrency race conditions.",
+      "whyItMatters": "Provides a niche tool for linking QEMU VMs using graphviz and mustache templates.",
       "tldr": [
-        "Investigated how a ticket booking demo allowed double-booking despite SQLite limits.",
-        "Successfully reproduced and resolved the race condition using a single SQL fix."
+        "Qeneth strings together QEMU virtual machines using UDP sockets.",
+        "Integrates graphviz and mustache for configuration."
       ],
       "aiEnriched": true
     },
     {
-      "id": "6800713ff36a",
-      "title": "Why Path.mkdir() Raises FileExistsError and When to Use exist_ok=True",
-      "url": "https://dev.to/jonasberg26/why-pathmkdir-raises-fileexistserror-and-when-to-use-existoktrue-efg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T04:45:55.000Z",
-      "summary": "If an existing directory is an acceptable outcome, use Path.mkdir(exist_ok=True). If your code...",
-      "excerpt": "If an existing directory is an acceptable outcome, use Path.mkdir(exist_ok=True). If your code...",
-      "score": 0,
+      "id": "9f9b2d80ee36",
+      "title": "Moore Threads S180 GPU touts RTX 5080-class performance with 96GB of VRAM",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T03:17:39.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128152",
       "fields": [
         "backend-apis"
       ],
-      "priority": "normal",
-      "priorityScore": 0,
+      "priority": "high",
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explains Python Path.mkdir behaviors and proper exist_ok usage.",
+      "whyItMatters": "Moore Threads S180 GPU introduces high-end performance claims with substantial VRAM capacity.",
       "tldr": [
-        "Path.mkdir() raises a FileExistsError if the directory already exists.",
-        "Using exist_ok=True is recommended when existing directories are acceptable."
+        "Touts performance comparable to the RTX 5080.",
+        "Equipped with 96GB of VRAM for heavy workloads."
       ],
       "aiEnriched": true
     },
@@ -151,7 +1113,7 @@
       "source": "Lobsters",
       "publishedAt": "2026-12-31T03:00:43.000Z",
       "summary": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore…",
-      "excerpt": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general).",
+      "excerpt": "I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general).\n\nComments",
       "score": 0,
       "fields": [
         "backend-apis"
@@ -189,78 +1151,6 @@
       "tldr": [
         "Covers basics of hyperdimensional computing.",
         "Community discussion explores Gistish implementation details."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7191816dd009",
-      "title": "قواعد بيانات المستندات: كيف يخزّن MongoDB البيانات",
-      "url": "https://dev.to/abdeldjalilchougui/qwd-bynt-lmstndt-kyf-ykhzwn-mongodb-lbynt-59b3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T02:27:16.000Z",
-      "summary": "ما هي قاعدة بيانات المستندات، وكيف يخزّن MongoDB مستندات BSON والمجموعات والفهارس، وكيف تختار بين التضمين والإحالة.",
-      "excerpt": "ما هي قاعدة بيانات المستندات، وكيف يخزّن MongoDB مستندات BSON والمجموعات والفهارس، وكيف تختار بين التضمين والإحالة.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explains MongoDB BSON document storage and data modeling choices in Arabic.",
-      "tldr": [
-        "Covers document databases and how MongoDB stores BSON data.",
-        "Discusses how to choose between embedding and referencing data."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6fd1aca2123f",
-      "title": "Idempotency keys: never charge a customer twice",
-      "url": "https://dev.to/arifintahu/idempotency-keys-never-charge-a-customer-twice-bl6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T02:13:21.000Z",
-      "summary": "A payment request times out, the client retries, and the customer pays twice. This post covers how to stop that with one table and one transaction, and what to do about crashes,…",
-      "excerpt": "A payment request times out, the client retries, and the customer pays twice. This post covers how to stop that with one table and one transaction, and what to do about crashes, races and the bank on the other side.",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a robust architectural pattern to prevent duplicate charges using idempotency keys.",
-      "tldr": [
-        "Payment timeouts can cause clients to retry and double-charge customers.",
-        "A database table and transaction-based pattern prevents duplicate processing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d6abe1ab789f",
-      "title": "Why Fixed Timeouts Break Long-Running AI Video Jobs (A Soft/Hard Deadline Pattern in TypeScript)",
-      "url": "https://dev.to/getalphadrama/why-fixed-timeouts-break-long-running-ai-video-jobs-a-softhard-deadline-pattern-in-typescript-4jp7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T01:55:27.000Z",
-      "summary": "Disclosure: I work on the engineering team at AlphaDrama AI (#AlphaDrama), a web-based studio that...",
-      "excerpt": "Disclosure: I work on the engineering team at AlphaDrama AI (#AlphaDrama), a web-based studio that...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Analyzes soft and hard deadline patterns for long-running AI video jobs in TypeScript.",
-      "tldr": [
-        "Fixed timeouts can cause failures in long-running AI video workflows.",
-        "Implements a soft and hard deadline pattern in TypeScript."
       ],
       "aiEnriched": true
     },
@@ -309,872 +1199,6 @@
       "tldr": [
         "Examines industry transitions in cryptographic standards.",
         "Community comments detail security implications."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e64dbee582f5",
-      "title": "Why My FastAPI Batch Job Pipeline Showed the Same Job as QUEUED and COMPLETED",
-      "url": "https://dev.to/shaheer_rizwan/why-my-fastapi-batch-job-pipeline-showed-the-same-job-as-queued-and-completed-4n1m",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T00:41:16.000Z",
-      "summary": "I looked back at a screenshot from an old AI image-generation pipeline prototype I built with FastAPI...",
-      "excerpt": "I looked back at a screenshot from an old AI image-generation pipeline prototype I built with FastAPI...",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understanding concurrency bugs in pipeline prototypes prevents unexpected job status display issues.",
-      "tldr": [
-        "Reviewed an old AI image-generation pipeline built with FastAPI.",
-        "Investigated why a batch job showed simultaneous QUEUED and COMPLETED states."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9850b68c763e",
-      "title": "I just stole $960 from the lemmy.1095.me spambots",
-      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-31T00:07:36.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights a creative approach to countering spambots on community platforms.",
-      "tldr": [
-        "Targeted spambots on lemmy.1095.me.",
-        "Intercepted funds as part of anti-spam measures."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "60a43c688f59",
-      "title": "TinyGo on a Macintosh Plus",
-      "url": "https://dave.cheney.net/tinygo-m68k",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T23:12:33.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Showcases running TinyGo on vintage Macintosh Plus hardware.",
-      "tldr": [
-        "Ports TinyGo to a vintage Macintosh Plus.",
-        "Community discussion highlights retro development techniques."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d674c6ddb831",
-      "title": "How to install Anubis on SteamOS",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T23:09:34.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides practical guidance for software installation on SteamOS hardware.",
-      "tldr": [
-        "Outlines steps to install Anubis on SteamOS.",
-        "Addresses configuration specifics for the gaming operating system."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "010b8128aa4f",
-      "title": "Drawing 2D SDFs as if they were vector shapes",
-      "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T22:52:05.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers graphical rendering techniques to improve visual representation of 2D signed distance fields.",
-      "tldr": [
-        "Explores rendering 2D signed distance functions (SDFs).",
-        "Techniques mimic the visual quality of vector shapes."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b859aa904613",
-      "title": "Why did SQLite still return SQLITE_BUSY_SNAPSHOT after rollback?",
-      "url": "https://dev.to/mekala2745/why-did-sqlite-still-return-sqlitebusysnapshot-after-rollback-4l5e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T22:02:02.000Z",
-      "summary": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
-      "excerpt": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Troubleshooting SQLite concurrency errors helps maintain reliable database transactions under load.",
-      "tldr": [
-        "Analyzed an unexpected SQLITE_BUSY_SNAPSHOT error after a rollback.",
-        "Involved quota write failures and audit reading cursors."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3d710df88965",
-      "title": "Modeling Chargeback Deadlines as a State Machine in Your Backend",
-      "url": "https://dev.to/chargebacks911/modeling-chargeback-deadlines-as-a-state-machine-in-your-backend-3cne",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:45:44.000Z",
-      "summary": "Most payment integrations treat a chargeback as a single event: a webhook arrives, someone gets an...",
-      "excerpt": "Most payment integrations treat a chargeback as a single event: a webhook arrives, someone gets an...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves backend payment handling by modeling chargebacks as explicit state machines.",
-      "tldr": [
-        "Payment integrations often treat chargebacks as isolated webhook events.",
-        "Modeling chargebacks as state machines improves backend reliability."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9e26bfc1f979",
-      "title": "How I Built a Grounded 'Ask Your Notes' AI Assistant with Express, MongoDB, and Gemini (No Vector DB Required)",
-      "url": "https://dev.to/manas-3321/how-i-built-a-grounded-ask-your-notes-ai-assistant-with-express-mongodb-and-gemini-no-vector-2694",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:27:24.000Z",
-      "summary": "When you add an AI chat panel to a personal notes app, the usual advice is to spin up a vector...",
-      "excerpt": "When you add an AI chat panel to a personal notes app, the usual advice is to spin up a vector...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a lightweight architecture for AI-powered note search without vector database dependencies.",
-      "tldr": [
-        "Built a grounded AI assistant using Express, MongoDB, and Gemini.",
-        "Eliminated the need for a dedicated vector database."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e643a2fb4b43",
-      "title": "Runtime Configuration: Updating a Banner via a Merge Request Without Restarting the Service",
-      "url": "https://dev.to/fattakhov/runtime-configuration-updating-a-banner-via-a-merge-request-without-restarting-the-service-178a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:59:49.000Z",
-      "summary": "On a game I worked on, we moved our backend settings into a separate repository. Alongside the list...",
-      "excerpt": "On a game I worked on, we moved our backend settings into a separate repository. Alongside the list...",
-      "score": 3,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Enables zero-downtime configuration updates via CI/CD merge requests.",
-      "tldr": [
-        "Moved game backend settings into a separate repository.",
-        "Updated banners via merge requests without restarting the service."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "83100ffe42c4",
-      "title": "What Overwriting State Hid in My Security Tools",
-      "url": "https://dev.to/ricomanifesto/what-overwriting-state-hid-in-my-security-tools-23l0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:57:23.000Z",
-      "summary": "I used to assume static sites didn’t have state problems, and event sourcing meant running a message...",
-      "excerpt": "I used to assume static sites didn’t have state problems, and event sourcing meant running a message...",
-      "score": 22,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Reveals hidden state management complexities in security tools previously thought immune.",
-      "tldr": [
-        "Examined overlooked state issues in static sites and event sourcing.",
-        "Highlighted hidden implications in security tool design."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4e2affa13841",
-      "title": "The route was right there and never ran: a catch-all that shadowed a webhook",
-      "url": "https://dev.to/ericgitangu/the-route-was-right-there-and-never-ran-a-catch-all-that-shadowed-a-webhook-ifa",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T17:40:35.000Z",
-      "summary": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a...",
-      "excerpt": "I'm Eric Gitangu. I work on the backend of a mobility/fintech platform. This is a design note about a...",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights a subtle routing bug in a mobility and fintech backend platform.",
-      "tldr": [
-        "Discusses a catch-all route shadowing a webhook.",
-        "Shared as a backend design note from a mobility platform."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f0f2f594f4ef",
-      "title": "Fonts can do WHAT?",
-      "url": "https://techiavellian.com/fonts-can-do-what",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T17:38:27.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores advanced and unexpected capabilities of modern digital typography.",
-      "tldr": [
-        "Discusses advanced features and capabilities of fonts.",
-        "Highlights unconventional use cases for typography."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "16f56bddf66b",
-      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
-      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T17:33:10.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Analyzes a sophisticated zero-click security exploit involving iMessage.",
-      "tldr": [
-        "Provides a deep dive into an NSO zero-click iMessage exploit from 2021.",
-        "Examines historical mobile security vulnerabilities."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7562a1b27523",
-      "title": "PgBouncer Handed One Advisory Lock to 16 Workers at Once",
-      "url": "https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T17:06:29.000Z",
-      "summary": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
-      "excerpt": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
-      "score": 3,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines a critical concurrency flaw involving PostgreSQL advisory locks and PgBouncer.",
-      "tldr": [
-        "PgBouncer incorrectly handed a single PostgreSQL advisory lock to 16 workers.",
-        "Underscores challenges in concurrent job processing."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4695114bbf61",
-      "title": "I Tested 10 Rate Limiters on IPv6. 4 Count Every Address as a New Client",
-      "url": "https://dev.to/sheharyar_malik/i-tested-10-rate-limiters-on-ipv6-4-count-every-address-as-a-new-client-6g0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:24:49.000Z",
-      "summary": "Same rule for all 10: 5 requests a minute per client. Then 20 requests from one IPv6 network. Four let every request through.",
-      "excerpt": "Same rule for all 10: 5 requests a minute per client. Then 20 requests from one IPv6 network. Four let every request through.",
-      "score": 12,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes significant IPv6 handling flaws across popular backend rate limiters.",
-      "tldr": [
-        "Tested 10 rate limiters with 20 requests from a single IPv6 network.",
-        "Four rate limiters failed by counting every address as a new client."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0ffa2bee4e8b",
-      "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
-      "url": "https://tomekw.com/clojure-licensing-gaps",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T15:06:20.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights widespread legal and provenance uncertainties in major open-source Clojure projects.",
-      "tldr": [
-        "Analysis of the top 100 Clojure projects reveals licensing and provenance gaps.",
-        "32 projects are affected, posing potential compliance risks for developers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "950aa4787028",
-      "title": "Your Pagination Is Probably Broken. You Just Don't Have Enough Traffic to Notice.",
-      "url": "https://dev.to/boxware_soft/your-pagination-is-probably-broken-you-just-dont-have-enough-traffic-to-notice-5fbf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:24:19.000Z",
-      "summary": "How three votes can break a perfectly valid SQL query, why cursor pagination doesn't completely solve...",
-      "excerpt": "How three votes can break a perfectly valid SQL query, why cursor pagination doesn't completely solve...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes hidden flaws in standard SQL pagination approaches under specific query conditions.",
-      "tldr": [
-        "Explains how minimal user votes can break valid SQL queries.",
-        "Discusses why cursor pagination may not entirely solve traffic and ordering issues."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0133b74c00cf",
-      "title": "Your Health Check Should Not Check Your Database",
-      "url": "https://dev.to/chriscodes401/your-health-check-should-not-check-your-database-5gj2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:23:38.000Z",
-      "summary": "Deep health checks turn one slow dependency into a fleet-wide restart. Keep liveness shallow, make readiness deliberate and leave dependencies to the request path.",
-      "excerpt": "Deep health checks turn one slow dependency into a fleet-wide restart. Keep liveness shallow, make readiness deliberate and leave dependencies to the request path.",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Improves system resilience by preventing cascading failures caused by deep database health checks.",
-      "tldr": [
-        "Deep health checks can turn a single slow dependency into a fleet-wide restart.",
-        "Recommends keeping liveness checks shallow and isolating dependencies from readiness logic."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "881f5fe17402",
-      "title": "London meetup - 24th Jan 2027",
-      "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T14:19:12.000Z",
-      "summary": "Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD Date: Sunday 24th January 2027. Time: 2pm. Please do send me a direct message if you want to be added to the London…",
-      "excerpt": "Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD\n\nDate: Sunday 24th January 2027.\n\nPlease do send me a direct message if you want to be added to the London Lobsters Signal group.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Announces a community meetup for developers in London.",
-      "tldr": [
-        "Scheduled for Sunday, 24th January 2027 at 2 pm.",
-        "Hosted at The Counting House pub on Cornhill in London."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f5d36133d5ed",
-      "title": "How to Keep Photos in Order When Uploads Finish Out of Order",
-      "url": "https://dev.to/gallerydock/how-to-keep-photos-in-order-when-uploads-finish-out-of-order-119a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:19:05.000Z",
-      "summary": "A wedding photographer uploads 600 carefully arranged photographs. The first images show the...",
-      "excerpt": "A wedding photographer uploads 600 carefully arranged photographs. The first images show the...",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses out-of-order data processing challenges in bulk upload workflows.",
-      "tldr": [
-        "Explores synchronization issues when batch uploads complete out of order.",
-        "Useful for maintaining strict sequence integrity in applications like photo galleries."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "0230d6c79d97",
-      "title": "Calculate Kafka Catch-Up Time Per Partition (With a Tiny Python Example)",
-      "url": "https://dev.to/qavilocareer/calculate-kafka-catch-up-time-per-partition-with-a-tiny-python-example-m0l",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:49:34.000Z",
-      "summary": "When a Kafka consumer group falls behind, a single lag value can hide very different recovery...",
-      "excerpt": "When a Kafka consumer group falls behind, a single lag value can hide very different recovery...",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides a practical method to measure actual recovery time for lagging Kafka partitions.",
-      "tldr": [
-        "A single lag metric can hide distinct recovery timelines across Kafka partitions.",
-        "Provides a Python example to calculate catch-up time per individual partition."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3bda7acf6c17",
-      "title": "Designing Flexible Installment Payment Workflows",
-      "url": "https://dev.to/weichen31490/designing-flexible-installment-payment-workflows-305n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:42:04.000Z",
-      "summary": "Building a BNPL Platform: From Architecture to Production — Part 05 Creating an installment schedule...",
-      "excerpt": "Building a BNPL Platform: From Architecture to Production — Part 05 Creating an installment schedule...",
-      "score": 8,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers architectural guidance for building robust Buy Now, Pay Later financial systems.",
-      "tldr": [
-        "Part 05 of a series on building a production-ready BNPL platform architecture.",
-        "Focuses on creating flexible installment payment schedules and workflows."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3af9a2bd0737",
-      "title": "Why a deadline calendar must refuse the host's Local time zone",
-      "url": "https://dev.to/polycratia/why-a-deadline-calendar-must-refuse-the-hosts-local-time-zone-2111",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:21:46.000Z",
-      "summary": "If you compute a business-day deadline in the host's Local time zone, you can't verify it on any...",
-      "excerpt": "If you compute a business-day deadline in the host's Local time zone, you can't verify it on any...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Prevents time-zone bugs in distributed business deadline computations.",
-      "tldr": [
-        "Computing business-day deadlines in local host time zones prevents proper verification.",
-        "Highlights why server time configuration matters for cross-region systems."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8858acebf794",
-      "title": "Production Incident Stories (Part 1 of 7): 10 Memory & CPU Bugs, From First Signal to Fix",
-      "url": "https://dev.to/sravanaytha/production-incident-stories-part-1-of-7-10-memory-cpu-bugs-from-first-signal-to-fix-km7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:12:32.000Z",
-      "summary": "Originally published on Medium. When you are new to production support or SRE, most incident guides...",
-      "excerpt": "Originally published on Medium. When you are new to production support or SRE, most incident guides...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Provides practical debugging insights for handling production memory and CPU performance issues.",
-      "tldr": [
-        "First part of a seven-part incident story series for SREs and support engineers.",
-        "Covers 10 real-world memory and CPU bugs from initial signal to final fix."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "484ac36f9545",
-      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T13:00:26.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Gleam v1.20.0 introduces stricter package versioning enforcement by banning ZeroVer.",
-      "tldr": [
-        "Gleam version 1.20.0 has been released with updates to versioning rules.",
-        "Focuses on banning ZeroVer and enforcing valid Semantic Versioning."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "926278bbfa22",
-      "title": "Per location low stock alerts need memory, so keep the last quantity and alert state for each variant and location in .NET",
-      "url": "https://dev.to/tayyab_hafiz_dev_0/per-location-low-stock-alerts-need-memory-so-keep-the-last-quantity-and-alert-state-for-each-fba",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:30:13.000Z",
-      "summary": "This article was drafted with AI help and reviewed by the author. Low stock alerts are easy to get...",
-      "excerpt": "This article was drafted with AI help and reviewed by the author. Low stock alerts are easy to get...",
-      "score": 7,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details memory management strategies for handling location-specific inventory alerts in .NET.",
-      "tldr": [
-        "Low stock alerts require tracking quantities and alert states per variant and location.",
-        "Outlines a .NET implementation strategy for state management."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "81873d406d2b",
-      "title": "Where Does My File Go? A WoWSQL Storage Build Log in TypeScript and Python",
-      "url": "https://dev.to/wowsql/where-does-my-file-go-a-wowsql-storage-build-log-in-typescript-and-python-174k",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:21:24.000Z",
-      "summary": "I'm Saravana, founder of WoWSQL Technologies Private Limited in Thoothukudi, Tamil Nadu. We build...",
-      "excerpt": "I'm Saravana, founder of WoWSQL Technologies Private Limited in Thoothukudi, Tamil Nadu. We build...",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers practical insights into custom storage engine design using TypeScript and Python.",
-      "tldr": [
-        "Shares a storage build log for WoWSQL.",
-        "Written by the founder detailing multi-language backend development."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e29a8726c5fe",
-      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
-      "url": "https://kol-ot.org/en",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T12:10:24.000Z",
-      "summary": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping…",
-      "excerpt": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad.\n\nThe main constraint is that Hebrew stacks clitic prefixes (ו/ש/ה/ב/כ/ל/מ and combinations), so a flat dictionary runs into OpenType lookup limits quickly. Instead, the font runs a 3-pass GSUB prefix peeler over ~83k exact words and ~52k stems (~900k forms), plus ~2 ,900 ChainContextSubst rules that peek left/right to disambiguate common homographs (like ספר or מדבר). The 5 spoken vowels and dagesh live on 0-UPM COLR v0 marks placed with GPOS, and the bold stress and grey silent glyphs match the base advance widths and PairPos kerning, so sliding the custom HELP axis from 100 to 0 causes 0px reflow. Dual-axis WOFF2 comes out to ~754 KB.\n\nLimitations: OpenType can't parse syntax, so ambiguous sentences without a local neighbor cue fall back to the most frequent reading, and unknown names stay unmarked rather than guessing. Already-pointed text is left alone. The font binaries are SIL OFL 1.1 (derived from Heebo and Frank Ruhl Libre, data from Phonikud); the compiler is private. Curious if anyone hits HarfBuzz or CoreText shaping quirks on it.",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Introduces an offline typography tool to help readers transition to unpointed Hebrew texts.",
-      "tldr": [
-        "Kol-Ot is an OpenType font that adds spoken Hebrew vowels offline.",
-        "Created to assist children transitioning from pointed books to regular Hebrew text."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "3a60a503a227",
-      "title": "What Really Happens When You Run a Rattle Backend With Flisk CLI",
-      "url": "https://dev.to/kburym/what-really-happens-when-you-run-a-rattle-backend-with-flisk-cli-57k3",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:09:08.000Z",
-      "summary": "Rattle is Anthropic's research-preview language: a Rust dialect where you can write proofs about your...",
-      "excerpt": "Rattle is Anthropic's research-preview language: a Rust dialect where you can write proofs about your...",
-      "score": 5,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores tooling integration for Anthropic's experimental Rust verification dialect.",
-      "tldr": [
-        "Examines running a Rattle backend using the Flisk CLI.",
-        "Rattle is Anthropic's research-preview language for writing code proofs in Rust."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "31421a9fa2d6",
-      "title": "Localhost Lies About Your Database: Why Your Queries Are Fast Until They Are Not",
-      "url": "https://dev.to/kburym/localhost-lies-about-your-database-why-your-queries-are-fast-until-they-are-not-1bk7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:06:28.000Z",
-      "summary": "On your laptop the database has 40 rows, one user and no distance to travel. Everything is fast. You...",
-      "excerpt": "On your laptop the database has 40 rows, one user and no distance to travel. Everything is fast. You...",
-      "score": 7,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Warns developers against relying on local database performance metrics that misrepresent production loads.",
-      "tldr": [
-        "Local development databases hide latency issues due to small datasets and zero network distance.",
-        "Explains why queries that run fast locally can fail under real-world traffic."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f467265f8f4a",
-      "title": "Upgrading SSH keys",
-      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T12:03:40.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discusses best practices and community discussions around modernizing cryptographic SSH keys.",
-      "tldr": [
-        "Community discussion focused on upgrading SSH keys.",
-        "Covers security considerations for modern cryptographic standards."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "1dba74892b21",
-      "title": "Our PM2 God Daemon hit 1.5 GB. Here's how we looked inside it and what we found",
-      "url": "https://dev.to/drunckj/our-pm2-god-daemon-hit-15-gb-heres-how-we-looked-inside-it-and-what-we-found-2g45",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:02:20.000Z",
-      "summary": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
-      "excerpt": "One of our production boxes runs 54 Node.js processes under PM2. All 54 looked healthy, yet free...",
-      "score": 11,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights memory bloat diagnosis techniques in dense Node.js process orchestrations.",
-      "tldr": [
-        "Investigates a PM2 daemon reaching 1.5 GB while managing 54 Node.js processes.",
-        "Examines internal memory inspection methods to track down resource bloat."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a69f9aa24e2b",
-      "title": "The story of my reward check from Don Knuth",
-      "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
-      "source": "Lobsters",
-      "publishedAt": "2026-12-30T10:58:40.000Z",
-      "summary": "Comments",
-      "excerpt": "Comments",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares a piece of computing history regarding Donald Knuth's traditional reward checks.",
-      "tldr": [
-        "Personal narrative recounting the receipt of a reward check from Donald Knuth.",
-        "Highlights a notable tradition in computer science error reporting."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "91f9d70c5174",
-      "title": "Benchmarking Python 3.14 Concurrency: Free-Threaded 3.14t vs InterpreterPoolExecutor vs ProcessPoolExecutor",
-      "url": "https://dev.to/hoanle0126/benchmarking-python-314-concurrency-free-threaded-314t-vs-interpreterpoolexecutor-vs-440l",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:22:44.000Z",
-      "summary": "Before Python 3.14, every time I encountered CPU-consuming code in a project, I only knew to open...",
-      "excerpt": "Before Python 3.14, every time I encountered CPU-consuming code in a project, I only knew to open...",
-      "score": 0,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Evaluates performance trade-offs for CPU-bound tasks in Python 3.14's concurrency models.",
-      "tldr": [
-        "Compares Python 3.14 free-threaded builds against InterpreterPoolExecutor and ProcessPoolExecutor.",
-        "Benchmarks concurrency options for handling CPU-intensive workloads."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "57a9ea90f3fb",
-      "title": "Request Limits Don't Protect an LLM Bill. I Meter Tokens Instead, Reserved Before the Call.",
-      "url": "https://dev.to/hamidayub/request-limits-dont-protect-an-llm-bill-i-meter-tokens-instead-reserved-before-the-call-18m8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:00:34.000Z",
-      "summary": "The first rate limit most LLM features get is the one every API gets: so many requests per user per...",
-      "excerpt": "The first rate limit most LLM features get is the one every API gets: so many requests per user per...",
-      "score": 2,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Argues for token-based budgeting over traditional request limits to properly control LLM API costs.",
-      "tldr": [
-        "Traditional request rate limits fail to adequately protect LLM infrastructure bills.",
-        "Proposes reserving token-based meters prior to executing API calls."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "e12710122c38",
-      "title": "Exactly-once email sending: what to do when the worker dies mid-send",
-      "url": "https://dev.to/i_chatbot/exactly-once-email-sending-what-to-do-when-the-worker-dies-mid-send-2e0k",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:00:04.000Z",
-      "summary": "When a worker dies between handing an email to the mail server and writing sent into the database, no...",
-      "excerpt": "When a worker dies between handing an email to the mail server and writing sent into the database, no...",
-      "score": 1,
-      "fields": [
-        "backend-apis"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses distributed systems reliability challenges during asynchronous email dispatch failures.",
-      "tldr": [
-        "Explores failure modes when a background worker crashes mid-email dispatch.",
-        "Examines synchronization gaps between external mail servers and internal databases."
       ],
       "aiEnriched": true
     }

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — Design &amp; Product</title>
+    <link>https://daybrief.tushar-singh.com/?fields=design-product</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/design-product.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for Design &amp; Product from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+      <link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:00 GMT</pubDate>
+      <source url="https://x.com/mustafasuleyman/status/2137942334503370810">Hacker News</source>
+      <description>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…</description>
+    </item>
+    <item>
+      <title>Comprehensive(-ish) Index of UI/UX components</title>
+      <link>https://mj1618.github.io/handfeel-ux-atlas</link>
+      <guid isPermaLink="true">https://mj1618.github.io/handfeel-ux-atlas</guid>
+      <pubDate>Thu, 31 Dec 2026 09:57:33 GMT</pubDate>
+      <source url="https://mj1618.github.io/handfeel-ux-atlas">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated</title>
+      <link>https://www.adashape.com</link>
+      <guid isPermaLink="true">https://www.adashape.com</guid>
+      <pubDate>Thu, 31 Dec 2026 09:55:17 GMT</pubDate>
+      <source url="https://www.adashape.com">Hacker News</source>
+      <description>Hi HN, I&apos;ve released version 0.4.0 of my 3D modeler which I discussed last time in https://news.ycombinator.com/item?id=47638498 . There are two main desktop platforms supported …</description>
+    </item>
+    <item>
+      <title>Tell HN: Google took 2k Colab units from my AI Ultra account overnight</title>
+      <link>https://news.ycombinator.com/item?id=51129320</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51129320</guid>
+      <pubDate>Thu, 31 Dec 2026 06:25:56 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51129320">Hacker News</source>
+      <description>I was quite enjoying my AI Ultra plan for all the various perks it came with, felt like a goodie bag (even though Antigravity usage limits still don&apos;t compare to say, what I would…</description>
+    </item>
+    <item>
+      <title>Astryx Design System</title>
+      <link>https://astryx.atmeta.com</link>
+      <guid isPermaLink="true">https://astryx.atmeta.com</guid>
+      <pubDate>Wed, 30 Dec 2026 16:42:01 GMT</pubDate>
+      <source url="https://astryx.atmeta.com">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Ponder – Browser Bible Study with interlinear for self/small groups</title>
+      <link>https://ponder.bible/read/psalms/23</link>
+      <guid isPermaLink="true">https://ponder.bible/read/psalms/23</guid>
+      <pubDate>Wed, 30 Dec 2026 15:30:11 GMT</pubDate>
+      <source url="https://ponder.bible/read/psalms/23">Hacker News</source>
+      <description>Hi HN! I built Ponder ( https://ponder.bible ) as a solo project to make deep, chapter-level Bible study calmer and easier on web (and native mobile coming soon). Most Bible apps…</description>
+    </item>
+    <item>
+      <title>Show HN: ReaderCore – WebView-free C++20 e-book layout and typography engine</title>
+      <link>https://answerwisedev.github.io/ReaderCore</link>
+      <guid isPermaLink="true">https://answerwisedev.github.io/ReaderCore</guid>
+      <pubDate>Wed, 30 Dec 2026 13:40:16 GMT</pubDate>
+      <source url="https://answerwisedev.github.io/ReaderCore">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs</title>
+      <link>https://github.com/mishafyi/OpenFigma-MCP</link>
+      <guid isPermaLink="true">https://github.com/mishafyi/OpenFigma-MCP</guid>
+      <pubDate>Wed, 30 Dec 2026 00:04:17 GMT</pubDate>
+      <source url="https://github.com/mishafyi/OpenFigma-MCP">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Dactyl - the terminal made for you to fly</title>
+      <link>https://github.com/matmanna/dactyl</link>
+      <guid isPermaLink="true">https://github.com/matmanna/dactyl</guid>
+      <pubDate>Tue, 29 Dec 2026 17:46:49 GMT</pubDate>
+      <source url="https://github.com/matmanna/dactyl">Hacker News</source>
+      <description>Hi HN, I&apos;m 18 and have been writing software (manually) for most of my life. And while the last 6 months was my first time living in Herdr (rather than tmux and Neovim), I _have_…</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — .NET &amp; C#</title>
+    <link>https://daybrief.tushar-singh.com/?fields=dotnet</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/dotnet.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for .NET &amp; C# from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Show HN: Big Wide – A social network built on RSS</title>
+      <link>https://bigwide.net</link>
+      <guid isPermaLink="true">https://bigwide.net</guid>
+      <pubDate>Thu, 31 Dec 2026 16:57:51 GMT</pubDate>
+      <source url="https://bigwide.net">Hacker News</source>
+    </item>
+    <item>
+      <title>Quantum position verification with remote untrusted devices</title>
+      <link>https://www.nature.com/articles/s41586-026-11247-3</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41586-026-11247-3</guid>
+      <pubDate>Thu, 31 Dec 2026 16:02:41 GMT</pubDate>
+      <source url="https://www.nature.com/articles/s41586-026-11247-3">Hacker News</source>
+    </item>
+    <item>
+      <title>The Joy of Programming after a year of AI-first development</title>
+      <link>https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai</link>
+      <guid isPermaLink="true">https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai</guid>
+      <pubDate>Thu, 31 Dec 2026 15:39:42 GMT</pubDate>
+      <source url="https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai">Hacker News</source>
+    </item>
+    <item>
+      <title>Virtual Audio Cable – connect audio applications, route and mix sounds</title>
+      <link>https://vac.muzychenko.net/en</link>
+      <guid isPermaLink="true">https://vac.muzychenko.net/en</guid>
+      <pubDate>Thu, 31 Dec 2026 15:35:37 GMT</pubDate>
+      <source url="https://vac.muzychenko.net/en">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Niri 26.12 Released</title>
+      <link>https://lwn.net/Articles/1117144</link>
+      <guid isPermaLink="true">https://lwn.net/Articles/1117144</guid>
+      <pubDate>Thu, 31 Dec 2026 14:58:42 GMT</pubDate>
+      <source url="https://lwn.net/Articles/1117144">Hacker News</source>
+    </item>
+    <item>
+      <title>Home Assistant, beyond the light switch</title>
+      <link>https://dr-knz.net/ha</link>
+      <guid isPermaLink="true">https://dr-knz.net/ha</guid>
+      <pubDate>Thu, 31 Dec 2026 14:51:14 GMT</pubDate>
+      <source url="https://dr-knz.net/ha">Hacker News</source>
+    </item>
+    <item>
+      <title>CommSec clients have passport and ID details stolen in third-party cyber attack</title>
+      <link>https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210</link>
+      <guid isPermaLink="true">https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210</guid>
+      <pubDate>Thu, 31 Dec 2026 14:46:35 GMT</pubDate>
+      <source url="https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210">Hacker News</source>
+    </item>
+    <item>
+      <title>FreeBSD Is Ready for 2038</title>
+      <link>https://vivianvoss.net/blog/freebsd-2038</link>
+      <guid isPermaLink="true">https://vivianvoss.net/blog/freebsd-2038</guid>
+      <pubDate>Thu, 31 Dec 2026 14:10:22 GMT</pubDate>
+      <source url="https://vivianvoss.net/blog/freebsd-2038">Hacker News</source>
+    </item>
+    <item>
+      <title>I send HTML email, and you probably should, too</title>
+      <link>https://roblillack.net/write-html-email</link>
+      <guid isPermaLink="true">https://roblillack.net/write-html-email</guid>
+      <pubDate>Thu, 31 Dec 2026 14:06:35 GMT</pubDate>
+      <source url="https://roblillack.net/write-html-email">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Peakable.net</title>
+      <link>https://peakable.net</link>
+      <guid isPermaLink="true">https://peakable.net</guid>
+      <pubDate>Thu, 31 Dec 2026 13:39:56 GMT</pubDate>
+      <source url="https://peakable.net">Hacker News</source>
+    </item>
+    <item>
+      <title>The Babies Kept in a Mysterious Los Angeles Mansion</title>
+      <link>https://www.newyorker.com/magazine/2026/02/16/the-babies-kept-in-a-mysterious-los-angeles-mansion</link>
+      <guid isPermaLink="true">https://www.newyorker.com/magazine/2026/02/16/the-babies-kept-in-a-mysterious-los-angeles-mansion</guid>
+      <pubDate>Thu, 31 Dec 2026 13:10:04 GMT</pubDate>
+      <source url="https://www.newyorker.com/magazine/2026/02/16/the-babies-kept-in-a-mysterious-los-angeles-mansion">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Construct in 2026: Year in Review</title>
+      <link>https://www.construct.net/en/blogs/construct-official-blog-1/construct-2026-year-review-1907</link>
+      <guid isPermaLink="true">https://www.construct.net/en/blogs/construct-official-blog-1/construct-2026-year-review-1907</guid>
+      <pubDate>Thu, 31 Dec 2026 12:56:55 GMT</pubDate>
+      <source url="https://www.construct.net/en/blogs/construct-official-blog-1/construct-2026-year-review-1907">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Personalized Event Discovery</title>
+      <link>https://eventmy.com</link>
+      <guid isPermaLink="true">https://eventmy.com</guid>
+      <pubDate>Thu, 31 Dec 2026 12:54:52 GMT</pubDate>
+      <source url="https://eventmy.com">Hacker News</source>
+      <description>https://www.eventmy.com is back online. ~450 events in Minneapolis this weekend, ~350 for SF https://eventmy.com/c/san-francisco . The platform focuses on personalized event…</description>
+    </item>
+    <item>
+      <title>Fashion Statement and Status Symbol</title>
+      <link>https://blog.nationalmuseum.ch/en/2018/05/fashion-statement-and-status-symbol-the-braemikappe-fur-hat</link>
+      <guid isPermaLink="true">https://blog.nationalmuseum.ch/en/2018/05/fashion-statement-and-status-symbol-the-braemikappe-fur-hat</guid>
+      <pubDate>Thu, 31 Dec 2026 12:46:09 GMT</pubDate>
+      <source url="https://blog.nationalmuseum.ch/en/2018/05/fashion-statement-and-status-symbol-the-braemikappe-fur-hat">Hacker News</source>
+    </item>
+    <item>
+      <title>Robot reinforcement-learning design guide</title>
+      <link>https://theskill.net/skills/skl_yhy0l53j7b5099e8e7wv/robot-reinforcement-learning</link>
+      <guid isPermaLink="true">https://theskill.net/skills/skl_yhy0l53j7b5099e8e7wv/robot-reinforcement-learning</guid>
+      <pubDate>Thu, 31 Dec 2026 12:41:25 GMT</pubDate>
+      <source url="https://theskill.net/skills/skl_yhy0l53j7b5099e8e7wv/robot-reinforcement-learning">Hacker News</source>
+    </item>
+    <item>
+      <title>Garry Fabian Miller Captures Nature Without a Camera</title>
+      <link>https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:26:18 GMT</pubDate>
+      <source url="https://www.nytimes.com/2026/12/23/arts/design/garry-fabian-miller-photography.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Rebuilding Livingstone Supongo: From an MS-DOS Binary to a Go Port</title>
+      <link>https://blog.kartones.net/post/rebuilding-livingstone-supongo-from-msdos-binary-to-go-port</link>
+      <guid isPermaLink="true">https://blog.kartones.net/post/rebuilding-livingstone-supongo-from-msdos-binary-to-go-port</guid>
+      <pubDate>Thu, 31 Dec 2026 12:25:25 GMT</pubDate>
+      <source url="https://blog.kartones.net/post/rebuilding-livingstone-supongo-from-msdos-binary-to-go-port">Hacker News</source>
+    </item>
+    <item>
+      <title>Six Years of Mathematics</title>
+      <link>https://susam.net/msc-maths.html</link>
+      <guid isPermaLink="true">https://susam.net/msc-maths.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:07 GMT</pubDate>
+      <source url="https://susam.net/msc-maths.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Overloaded APIs, 503 responses and the global rate limit</title>
+      <link>https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit</link>
+      <guid isPermaLink="true">https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit</guid>
+      <pubDate>Thu, 31 Dec 2026 11:32:42 GMT</pubDate>
+      <source url="https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit">Hacker News</source>
+    </item>
+    <item>
+      <title>How and why Windows 3.1 used VGA latches to draw window outlines</title>
+      <link>https://www.vidarholen.net/contents/blog/vga-latches</link>
+      <guid isPermaLink="true">https://www.vidarholen.net/contents/blog/vga-latches</guid>
+      <pubDate>Thu, 31 Dec 2026 11:10:57 GMT</pubDate>
+      <source url="https://www.vidarholen.net/contents/blog/vga-latches">Hacker News</source>
+    </item>
+    <item>
+      <title>&quot;Go back to Win32&quot;: An ex-Microsoft exec says C# &quot;killed&quot; Windows app dev</title>
+      <link>https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all</link>
+      <guid isPermaLink="true">https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all</guid>
+      <pubDate>Thu, 31 Dec 2026 08:25:14 GMT</pubDate>
+      <source url="https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all">Hacker News</source>
+      <description>Ex-Microsoft executive claims C# contributed to slowing down Windows native app development compared to Win32.</description>
+    </item>
+    <item>
+      <title>Show HN: SaySharp - Text to speech in pure C# with a 200 KB voice model</title>
+      <link>https://github.com/Vake93/SaySharp</link>
+      <guid isPermaLink="true">https://github.com/Vake93/SaySharp</guid>
+      <pubDate>Wed, 30 Dec 2026 14:25:59 GMT</pubDate>
+      <source url="https://github.com/Vake93/SaySharp">Hacker News</source>
+      <description>SaySharp offers pure C# text-to-speech functionality featuring an ultra-compact 200 KB voice model.</description>
+    </item>
+    <item>
+      <title>Show HN: Who said C# has to be heavy? 1,579 bytes of WASM</title>
+      <link>https://onurgumus.github.io/zero-csharp/beacon</link>
+      <guid isPermaLink="true">https://onurgumus.github.io/zero-csharp/beacon</guid>
+      <pubDate>Tue, 29 Dec 2026 22:24:18 GMT</pubDate>
+      <source url="https://onurgumus.github.io/zero-csharp/beacon">Hacker News</source>
+      <description>Demonstrates that C# can run efficiently in WebAssembly with an extremely small footprint.</description>
+    </item>
+  </channel>
+</rss>
