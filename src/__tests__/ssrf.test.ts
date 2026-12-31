@@ -1,7 +1,10 @@
-import { describe, expect, it } from 'vitest';
-import {
+import { describe, expect, it, beforeEach } from 'vitest';
+import handler, {
+  consumeRateLimit,
+  getClientIp,
   isBlockedHostname,
   isPrivateOrReservedIp,
+  resetRateLimitBuckets,
   validateTargetUrl,
 } from '../../api/rss';
 
@@ -64,5 +67,64 @@ describe('SSRF protections in api/rss.ts', () => {
     expect((await validateTargetUrl('https://user:pass@example.com/feed.xml')).ok).toBe(false);
     expect((await validateTargetUrl('http://localhost./rss')).ok).toBe(false);
     expect((await validateTargetUrl('http://[::ffff:7f00:1]/')).ok).toBe(false);
+  });
+});
+
+describe('Rate limiting and client IP extraction in api/rss.ts', () => {
+  beforeEach(() => {
+    resetRateLimitBuckets();
+  });
+
+  it('prefers trusted proxy headers over leftmost x-forwarded-for', () => {
+    expect(
+      getClientIp({
+        query: {},
+        headers: {
+          'x-real-ip': '203.0.113.10',
+          'x-forwarded-for': '198.51.100.1, 203.0.113.10',
+        },
+      }),
+    ).toBe('203.0.113.10');
+
+    expect(
+      getClientIp({
+        query: {},
+        headers: {
+          'x-forwarded-for': '198.51.100.99, 203.0.113.20',
+        },
+      }),
+    ).toBe('203.0.113.20');
+  });
+
+  it('enforces per-IP rate limits and returns 429 with headers', async () => {
+    const now = Date.now();
+    for (let i = 0; i < 30; i++) {
+      expect(consumeRateLimit('rss:203.0.113.5', now).allowed).toBe(true);
+    }
+    const blocked = consumeRateLimit('rss:203.0.113.5', now);
+    expect(blocked.allowed).toBe(false);
+    expect(blocked.retryAfterSec).toBe(60);
+
+    const headers: Record<string, string> = {};
+    let statusCode = 200;
+    const res = {
+      status(code: number) {
+        statusCode = code;
+        return this;
+      },
+      setHeader(k: string, v: string) {
+        headers[k.toLowerCase()] = v;
+      },
+      json() {},
+    };
+    await handler(
+      { method: 'GET', query: { url: 'https://example.com/feed.xml' }, headers: { 'x-real-ip': '203.0.113.5' } },
+      res,
+    );
+    expect(statusCode).toBe(429);
+    expect(headers['retry-after']).toBe('60');
+    expect(headers['x-content-type-options']).toBe('nosniff');
+    expect(headers['x-ratelimit-limit']).toBe('30');
+    expect(headers['x-ratelimit-remaining']).toBe('0');
   });
 });
