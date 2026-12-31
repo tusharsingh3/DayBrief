@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — Databases &amp; SQL</title>
+    <link>https://daybrief.tushar-singh.com/?fields=databases</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/databases.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for Databases &amp; SQL from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Any website could track 5M DuckDuckGo users (full writeup)</title>
+      <link>https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</link>
+      <guid isPermaLink="true">https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:12 GMT</pubDate>
+      <source url="https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Database Mirroring: How Stripe tests database changes with production traffic</title>
+      <link>https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</link>
+      <guid isPermaLink="true">https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic</guid>
+      <pubDate>Thu, 31 Dec 2026 15:31:51 GMT</pubDate>
+      <source url="https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic">Hacker News</source>
+      <description>Stripe details how they mirror and test database migrations under real production workloads.</description>
+    </item>
+    <item>
+      <title>Show HN: Rust-Nuke – PHP-Nuke rebuilt in Rust, one binary, one SQLite file</title>
+      <link>https://github.com/emir/Rust-Nuke</link>
+      <guid isPermaLink="true">https://github.com/emir/Rust-Nuke</guid>
+      <pubDate>Thu, 31 Dec 2026 15:20:32 GMT</pubDate>
+      <source url="https://github.com/emir/Rust-Nuke">Hacker News</source>
+    </item>
+    <item>
+      <title>Pgfork: Moving a live PostgreSQL query mid-flight with Virtax</title>
+      <link>https://www.timidan.xyz/blog/pgfork-live-query-migration-virtax</link>
+      <guid isPermaLink="true">https://www.timidan.xyz/blog/pgfork-live-query-migration-virtax</guid>
+      <pubDate>Thu, 31 Dec 2026 14:04:38 GMT</pubDate>
+      <source url="https://www.timidan.xyz/blog/pgfork-live-query-migration-virtax">Hacker News</source>
+      <description>Pgfork introduces an intriguing method for moving live PostgreSQL queries mid-execution.</description>
+    </item>
+    <item>
+      <title>MCP Toolbox for Databases</title>
+      <link>https://github.com/googleapis/mcp-toolbox</link>
+      <guid isPermaLink="true">https://github.com/googleapis/mcp-toolbox</guid>
+      <pubDate>Thu, 31 Dec 2026 12:43:23 GMT</pubDate>
+      <source url="https://github.com/googleapis/mcp-toolbox">Hacker News</source>
+    </item>
+    <item>
+      <title>Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT</title>
+      <link>https://postgr.es/p/9Kk</link>
+      <guid isPermaLink="true">https://postgr.es/p/9Kk</guid>
+      <pubDate>Thu, 31 Dec 2026 10:38:41 GMT</pubDate>
+      <source url="https://postgr.es/p/9Kk">Planet PostgreSQL</source>
+      <description>Highlights edge cases in PostgreSQL concurrent inserts and ON CONFLICT clauses.</description>
+    </item>
+    <item>
+      <title>A Database Written in Blood</title>
+      <link>https://clickhouse.com/blog/a-database-written-in-blood</link>
+      <guid isPermaLink="true">https://clickhouse.com/blog/a-database-written-in-blood</guid>
+      <pubDate>Thu, 31 Dec 2026 09:36:41 GMT</pubDate>
+      <source url="https://clickhouse.com/blog/a-database-written-in-blood">Hacker News</source>
+    </item>
+    <item>
+      <title>Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem</title>
+      <link>https://postgr.es/p/9Ka</link>
+      <guid isPermaLink="true">https://postgr.es/p/9Ka</guid>
+      <pubDate>Thu, 31 Dec 2026 08:20:28 GMT</pubDate>
+      <source url="https://postgr.es/p/9Ka">Planet PostgreSQL</source>
+      <description>Review the progress of CloudNativePG achieving CNCF incubation and its latest ecosystem releases.</description>
+    </item>
+    <item>
+      <title>RawBeat – Local-First Biometric Telemetry (macOS/Android, SQLite, WebGL2)</title>
+      <link>https://github.com/rahullkyadav1988-sys/rawbeat</link>
+      <guid isPermaLink="true">https://github.com/rahullkyadav1988-sys/rawbeat</guid>
+      <pubDate>Thu, 31 Dec 2026 06:12:14 GMT</pubDate>
+      <source url="https://github.com/rahullkyadav1988-sys/rawbeat">Hacker News</source>
+    </item>
+    <item>
+      <title>Jazz: A new database for a new world</title>
+      <link>https://jazz.tools/blog/what-is-jazz</link>
+      <guid isPermaLink="true">https://jazz.tools/blog/what-is-jazz</guid>
+      <pubDate>Thu, 31 Dec 2026 05:31:39 GMT</pubDate>
+      <source url="https://jazz.tools/blog/what-is-jazz">Hacker News</source>
+    </item>
+    <item>
+      <title>GRPO from scratch in PyTorch: 35%→57% on Countdown Dataset in 100 steps [video]</title>
+      <link>https://www.youtube.com/watch?v=KvHfnQf_Rbc</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=KvHfnQf_Rbc</guid>
+      <pubDate>Thu, 31 Dec 2026 04:06:26 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=KvHfnQf_Rbc">Hacker News</source>
+    </item>
+    <item>
+      <title>DuckDuckGo cited a satirical &apos;dog meat farm&apos; in its AI result</title>
+      <link>https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm</link>
+      <guid isPermaLink="true">https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm</guid>
+      <pubDate>Thu, 31 Dec 2026 02:24:23 GMT</pubDate>
+      <source url="https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: A catalogue and marketplace for old computers, consoles and games</title>
+      <link>https://retrotechcollector.app</link>
+      <guid isPermaLink="true">https://retrotechcollector.app</guid>
+      <pubDate>Thu, 31 Dec 2026 00:02:38 GMT</pubDate>
+      <source url="https://retrotechcollector.app">Hacker News</source>
+      <description>I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to…</description>
+    </item>
+    <item>
+      <title>Vibe-Coded Website Steals 6 Years of Work from Beloved Game UI Database</title>
+      <link>https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812</link>
+      <guid isPermaLink="true">https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812</guid>
+      <pubDate>Wed, 30 Dec 2026 21:47:26 GMT</pubDate>
+      <source url="https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: SandroDB my own toy relational database written in Rust</title>
+      <link>https://sandrodb.thyago.dev</link>
+      <guid isPermaLink="true">https://sandrodb.thyago.dev</guid>
+      <pubDate>Wed, 30 Dec 2026 19:41:55 GMT</pubDate>
+      <source url="https://sandrodb.thyago.dev">Hacker News</source>
+      <description>What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database…</description>
+    </item>
+    <item>
+      <title>Query public data by name, in DuckDB</title>
+      <link>https://nikmarch.github.io/open-data-duck</link>
+      <guid isPermaLink="true">https://nikmarch.github.io/open-data-duck</guid>
+      <pubDate>Wed, 30 Dec 2026 18:36:44 GMT</pubDate>
+      <source url="https://nikmarch.github.io/open-data-duck">Hacker News</source>
+    </item>
+    <item>
+      <title>Running a Java Spring App with PostgreSQL in the Browser</title>
+      <link>https://adrian.md/2026/12/29/java-spring-in-browser</link>
+      <guid isPermaLink="true">https://adrian.md/2026/12/29/java-spring-in-browser</guid>
+      <pubDate>Wed, 30 Dec 2026 18:31:32 GMT</pubDate>
+      <source url="https://adrian.md/2026/12/29/java-spring-in-browser">Hacker News</source>
+    </item>
+    <item>
+      <title>Ask HN: Dream datasets likely still outstanding for training LLMs</title>
+      <link>https://news.ycombinator.com/item?id=51121731</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51121731</guid>
+      <pubDate>Wed, 30 Dec 2026 17:50:32 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51121731">Hacker News</source>
+      <description>Bravo&apos;s reality tv footage [1] joined to forums where viewers are dissecting different moments was a dataset I was imagining cleaning and preparing it to be used to train a model…</description>
+    </item>
+    <item>
+      <title>Show HN: Simpac – 56 KB zero-dep SQLite causal memory ledger with taint rollback</title>
+      <link>https://github.com/jimiejosh/Simpac</link>
+      <guid isPermaLink="true">https://github.com/jimiejosh/Simpac</guid>
+      <pubDate>Wed, 30 Dec 2026 17:48:19 GMT</pubDate>
+      <source url="https://github.com/jimiejosh/Simpac">Hacker News</source>
+      <description>Simpac offers a lightweight, zero-dependency SQLite memory ledger with rollback capabilities.</description>
+    </item>
+    <item>
+      <title>Ten Graph Databases, Seven Minds, One Ski Race: Relate in Video Games</title>
+      <link>https://lyonwj.com/blog/relate-video-games</link>
+      <guid isPermaLink="true">https://lyonwj.com/blog/relate-video-games</guid>
+      <pubDate>Wed, 30 Dec 2026 17:41:12 GMT</pubDate>
+      <source url="https://lyonwj.com/blog/relate-video-games">Hacker News</source>
+    </item>
+    <item>
+      <title>From SQL Bridge to Agent Infrastructure: DuckDB at Hex</title>
+      <link>https://duckdb.org/2026/12/23/hex-agent-infrastructure</link>
+      <guid isPermaLink="true">https://duckdb.org/2026/12/23/hex-agent-infrastructure</guid>
+      <pubDate>Wed, 30 Dec 2026 16:40:36 GMT</pubDate>
+      <source url="https://duckdb.org/2026/12/23/hex-agent-infrastructure">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Open-source, interpretable AI model for databases and spreadsheets</title>
+      <link>https://prereasoner.com/interpretable</link>
+      <guid isPermaLink="true">https://prereasoner.com/interpretable</guid>
+      <pubDate>Wed, 30 Dec 2026 15:32:22 GMT</pubDate>
+      <source url="https://prereasoner.com/interpretable">Hacker News</source>
+    </item>
+    <item>
+      <title>DuckLocal – DuckDB desktop app for SQL on your local files</title>
+      <link>https://ducklocal.app</link>
+      <guid isPermaLink="true">https://ducklocal.app</guid>
+      <pubDate>Wed, 30 Dec 2026 14:58:08 GMT</pubDate>
+      <source url="https://ducklocal.app">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: WordHammer – High-striker word game where rarer words score higher</title>
+      <link>https://lexisnack.com/wordhammer</link>
+      <guid isPermaLink="true">https://lexisnack.com/wordhammer</guid>
+      <pubDate>Wed, 30 Dec 2026 14:19:14 GMT</pubDate>
+      <source url="https://lexisnack.com/wordhammer">Hacker News</source>
+      <description>Hello HN I built WordHammer, a daily browser word game with a high-striker twist. Each day, you have to find 3 valid words containing the daily letters. Live Wikipedia search…</description>
+    </item>
+    <item>
+      <title>Show HN: Toggles, a daily data analysis game</title>
+      <link>https://toggles.codewalkers.net</link>
+      <guid isPermaLink="true">https://toggles.codewalkers.net</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:08 GMT</pubDate>
+      <source url="https://toggles.codewalkers.net">Hacker News</source>
+      <description>Toggles is a game where the goal is to figure out the data behind a set of toggles (switches, number pickers, etc). The goal is to get all 21 of them right for 14 days in a row…</description>
+    </item>
+    <item>
+      <title>Show HN: sqlMate – Open-source database client for SQL, MongoDB and Redis</title>
+      <link>https://sqlmate.io</link>
+      <guid isPermaLink="true">https://sqlmate.io</guid>
+      <pubDate>Wed, 30 Dec 2026 12:35:23 GMT</pubDate>
+      <source url="https://sqlmate.io">Hacker News</source>
+      <description>sqlMate provides a unified cross-platform client for both relational and NoSQL databases.</description>
+    </item>
+    <item>
+      <title>Gabriele Bartolini: Klio in numbers: backing up a 3 TB PostgreSQL database on Kubernetes</title>
+      <link>https://postgr.es/p/9K9</link>
+      <guid isPermaLink="true">https://postgr.es/p/9K9</guid>
+      <pubDate>Wed, 30 Dec 2026 11:21:01 GMT</pubDate>
+      <source url="https://postgr.es/p/9K9">Planet PostgreSQL</source>
+      <description>Explore backup strategies for large 3 TB PostgreSQL databases using Kubernetes and CloudNativePG.</description>
+    </item>
+    <item>
+      <title>Show HN: Tantu – An embedded graph database with Git-like branching and merging</title>
+      <link>https://tantudb.dev</link>
+      <guid isPermaLink="true">https://tantudb.dev</guid>
+      <pubDate>Wed, 30 Dec 2026 04:49:29 GMT</pubDate>
+      <source url="https://tantudb.dev">Hacker News</source>
+      <description>Introduces an embedded graph database bringing Git-style branching and merging to data management.</description>
+    </item>
+    <item>
+      <title>Show HN: Reference Checker – Parse citations locally, verify against databases</title>
+      <link>https://referencechecker.app</link>
+      <guid isPermaLink="true">https://referencechecker.app</guid>
+      <pubDate>Wed, 30 Dec 2026 02:37:51 GMT</pubDate>
+      <source url="https://referencechecker.app">Hacker News</source>
+      <description>Provides a local reference parsing tool to verify citations against databases.</description>
+    </item>
+    <item>
+      <title>Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, part two</title>
+      <link>https://postgr.es/p/9K7</link>
+      <guid isPermaLink="true">https://postgr.es/p/9K7</guid>
+      <pubDate>Wed, 30 Dec 2026 02:27:00 GMT</pubDate>
+      <source url="https://postgr.es/p/9K7">Planet PostgreSQL</source>
+      <description>Expands PostgreSQL RPM repository support to include Amazon Linux 2023.</description>
+    </item>
+    <item>
+      <title>Tinydb – the lightweight agent-native database</title>
+      <link>https://github.com/gi-dellav/tinydb</link>
+      <guid isPermaLink="true">https://github.com/gi-dellav/tinydb</guid>
+      <pubDate>Tue, 29 Dec 2026 21:08:10 GMT</pubDate>
+      <source url="https://github.com/gi-dellav/tinydb">Hacker News</source>
+      <description>Presents a lightweight database tailored for agent-native applications.</description>
+    </item>
+    <item>
+      <title>S3 Append: run filesystems, databases, and more on top of S3</title>
+      <link>https://s1liconcow.github.io/s3-append-proxy</link>
+      <guid isPermaLink="true">https://s1liconcow.github.io/s3-append-proxy</guid>
+      <pubDate>Tue, 29 Dec 2026 20:38:38 GMT</pubDate>
+      <source url="https://s1liconcow.github.io/s3-append-proxy">Hacker News</source>
+      <description>Enables running filesystems and databases directly on top of Amazon S3 storage.</description>
+    </item>
+    <item>
+      <title>How Postgres Gets Developed</title>
+      <link>https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built</link>
+      <guid isPermaLink="true">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built</guid>
+      <pubDate>Tue, 29 Dec 2026 20:16:18 GMT</pubDate>
+      <source url="https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built">Hacker News</source>
+      <description>Offers a community look into the collaborative development process behind PostgreSQL.</description>
+    </item>
+    <item>
+      <title>Game UI Database scraped and cloned</title>
+      <link>https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p</guid>
+      <pubDate>Tue, 29 Dec 2026 20:09:00 GMT</pubDate>
+      <source url="https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p">Hacker News</source>
+      <description>Details the scraping and cloning of the popular Game UI Database.</description>
+    </item>
+    <item>
+      <title>In PostgreSQL News: a free, open-source database editor</title>
+      <link>https://www.postgresql.org/about/news/libredb-studio-250-released-3501</link>
+      <guid isPermaLink="true">https://www.postgresql.org/about/news/libredb-studio-250-released-3501</guid>
+      <pubDate>Tue, 29 Dec 2026 19:52:55 GMT</pubDate>
+      <source url="https://www.postgresql.org/about/news/libredb-studio-250-released-3501">Hacker News</source>
+      <description>Highlights a new free, open-source database editor for PostgreSQL users.</description>
+    </item>
+    <item>
+      <title>Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir</title>
+      <link>https://github.com/Ixway-Labs/ixway</link>
+      <guid isPermaLink="true">https://github.com/Ixway-Labs/ixway</guid>
+      <pubDate>Tue, 29 Dec 2026 19:07:27 GMT</pubDate>
+      <source url="https://github.com/Ixway-Labs/ixway">Hacker News</source>
+      <description>Releases an open-source AI gateway built in Elixir for coding agents and teams.</description>
+    </item>
+    <item>
+      <title>Hubert &apos;depesz&apos; Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text</title>
+      <link>https://postgr.es/p/9K1</link>
+      <guid isPermaLink="true">https://postgr.es/p/9K1</guid>
+      <pubDate>Tue, 29 Dec 2026 18:43:57 GMT</pubDate>
+      <source url="https://postgr.es/p/9K1">Planet PostgreSQL</source>
+      <description>Previews PostgreSQL 20 features with a new GUC parameter to limit logged statement text size.</description>
+    </item>
+  </channel>
+</rss>

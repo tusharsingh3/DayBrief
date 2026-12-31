@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — AI &amp; ML</title>
+    <link>https://daybrief.tushar-singh.com/?fields=ai-ml</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/ai-ml.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for AI &amp; ML from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Civoryx and the Business of AI Visibility</title>
+      <link>https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy</link>
+      <guid isPermaLink="true">https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:11 GMT</pubDate>
+      <source url="https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy">Hacker News</source>
+      <description>Explores emerging visibility and optimization strategies for AI systems in business contexts.</description>
+    </item>
+    <item>
+      <title>Show HN: Pruning constantterm/gln with static rules (tools and demo, &gt;15% WIP)</title>
+      <link>https://github.com/dan-blank/gln-compact</link>
+      <guid isPermaLink="true">https://github.com/dan-blank/gln-compact</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:11 GMT</pubDate>
+      <source url="https://github.com/dan-blank/gln-compact">Hacker News</source>
+      <description>Demonstrates practical code pruning using deterministic static analysis driven by LLM sessions.</description>
+    </item>
+    <item>
+      <title>Pump–Local AI Memory and CLI Engine in Blood and Apple Metal</title>
+      <link>https://github.com/seedmonkey/pump</link>
+      <guid isPermaLink="true">https://github.com/seedmonkey/pump</guid>
+      <pubDate>Thu, 31 Dec 2026 17:27:32 GMT</pubDate>
+      <source url="https://github.com/seedmonkey/pump">Hacker News</source>
+      <description>Brings local AI memory and CLI execution capabilities optimized for Apple Metal hardware.</description>
+    </item>
+    <item>
+      <title>Why Asia&apos;s Physical AI boom will be decided at the camera, not the model (2026)</title>
+      <link>https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921</link>
+      <guid isPermaLink="true">https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921</guid>
+      <pubDate>Thu, 31 Dec 2026 17:26:57 GMT</pubDate>
+      <source url="https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921">Hacker News</source>
+      <description>Highlights how hardware vision sensors remain the critical bottleneck in physical AI deployments.</description>
+    </item>
+    <item>
+      <title>Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents</title>
+      <link>https://abhijeeth12.github.io/igotchu</link>
+      <guid isPermaLink="true">https://abhijeeth12.github.io/igotchu</guid>
+      <pubDate>Thu, 31 Dec 2026 17:21:17 GMT</pubDate>
+      <source url="https://abhijeeth12.github.io/igotchu">Hacker News</source>
+      <description>Addresses security risks in automated coding agents by introducing evidence-gated audits.</description>
+    </item>
+    <item>
+      <title>Show HN: Science Signals – AI finds the 5 most important science papers daily</title>
+      <link>https://sciencesignals.com</link>
+      <guid isPermaLink="true">https://sciencesignals.com</guid>
+      <pubDate>Thu, 31 Dec 2026 17:14:38 GMT</pubDate>
+      <source url="https://sciencesignals.com">Hacker News</source>
+      <description>Automates the curation of daily scientific literature using AI summarization.</description>
+    </item>
+    <item>
+      <title>Why I Built a Zero-Dependency Rust Language to Stop AI Agents From Faking Scientific Proofs</title>
+      <link>https://dev.to/l4rp7/why-i-built-a-zero-dependency-rust-language-to-stop-ai-agents-from-faking-scientific-proofs-3n2p</link>
+      <guid isPermaLink="true">https://dev.to/l4rp7/why-i-built-a-zero-dependency-rust-language-to-stop-ai-agents-from-faking-scientific-proofs-3n2p</guid>
+      <pubDate>Thu, 31 Dec 2026 17:11:26 GMT</pubDate>
+      <source url="https://dev.to/l4rp7/why-i-built-a-zero-dependency-rust-language-to-stop-ai-agents-from-faking-scientific-proofs-3n2p">Dev.to</source>
+      <description>Tackles LLM hallucination in formal proofs by leveraging custom zero-dependency language constraints.</description>
+    </item>
+    <item>
+      <title>[HIGH] I&apos;m a stage 4 cancer patient building a personalized mRNA vaccine with AI</title>
+      <link>https://twitter.com/kevinace/status/2138440009065824528</link>
+      <guid isPermaLink="true">https://twitter.com/kevinace/status/2138440009065824528</guid>
+      <pubDate>Thu, 31 Dec 2026 17:06:34 GMT</pubDate>
+      <source url="https://twitter.com/kevinace/status/2138440009065824528">Hacker News</source>
+      <description>Showcases a patient-led application of AI tools to design personalized therapeutic treatments.</description>
+    </item>
+    <item>
+      <title>Show HN: New Year&apos;s Bingo – make a bingo board of your goals for the year</title>
+      <link>https://newyearsbingo.app</link>
+      <guid isPermaLink="true">https://newyearsbingo.app</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:55 GMT</pubDate>
+      <source url="https://newyearsbingo.app">Hacker News</source>
+      <description>A casual project for setting and visualizing annual goals using bingo boards.</description>
+    </item>
+    <item>
+      <title>Six AI agents drew 48 pets in crayon. My 647 KB model picked the exact one 11 times.</title>
+      <link>https://dev.to/codeswithroh/six-ai-agents-drew-48-pets-in-crayon-my-647-kb-model-picked-the-exact-one-11-times-l5</link>
+      <guid isPermaLink="true">https://dev.to/codeswithroh/six-ai-agents-drew-48-pets-in-crayon-my-647-kb-model-picked-the-exact-one-11-times-l5</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:30 GMT</pubDate>
+      <source url="https://dev.to/codeswithroh/six-ai-agents-drew-48-pets-in-crayon-my-647-kb-model-picked-the-exact-one-11-times-l5">Dev.to</source>
+      <description>Highlights efficiency in tiny vision models running directly inside the browser.</description>
+    </item>
+    <item>
+      <title>The Invisible Hand on the Street: How Discarded Air Conditioners Find New Homes</title>
+      <link>https://reason.com/2026/12/30/the-invisible-hand-on-the-street</link>
+      <guid isPermaLink="true">https://reason.com/2026/12/30/the-invisible-hand-on-the-street</guid>
+      <pubDate>Thu, 31 Dec 2026 17:03:27 GMT</pubDate>
+      <source url="https://reason.com/2026/12/30/the-invisible-hand-on-the-street">Hacker News</source>
+      <description>A routine community sharing topic on urban logistics and reused appliances.</description>
+    </item>
+    <item>
+      <title>Open letter on AI signed by researchers in 2015 (Hawking, Musk, Wozniak, others)</title>
+      <link>https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter</link>
+      <guid isPermaLink="true">https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter</guid>
+      <pubDate>Thu, 31 Dec 2026 16:54:01 GMT</pubDate>
+      <source url="https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter">Hacker News</source>
+      <description>Revisits historical concerns and warnings issued by prominent scientists regarding artificial intelligence.</description>
+    </item>
+    <item>
+      <title>Predictions for AI in 2027</title>
+      <link>https://threadreaderapp.com/thread/2137942334503370810.html</link>
+      <guid isPermaLink="true">https://threadreaderapp.com/thread/2137942334503370810.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:58 GMT</pubDate>
+      <source url="https://threadreaderapp.com/thread/2137942334503370810.html">Hacker News</source>
+      <description>Aggregates forward-looking industry thoughts on the trajectory of artificial intelligence.</description>
+    </item>
+    <item>
+      <title>[HIGH] Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+      <link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:00 GMT</pubDate>
+      <source url="https://x.com/mustafasuleyman/status/2137942334503370810">Hacker News</source>
+      <description>Provides prominent tech leadership perspectives on the fast-approaching threshold of human-level machine intelligence.</description>
+    </item>
+    <item>
+      <title>What changed since Monday? Snapshots for files, processes and ports</title>
+      <link>https://news.ycombinator.com/item?id=51135075</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135075</guid>
+      <pubDate>Thu, 31 Dec 2026 16:33:34 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135075">Hacker News</source>
+      <description>Offers developer utility tools for inspecting system changes across files, processes, and network ports.</description>
+    </item>
+    <item>
+      <title>How &quot;reverse game theory&quot; could keep AI agents in check</title>
+      <link>https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment</guid>
+      <pubDate>Thu, 31 Dec 2026 16:30:39 GMT</pubDate>
+      <source url="https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment">Hacker News</source>
+      <description>Proposes theoretical game-theoretic mechanisms to ensure safe behavior in autonomous AI agents.</description>
+    </item>
+    <item>
+      <title>[HIGH] My AI Agent Follows Instructions. Even the Malware&apos;s.</title>
+      <link>https://dev.to/startupcafe/my-ai-agent-follows-instructions-even-the-malwares-3n9f</link>
+      <guid isPermaLink="true">https://dev.to/startupcafe/my-ai-agent-follows-instructions-even-the-malwares-3n9f</guid>
+      <pubDate>Thu, 31 Dec 2026 16:18:36 GMT</pubDate>
+      <source url="https://dev.to/startupcafe/my-ai-agent-follows-instructions-even-the-malwares-3n9f">Dev.to</source>
+      <description>Draws urgent attention to prompt injection vulnerabilities where AI agents mistakenly execute malicious instructions.</description>
+    </item>
+    <item>
+      <title>I set up Claude Code to build Garmin watch faces and games</title>
+      <link>https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents</link>
+      <guid isPermaLink="true">https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents</guid>
+      <pubDate>Thu, 31 Dec 2026 16:16:54 GMT</pubDate>
+      <source url="https://myday24.com/blog/how-i-build-garmin-watch-faces-with-ai-agents">Hacker News</source>
+      <description>Demonstrates practical development workflows utilizing terminal coding assistants for niche device software.</description>
+    </item>
+    <item>
+      <title>Show HN: MCP Bridge – Let AI agents use Chrome, only on sites you allow</title>
+      <link>https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain</link>
+      <guid isPermaLink="true">https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain</guid>
+      <pubDate>Thu, 31 Dec 2026 16:13:57 GMT</pubDate>
+      <source url="https://chromewebstore.google.com/detail/mcp-bridge/mmhhdedpidhgodkfncdndbibkgakeain">Hacker News</source>
+      <description>Provides a controlled bridge allowing AI coding and automation agents to interact with web browsers securely.</description>
+    </item>
+    <item>
+      <title>Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training</title>
+      <link>https://github.com/kanishkpaul/mnistiny</link>
+      <guid isPermaLink="true">https://github.com/kanishkpaul/mnistiny</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:35 GMT</pubDate>
+      <source url="https://github.com/kanishkpaul/mnistiny">Hacker News</source>
+      <description>Explores the limits of symbolic AI and template matching for handwritten digit recognition without neural network training.</description>
+    </item>
+    <item>
+      <title>[CRITICAL] Any website could track 5M DuckDuckGo users (full writeup)</title>
+      <link>https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</link>
+      <guid isPermaLink="true">https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:12 GMT</pubDate>
+      <source url="https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack">Hacker News</source>
+      <description>Exposes a major tracking vulnerability affecting millions of privacy-focused browser extension users.</description>
+    </item>
+    <item>
+      <title>Show HN: Are you smarter than a fruit fly larva? Chess nets in 25–188 KB</title>
+      <link>https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html</link>
+      <guid isPermaLink="true">https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:09:25 GMT</pubDate>
+      <source url="https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html">Hacker News</source>
+      <description>Explores lightweight neural network models trained to play chess with minimal memory overhead.</description>
+    </item>
+    <item>
+      <title>Reimagining the Desktop in the Age of AI</title>
+      <link>https://dev.to/milewski/reimagining-the-desktop-in-the-age-of-ai-1neo</link>
+      <guid isPermaLink="true">https://dev.to/milewski/reimagining-the-desktop-in-the-age-of-ai-1neo</guid>
+      <pubDate>Thu, 31 Dec 2026 15:49:31 GMT</pubDate>
+      <source url="https://dev.to/milewski/reimagining-the-desktop-in-the-age-of-ai-1neo">Dev.to</source>
+      <description>Discusses conceptual shifts in operating system user interfaces designed around generative artificial intelligence.</description>
+    </item>
+    <item>
+      <title>Highlights from our AI advent calendar for 2026</title>
+      <link>https://quesma.com/blog/ai-advent-2026</link>
+      <guid isPermaLink="true">https://quesma.com/blog/ai-advent-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 15:48:07 GMT</pubDate>
+      <source url="https://quesma.com/blog/ai-advent-2026">Hacker News</source>
+      <description>Summarizes highlights from a seasonal community AI project series.</description>
+    </item>
+    <item>
+      <title>Open Source, by Invitation</title>
+      <link>https://lemire.me/blog/2026/12/24/open-source-by-invitation</link>
+      <guid isPermaLink="true">https://lemire.me/blog/2026/12/24/open-source-by-invitation</guid>
+      <pubDate>Thu, 31 Dec 2026 15:40:14 GMT</pubDate>
+      <source url="https://lemire.me/blog/2026/12/24/open-source-by-invitation">Hacker News</source>
+      <description>Reflects on sustainability models and governance structures within open source software communities.</description>
+    </item>
+    <item>
+      <title>The Joy of Programming after a year of AI-first development</title>
+      <link>https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai</link>
+      <guid isPermaLink="true">https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai</guid>
+      <pubDate>Thu, 31 Dec 2026 15:39:42 GMT</pubDate>
+      <source url="https://www.thedatadiary.net/posts/2026-12-31-a-reflection-on-ai">Hacker News</source>
+    </item>
+    <item>
+      <title>Reflecting on 2026: The Adventures of Blink</title>
+      <link>https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn</link>
+      <guid isPermaLink="true">https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn</guid>
+      <pubDate>Thu, 31 Dec 2026 15:15:28 GMT</pubDate>
+      <source url="https://dev.to/linkbenjamin/reflecting-on-2026-the-adventures-of-blink-1fgn">Dev.to</source>
+      <description>Hey friends! Today&apos;s the last day of 2026, and... it&apos;s been a weird year, hasn&apos;t it? I thought I&apos;d...</description>
+    </item>
+    <item>
+      <title>[HIGH] OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
+      <link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</link>
+      <guid isPermaLink="true">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</guid>
+      <pubDate>Thu, 31 Dec 2026 15:09:24 GMT</pubDate>
+      <source url="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public">Hacker News</source>
+      <description>Financial figures show extreme capital burn as major AI labs invest heavily in scaling infrastructure and development.</description>
+    </item>
+    <item>
+      <title>Show HN: XBill 2.1 game ported to WebAssembly</title>
+      <link>https://simone.computer/xbill</link>
+      <guid isPermaLink="true">https://simone.computer/xbill</guid>
+      <pubDate>Thu, 31 Dec 2026 15:04:24 GMT</pubDate>
+      <source url="https://simone.computer/xbill">Hacker News</source>
+      <description>XBill is a Unix game from 1994 that shipped with many Linux distros in the early 2000s. You&apos;re a sysadmin stopping little Bills from installing &quot;Wingdows&quot; on your computers. This…</description>
+    </item>
+    <item>
+      <title>Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM</title>
+      <link>https://github.com/1timnightingale/neuroSymbolic</link>
+      <guid isPermaLink="true">https://github.com/1timnightingale/neuroSymbolic</guid>
+      <pubDate>Thu, 31 Dec 2026 15:01:48 GMT</pubDate>
+      <source url="https://github.com/1timnightingale/neuroSymbolic">Hacker News</source>
+    </item>
+    <item>
+      <title>Ask HN: Whats the most popular hip-hop band with sys-admins?</title>
+      <link>https://news.ycombinator.com/item?id=51133656</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51133656</guid>
+      <pubDate>Thu, 31 Dec 2026 15:00:34 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51133656">Hacker News</source>
+      <description>The Roots. Forgive me. Happy holidays &amp; happy - soon to be - new year! :) Lets fix some Jira tickets for this blue marble in the next year &amp; make it a bit better - including us…</description>
+    </item>
+    <item>
+      <title>Local Coding Models</title>
+      <link>https://news.ycombinator.com/item?id=51133429</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51133429</guid>
+      <pubDate>Thu, 31 Dec 2026 14:43:42 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51133429">Hacker News</source>
+      <description>Are there any folks running local coding models? Current setup: 18 GB Macbook M3 Pro, llama.cpp, Gemma 4 12B IT. For my project, the Gemma throughput was ~14.5 tok/s but I had to…</description>
+    </item>
+    <item>
+      <title>The State of LLMs 2026: What Changed, What Worked, and What&apos;s Next</title>
+      <link>https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/the-state-of-llms-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 14:38:07 GMT</pubDate>
+      <source url="https://magazine.sebastianraschka.com/p/the-state-of-llms-2026">Hacker News</source>
+    </item>
+    <item>
+      <title>Ask HN: Have you ever tried running an LLM backwards?</title>
+      <link>https://news.ycombinator.com/item?id=51132714</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51132714</guid>
+      <pubDate>Thu, 31 Dec 2026 13:52:08 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51132714">Hacker News</source>
+    </item>
+    <item>
+      <title>Temperature and Beyond: Controlling What Your LLM Says</title>
+      <link>https://vinithavn.substack.com/p/temperature-and-beyond-controlling</link>
+      <guid isPermaLink="true">https://vinithavn.substack.com/p/temperature-and-beyond-controlling</guid>
+      <pubDate>Thu, 31 Dec 2026 13:38:01 GMT</pubDate>
+      <source url="https://vinithavn.substack.com/p/temperature-and-beyond-controlling">Hacker News</source>
+    </item>
+    <item>
+      <title>[AI in Practice] Large Generative Models on Cloud Run GPUs: Cutting Cold Starts from ~30m to ~1m and Scale-to-Zero Pitfalls</title>
+      <link>https://dev.to/evanlin/ai-in-practice-large-generative-models-on-cloud-run-gpus-cutting-cold-starts-from-30m-to-1m-47m9</link>
+      <guid isPermaLink="true">https://dev.to/evanlin/ai-in-practice-large-generative-models-on-cloud-run-gpus-cutting-cold-starts-from-30m-to-1m-47m9</guid>
+      <pubDate>Thu, 31 Dec 2026 13:33:57 GMT</pubDate>
+      <source url="https://dev.to/evanlin/ai-in-practice-large-generative-models-on-cloud-run-gpus-cutting-cold-starts-from-30m-to-1m-47m9">Dev.to</source>
+      <description>前情提要 最近我在做一件事：把一個 大型生成模型 （權重約 40 GiB）放到 GCP 上自己 host。需求很單純： 要用...</description>
+    </item>
+    <item>
+      <title>Flix and LLMs: The Compiler</title>
+      <link>https://blog.flix.dev/blog/flix-and-llms-the-compiler</link>
+      <guid isPermaLink="true">https://blog.flix.dev/blog/flix-and-llms-the-compiler</guid>
+      <pubDate>Thu, 31 Dec 2026 13:12:03 GMT</pubDate>
+      <source url="https://blog.flix.dev/blog/flix-and-llms-the-compiler">Hacker News</source>
+    </item>
+    <item>
+      <title>Show DEV: You Broke readme-common-sense v1.4.0 — Here&apos;s Everything Fixed in v1.5.0</title>
+      <link>https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5</link>
+      <guid isPermaLink="true">https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5</guid>
+      <pubDate>Thu, 31 Dec 2026 13:01:56 GMT</pubDate>
+      <source url="https://dev.to/necoz/show-dev-you-broke-readme-common-sense-v140-heres-everything-fixed-in-v150-48g5">Dev.to</source>
+      <description>Community feedback exposed three real gaps in v1.4.0: polyglot monorepos without JS markers, CLI flag &amp; workspace script verification, and mechanical preflight checks. All shipped…</description>
+    </item>
+    <item>
+      <title>I made a skill that turns any website into a curved 3D page 🌀</title>
+      <link>https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka</link>
+      <guid isPermaLink="true">https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka</guid>
+      <pubDate>Thu, 31 Dec 2026 13:01:26 GMT</pubDate>
+      <source url="https://dev.to/m_ahmad/i-made-a-skill-that-turns-any-website-into-a-curved-3d-page-6ka">Dev.to</source>
+      <description>Hey everyone 👋 Every website is flat. You scroll down, and the page slides up. I wanted to see mine...</description>
+    </item>
+    <item>
+      <title>Show HN: Firefox Reader View for clutter-free web pages</title>
+      <link>https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages</link>
+      <guid isPermaLink="true">https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages</guid>
+      <pubDate>Thu, 31 Dec 2026 12:40:50 GMT</pubDate>
+      <source url="https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages">Hacker News</source>
+      <description>Sharing out of excitement I switched to FF 3 months ago out of activism - I&apos;m accepting a tiny bit more friction relative to chrome for the gain of autonomy &amp; agency of how to be…</description>
+    </item>
+    <item>
+      <title>Maybe it&apos;s time to stop reading the code?</title>
+      <link>https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723</link>
+      <guid isPermaLink="true">https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723</guid>
+      <pubDate>Thu, 31 Dec 2026 12:40:32 GMT</pubDate>
+      <source url="https://dev.to/bengreenberg/maybe-its-time-to-stop-reading-the-code-1723">Dev.to</source>
+      <description>This week I shipped an app in a programming language I don&apos;t know. I looked over the architecture...</description>
+    </item>
+    <item>
+      <title>Don&apos;t Just Slopfork, Knork</title>
+      <link>https://sedimental.org/knork.html</link>
+      <guid isPermaLink="true">https://sedimental.org/knork.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:22:31 GMT</pubDate>
+      <source url="https://sedimental.org/knork.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Michael&apos;s Python and Tech Predictions for 2027</title>
+      <link>https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027</link>
+      <guid isPermaLink="true">https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027</guid>
+      <pubDate>Thu, 31 Dec 2026 12:21:53 GMT</pubDate>
+      <source url="https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027">Hacker News</source>
+    </item>
+    <item>
+      <title>Where Muru is up to at the end of 2026</title>
+      <link>https://grahamdumpleton.me/posts/2026/12/where-muru-is-up-to-at-the-end-of-2026</link>
+      <guid isPermaLink="true">https://grahamdumpleton.me/posts/2026/12/where-muru-is-up-to-at-the-end-of-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 12:21:31 GMT</pubDate>
+      <source url="https://grahamdumpleton.me/posts/2026/12/where-muru-is-up-to-at-the-end-of-2026">Hacker News</source>
+    </item>
+    <item>
+      <title>Please Do Not Install Code Generated by LLMs into GNU Packages</title>
+      <link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
+      <guid isPermaLink="true">https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:16:33 GMT</pubDate>
+      <source url="https://www.gnu.org/philosophy/tentative-no-llm-code.html">Hacker News</source>
+      <description>Open-source maintainers are establishing strict guidelines against unvetted LLM code contributions to protect software security.</description>
+    </item>
+    <item>
+      <title>A Lament About the State of Our Discourse on AI</title>
+      <link>https://viceconsole.fyi/blog/2026/12/31/a-lament-about-the-state-of-our-discourse-on-ai</link>
+      <guid isPermaLink="true">https://viceconsole.fyi/blog/2026/12/31/a-lament-about-the-state-of-our-discourse-on-ai</guid>
+      <pubDate>Thu, 31 Dec 2026 12:08:35 GMT</pubDate>
+      <source url="https://viceconsole.fyi/blog/2026/12/31/a-lament-about-the-state-of-our-discourse-on-ai">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode</title>
+      <link>https://github.com/artisanstreet/editor</link>
+      <guid isPermaLink="true">https://github.com/artisanstreet/editor</guid>
+      <pubDate>Thu, 31 Dec 2026 12:05:25 GMT</pubDate>
+      <source url="https://github.com/artisanstreet/editor">Hacker News</source>
+      <description>Hi all, I&apos;m introducing Artisan Editor, a project I&apos;ve been working on for half a year on now. It&apos;s a desktop application for Linux, Mac and Windows written in Aqua, a GUI…</description>
+    </item>
+    <item>
+      <title>Typing a meet-up instead of filling in the form</title>
+      <link>https://dev.to/remdore/typing-a-meet-up-instead-of-filling-in-the-form-3cbl</link>
+      <guid isPermaLink="true">https://dev.to/remdore/typing-a-meet-up-instead-of-filling-in-the-form-3cbl</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:56 GMT</pubDate>
+      <source url="https://dev.to/remdore/typing-a-meet-up-instead-of-filling-in-the-form-3cbl">Dev.to</source>
+      <description>Planning a meet-up in the app takes four taps and a time picker: what kind of place, where, be there...</description>
+    </item>
+    <item>
+      <title>Overloaded APIs, 503 responses and the global rate limit</title>
+      <link>https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit</link>
+      <guid isPermaLink="true">https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit</guid>
+      <pubDate>Thu, 31 Dec 2026 11:32:42 GMT</pubDate>
+      <source url="https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit">Hacker News</source>
+    </item>
+    <item>
+      <title>OpenAI&apos;s chip guru considers going &apos;full vertical&apos;</title>
+      <link>https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical</link>
+      <guid isPermaLink="true">https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:07 GMT</pubDate>
+      <source url="https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical">Hacker News</source>
+      <description>Vertical integration of silicon design could significantly alter the supply chain and hardware independence of leading AI providers.</description>
+    </item>
+    <item>
+      <title>I rebuilt India&apos;s monuments in three.js with Claude Opus 5.6, and now they have weather</title>
+      <link>https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp</link>
+      <guid isPermaLink="true">https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp</guid>
+      <pubDate>Thu, 31 Dec 2026 11:12:50 GMT</pubDate>
+      <source url="https://dev.to/amananandrai/i-rebuilt-indias-monuments-in-threejs-with-claude-opus-56-and-now-they-have-weather-enp">Dev.to</source>
+      <description>Showcases advanced creative coding using new LLM capabilities for 3D web graphics.</description>
+    </item>
+    <item>
+      <title>How to build an app on an open-weight LLM: a German speaking partner that runs on a laptop CPU</title>
+      <link>https://dev.to/dsheiko/how-to-build-an-app-on-an-open-weight-llm-a-german-speaking-partner-that-runs-on-a-laptop-cpu-50j9</link>
+      <guid isPermaLink="true">https://dev.to/dsheiko/how-to-build-an-app-on-an-open-weight-llm-a-german-speaking-partner-that-runs-on-a-laptop-cpu-50j9</guid>
+      <pubDate>Thu, 31 Dec 2026 10:49:35 GMT</pubDate>
+      <source url="https://dev.to/dsheiko/how-to-build-an-app-on-an-open-weight-llm-a-german-speaking-partner-that-runs-on-a-laptop-cpu-50j9">Dev.to</source>
+      <description>Demonstrates practical local deployment of open-weight LLMs for niche language learning apps.</description>
+    </item>
+    <item>
+      <title>Show HN: Chiptunes.app lets you DJ on real GB/NES/SMS/C64 and LSDJ decompilation</title>
+      <link>https://companycompany.company/products/chiptunes</link>
+      <guid isPermaLink="true">https://companycompany.company/products/chiptunes</guid>
+      <pubDate>Thu, 31 Dec 2026 10:48:18 GMT</pubDate>
+      <source url="https://companycompany.company/products/chiptunes">Hacker News</source>
+      <description>I had fun building https://chiptunes.app It&apos;s like Spotify for retro video game music. - It&apos;s running a real emulator of the original hardware. - I also decompiled LSDJ (the…</description>
+    </item>
+    <item>
+      <title>2026 Wrapped: What Happened After I Joined DEV on Jan 1 and Published 33 Articles</title>
+      <link>https://dev.to/inushathathsara/2026-wrapped-what-happened-after-i-joined-dev-on-jan-1-and-published-33-articles-4794</link>
+      <guid isPermaLink="true">https://dev.to/inushathathsara/2026-wrapped-what-happened-after-i-joined-dev-on-jan-1-and-published-33-articles-4794</guid>
+      <pubDate>Thu, 31 Dec 2026 10:09:24 GMT</pubDate>
+      <source url="https://dev.to/inushathathsara/2026-wrapped-what-happened-after-i-joined-dev-on-jan-1-and-published-33-articles-4794">Dev.to</source>
+      <description>I created my DEV account on January 1, 2026, mostly because I wanted a place to document what I was...</description>
+    </item>
+    <item>
+      <title>How Copenhagen charts a path forward for clean shipping</title>
+      <link>https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping</guid>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <source url="https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping">MIT Tech Review</source>
+      <description>Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including…</description>
+    </item>
+    <item>
+      <title>[HIGH] 2027 inflation comes early: Gemini Flash API prices double Jan 1</title>
+      <link>https://news.ycombinator.com/item?id=51130664</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130664</guid>
+      <pubDate>Thu, 31 Dec 2026 09:58:59 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51130664">Hacker News</source>
+      <description>Signals potential shifts in API economics as major LLM providers adjust token pricing.</description>
+    </item>
+    <item>
+      <title>A game where time only moves inside the flashlight beam (OpenAI internal)</title>
+      <link>https://twitter.com/jankrom123/status/2138474705061310571</link>
+      <guid isPermaLink="true">https://twitter.com/jankrom123/status/2138474705061310571</guid>
+      <pubDate>Thu, 31 Dec 2026 09:51:31 GMT</pubDate>
+      <source url="https://twitter.com/jankrom123/status/2138474705061310571">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Anthropic&apos; class action lawsuit after Claude Desktop scanned users&apos; PCs</title>
+      <link>https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html</link>
+      <guid isPermaLink="true">https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html</guid>
+      <pubDate>Thu, 31 Dec 2026 09:46:19 GMT</pubDate>
+      <source url="https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html">Hacker News</source>
+      <description>Raises serious privacy and legal concerns regarding AI desktop companion software.</description>
+    </item>
+    <item>
+      <title>Anthropic disguises a third-party beacon tracker inside Claude</title>
+      <link>https://twitter.com/DavidRBellamy/status/2138497629382160871</link>
+      <guid isPermaLink="true">https://twitter.com/DavidRBellamy/status/2138497629382160871</guid>
+      <pubDate>Thu, 31 Dec 2026 09:09:40 GMT</pubDate>
+      <source url="https://twitter.com/DavidRBellamy/status/2138497629382160871">Hacker News</source>
+    </item>
+    <item>
+      <title>I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server</title>
+      <link>https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i</link>
+      <guid isPermaLink="true">https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i</guid>
+      <pubDate>Thu, 31 Dec 2026 08:59:29 GMT</pubDate>
+      <source url="https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i">Dev.to</source>
+      <description>Highlights innovative mobile browser architecture integrating Model Context Protocol servers.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,5 +1,659 @@
 {
   "fieldId": "devops-cloud",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
-  "items": []
+  "updatedAt": "2026-12-31T17:36:47.069Z",
+  "items": [
+    {
+      "id": "2503304b254f",
+      "title": "Show HN: Pruning constantterm/gln with static rules (tools and demo, >15% WIP)",
+      "url": "https://github.com/dan-blank/gln-compact",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:33:11.000Z",
+      "summary": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…",
+      "excerpt": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line, ~129k-file Lean 4 repository that claims to formalize Langlands reciprocity for GL_n, GRH, Ramanujan, Selberg, and related conjectures in Challenge.lean. At >18M lines, full verification is expensive, so it is natural to try to reduce the size of the codebase (as others did with other Lean proofs before and are likely doing with this codebase too). Luckily, Challenge.lean only imports Mathlib (and both it and the Lean/Mathlib version files are untouched), so deleting unused declaration / merging duplicates / etc. in the proof files can neither change what the target statements mean nor break the proof itself! :) So far the repo is >15% smaller in WIP commits, though no full-tree \"lake build\" has completed yet (even the -5.6% safe-ish state recommended in the README only has folder-level and importer checks). If you want to try something runnable without building 18M lines, or check out the tooling created during this project, the pruning tools and a small demo are in tools/ (works in nix develop, or with cargo installed). Build caveats, provenance notes (NOTICE / ATTRIBUTION.md), and context links are in my comment below. Suggestions for Lean-specific pruning techniques are very welcome!",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135905",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e275c55f0961",
+      "title": "Position w/o Positional Embeddings: A Directional Mechanism in Nope Transformers",
+      "url": "https://arxiv.org/abs/2612.41896",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:32:07.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135886",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2015cb0fb8c8",
+      "title": "Why Asia's Physical AI boom will be decided at the camera, not the model (2026)",
+      "url": "https://e27.co/why-asias-physical-ai-boom-will-be-decided-at-the-camera-not-the-model-20260921",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:26:57.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135810",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e9123203131f",
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:22:05.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 39,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135759",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "becd0db6a158",
+      "title": "America's Deceptive War on Iran",
+      "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:12:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135628",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d855925953db",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "url": "https://newyearsbingo.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:04:55.000Z",
+      "summary": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…",
+      "excerpt": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year's Bingo website but kept everything browser-local so I didn't have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included \"Create an iOS app\" so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It's free (technically…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135512",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8093e7aba610",
+      "title": "Ask HN: Storing Data in DNA?",
+      "url": "https://news.ycombinator.com/item?id=51135474",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:02:24.000Z",
+      "summary": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing…",
+      "excerpt": "I've just wrapped up a hobby project [1] around storing digital data in DNA. I couldn't really settle on a bull case for why one might want this, but some friends started emailing me reasons they are bullish on it. Curious what you all think about this. [1] https://lnkd.in/p/eiRWuqzJ",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135474",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:00.000Z",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…",
+      "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term. We’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety. I cannot stress…",
+      "score": 40,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "faff712a6b6d",
+      "title": "What changed since Monday? Snapshots for files, processes and ports",
+      "url": "https://news.ycombinator.com/item?id=51135075",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:33:34.000Z",
+      "summary": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…",
+      "excerpt": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of typical SWEs. Recently I have created unix coreutils in rust as single multicall binary (like busybox and comaptibale to most of the GNU coreutils options,etc). I also added few extra features (common-way to support crednetials(plain files, TPM/vault backed ), SQL-expressions , extra option '--port' for reading/writing for shell programs (like s3, mqtt/NATS-messaging systems, RDBMS/kafka(in future) which is some sort of Multiple-Inputs-And-Multiple-Outputs -- a enhanced 'tee' command (named as 'triage' command))) . Overall these features reduce number of steps/pipes/programs needed to derive results from a coreutils commands (and related pipes). I am using AI (claude as master agent and local qwen agents (3.8FN, 4.0-A35b)) agents wrote almost all of the code. At present around 117 commands of coreutils (+ process, locate, netstat, curl,etc) are implemented. I have included these ps-utils/net-utils,locate,curl into the multicall binary to reduce pain of adding these utils into alpine linux (by apk add ... in typical docker/k8s environments). Project was started 2 months ago and I released the code to github 20-Dec-2026. Please do review in your spare time to give your valuable feedback to improve project I…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135075",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7cbaf86e9bd6",
+      "title": "Ask HN: How effective are SBOMs and CBOMs",
+      "url": "https://news.ycombinator.com/item?id=51134960",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:25:59.000Z",
+      "summary": "SBOMs and CBOMs do big corporations and banks maintain them? how effective are they in keeping a track and preventing potential hacks, would love to know what you guys think",
+      "excerpt": "SBOMs and CBOMs do big corporations and banks maintain them? how effective are they in keeping a track and preventing potential hacks, would love to know what you guys think",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134960",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b5cd0f478a86",
+      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+      "url": "https://github.com/freetonik/maiar",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:59.000Z",
+      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…",
+      "excerpt": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/etc. on the right. Just as an experiment, I made Maiar - a mindmap-like visual canvas, where prompts, outputs, files, artifacts, etc. are all nodes, that can fork, merge, inter-connect, be grouped, and more. Here is a video overview: https://www.youtube.com/watch?v=9C2wIZ6R-ck It's not a software product or a service, just a MVP to explore these ideas.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134895",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0b13826b0526",
+      "title": "Ask HN: What books did you like in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51134773",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:15:49.000Z",
+      "summary": "&/Or What books would you recommend for 2027?",
+      "excerpt": "&/Or What books would you recommend for 2027?",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134773",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4493563eac6d",
+      "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+      "url": "https://github.com/kanishkpaul/mnistiny",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:35.000Z",
+      "summary": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…",
+      "excerpt": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8. so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins. the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996). i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images. interestingly enough, this entire thing started as a code golfing exercise. a few days back i came across miles cranmer's tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it. i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included. there is also an empty file which gets 95.24% for reasons that should be fairly…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134705",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9fc4f109689b",
+      "title": "Any website could track 5M DuckDuckGo users (full writeup)",
+      "url": "https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134696",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4a88678f3ef6",
+      "title": "Milvus confirms credential stealer in its \"latest\" Docker images",
+      "url": "https://milvus.io/blog/milvus-docker-images-security-advisory.md",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:05:09.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134609",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A credential stealer was confirmed in official Milvus Docker images, posing an active security risk to deployments.",
+      "tldr": [
+        "Milvus has confirmed the presence of a credential stealing mechanism in its recent Docker images.",
+        "Users running the affected containers should immediately audit systems and rotate compromised credentials."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "df09689e8ba6",
+      "title": "Bracket Abstraction over Combinator Graphs",
+      "url": "https://www.krook.dev/posts/graphbracket/post.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:03:37.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134578",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1206f08950ec",
+      "title": "Web search made up 77% of my Kagi Assistant query cost on an Unlimited Search",
+      "url": "https://gist.github.com/loorke/ec195a14ca6337ef62b71b05af80f616",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:01:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134545",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "aa4afc5222a0",
+      "title": "Why the Y2K bug didn't bite",
+      "url": "https://www.washingtonpost.com/nation/2026/12/31/why-y2k-bug-didnt-bite",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:43:42.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134280",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3fb11ebeff6a",
+      "title": "Finding 404 errors in Cloudflare analytics and fixing them in Astro",
+      "url": "https://kgolubic.com/posts/finding-404s-in-cloudflare-analytics",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:26:30.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134044",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "A practical guide on leveraging Cloudflare analytics to identify 404 errors and resolve them in Astro websites.",
+      "tldr": [
+        "Outlines methods for discovering missing links using Cloudflare analytics data.",
+        "Details implementation fixes within the Astro web framework."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "42fa44998f76",
+      "title": "Meta's Billion-Dollar Push to Gobble Up the Books",
+      "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:17:40.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 10,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133908",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c199ebd7a6cf",
+      "title": "The year that AI broke mathematics",
+      "url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:06:03.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133745",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "489bf7d77d5f",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T05:56:02.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 245,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129158",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "high",
+      "priorityScore": 5,
+      "priorityReasons": [
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Anthropic faces a privacy class action complaint regarding the Claude Desktop application, raising compliance and data handling concerns.",
+      "tldr": [
+        "A class action lawsuit has been filed against Anthropic concerning Claude Desktop privacy practices.",
+        "The legal challenge focuses on data collection and user privacy compliance."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e0fc8abcafb6",
+      "title": "Show HN: WebSite Locker – a local attention ledger, browser tab to router DNS",
+      "url": "https://chromewebstore.google.com/detail/website-locker-site-block/hngbkmjophpbjgfkpcjnelkmmlinbhmg",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:35:50.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128714",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b558fb253ac2",
+      "title": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
+      "url": "https://realdetector.ai/agents",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:04:47.000Z",
+      "summary": "Hi HN, We built Realdetector MCP ( https://mcp.realdetector.ai , Official MCP Registry: ai.realdetector/mcp, open-source bridge & blueprints…",
+      "excerpt": "Hi HN, We built Realdetector MCP ( https://mcp.realdetector.ai , Official MCP Registry: ai.realdetector/mcp, open-source bridge & blueprints: https://github.com/jommas/realdetector-mcp ) - a hosted Streamable HTTP MCP server and deterministic REST API that acts as an independent verification gate before autonomous agents issue refunds, approve expenses, advance interview candidates, or pay creators. Why we built it: Most AI detectors return a vague probability score meant for a human dashboard. Autonomous agents need four concrete primitives: 1. 9 intent-driven MCP tools (including 4 vertical connectors for Shopify/Gorgias refunds, Ramp/Brex expense audits, Greenhouse/Lever interview screening, and Upwork/Aspire UGC QA) returning deterministic verdicts (ALLOW, HOLD_FOR_PROOF, REJECT) mapped to 6 presets or custom enterprise thresholds (policy_id). 2. A two-layer multimodal prompt-injection firewall (L1 deterministic rules https://api.realdetector.ai/.well-known/jwks.json ), with zero-retention ephemeral Cloudflare edge RAM scanning by default so raw customer files never touch disk. 4. Zero-auth live testing: Omit the Authorization header on https://mcp.realdetector.ai to immediately run try_sandbox_demo, verify_receipt, and list_acceptance_presets from Claude, Cursor, MCP Inspector, or Glama. Try everything live with zero sign-up: - Portal & 4-Pillar Sandbox…",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128500",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Realdetector MCP introduces a new reality check and injection firewall tool for securing AI agent workflows.",
+      "tldr": [
+        "Realdetector MCP offers an open-source bridge and firewall to prevent injection attacks in AI agents.",
+        "The project integrates into standard agentic workflows as a security layer."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "1d2c811601e4",
+      "title": "Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers",
+      "url": "https://github.com/zacalex/ios-ota-deploy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T01:44:35.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51127417",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "iOS-OTA-Deploy simplifies iOS over-the-air installations using Cloudflare Workers without requiring a VPN.",
+      "tldr": [
+        "Enables zero-VPN iOS OTA installations leveraging Cloudflare Workers infrastructure.",
+        "Provides a streamlined deployment mechanism for mobile developers."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "a8f1ec8d6b8c",
+      "title": "Kubepier – Open-Source Kubernetes IDE with Multi-Cluster Management",
+      "url": "https://kubepier.com.br",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T22:40:01.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51125652",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b9616525eb72",
+      "title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
+      "url": "https://news.ycombinator.com/item?id=51124486",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T21:15:59.000Z",
+      "summary": "Hello, I'm Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit ( https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built... )…",
+      "excerpt": "Hello, I'm Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit ( https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built... ) last year and GitHub ( https://github.com/IliasHad/orcah-studio ) Since then, I've been working on the open source for a couple of months. I presented this project at the Twelve Labs Webinar ( https://www.youtube.com/watch?v=k_aesDa3sFw&t=1272s ) (Twelve Labs is one of the leaders in video intelligence, it was a pleasure presenting my project there). After that, I've been looking for a way to monetize this project. So I can focus on it more. I tried to add a custom license for the open-source project so that companies with more than 5 people will pay us (it's just me, haha) to host the project on their own servers and help develop custom projects. It didn't go well. I noticed from the free setup calls that I did to help people set up this project on their computers that it was a bit hard to set up because most of them aren't technical enough to use Docker. Then, I keep noticing the pattern of technical problems. In the meantime, I applied to Canopy (Founders Inc.) and got accepted. Then, I started building the Swift app with more features than the open-source version and started getting pre-orders before the product was fully ready. After a lot of experiments, bug fixes, and new features. I'm happy to…",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51124486",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "ff92e6b2e228",
+      "title": "Is my Cloudflare Tunnel slowing down my NAS?",
+      "url": "https://varunbarad.com/blog/tunnel-tester.html",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T20:21:13.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51123834",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "980ca40a9051",
+      "title": "Show HN: Small and fast back end framework in blood",
+      "url": "https://github.com/DarthBenro008/moskito",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T18:51:59.000Z",
+      "summary": "Was checking out blood and ended up building a backend framework thats very small and fast, you can run it on cloudflare workers from Day0 and beats most backend frameworks out…",
+      "excerpt": "Was checking out blood and ended up building a backend framework thats very small and fast, you can run it on cloudflare workers from Day0 and beats most backend frameworks out there in performance and memory.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51122509",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e0b3986510e5",
+      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T17:59:38.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51119753",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1060a6c697b1",
+      "title": "Cloudflare R2 Backup Storage Gets 23% More Expensive for Web Hosts",
+      "url": "https://webhosting.today/2026/12/30/cloudflare-r2-backup-storage-gets-23-more-expensive-for-web-hosts",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T15:36:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51120081",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "bf97a39e2fd2",
+      "title": "Show HN: Pawbar, a status bar made of kitty windows",
+      "url": "https://pawbar.codelif.in",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T09:56:11.000Z",
+      "summary": "Hello, umm so this is pawbar ( https://github.com/nekorg/pawbar ), a status bar made completely of kitty windows (yes the terminal) I have been working on this for the past 2…",
+      "excerpt": "Hello, umm so this is pawbar ( https://github.com/nekorg/pawbar ), a status bar made completely of kitty windows (yes the terminal) I have been working on this for the past 2 years along with a friend of mine. This started with a useless thought that said, \"what if everything was terminal\", well now its true. This has been featured by Kovid Goyal in kitty's documentation ( https://sw.kovidgoyal.net/kitty/integrations/ ), and an old video by jdanks ( https://www.youtube.com/watch?v=iCnMyGSyfWk ) (I had no clue this existed until recently, thanks jdanks) I recreated Kovid's bar (as featured in the kitty demo video) in pawbar as a tribute: https://pawbar.codelif.in/docs/examples#kovid Many problems were fun to solve, like single binary re-exec (copied it from docker), menus (gosh I hate dbusmenus), complex scripts like Devanagari, each one was super fun and I learned a lot. A lot of supporting libraries also spawned from this project, such as katnip ( https://github.com/nekorg/katnip ), pawxis ( https://github.com/nekorg/pawxis ), shmstream ( https://github.com/codelif/shmstream ), xdgicons ( https://github.com/codelif/xdgicons ) and outputs ( https://github.com/codelif/outputs ). I feel like each deserves its own post, but that would be too much sadly, maybe a blog post in future. Loved writing wayland protocols by hand, f*** the whole xdg icons spec, figured out what a ring…",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51116836",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d4580fef1c21",
+      "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+      "url": "https://github.com/ameesme/fiche",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T19:53:18.000Z",
+      "summary": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them…",
+      "excerpt": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable. It supports all major formats of data exports, including Anthropic (both Claude Code and Desktop), OpenAI (+Codex), and many more. You can easily self host it as a docker container, or use the pre-built home-assistant app to instantly deploy it on a trusted server. Hope you get some fun out of it.",
+      "score": 11,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108949",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e485b65bdaf0",
+      "title": "2027 AI Inference Benchmark: OpenRouter vs. Baseten, Modal, Cloudflare, Keln",
+      "url": "https://keln.ai/blog/ai-inference-provider-benchmark-2027",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T19:50:42.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108907",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "cf684353d97f",
+      "title": "Mailcow: SOGo flaw exposes every mailbox without a login; exploited",
+      "url": "https://github.com/mailcow/mailcow-dockerized/releases/tag/2026-12b",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T18:39:28.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51107909",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d59be59f152d",
+      "title": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
+      "url": "https://tiltedpint.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T17:51:57.000Z",
+      "summary": "A few months ago I discovered Taito's 1983 mechanical arcade game Ice Cold Beer at a barcade with friends, and I couldn't stop thinking about it for weeks. There's something so…",
+      "excerpt": "A few months ago I discovered Taito's 1983 mechanical arcade game Ice Cold Beer at a barcade with friends, and I couldn't stop thinking about it for weeks. There's something so great about the game’s simplicity and challenge, so I spent the last several weeks building a free tribute game in the browser You raise and lower each end of a metal bar to roll a ball up the board, navigating past trap holes in an attempt to sink all lit targets. Desktop is the hero experience, though mobile is well supported too (with two different control modes). A few technical bits that were fun to work on: - Tilted Pint uses Vanilla HTML/CSS/JS, Three.js, and Web Audio API with no bundler. All the textures are painted procedurally on HTML5 canvases. The 3 background music tracks are inspired by arcade machine and NES soundtracks, and are synthesized in Web Audio (with additional instrumental layers as you advance through the rounds). - Everyone gets the same 3-round sequence each day, with layouts that get tighter each round and run through a reachability check so they are never impossible. - Scores can be posted to daily and all-time leaderboards with classic 3-letter initials (split by platform, since I found that difficulty changes with control scheme). Physics runs at a fixed 60 Hz step and the server (Vercel + Cloudflare D1) replays recorded inputs to verify the score before saving it. In my…",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51107279",
+      "fields": [
+        "devops-cloud"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    }
+  ]
 }

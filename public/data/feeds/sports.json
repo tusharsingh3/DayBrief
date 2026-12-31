@@ -1,15 +1,15 @@
 {
   "fieldId": "sports",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
-    "signature": "da54c6f6ab73",
-    "headline": "Premier League Drama, Record-Breakers, and New Year Honors",
-    "overview": "Premier League title races heated up as Arsenal extended their lead to six points and Liverpool battled back to beat Aston Villa 5-2. Meanwhile, racing history was made as Billy Loughnane shattered a 24-year-old record, and sports stars were recognized in the New Year Honours.",
+    "signature": "44a2dac576f3",
+    "headline": "Sports Brief: Premier League Shifts, Record Breakers, and Major Wins",
+    "overview": "Arsenal extended their Premier League lead to six points after defeating Fulham, while Liverpool bounced back to defeat 10-man Aston Villa 5-2. In other sports news, Billy Loughnane broke a 24-year-old racing record, and Lorenzo Musetti defeated Novak Djokovic.",
     "keyPoints": [
-      "Arsenal extended their Premier League lead to six points after a comeback victory over Fulham.",
-      "Liverpool overcame a two-goal deficit to secure a resounding 5-2 win against 10-man Aston Villa.",
-      "Billy Loughnane broke AP McCoy's long-standing record for single-code winners in a calendar year.",
-      "England batter Asa Tribe avoided partial vision loss thanks to emergency Christmas surgery."
+      "Arsenal extended their lead at the top of the Premier League to six points.",
+      "Liverpool secured a resounding 5-2 comeback victory against 10-man Aston Villa.",
+      "Billy Loughnane broke AP McCoy's 24-year-old record for single-code winners.",
+      "Lorenzo Musetti defeated Novak Djokovic to claim a £5.7m Six Kings win."
     ],
     "sources": [
       {
@@ -17,9 +17,233 @@
         "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
       }
     ],
-    "generatedAt": "2026-12-31T08:47:08.610Z"
+    "generatedAt": "2026-12-31T17:37:54.711Z"
   },
   "items": [
+    {
+      "id": "83bf6101de28",
+      "title": "Everton aiming to have new owners by summer 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T17:01:59.000Z",
+      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "excerpt": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "14656dd39992",
+      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T16:28:02.000Z",
+      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "excerpt": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0778a34b6fce",
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T15:32:45.000Z",
+      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "excerpt": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "30b48b924cf5",
+      "title": "Augustus returns to face Leinster - URC team news",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744z3lxm00o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T14:29:36.000Z",
+      "summary": "Ulster back row Juarno Augustus will make his first appearance since October after being named to start against Leinster in the URC on Saturday.",
+      "excerpt": "Ulster back row Juarno Augustus will make his first appearance since October after being named to start against Leinster in the URC on Saturday.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "345b6c15cd2d",
+      "title": "Farke signs new Leeds deal until 2029",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T13:59:50.000Z",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "excerpt": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a35abfb12617",
+      "title": "'Make or break' - Championship transfer window preview",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T12:49:00.000Z",
+      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
+      "excerpt": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d4c6c588ff25",
+      "title": "WRU optimistic but expects more financial losses",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjvggp1k74zyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T12:03:05.000Z",
+      "summary": "Chairman Lyndon Faulkner promises to \"energise\" the WRU in 2027 despite warning of further financial losses over the next 12 months.",
+      "excerpt": "Chairman Lyndon Faulkner promises to \"energise\" the WRU in 2027 despite warning of further financial losses over the next 12 months.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "368d3a0778a5",
+      "title": "Arsenal's Dowman signs first professional contract",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T12:01:21.000Z",
+      "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "excerpt": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "eb105e7394ca",
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T12:00:37.000Z",
+      "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+      "excerpt": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8c65b40bf2b2",
+      "title": "Who makes our pundits' Lions women XV?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T11:55:47.000Z",
+      "summary": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
+      "excerpt": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7747838f16dc",
+      "title": "What were the most-read Scottish sport stories of 2026?",
+      "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T11:04:13.000Z",
+      "summary": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
+      "excerpt": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7bc12a3de327",
+      "title": "Dropped spinner Lyon in Australia plans for India",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T10:29:16.000Z",
+      "summary": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+      "excerpt": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "5fe52a94e2de",
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T10:02:13.000Z",
+      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+      "excerpt": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b23b663d9558",
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-31T09:00:18.000Z",
+      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "excerpt": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "37147593405d",
       "title": "Transfer sagas and wonder kids - young players to watch in 2027",
@@ -105,7 +329,7 @@
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -117,32 +341,8 @@
       "aiEnriched": true
     },
     {
-      "id": "c4ca5353b8fe",
-      "title": "Cricketer Woakes among New Year Honours recipients",
-      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-31T06:21:54.000Z",
-      "summary": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
-      "excerpt": "The former England bowler is among more than 20 recipients from Coventry and Warwickshire.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Former England cricketer Chris Woakes is recognized in the New Year Honours list.",
-      "tldr": [
-        "Former England bowler Woakes is named among New Year Honours recipients",
-        "He is one of over 20 honourees from Coventry and Warwickshire"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "6556777fa2c2",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-31T00:58:09.000Z",
@@ -153,7 +353,7 @@
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -185,30 +385,6 @@
       "tldr": [
         "Troy Deeney reveals his Premier League team of the week",
         "Features selected standout players from the latest round of matches"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "02c4ed02925b",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-31T00:08:49.000Z",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "excerpt": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Marcus Rashford's form and future will directly shape Manchester United's January transfer window strategy.",
-      "tldr": [
-        "Marcus Rashford's recent form shifts sentiment around his future",
-        "His contract situation will dictate Manchester United's January strategy"
       ],
       "aiEnriched": true
     },
@@ -441,7 +617,7 @@
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -477,43 +653,19 @@
       "aiEnriched": true
     },
     {
-      "id": "e27862567edd",
-      "title": "Cricket coach honoured after 30 years of service",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T22:54:13.000Z",
-      "summary": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
-      "excerpt": "Bharat Patel says he can spend \"hours and hours\" teaching cricket and that it is his \"passion\".",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Cricket coach Bharat Patel is recognized for three decades of passionate service.",
-      "tldr": [
-        "Bharat Patel receives honors after 30 years of coaching cricket",
-        "He notes that teaching the sport remains his lifelong passion"
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "86adbce6758e",
-      "title": "Musetti beats Djokovic for £5.65m Six Kings win",
+      "title": "Musetti beats Djokovic for £5.7m Six Kings win",
       "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "publishedAt": "2026-12-30T22:49:42.000Z",
-      "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.65m in the Six Kings Slam exhibition tournament in Riyadh.",
-      "excerpt": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.65m in the Six Kings Slam exhibition tournament in Riyadh.",
+      "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
+      "excerpt": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
       "score": 0,
       "fields": [
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -523,38 +675,6 @@
         "The victory took place at the Six Kings Slam exhibition in Riyadh"
       ],
       "aiEnriched": true
-    },
-    {
-      "id": "fa3c809d8c02",
-      "title": "Cycling coach, 20, recognised in New Year Honours",
-      "url": "https://www.bbc.co.uk/news/articles/cmd9929jkljjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T22:45:32.000Z",
-      "summary": "Caitlyn Beardsmore says she found out she was receiving a British Empire Medal on her birthday.",
-      "excerpt": "Caitlyn Beardsmore says she found out she was receiving a British Empire Medal on her birthday.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 4,
-      "priorityReasons": [
-        "2 sources",
-        "ai"
-      ],
-      "whyItMatters": "Young cycling coach Caitlyn Beardsmore received a British Empire Medal.",
-      "tldr": [
-        "Twenty-year-old cycling coach Caitlyn Beardsmore is recognized in New Year Honours",
-        "She discovered she was receiving a British Empire Medal on her birthday"
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss"
-        }
-      ]
     },
     {
       "id": "bb0749728ae7",
@@ -643,68 +763,12 @@
       "priority": "high",
       "priorityScore": 4,
       "priorityReasons": [
-        "2 sources",
         "ai"
       ],
       "whyItMatters": "Several notable sports stars including Olympic champions and an F1 driver received MBEs in the New Year Honours.",
       "tldr": [
         "Winter Olympic gold medallists Matt Weston and Tabby Stoecker receive MBEs",
         "Formula One driver Lando Norris is also named on the New Year Honours list"
-      ],
-      "aiEnriched": true,
-      "relatedSources": [
-        {
-          "source": "Al Jazeera",
-          "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "id": "6fac7da99709",
-      "title": "Halfpenny, North, Pritchard and Ramsey made MBEs",
-      "url": "https://www.bbc.co.uk/sport/articles/crgqq9nj7qxgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T22:31:11.000Z",
-      "summary": "Rugby's Leigh Halfpenny and George North, Para-rower Ben Pritchard and Wales football great Aaron Ramsey recognised in New Year Honours.",
-      "excerpt": "Rugby's Leigh Halfpenny and George North, Para-rower Ben Pritchard and Wales football great Aaron Ramsey recognised in New Year Honours.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Several prominent Welsh rugby and football figures were awarded MBEs in the New Year Honours.",
-      "tldr": [
-        "Ex-rugby internationals Leigh Halfpenny and George North receive MBEs",
-        "Paralympian Ben Pritchard and coach Aaron Ramsey are also recognized"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d4abdb8c4657",
-      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T22:30:39.000Z",
-      "summary": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-      "excerpt": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Swimmer Archie Goodburn reflects on receiving an MBE for his brain cancer advocacy work.",
-      "tldr": [
-        "Archie Goodburn received an MBE for brain cancer advocacy",
-        "The Commonwealth athlete was diagnosed with inoperable tumours at age 22"
       ],
       "aiEnriched": true
     },
@@ -721,7 +785,7 @@
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -793,7 +857,7 @@
         "sports"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -825,30 +889,6 @@
       "tldr": [
         "Manchester United and Bayern Munich are reportedly targeting striker Igor Matanovic.",
         "Nottingham Forest are currently in talks to sign wingback Maxi Araujo."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8511232491b0",
-      "title": "Warrington head coach Burgess signs brother Tom",
-      "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c893347r6pyxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T18:27:41.000Z",
-      "summary": "Warrington Wolves sign prop Tom Burgess on a one-year deal that will see him be coached by older brother Sam.",
-      "excerpt": "Warrington Wolves sign prop Tom Burgess on a one-year deal that will see him be coached by older brother Sam.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Tom Burgess joins the Warrington Wolves on a one-year deal to play under his older brother and head coach Sam Burgess.",
-      "tldr": [
-        "Tom Burgess signs a one-year deal with Warrington Wolves.",
-        "He will be coached by his older brother, Sam Burgess."
       ],
       "aiEnriched": true
     },
@@ -949,30 +989,6 @@
       "aiEnriched": true
     },
     {
-      "id": "6a6ddb571add",
-      "title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "publishedAt": "2026-12-30T10:32:05.000Z",
-      "summary": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
-      "excerpt": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup.",
-      "score": 0,
-      "fields": [
-        "sports"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Rory McIlroy sets his sights on Masters history ahead of a major year for Irish golf.",
-      "tldr": [
-        "Rory McIlroy aims for Masters history in 2027.",
-        "Adare Manor is set to host the Ryder Cup in the same period."
-      ],
-      "aiEnriched": true
-    },
-    {
       "id": "c5cb0e1a446a",
       "title": "Returning Raducanu confident but expects 'hiccups' after seven months out",
       "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss",
@@ -995,6 +1011,38 @@
         "She anticipates some physical hiccups after seven months out."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "99e7e420c392",
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-30T06:00:00.000Z",
+      "summary": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
+      "excerpt": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7dbc752926de",
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "publishedAt": "2026-12-29T19:13:29.000Z",
+      "summary": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "excerpt": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "score": 0,
+      "fields": [
+        "sports"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     }
   ]
 }

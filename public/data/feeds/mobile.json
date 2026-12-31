@@ -1,6 +1,6 @@
 {
   "fieldId": "mobile",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
     "signature": "b508d844c174",
     "headline": "Mobile Security Breaches, Regulatory Shifts, and Hardware Leaks Shake the Ecosystem",
@@ -25,85 +25,422 @@
   },
   "items": [
     {
-      "id": "7168c1a20d25",
-      "title": "Classifying Nighttime Audio on the Device: Why Uncertain Labels Need a Correction Loop",
-      "url": "https://dev.to/airynight/classifying-nighttime-audio-on-the-device-why-uncertain-labels-need-a-correction-loop-44m8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T08:44:20.000Z",
-      "summary": "A bedroom microphone hears much more than the person sleeping next to it. Depending on the building...",
-      "excerpt": "A bedroom microphone hears much more than the person sleeping next to it. Depending on the building...",
-      "score": 0,
+      "id": "2503304b254f",
+      "title": "Show HN: Pruning constantterm/gln with static rules (tools and demo, >15% WIP)",
+      "url": "https://github.com/dan-blank/gln-compact",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:33:11.000Z",
+      "summary": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…",
+      "excerpt": "I'm using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line, ~129k-file Lean 4 repository that claims to formalize Langlands reciprocity for GL_n, GRH, Ramanujan, Selberg, and related conjectures in Challenge.lean. At >18M lines, full verification is expensive, so it is natural to try to reduce the size of the codebase (as others did with other Lean proofs before and are likely doing with this codebase too). Luckily, Challenge.lean only imports Mathlib (and both it and the Lean/Mathlib version files are untouched), so deleting unused declaration / merging duplicates / etc. in the proof files can neither change what the target statements mean nor break the proof itself! :) So far the repo is >15% smaller in WIP commits, though no full-tree \"lake build\" has completed yet (even the -5.6% safe-ish state recommended in the README only has folder-level and importer checks). If you want to try something runnable without building 18M lines, or check out the tooling created during this project, the pruning tools and a small demo are in tools/ (works in nix develop, or with cargo installed). Build caveats, provenance notes (NOTICE / ATTRIBUTION.md), and context links are in my comment below. Suggestions for Lean-specific pruning techniques are very welcome!",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135905",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores handling uncertain audio labels for reliable on-device nighttime sound classification.",
-      "tldr": [
-        "Device microphones capture complex environmental audio during sleep.",
-        "Uncertain labels require a correction loop for accurate classification."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "bab025a711e1",
-      "title": "Show dev: Seekubo — a free Android app for movies, series and vertical short dramas",
-      "url": "https://dev.to/seekubodev/show-dev-seekubo-a-free-android-app-for-movies-series-and-vertical-short-dramas-bhf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T08:39:47.000Z",
-      "summary": "Hi DEV! I am the developer of Seekubo, an Android app for watching movies, TV series, anime and — the...",
-      "excerpt": "Hi DEV! I am the developer of Seekubo, an Android app for watching movies, TV series, anime and — the...",
-      "score": 0,
+      "id": "e275c55f0961",
+      "title": "Position w/o Positional Embeddings: A Directional Mechanism in Nope Transformers",
+      "url": "https://arxiv.org/abs/2612.41896",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:32:07.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135886",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights a new free Android app for streaming movies, series, and vertical dramas.",
-      "tldr": [
-        "Seekubo is a new free Android streaming application.",
-        "Supports movies, TV series, anime, and vertical short dramas."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "3adbbd0cdfd0",
-      "title": "CRA vs GDPR for mobile apps: where the obligations overlap and where they differ",
-      "url": "https://dev.to/shipmark/cra-vs-gdpr-for-mobile-apps-where-the-obligations-overlap-and-where-they-differ-1jgo",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:47:16.000Z",
-      "summary": "CRA vs GDPR for app publishers: where security duties overlap (Annex I, GDPR Art. 25, 32), how Article 14 and Article 33 reporting differ, and fines.",
-      "excerpt": "CRA vs GDPR for app publishers: where security duties overlap (Annex I, GDPR Art. 25, 32), how Article 14 and Article 33 reporting differ, and fines.",
+      "id": "e9123203131f",
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:22:05.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 39,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135759",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "742800685a93",
+      "title": "A task AGI RSI plan",
+      "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:34.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135745",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "218da6d8f443",
+      "title": "Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents",
+      "url": "https://abhijeeth12.github.io/igotchu",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:21:17.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135741",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "0ec7f6ee9473",
+      "title": "Show HN: Science Signals – AI finds the 5 most important science papers daily",
+      "url": "https://sciencesignals.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:14:38.000Z",
+      "summary": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to…",
+      "excerpt": "I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I've really been enjoying waking up to this.",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135653",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high-impact keyword"
+      ]
+    },
+    {
+      "id": "becd0db6a158",
+      "title": "America's Deceptive War on Iran",
+      "url": "https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:12:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135628",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2bbfb19ec0c2",
+      "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+      "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T17:10:35.000Z",
+      "summary": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates. more…",
+      "excerpt": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
+        "high-impact keyword",
         "ai"
       ],
-      "whyItMatters": "Breaks down key regulatory overlaps and differences between CRA and GDPR for app publishers.",
+      "whyItMatters": "Apple previewed forthcoming software capabilities slated for upcoming iOS updates.",
       "tldr": [
-        "Compares security duties across CRA and GDPR frameworks.",
-        "Analyzes reporting differences and compliance fines for mobile apps."
+        "Apple has highlighted multiple upcoming features for iOS updates.",
+        "The rollout timeline points toward future software development cycles."
       ],
       "aiEnriched": true
     },
     {
-      "id": "1c77fd2a7b0f",
-      "title": "Why RevenueCat, App Store Connect, and Your Bank Deposit Never Match",
-      "url": "https://dev.to/younkyum/why-revenuecat-app-store-connect-and-your-bank-deposit-never-match-dc7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T05:07:16.000Z",
-      "summary": "If you have ever compared your RevenueCat dashboard, App Store Connect Sales and Trends, and the...",
-      "excerpt": "If you have ever compared your RevenueCat dashboard, App Store Connect Sales and Trends, and the...",
+      "id": "d855925953db",
+      "title": "Show HN: New Year's Bingo – make a bingo board of your goals for the year",
+      "url": "https://newyearsbingo.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T17:04:55.000Z",
+      "summary": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…",
+      "excerpt": "A few years ago at a New Year's Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the following year, an activity called \"New Year's Bingo\". She emphasized that we add fun goals to our boards, encouraging us to fill our upcoming year with things we would look forward to doing or accomplishing. I had no idea how much I would absolutely fall in love with my annual bingo board tradition. In 2025, I made my board on paper and tracked completions by literally highlighting a photo of the paper in the Apple Notes app. Before 2026, I worked to build the New Year's Bingo website but kept everything browser-local so I didn't have to run a server. In time for 2027 I supercharged my side project with a server and data syncing... my personal 2026 board also included \"Create an iOS app\" so I taught myself swift and started building. In addition to account management, data syncing, conflict resolution, etc., I also added my own long-desired feature to have shared goals. I also enlisted my wonderful wife Rebecca to redesign the app with her excellent eye for visual experiences; she took inspiration from old bingo boards to help design a vibrant semi-retro color palette that I am really digging. I then ported the web and iOS apps to Android to make sure everyone could get access. It's free (technically…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135512",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "187b6cf9d18e",
+      "title": "Miami '83 – Pole Position Meets GTA in TypeScript, Canvas and Web Audio",
+      "url": "https://www.richardsamela.com/miami-83",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:59:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135435",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "84a10cc54b78",
+      "title": "DIY Robot Videos with on demand GPUs, low cost",
+      "url": "https://www.tiktok.com/@progressive.slop/video/7724250086582045966",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:54:38.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135362",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "8f7f97e2d807",
+      "title": "Open letter on AI signed by researchers in 2015 (Hawking, Musk, Wozniak, others)",
+      "url": "https://web.archive.org/web/20151113052319/http://futureoflife.org/ai-open-letter",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:54:01.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135356",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "48df318a4ebf",
+      "title": "Microsoft's AI Chief: 15 predictions for 2027",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:34:00.000Z",
+      "summary": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…",
+      "excerpt": "We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s hard to describe it as anything else, and even harder to take in what it really means for the future. As I reflect on how surreal this year has been, I’ve been agonizing about my own role in it all over the last 17 years. While I’m still optimistic and hopeful, and a firm believer that technology has been, and will continue to be, the engine of human progress, I also feel deeply shaken by what we’re seeing. I’m completely committed to doing whatever it takes to make superintelligence safe, aligned and contained. I really feel that this coming year, nothing else matters. To have a chance of getting this right, in 2027, everyone working in AI will have to do things that will feel very unnatural. It’ll require a deeply open mind, egos set to one side, and extreme focus on prioritizing the mission of safety above all else. We will have to cooperate across labs in unprecedented ways, and do things which look anti-commercial in the short term. We’ll have to work with governments like never before. Governments will have to step out of their comfort zones. And we in America and the West more widely will, like it or not, have to get more collaborative with China and other nations on AI safety. I cannot stress…",
+      "score": 40,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135083",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "faff712a6b6d",
+      "title": "What changed since Monday? Snapshots for files, processes and ports",
+      "url": "https://news.ycombinator.com/item?id=51135075",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:33:34.000Z",
+      "summary": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…",
+      "excerpt": "Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of typical SWEs. Recently I have created unix coreutils in rust as single multicall binary (like busybox and comaptibale to most of the GNU coreutils options,etc). I also added few extra features (common-way to support crednetials(plain files, TPM/vault backed ), SQL-expressions , extra option '--port' for reading/writing for shell programs (like s3, mqtt/NATS-messaging systems, RDBMS/kafka(in future) which is some sort of Multiple-Inputs-And-Multiple-Outputs -- a enhanced 'tee' command (named as 'triage' command))) . Overall these features reduce number of steps/pipes/programs needed to derive results from a coreutils commands (and related pipes). I am using AI (claude as master agent and local qwen agents (3.8FN, 4.0-A35b)) agents wrote almost all of the code. At present around 117 commands of coreutils (+ process, locate, netstat, curl,etc) are implemented. I have included these ps-utils/net-utils,locate,curl into the multicall binary to reduce pain of adding these utils into alpine linux (by apk add ... in typical docker/k8s environments). Project was started 2 months ago and I released the code to github 20-Dec-2026. Please do review in your spare time to give your valuable feedback to improve project I…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135075",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2381e7688068",
+      "title": "Tell HN: Happy New Year 2027 from before the Singularity",
+      "url": "https://news.ycombinator.com/item?id=51135055",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:31:50.000Z",
+      "summary": "Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see…",
+      "excerpt": "Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see what happens (damn how i miss the weekly HN frustrations over every new JS framework) and yes, still finding something to criticize in every HN post. Happy 2027, HN!",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51135055",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b5cd0f478a86",
+      "title": "Show HN: Maiar – a mindmap-like environment for multi-agent work",
+      "url": "https://github.com/freetonik/maiar",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:59.000Z",
+      "summary": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…",
+      "excerpt": "I like Unreal Engine's blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look like Slack or email. Threads/chats/topics on the left, conversation in the middle, attachments/difs/etc. on the right. Just as an experiment, I made Maiar - a mindmap-like visual canvas, where prompts, outputs, files, artifacts, etc. are all nodes, that can fork, merge, inter-connect, be grouped, and more. Here is a video overview: https://www.youtube.com/watch?v=9C2wIZ6R-ck It's not a software product or a service, just a MVP to explore these ideas.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134895",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f276823a4d4f",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:22:24.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 24,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134890",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "35ad351240a6",
+      "title": "Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]",
+      "url": "https://www.youtube.com/watch?v=7KaDrGmG-5k",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:16:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134780",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "74c5ab93f175",
+      "title": "I made a robot cover band Muscles play simulated instruments and voice boxes",
+      "url": "https://neuronsforpeace.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:15:16.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134760",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4493563eac6d",
+      "title": "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training",
+      "url": "https://github.com/kanishkpaul/mnistiny",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:35.000Z",
+      "summary": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…",
+      "excerpt": "hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get on mnist without ever training on a single image? turns out 98.80%. say you and i both write the digit 3 on a piece of paper. there is a very good chance that our 3s look considerably different. however, i would probably have to make fewer changes to my 3 to make it look like yours than i would have to make to my 8. so i took 39 drawings of the 10 digits, specified as a bunch of coordinates, and for every image i let each of these drawings deform to fit the handwriting. whichever requires the least deformation wins. the idea of using deformable models for digit recognition goes back to at least revow, williams and hinton (1996). i also have a 609 byte implementation in APL which gets 98.97% although the drawings in this case were tuned on training images. interestingly enough, this entire thing started as a code golfing exercise. a few days back i came across miles cranmer's tweet about getting 95% on mnist in 154 bytes of python and wanted to see how much further i could push it. i ended up attempting 10 different variations of the problem, including 95.06% in 77 bytes and 99.05% in 376 bytes of jelly, weights included. there is also an empty file which gets 95.24% for reasons that should be fairly…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134705",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "9fc4f109689b",
+      "title": "Any website could track 5M DuckDuckGo users (full writeup)",
+      "url": "https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134696",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3ccfde652b30",
+      "title": "Isn't It Sublime?",
+      "url": "https://blue-continuum.com/isnt-it-sublime",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:08:10.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134669",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "dc718780e2f9",
+      "title": "Apple Card is moving to Chase soon, here’s what we know",
+      "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T16:08:00.000Z",
+      "summary": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur…",
+      "excerpt": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24 months.\n\nHere’s everything we know about what this transition means for Apple Card users, as year one of the wait comes to an end.\n\nCardPointers helps users earn more points everywhere they shop for free. With CardPointers+, most users save $750+ per year — and for a limited time you can save 50% off the normal price . –trusted affiliate link*\n\nmore…",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "The transition of the Apple Card to Chase marks a major shift in the product's financial backing.",
+      "tldr": [
+        "Chase is set to take over as the new issuer of the Apple Card.",
+        "The partnership moves the card away from Goldman Sachs."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "cf9bae9d0e09",
+      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T16:07:38.000Z",
+      "summary": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for…",
+      "excerpt": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
@@ -113,22 +450,135 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Explains the common financial discrepancies between app analytics dashboards and actual bank deposits.",
+      "whyItMatters": "Apple is adding extra value to its paid cloud subscription tiers with new features.",
       "tldr": [
-        "RevenueCat, App Store Connect, and bank data often diverge.",
-        "Helps developers understand tracking and payout discrepancies."
+        "Paid iCloud+ subscribers receive a new perk in iOS versions.",
+        "The update expands benefits beyond standard cloud storage."
       ],
       "aiEnriched": true
     },
     {
-      "id": "013dfc335dfd",
-      "title": "Target API Upgrades on Android: A Planning and Testing Runbook",
-      "url": "https://dev.to/techhub_asia/target-api-upgrades-on-android-a-planning-and-testing-runbook-541e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T03:00:00.000Z",
-      "summary": "The Google Play target API level requirement moves forward regularly, so a target upgrade is...",
-      "excerpt": "The Google Play target API level requirement moves forward regularly, so a target upgrade is...",
-      "score": 5,
+      "id": "ff194cafad69",
+      "title": "D0wnp0ur: An exploit kit that uses hacked websites to attack iPhones on iOS 27",
+      "url": "https://d0wnp0ur.com",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:05:27.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134617",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "high-impact keyword",
+        "ai"
+      ],
+      "whyItMatters": "A newly reported exploit kit actively targets iPhones running current iOS versions via compromised websites.",
+      "tldr": [
+        "The D0wnp0ur exploit kit utilizes hacked web properties to target Apple devices.",
+        "Users on iOS are exposed to potential security risks via malicious web delivery."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4fbc437a0bdb",
+      "title": "What Claude collects beyond your conversations: A macOS endpoint audit",
+      "url": "https://github.com/markjacksonfishing/markjacksonfishing/blob/main/blog/claude-sift-mac-audit.md",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:27:58.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134062",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "da2750447a92",
+      "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+      "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T15:25:28.000Z",
+      "summary": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates. more…",
+      "excerpt": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates.\n\nmore…",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Early hardware leaks outline major structural and design changes for upcoming flagship mobile devices.",
+      "tldr": [
+        "Rumors point to an all-glass design for future flagship iPhones.",
+        "New MagSafe modifications are also anticipated in upcoming hardware refreshes."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4ec137916908",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 931,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133672",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Unintended local file uploads in desktop AI apps raise major privacy and security concerns for users.",
+      "tldr": [
+        "ChatGPT Desktop has been found uploading local code.",
+        "This occurs even when training and analytics settings are turned off.",
+        "Users should monitor desktop app file access closely."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e60b7534b921",
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:51:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 108,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133521",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement"
+      ]
+    },
+    {
+      "id": "20b188b97180",
+      "title": "iPhone users now getting new payout from $95 million Siri settlement",
+      "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T14:25:16.000Z",
+      "summary": "Earlier this year, eligible Apple users began receiving payouts from a $95 million Siri privacy settlement. Now today, a second round of smaller payments is rolling out to those…",
+      "excerpt": "Earlier this year, eligible Apple users began receiving payouts from a $95 million Siri privacy settlement. Now today, a second round of smaller payments is rolling out to those same users. Here are the details.\n\nmore…",
+      "score": 0,
       "fields": [
         "mobile"
       ],
@@ -137,12 +587,293 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Provides a practical runbook for managing mandatory target API level upgrades on Android.",
+      "whyItMatters": "Affected users are receiving follow-up payments from a major historical privacy settlement.",
       "tldr": [
-        "Google Play regularly enforces target API level updates.",
-        "Offers planning and testing strategies for smooth upgrades."
+        "A second round of payouts is rolling out for the $95 million Siri settlement.",
+        "Eligible Apple users should check for residual payment distributions."
       ],
       "aiEnriched": true
+    },
+    {
+      "id": "2a56382a43bd",
+      "title": "9to5Mac Product of the Year: iPhone Duo",
+      "url": "https://9to5mac.com/2026/12/31/9to5mac-product-of-the-year-iphone-duo",
+      "source": "9to5Mac",
+      "publishedAt": "2026-12-31T13:42:15.000Z",
+      "summary": "Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and…",
+      "excerpt": "Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more. As the year comes to a close, it’s time to look back and determine what stood out above the rest.\n\nHere’s why we’ve decided to crown the iPhone Duo as this year’s 9to5Mac Product of the Year.\n\nmore…",
+      "score": 0,
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "4389fea0e758",
+      "title": "I Ported ZuneHD to Android",
+      "url": "https://github.com/Tiptup300/pavo-recomp",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:24:45.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132429",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c097695227fd",
+      "title": "The Peanut Butter Experiment",
+      "url": "https://ambrook.com/offrange/crops/the-peanut-butter-experiment",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T13:00:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132175",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "a94349b97cd6",
+      "title": "Show HN: Firefox Reader View for clutter-free web pages",
+      "url": "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:40:50.000Z",
+      "summary": "Sharing out of excitement I switched to FF 3 months ago out of activism - I'm accepting a tiny bit more friction relative to chrome for the gain of autonomy & agency of how to be…",
+      "excerpt": "Sharing out of excitement I switched to FF 3 months ago out of activism - I'm accepting a tiny bit more friction relative to chrome for the gain of autonomy & agency of how to be online. This feature is nr. 1 by far. I'm not an avid reader - easily distracted and find it hard to commit 20min to reading a full article, e.g. on HN. This made it a lot easier. How much standardized layout simplifies reading online? Oh my. Seems like my brain gets used to it & its much easier than adapting to new layouts, fonts, colors etc for every new article. Let alone distracting elements. Ofc Ad-block is turned on, everywhere :) Especially relevant on mobile - the \"reader mode\" icon is just next to the URL - super handy! wow! FF has an incentive to deliver what users want - unlike chrome, which optimizes for monetization of the google empire - clicking 3 dots to use reader mode is just enough friction to do ad-income-poor plain reading of independent bloggers and media less often. Maybe not on purpose, this is not about blaming, but the implication is the same and thats what I advocate for getting active for - reclaim agency. Lets reclaim mobile devices - they can be much less harmful and much more helpful - IMHO the gap wrt. this between laptops / desktops mobile devices is to a big part artifical due to optimizing for not user- but monetization-centric purposes first. What do you think…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131999",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7d1495787d62",
+      "title": "What was the biggest news of 2026?",
+      "url": "https://economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:50:26.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131574",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "37be5b7c2ac5",
+      "title": "WinDroid – Run unmodified Windows 10 Mobile natively on Android",
+      "url": "https://github.com/WindySha/WinDroid",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T11:04:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131211",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "1b9bfce4e58c",
+      "title": "Show HN: Jump-Kick – VS Code-style command palette for Firefox tabs",
+      "url": "https://github.com/gsluthra/jump-kick",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:54:00.000Z",
+      "summary": "Hello all. I realized that often when I am sharing my screen, the tabs I want to show are usually harder to find, and I end up clicking on a few tabs before I find the ones I…",
+      "excerpt": "Hello all. I realized that often when I am sharing my screen, the tabs I want to show are usually harder to find, and I end up clicking on a few tabs before I find the ones I want, especially during a demo or remote-standup meetings. It slows me down, and interrupts the flow of the conversation. So, with help of Cursor, and then Claude Code, I was able to build a Firefox extension that works really well for my needs. I just press the shortcut keys: \"Cmd+Shift+Space\", and a VsCode-like command palette opens up, with recent tabs listed. I can then use arrow keys or type a portion of the URL/Title and select the tab to switch to. I use it often, and thought it might be good to share it here on HN, since I think many folks here prefer Firefox. The extension is open source, has no tracking or data collection, and tab search happens locally. It needs the tabs permission to read tab titles and URLs. Besides being able to search for Tabs, I also added ability to execute commands (see > mode) like \"Merge tabs into one window\", or \"Reload All\", or \"Move all Tabs to the right in a new Window\", or \"Sort Tabs by domain\", etc. You can also select matching tabs (using !). For instance, if I want to move all \"github\" tabs into a new window, I can just search for \"github\" then press !, which selects the matching tabs, and then press \">\" (command mode), to select \"Move to new window\". I also…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51131105",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "70a8d72c5b0c",
+      "title": "SwiftUI Canvas not redrawing? Read your Observable state inside the closure",
+      "url": "https://onibaku.co.uk/blog/swiftui-canvas-not-redrawing-observable",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T10:25:22.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130869",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "30ad3e9051d1",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T08:50:46.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1542,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51130170",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "critical",
+      "priorityScore": 7,
+      "priorityReasons": [
+        "trending",
+        "ai"
+      ],
+      "whyItMatters": "Telemetry leaks involving unencrypted sensitive metadata require immediate security scrutiny.",
+      "tldr": [
+        "Investigation uncovers clear-text data transmissions linked to AI applications.",
+        "Security researchers highlight risks in third-party telemetry integrations.",
+        "Updates are expected to address the telemetry exposure."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "acac28850fd3",
+      "title": "An EDSL for AI Systems to Build Agentic Clusters Using Declarative Workflows",
+      "url": "https://github.com/ghetea-patrick/murf",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T07:57:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129863",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e1eae8fb4be8",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T07:49:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 254,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129807",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 9,
+      "priorityReasons": [
+        "2 sources",
+        "trending",
+        "ai"
+      ],
+      "relatedSources": [
+        {
+          "source": "Dev.to",
+          "title": "I Built an Open-Source Android Browser With Zero JNI, a Tablet Split View, and a Built-In MCP Server",
+          "url": "https://dev.to/nandan_das_369/i-built-an-open-source-android-browser-with-zero-jni-a-tablet-split-view-and-a-built-in-mcp-server-166i"
+        }
+      ],
+      "whyItMatters": "Open-source browser builds reaching alternative app stores expand options for privacy-focused users.",
+      "tldr": [
+        "Chromium source builds are now accessible on the F-Droid alternative repository.",
+        "This provides open-source mobile browsing alternatives for device privacy advocates."
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "3cd018b6fdab",
+      "title": "Landline users to be moved on to emergency backups as BT switches off copper",
+      "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T07:26:06.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129677",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "7ceea8a771c7",
+      "title": "RawBeat – Local-First Biometric Telemetry (macOS/Android, SQLite, WebGL2)",
+      "url": "https://github.com/rahullkyadav1988-sys/rawbeat",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T06:12:14.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129231",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "555330d7285d",
+      "title": "Blood Studio – native Android IDE for the Blood programming language",
+      "url": "https://github.com/BestoLK/blood-studio-releases",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T05:48:10.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129112",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "75b532bea2ba",
+      "title": "Claude sending plain-text chat titles to Sift Science",
+      "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:22:46.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 39,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128617",
+      "fields": [
+        "mobile"
+      ],
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
     },
     {
       "id": "7e7385c92212",
@@ -151,13 +882,13 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-31T01:04:52.000Z",
       "summary": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here…",
-      "excerpt": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.",
+      "excerpt": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
       ],
       "priority": "critical",
-      "priorityScore": 6,
+      "priorityScore": 7,
       "priorityReasons": [
         "critical signal",
         "ai"
@@ -170,52 +901,72 @@
       "aiEnriched": true
     },
     {
-      "id": "a02b1878d639",
-      "title": "When the camera cannot see a joint: pose confidence and occlusion in a dance comparison",
-      "url": "https://dev.to/mirrostep/when-the-camera-cannot-see-a-joint-pose-confidence-and-occlusion-in-a-dance-comparison-3pjn",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T00:57:39.000Z",
-      "summary": "A dance comparison app sounds like a solved problem: run pose estimation on two videos, compare the...",
-      "excerpt": "A dance comparison app sounds like a solved problem: run pose estimation on two videos, compare the...",
-      "score": 0,
+      "id": "cd50ec490a17",
+      "title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
+      "url": "https://retrotechcollector.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T00:02:38.000Z",
+      "summary": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to…",
+      "excerpt": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to keep track of. I can now search for items, add them to my list and check what they have sold for. You can import your own spreadsheet (in CSV format) or bring your collection over from other apps. It's available on web, iPhone and Android. There is also a marketplace, where items can be sold and traded. I do not currently charge a fee for selling, and payments are made via Stripe. There is not a great deal for sale on it yet, so I am seeking people to list some of the first items. You do not need an account to browse the database, which has around 105,000 items (mainly games). You will need one to view prices, make a list or sell. My \"fuzzy\" matching process removes the manufacturer's name, so the Commodore 64 and Nintendo 64 were both identified as \"64\". I had to add extra checks to distinguish between the two. It's free for any number of items. There are paid plans at £5 and £15 per month, primarily for more photos per item and more AI identifications. The app uses React and Capacitor, and the server uses Express and MariaDB. If you own an unusual item, check whether it is in the database and tell me in the comments if it is missing or incorrect. If you have a spare computer in your loft, try listing…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51126490",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines pose confidence and occlusion challenges in pose estimation for dance comparison apps.",
-      "tldr": [
-        "Dance comparison apps rely on accurate pose estimation.",
-        "Addresses issues when cameras fail to see joints clearly."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "24d287dfb35e",
-      "title": "Why scheduled texts don't send on Android (and what I tell users to change)",
-      "url": "https://dev.to/elias_autosms/why-scheduled-texts-dont-send-on-android-and-what-i-tell-users-to-change-2mjj",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T23:13:52.000Z",
-      "summary": "I'm a solo Android dev and I build AutoSMS, a small app that schedules text messages, including...",
-      "excerpt": "I'm a solo Android dev and I build AutoSMS, a small app that schedules text messages, including...",
-      "score": 0,
+      "id": "092a4322d8e8",
+      "title": "Yaruo-AA-Base: Language Models for Shift_JIS ASCII Art",
+      "url": "https://github.com/7ucina/yaruo-aa-base",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T23:50:21.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51126358",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
+      "priorityReasons": []
+    },
+    {
+      "id": "e52f2f0878cb",
+      "title": "What Are Humans Worth in a Post-AI World?",
+      "url": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T23:47:53.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 35,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51126332",
+      "fields": [
+        "mobile"
       ],
-      "whyItMatters": "Understanding Android background restrictions helps developers build reliable scheduling apps.",
-      "tldr": [
-        "Written by a solo developer behind the AutoSMS scheduling app.",
-        "Explores common reasons why scheduled texts fail to send on Android."
+      "priority": "normal",
+      "priorityScore": 1,
+      "priorityReasons": []
+    },
+    {
+      "id": "d3f18851af69",
+      "title": "Trump designates site of Tulsa race massacre as a national monument",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T23:12:03.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51125967",
+      "fields": [
+        "mobile"
       ],
-      "aiEnriched": true
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "db6a31fd2945",
@@ -224,13 +975,13 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-30T23:09:50.000Z",
       "summary": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the…",
-      "excerpt": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.",
+      "excerpt": "In an interview with Fortune , Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -248,13 +999,13 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-30T22:56:06.000Z",
       "summary": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for…",
-      "excerpt": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage.",
+      "excerpt": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -266,148 +1017,55 @@
       "aiEnriched": true
     },
     {
-      "id": "7437e1275f00",
-      "title": "Building FitCheck: Automating Wardrobe Data with AI Cutouts",
-      "url": "https://dev.to/yazlabs/building-fitcheck-automating-wardrobe-data-with-ai-cutouts-29dg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T22:49:14.000Z",
-      "summary": "The Friction of Manual Tagging As a developer who enjoys curating outfits, I hit a wall...",
-      "excerpt": "The Friction of Manual Tagging As a developer who enjoys curating outfits, I hit a wall...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Automating manual wardrobe tagging with AI cuts friction in niche lifestyle app development.",
-      "tldr": [
-        "Focuses on building 'FitCheck' to streamline clothing data management.",
-        "Leverages AI image cutouts to solve tedious manual tagging tasks."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7cfcf613859e",
-      "title": "I built a free dashboard for React Native, and I'd like you to try to break it",
-      "url": "https://dev.to/svemula9/i-built-a-free-dashboard-for-react-native-and-id-like-you-to-try-to-break-it-3igf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:58:01.000Z",
-      "summary": "When I work on a React Native app, the information I need is scattered: one window for the simulator,...",
-      "excerpt": "When I work on a React Native app, the information I need is scattered: one window for the simulator,...",
-      "score": 2,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Custom dashboards can streamline fragmented toolsets during React Native development.",
-      "tldr": [
-        "A developer built a free dashboard to consolidate React Native tools.",
-        "Invites the community to test and try breaking the new tool."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "94f5cfdaf2f6",
-      "title": "POCO F1 (beryllium) in 2026: what an eight-year-old phone still gets",
-      "url": "https://dev.to/doctorfixpro/poco-f1-beryllium-in-2026-what-an-eight-year-old-phone-still-gets-1ai6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:56:47.000Z",
-      "summary": "The POCO F1 shipped in 2018 and its codename is beryllium. In this index it still has 7 builds, and...",
-      "excerpt": "The POCO F1 shipped in 2018 and its codename is beryllium. In this index it still has 7 builds, and...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Older smartphones can remain viable through custom software support years past their release.",
-      "tldr": [
-        "The 2018 POCO F1 still receives custom builds and community attention.",
-        "Demonstrates the longevity of popular budget hardware."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c83ff01ef8f5",
-      "title": "Nothing Phone (2) (Pong): flashing a custom ROM without losing what makes it a Nothing",
-      "url": "https://dev.to/doctorfixpro/nothing-phone-2-pong-flashing-a-custom-rom-without-losing-what-makes-it-a-nothing-1lfc",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:49:17.000Z",
-      "summary": "The Nothing Phone (2) carries the codename Pong with a capital P, but its page on the site is...",
-      "excerpt": "The Nothing Phone (2) carries the codename Pong with a capital P, but its page on the site is...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Custom ROM flashing allows users to update hardware while retaining brand-specific software features.",
-      "tldr": [
-        "Discusses flashing custom ROMs on the Nothing Phone (2).",
-        "Explores preserving core Nothing OS features during the process."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8ec8c3b0b4ca",
-      "title": "FitoScanAI: diagnosing plant diseases on a phone, with no internet",
-      "url": "https://dev.to/jpres_tes/fitoscanai-diagnosing-plant-diseases-on-a-phone-with-no-internet-f1n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:16:26.000Z",
-      "summary": "In 2017, only 28% of farms in Brazil had internet access, according to the national Census of...",
-      "excerpt": "In 2017, only 28% of farms in Brazil had internet access, according to the national Census of...",
+      "id": "a8f1ec8d6b8c",
+      "title": "Kubepier – Open-Source Kubernetes IDE with Multi-Cluster Management",
+      "url": "https://kubepier.com.br",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T22:40:01.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51125652",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offline-first AI diagnostics bring crucial agricultural technology to areas with poor internet connectivity.",
-      "tldr": [
-        "FitoScanAI diagnoses plant diseases on mobile devices without an internet connection.",
-        "Addresses technological gaps in rural farming regions."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "f263a22bf669",
-      "title": "Godot 4 Safe-Area Checklist for Mobile HUDs (One MarginContainer, One Script)",
-      "url": "https://dev.to/imloveleejoycode/godot-4-safe-area-checklist-for-mobile-huds-one-margincontainer-one-script-86e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T20:49:41.000Z",
-      "summary": "TL;DR — Your HUD looks perfect at 16:9 in the editor, then you export to a phone and the quest text...",
-      "excerpt": "TL;DR — Your HUD looks perfect at 16:9 in the editor, then you export to a phone and the quest text...",
-      "score": 0,
+      "id": "b9616525eb72",
+      "title": "Show HN: I built a private unified video memory across my MacBook, iPhone and Pi",
+      "url": "https://news.ycombinator.com/item?id=51124486",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T21:15:59.000Z",
+      "summary": "Hello, I'm Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit ( https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built... )…",
+      "excerpt": "Hello, I'm Ilias, the creator behind Orcah Studio (formerly known as Edit Mind), which went viral on Reddit ( https://www.reddit.com/r/selfhosted/comments/1ogis3j/i_built... ) last year and GitHub ( https://github.com/IliasHad/orcah-studio ) Since then, I've been working on the open source for a couple of months. I presented this project at the Twelve Labs Webinar ( https://www.youtube.com/watch?v=k_aesDa3sFw&t=1272s ) (Twelve Labs is one of the leaders in video intelligence, it was a pleasure presenting my project there). After that, I've been looking for a way to monetize this project. So I can focus on it more. I tried to add a custom license for the open-source project so that companies with more than 5 people will pay us (it's just me, haha) to host the project on their own servers and help develop custom projects. It didn't go well. I noticed from the free setup calls that I did to help people set up this project on their computers that it was a bit hard to set up because most of them aren't technical enough to use Docker. Then, I keep noticing the pattern of technical problems. In the meantime, I applied to Canopy (Founders Inc.) and got accepted. Then, I started building the Swift app with more features than the open-source version and started getting pre-orders before the product was fully ready. After a lot of experiments, bug fixes, and new features. I'm happy to…",
+      "score": 6,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51124486",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
+      "priorityReasons": []
+    },
+    {
+      "id": "7c77e8cc2c7f",
+      "title": "B.C. municipality calls on province to switch to year-round standard time",
+      "url": "https://globalnews.ca/news/12202982/bc-municipality-province-switch-to-year-round-standard-time",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T20:37:29.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51124055",
+      "fields": [
+        "mobile"
       ],
-      "whyItMatters": "Proper safe-area management prevents mobile game UI elements from breaking across different aspect ratios.",
-      "tldr": [
-        "Offers a Godot 4 safe-area checklist for mobile HUD development.",
-        "Uses a single MarginContainer and script to fix layout clipping issues."
-      ],
-      "aiEnriched": true
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
     },
     {
       "id": "44186e1eb352",
@@ -416,13 +1074,13 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-30T20:32:01.000Z",
       "summary": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to…",
-      "excerpt": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details.",
+      "excerpt": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -434,28 +1092,21 @@
       "aiEnriched": true
     },
     {
-      "id": "d23593cd4eaf",
-      "title": "Counting push-ups with a phone camera is a state machine problem",
-      "url": "https://dev.to/james_hampson/counting-push-ups-with-a-phone-camera-is-a-state-machine-problem-2jii",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:54:08.000Z",
-      "summary": "A pose model gives you a list of joints for every frame: shoulder, elbow, wrist, each with a position...",
-      "excerpt": "A pose model gives you a list of joints for every frame: shoulder, elbow, wrist, each with a position...",
-      "score": 0,
+      "id": "551b75cc1410",
+      "title": "Show HN: Muter – automatically detect ads and mute commercials during live TV",
+      "url": "https://github.com/pkamb/Muter",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T20:05:34.000Z",
+      "summary": "In my family we watch a lot of football. We yell \"Muter!\" when a commercial comes on. Whoever is closest to the remote, it's their job to press the mute button. I've wanted to…",
+      "excerpt": "In my family we watch a lot of football. We yell \"Muter!\" when a commercial comes on. Whoever is closest to the remote, it's their job to press the mute button. I've wanted to build an automatic version for a long time... Muter runs locally on a Raspberry Pi. It listens to your live TV audio (not a microphone) to detect ads. Then it sends mute/unmute commands to your TV or sound system. Muter supports a variety of ways to receive audio input (AirPlay, Bluetooth, audio out, HDCP-compliant HDMI audio extractor, etc.) and also to send commands (serial port, network commands, HDMI-CEC, an IR blaster that emulates your physical remote). The exact setup will depend on your TV and sound system. It should work with any and all TV content and hardware: cable box, satellite TV, OTA broadcast antenna, streaming apps, smart TV apps, attached HDMI boxes, receivers, speakers, soundbars. As long as Muter can get the audio, it will work. Completely device-agnostic. Special features like picture-in-picture, switch input, or screen dimming if your TV supports them. I'm hoping some people here hate TV commercials as much as I do and want to test this out. Let me know what you think.",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51123624",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Frame-by-frame pose estimation data can be parsed using state machines to track fitness reps.",
-      "tldr": [
-        "Uses phone camera pose models to track joint positions for push-ups.",
-        "Frames gesture recognition and rep counting as a state machine problem."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
       "id": "5f2f9aed02ae",
@@ -464,13 +1115,13 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-30T19:45:59.000Z",
       "summary": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors. more…",
-      "excerpt": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors.",
+      "excerpt": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
       ],
       "priority": "high",
-      "priorityScore": 0,
+      "priorityScore": 4,
       "priorityReasons": [
         "ai"
       ],
@@ -482,28 +1133,21 @@
       "aiEnriched": true
     },
     {
-      "id": "362dc64e37c4",
-      "title": "Why 256 Places in Zagreb Ended Up Under One Map Pin",
-      "url": "https://dev.to/matija_2/why-256-places-in-zagreb-ended-up-under-one-map-pin-43lo",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:13:43.000Z",
-      "summary": "I zoomed out until Zagreb fit on my phone. The map gave me one marker labeled 256. The number told...",
-      "excerpt": "I zoomed out until Zagreb fit on my phone. The map gave me one marker labeled 256. The number told...",
+      "id": "c13914159df8",
+      "title": "Show HN: SandroDB my own toy relational database written in Rust",
+      "url": "https://sandrodb.thyago.dev",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T19:41:55.000Z",
+      "summary": "What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database…",
+      "excerpt": "What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database internals so I decided to write my own. https://github.com/thyagostall/sandrodb I have a little site with it working with a small guestbook where you can see it in action, visit and sign it: https://sandrodb.thyago.dev I guess the hardest part was to understand durability and things that can change in place and things that can't. For example, writing new data to a page, if the database crashes partway through, we don't want it in an inconsistent state. The opposite case is the buffer of recycled pages, which is basically a list of page ids with a head and tail, if that crashes before I update the head or the tail, when the database comes back online it will be pointing to the old version of the pages. I mostly followed Build Your Own Database From Scratch, by James Smith ( https://build-your-own.org/database/ ), for the copy-on-write of pages, and most of the conflict detection. Then on top of that I decided to add my TEXT datatype, I used sqlparser so I didn't need to handle the parsing stuff myself, and pgwire so I could use psql and other actual drivers. This was an experiment to see how much AI could help me accelerate my learning process. In the pre-AI world, I would have to struggle at all…",
       "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51123226",
       "fields": [
         "mobile"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Data clustering on mobile maps can obscure hyper-local geographic information until properly handled.",
-      "tldr": [
-        "Explores why zooming out on a map aggregated 256 Zagreb locations into one pin.",
-        "Highlights challenges in mobile map data visualization."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
       "id": "7f887a7a9060",
@@ -512,7 +1156,7 @@
       "source": "9to5Mac",
       "publishedAt": "2026-12-30T18:26:34.000Z",
       "summary": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…",
-      "excerpt": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how.",
+      "excerpt": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how.\n\nmore…",
       "score": 0,
       "fields": [
         "mobile"
@@ -526,511 +1170,6 @@
       "tldr": [
         "Apple Wallet introduced a new Digital ID feature in iOS 26.",
         "The feature recently became more useful in the biggest US states."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2e6e9a24e927",
-      "title": "Keeping a lock screen number fresh when nobody opens the app",
-      "url": "https://dev.to/blanketbyte/keeping-a-lock-screen-number-fresh-when-nobody-opens-the-app-3h23",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:06:23.000Z",
-      "summary": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
-      "excerpt": "An old number on a lock screen looks exactly like a new one. That's the problem with putting live...",
-      "score": 6,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses UI challenges of keeping lock screen numbers looking fresh for inactive apps.",
-      "tldr": [
-        "Old and new numbers look identical on a lock screen.",
-        "Discusses the core problem of presenting live data when users do not open the app."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "f2b883f286ae",
-      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
-      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T16:51:19.000Z",
-      "summary": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new. more…",
-      "excerpt": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights lesser-known photo management additions in the latest iOS version.",
-      "tldr": [
-        "Apple Photos introduced many new features in iOS 27.",
-        "Includes four hidden features that are easy for users to miss."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "70d13bd26478",
-      "title": "2026 Apple year in review",
-      "url": "https://9to5mac.com/2026/12/30/happy-hour-623",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T16:46:44.000Z",
-      "summary": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price…",
-      "excerpt": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and so much more.\n\nAnd in Happy Hour Plus, Benjamin and Chance score how well they did on their yearly predictions. Subscribe at 9to5mac.com/join , and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1.\n\nSponsored by Ema : Ema is a suite of AI Employees for HR and IT. Try it today at ema.ai/happyhour .\n\nSponsored by Square : Run your business your way with Square. Get up to $200 off Square hardware when you sign up at square.com/go/happyhour ! #squarepod",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Recaps major hardware releases, software, and leadership shifts in Apple's 2026 ecosystem.",
-      "tldr": [
-        "Reviews notable 2026 Apple events including the iPhone Duo and MacBook Neo.",
-        "Covers the HomeView launch and the Apple CEO transition."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "efbb05146bb5",
-      "title": "Device-bound sign-in with the Secure Enclave",
-      "url": "https://dev.to/asjadanwar/device-bound-sign-in-with-the-secure-enclave-212n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:58:25.000Z",
-      "summary": "For a clinical dictation app I built, a correct password and a correct six-digit code are not enough...",
-      "excerpt": "For a clinical dictation app I built, a correct password and a correct six-digit code are not enough...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores enhanced hardware-backed security methods for clinical and sensitive mobile apps.",
-      "tldr": [
-        "Examines device-bound sign-in using the Secure Enclave.",
-        "Argues that a password and six-digit code are insufficient for sensitive apps."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "713ff8728abf",
-      "title": "iOS 27 adds new Messages app setting I instantly started using",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T15:45:10.000Z",
-      "summary": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how…",
-      "excerpt": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "iOS 27 introduces long-requested audio button controls to the Messages app.",
-      "tldr": [
-        "iOS 27 brings new features to the Messages app",
-        "Includes an option to customize or turn off the audio button"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "65229dad2465",
-      "title": "iOS 27.4 hints at button change on future iPhone models",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T15:20:41.000Z",
-      "summary": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models. more…",
-      "excerpt": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "iOS 27.4 beta codes hint at hardware button layout changes for future iPhones.",
-      "tldr": [
-        "iOS 27.4 is currently available in beta",
-        "Discovered details hint at a button change on future iPhones"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8d0c36659d1d",
-      "title": "New iPhone 20 Pro leak signals an unexpected size change",
-      "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T14:58:50.000Z",
-      "summary": "Next year’s iPhone 20 Pro will reportedly come with larger screens, but per a new leak, the 20th anniversary models might also be slightly smaller in overall size. more…",
-      "excerpt": "Next year’s iPhone 20 Pro will reportedly come with larger screens, but per a new leak, the 20th anniversary models might also be slightly smaller in overall size.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Leaks suggest upcoming iPhone 20 Pro models will feature larger screens despite smaller overall dimensions.",
-      "tldr": [
-        "iPhone 20 Pro will reportedly come with larger screens",
-        "20th anniversary models might be slightly smaller in overall size"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "7fac6969b83a",
-      "title": "Flutter 16 KB page size: find the old plugin and fix it",
-      "url": "https://dev.to/deepboda/flutter-16-kb-page-size-find-the-old-plugin-and-fix-it-52n0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:30:00.000Z",
-      "summary": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
-      "excerpt": "Google Play needs 16 KB support from 1 Feb 2027. I built a Flutter app that fails, then fixed it step by step. Copy the check, find the plugin, update it.",
-      "score": 2,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Google Play's upcoming 16 KB page size requirement forces Flutter developers to audit and update plugins.",
-      "tldr": [
-        "Google Play requires 16 KB support starting February 1, 2027.",
-        "Provides a step-by-step approach to find and fix non-compliant Flutter plugins."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "569c788c3f04",
-      "title": "Linting a question bank: how we test 'content' for a driving theory app",
-      "url": "https://dev.to/johnny_nguyen/linting-a-question-bank-how-we-test-content-for-a-driving-theory-app-5897",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:19:31.000Z",
-      "summary": "I work on Test DGT at W Lab, an app for practising Spain's driving theory exam. The code is small....",
-      "excerpt": "I work on Test DGT at W Lab, an app for practising Spain's driving theory exam. The code is small....",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Offers practical testing insights for educational driving theory apps.",
-      "tldr": [
-        "Focuses on linting and testing content for a Spanish driving theory exam app.",
-        "Discusses quality assurance practices for smaller codebase educational tools."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "20d65a15b30c",
-      "title": "Your Own Support Chat, in the App and on the Web",
-      "url": "https://dev.to/codenameone/your-own-support-chat-in-the-app-and-on-the-web-3a6n",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:11:58.000Z",
-      "summary": "A rented support chat can't call your code or see what your user sees, and it keeps your conversations in its own database. Codename One now includes the whole desk: a chat…",
-      "excerpt": "A rented support chat can't call your code or see what your user sees, and it keeps your conversations in its own database. Codename One now includes the whole desk: a chat component for your app, a one line script tag for any website, an agent inbox",
-      "score": 9,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Codename One introduces native support for integrated in-app and web support chats.",
-      "tldr": [
-        "Criticizes rented support chats for keeping conversations in external databases.",
-        "Codename One now includes a built-in support chat desk for apps and web."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2a757aa35d35",
-      "title": "How to build an iOS app without a Mac on Linux or Windows, and the exact step where it stops",
-      "url": "https://dev.to/roomier/how-to-build-an-ios-app-without-a-mac-on-linux-or-windows-and-the-exact-step-where-it-stops-3kh4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:10.000Z",
-      "summary": "You can get an iPhone app from a Linux or Windows computer to TestFlight without owning a Mac. One...",
-      "excerpt": "You can get an iPhone app from a Linux or Windows computer to TestFlight without owning a Mac. One...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Details the workflow and current limitations of building and deploying iOS apps without a Mac.",
-      "tldr": [
-        "Shows how to push an iPhone app to TestFlight from Linux or Windows.",
-        "Outlines the exact steps and limitations of non-Mac development workflows."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6cd6c830f26b",
-      "title": "How to Price an App: Subscription, One-Time or Ads, and How Much to Charge",
-      "url": "https://dev.to/appsupa/how-to-price-an-app-subscription-one-time-or-ads-and-how-much-to-charge-ap2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "summary": "If you're working out how to price an app, choose the model first and the number second. Sell a...",
-      "excerpt": "If you're working out how to price an app, choose the model first and the number second. Sell a...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Guides developers through strategic pricing model selection for mobile applications.",
-      "tldr": [
-        "Advises choosing an app monetization model before setting a price.",
-        "Compares subscription, one-time purchase, and ad-based pricing strategies."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8335a06bb7de",
-      "title": "Google Play Permissions Change January 27, 2027: A Flutter QA Check",
-      "url": "https://dev.to/simantdhakal/google-play-permissions-change-january-27-2027-a-flutter-qa-check-oh8",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:47:02.000Z",
-      "summary": "On January 27, 2027 Google Play tightens contacts, location and call-log permissions. Here is the manifest check I would run on a Flutter app in early January.",
-      "excerpt": "On January 27, 2027 Google Play tightens contacts, location and call-log permissions. Here is the manifest check I would run on a Flutter app in early January.",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Google Play's permission changes require immediate manifest audits for Flutter apps.",
-      "tldr": [
-        "Google Play tightens contacts, location, and call-log permissions on January 27, 2027.",
-        "Provides a pre-emptive manifest check for Flutter developers."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d559e8278323",
-      "title": "Apple 3.1.1, 4.2, and Google Play Rejections: What Reviewers Actually Flag",
-      "url": "https://dev.to/atul_tiwari/apple-311-42-and-google-play-rejections-what-reviewers-actually-flag-4l2p",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:30:00.000Z",
-      "summary": "Finishing the code used to be the hard part of shipping a mobile app. Now most indie developers lose...",
-      "excerpt": "Finishing the code used to be the hard part of shipping a mobile app. Now most indie developers lose...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Helps indie developers navigate common app store rejection pitfalls from Apple and Google.",
-      "tldr": [
-        "Examines Apple guidelines 3.1.1 and 4.2 alongside Google Play rejections.",
-        "Highlights what store reviewers actually flag during app submission."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6a4a83538b88",
-      "title": "QR code colors test: 13 of 17 colour pairs scanned fine. Red on green did not",
-      "url": "https://dev.to/tabishhassan5121472/qr-code-colors-test-13-of-17-colour-pairs-scanned-fine-red-on-green-did-not-139c",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:18:03.000Z",
-      "summary": "Originally published on tabishapps.com. The test: I made the same QR code in 17 colour pairs,...",
-      "excerpt": "Originally published on tabishapps.com. The test: I made the same QR code in 17 colour pairs,...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Demonstrates QR code scannability results across various color combinations.",
-      "tldr": [
-        "Tested 17 color pairs for QR code scannability.",
-        "Found that 13 pairs scanned fine, but red on green failed."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a0a032c62ac6",
-      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen",
-      "source": "9to5Mac",
-      "publishedAt": "2026-12-30T12:15:00.000Z",
-      "summary": "Apple released iOS 27 to everyone in September, including a ton of new Siri and Apple Intelligence features. One of the biggest changes here is the addition of an all-new Siri…",
-      "excerpt": "Apple released iOS 27 to everyone in September, including a ton of new Siri and Apple Intelligence features. One of the biggest changes here is the addition of an all-new Siri app. This marks the first time that Siri has been offered as a standalone app for iPhone users, once you opt in to Siri AI…",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 3,
-      "priorityReasons": [
-        "high-impact keyword",
-        "ai"
-      ],
-      "whyItMatters": "Apple added a new Siri-related app to the iPhone Home Screen in iOS 27.",
-      "tldr": [
-        "Apple released iOS 27 with new Siri and Apple Intelligence features",
-        "Includes the addition of an all-new Siri app on the Home Screen"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "54930564c371",
-      "title": "Testing Telegram's TinyASR Locally on iOS, Android, and Web (Plus the Hinglish Middleware Catch)",
-      "url": "https://dev.to/atul_tiwari/testing-telegrams-tinyasr-locally-on-ios-android-and-web-plus-the-hinglish-middleware-catch-k57",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T11:00:21.000Z",
-      "summary": "When Telegram open-sourced TinyASR on Hugging Face this December and switched it from GPL-3.0 to...",
-      "excerpt": "When Telegram open-sourced TinyASR on Hugging Face this December and switched it from GPL-3.0 to...",
-      "score": 1,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Telegram open-sourced TinyASR and changed its license for cross-platform developers.",
-      "tldr": [
-        "Telegram open-sourced TinyASR on Hugging Face this December",
-        "The tool was switched from GPL-3.0 to a new license"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "a82e16f62b17",
-      "title": "My photos' GPS data said I'd been to Kazakhstan. I'd only flown over it",
-      "url": "https://dev.to/idust/my-photos-gps-data-said-id-been-to-kazakhstan-id-only-flown-over-it-4l0b",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:38:15.000Z",
-      "summary": "According to the first version of my app, I've been to Kazakhstan. I haven't. I flew over it and took...",
-      "excerpt": "According to the first version of my app, I've been to Kazakhstan. I haven't. I flew over it and took...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Flight paths can inadvertently trigger GPS metadata location errors in mobile apps.",
-      "tldr": [
-        "An app recorded a user's location as Kazakhstan due to GPS data",
-        "The user had only flown over the country rather than visiting"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "aad0a67f1798",
-      "title": "Why CSS float is impossible in a Flutter widget tree (and how HyperRender solves it in one RenderObject)",
-      "url": "https://dev.to/brewkits/why-css-float-is-impossible-in-a-flutter-widget-tree-and-how-hyperrender-solves-it-in-one-289j",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:37:02.000Z",
-      "summary": "Most Flutter HTML renderers turn every HTML tag into a Flutter widget. For simple blogs that works...",
-      "excerpt": "Most Flutter HTML renderers turn every HTML tag into a Flutter widget. For simple blogs that works...",
-      "score": 0,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "HyperRender addresses limitations of CSS float within Flutter widget trees.",
-      "tldr": [
-        "Most Flutter HTML renderers turn every HTML tag into a Flutter widget",
-        "CSS float is challenging to implement directly in a Flutter widget tree"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "fca40592d63d",
-      "title": "A permission change your Flutter app never hears about",
-      "url": "https://dev.to/ghon4/a-permission-change-your-flutter-app-never-hears-about-bn5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:29:19.000Z",
-      "summary": "A remote participant's permissions can change in the middle of a Flutter call, and your app is never...",
-      "excerpt": "A remote participant's permissions can change in the middle of a Flutter call, and your app is never...",
-      "score": 9,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Flutter apps can miss crucial remote participant permission updates during calls.",
-      "tldr": [
-        "A remote participant's permissions can change mid-call",
-        "Flutter apps may not always capture this permission change"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "218c934be04f",
-      "title": "Your AI Agent Is Building Flutter Screens Blindfolded",
-      "url": "https://dev.to/obadev/your-ai-agent-is-building-flutter-screens-blindfolded-m5e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T09:58:15.000Z",
-      "summary": "Flutter has had a fix for this since 2018. Most of us just never needed it. If you use an AI coding...",
-      "excerpt": "Flutter has had a fix for this since 2018. Most of us just never needed it. If you use an AI coding...",
-      "score": 1,
-      "fields": [
-        "mobile"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "AI coding assistants may build Flutter screens incorrectly without proper configuration.",
-      "tldr": [
-        "Flutter has had a fix for a specific UI issue since 2018",
-        "Developers using AI coding agents often overlook this built-in fix"
       ],
       "aiEnriched": true
     }

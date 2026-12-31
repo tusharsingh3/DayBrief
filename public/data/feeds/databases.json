@@ -1,25 +1,166 @@
 {
   "fieldId": "databases",
-  "updatedAt": "2026-12-31T08:45:46.971Z",
+  "updatedAt": "2026-12-31T17:36:47.069Z",
   "brief": {
-    "signature": "4b59c9d8c139",
-    "headline": "Database Reliability Realities: Breaking Upgrades, Open Tables, and Distributed DuckDB",
-    "overview": "Today's database landscape exposes critical engineering blind spots, from severe breaking changes in LanceDB search and widespread security misconfigurations in public Supabase apps to the new distributed horizons of DuckDB Scales. Engineers are also forced to rethink local dev performance, untested backups, and subtle concurrency pitfalls in Postgres.",
+    "signature": "627a136bb7d0",
+    "headline": "Stripe Tests Database Migrations and S3 Enables Cloud Storage for DBs",
+    "overview": "Recent developments in database technology highlight robust testing methodologies and cloud infrastructure advancements. Stripe has shared insights on mirroring production traffic for database migrations, while S3 Append now allows databases and filesystems to run directly on Amazon S3 storage.",
     "keyPoints": [
-      "LanceDB versions 0.24.0 and 0.25.2 contain breaking full-text search changes that break most queries.",
-      "An analysis of 568 open-source Supabase apps revealed that 1 in 4 leaves a database table wide open.",
-      "DuckDB breaks out of its single-machine boundaries with the new launch of DuckDB Scales.",
-      "Critical production risks were highlighted, including PgBouncer advisory lock bugs and untested backups."
+      "Stripe detailed methods for mirroring and testing database migrations using real production workloads.",
+      "S3 Append introduces the capability to run filesystems and databases directly on top of Amazon S3.",
+      "PostgreSQL news highlights a new free, open-source database editor alongside insights into its community development."
     ],
     "sources": [
       {
-        "name": "Dev.to",
-        "url": "https://dev.to/danielfullsite/two-lancedb-versions-looked-the-same-in-between-162-of-300-questions-broke-34b4"
+        "name": "Hacker News",
+        "url": "https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic"
       }
     ],
-    "generatedAt": "2026-12-31T08:46:06.391Z"
+    "generatedAt": "2026-12-31T17:36:53.341Z"
   },
   "items": [
+    {
+      "id": "9fc4f109689b",
+      "title": "Any website could track 5M DuckDuckGo users (full writeup)",
+      "url": "https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T16:10:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134696",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d03140fec055",
+      "title": "Database Mirroring: How Stripe tests database changes with production traffic",
+      "url": "https://stripe.dev/blog/database-mirroring-how-stripe-tests-database-changes-with-production-traffic",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:31:51.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51134112",
+      "fields": [
+        "databases"
+      ],
+      "priority": "high",
+      "priorityScore": 4,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Stripe details how they mirror and test database migrations under real production workloads.",
+      "tldr": [
+        "Explores database mirroring techniques for live traffic testing",
+        "Focuses on safely validating complex schema changes"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "d8b0bdb45d31",
+      "title": "Show HN: Rust-Nuke – PHP-Nuke rebuilt in Rust, one binary, one SQLite file",
+      "url": "https://github.com/emir/Rust-Nuke",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T15:20:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51133956",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "03565da46cd5",
+      "title": "Pgfork: Moving a live PostgreSQL query mid-flight with Virtax",
+      "url": "https://www.timidan.xyz/blog/pgfork-live-query-migration-virtax",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T14:04:38.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132882",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Pgfork introduces an intriguing method for moving live PostgreSQL queries mid-execution.",
+      "tldr": [
+        "Demonstrates migrating active Postgres queries using Virtax",
+        "Aims to reduce disruption during database maintenance"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "71550e269ce6",
+      "title": "MCP Toolbox for Databases",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T12:43:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51132029",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b7f726b0a700",
+      "title": "Artur Ścigajło: PostgreSQL 19: Two Concurrent INSERTs, One Row – ON CONFLICT DO SELECT",
+      "url": "https://postgr.es/p/9Kk",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-31T10:38:41.000Z",
+      "summary": "Two people click Enroll at almost the same time. PostgreSQL prevents a duplicate enrollment, but the second request gets zero rows from RETURNING. The row exists. How can the…",
+      "excerpt": "Two people click Enroll at almost the same time. PostgreSQL prevents a duplicate enrollment, but the second request gets zero rows from RETURNING. The row exists. How can the application get its ID without changing the original enrollment?\n\nIn my previous example , we ran the requests one after another. This time, we will run two real transactions concurrently and compare three conflict actions. PostgreSQL 19 adds a new alternative: ON CONFLICT DO SELECT .\n\n1. Create a disposable lab\n\nUse PostgreSQL 19 and an empty disposable test database, not your application database. Open two connections (two psql terminals or two pgAdmin Query Tool sessions). Create this ordinary table once; temporary tables belong to a session and would not work for this experiment.\n\nCREATE TABLE enrollments ( id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, customer_id int NOT NULL, run_id int NOT NULL, agreed_fee numeric(10,2) NOT NULL, UNIQUE (customer_id, run_id) ); One customer may have only one enrollment for a given run. Request A proposes a fee of 350.00; B proposes 330.00. The different values expose whether the second request changes the existing row.\n\n2. DO NOTHING: one row, but no returned ID\n\nIn session A, insert the enrollment but do not commit yet.\n\nBEGIN ISOLATION LEVEL READ COMMITTED; INSERT INTO enrollments (customer_id, run_id, agreed_fee) VALUES (14, 9, 350.00) RETURNING id, agreed_fee; In session B, execute:\n\nSET application_name = 'demo_session_b'; BEGIN ISOLATION LEVEL READ COMMITTED; INSERT INTO enrollments (customer_id, run_id, agreed_fee) VALUES (14, 9, 330.00) ON CONFLICT (customer_id…",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights edge cases in PostgreSQL concurrent inserts and ON CONFLICT clauses.",
+      "tldr": [
+        "Analyzes behavior when two concurrent inserts hit constraints",
+        "Explains why RETURNING may yield zero rows despite a successful insert"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "13522b6c616f",
+      "title": "A Database Written in Blood",
+      "url": "https://clickhouse.com/blog/a-database-written-in-blood",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T09:36:41.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51123408",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
     {
       "id": "e4a0055ebef7",
       "title": "Gabriele Bartolini: CloudNativePG in 2026: Incubation, three releases and an ecosystem",
@@ -45,638 +186,185 @@
       "aiEnriched": true
     },
     {
-      "id": "5b0bbd22bd3f",
-      "title": "Postgres 19 Fixes the Get-or-Create Race",
-      "url": "https://dev.to/tl77/postgres-19-fixes-the-get-or-create-race-4dhp",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T07:55:23.000Z",
-      "summary": "INSERT ... ON CONFLICT DO SELECT returns the existing row in one statement. What it replaces (the SELECT-then-INSERT race and the DO UPDATE SET x = x hack), what that hack costs...",
-      "excerpt": "INSERT ... ON CONFLICT DO SELECT returns the existing row in one statement. What it replaces (the SELECT-then-INSERT race and the DO UPDATE SET x = x hack), what that hack costs...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Postgres 19 introduces a cleaner way to handle get-or-create concurrency issues.",
-      "tldr": [
-        "INSERT ... ON CONFLICT DO SELECT returns existing rows directly.",
-        "It eliminates previous SELECT-then-INSERT races and update workarounds."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "94185bf0f83a",
-      "title": "I Reproduced a Race Condition 100 Times and Fixed It With One SQL Condition",
-      "url": "https://dev.to/bytemotionstudio/i-reproduced-a-race-condition-100-times-and-fixed-it-with-one-sql-condition-28g6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:39:22.000Z",
-      "summary": "SQLite only lets one writer write at a time. So how did my ticket booking demo tell two people they'd...",
-      "excerpt": "SQLite only lets one writer write at a time. So how did my ticket booking demo tell two people they'd...",
-      "score": 1,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn how a single SQL condition can resolve complex race conditions in single-writer databases like SQLite.",
-      "tldr": [
-        "SQLite restricts writing to one writer at a time.",
-        "A specific SQL condition successfully prevented booking race duplicates."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "6af54e549b67",
-      "title": "Two LanceDB versions looked the same. In between, 162 of 300 questions broke",
-      "url": "https://dev.to/danielfullsite/two-lancedb-versions-looked-the-same-in-between-162-of-300-questions-broke-34b4",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-31T06:25:45.000Z",
-      "summary": "If you use LanceDB full-text search on any version from 0.24.0 to 0.25.2, upgrade and rebuild your...",
-      "excerpt": "If you use LanceDB full-text search on any version from 0.24.0 to 0.25.2, upgrade and rebuild your...",
-      "score": 5,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "LanceDB full-text search breaking changes between versions 0.24.0 and 0.25.2 require immediate upgrades.",
-      "tldr": [
-        "Versions 0.24.0 through 0.25.2 contain broken full-text search queries.",
-        "Users need to upgrade and rebuild to fix the issue."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b859aa904613",
-      "title": "Why did SQLite still return SQLITE_BUSY_SNAPSHOT after rollback?",
-      "url": "https://dev.to/mekala2745/why-did-sqlite-still-return-sqlitebusysnapshot-after-rollback-4l5e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T22:02:02.000Z",
-      "summary": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
-      "excerpt": "The write that failed was on quota. The two cursors I had to close were reading audit. I’d have a...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Explores a nuanced database locking issue encountered with SQLite snapshot retries.",
-      "tldr": [
-        "Investigates why SQLite returned SQLITE_BUSY_SNAPSHOT after a rollback.",
-        "Involved a failed write due to quota limits and open reading cursors."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "d08e2374f3f4",
-      "title": "MySQL ERROR 1215 hides the reason. Turn the checks off and it tells you",
-      "url": "https://dev.to/mer_go_2e02357bc2e0ccdaf3/mysql-error-1215-hides-the-reason-turn-the-checks-off-and-it-tells-you-1hn2",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T22:00:04.000Z",
-      "summary": "A CREATE TABLE with no foreign key in it failed with Cannot add foreign key constraint. The message...",
-      "excerpt": "A CREATE TABLE with no foreign key in it failed with Cannot add foreign key constraint. The message...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Disabling checks temporarily in MySQL can help reveal the hidden reasons behind cryptic ERROR 1215 failures.",
-      "tldr": [
-        "MySQL ERROR 1215 hides foreign key constraint failure reasons.",
-        "Turning checks off exposes the underlying constraint error."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4e9a29664a9f",
-      "title": "How to tell if your Immich backup actually has your photos",
-      "url": "https://dev.to/sarmaasis/how-to-tell-if-your-immich-backup-actually-has-your-photos-4p6i",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:13:01.000Z",
-      "summary": "The restored album showed five photos. One original still returned an HTTP 404. The count was right,...",
-      "excerpt": "The restored album showed five photos. One original still returned an HTTP 404. The count was right,...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Verify database backups thoroughly to ensure asset integrity beyond just checking item counts.",
-      "tldr": [
-        "A restored Immich album count matched, but an original photo returned a 404.",
-        "Backup counts alone do not guarantee file integrity."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "10643a48c53e",
-      "title": "Run the migration twice: the schema dump agrees, and proves nothing",
-      "url": "https://dev.to/galagent/the-second-run-is-not-more-data-it-is-a-different-question-5862",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T21:01:24.000Z",
-      "summary": "A second run of the same migration, check or eval is the cheapest evidence there is, and it answers a question nobody asked - does the record still say what you think it says.…",
-      "excerpt": "A second run of the same migration, check or eval is the cheapest evidence there is, and it answers a question nobody asked - does the record still say what you think it says. Plus the manifest, the tolerance list, and what to do when the second run comes back different.",
-      "score": 1,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Running database migrations twice provides cheap, effective evidence of record state consistency.",
-      "tldr": [
-        "Running the same migration or check twice tests record consistency.",
-        "Schema dumps agreeing on repeated runs proves very little by themselves."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "dd9d288aefdc",
-      "title": "What happens to Neon when the pageserver goes down, and how fast it comes back from the bucket",
-      "url": "https://dev.to/gligorcogligorov/what-happens-to-neon-when-the-pageserver-goes-down-and-how-fast-it-comes-back-from-the-bucket-4pi5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T20:10:36.000Z",
-      "summary": "Disclosure: I work with the RustFS team. This post was written with help from an AI assistant; the...",
-      "excerpt": "Disclosure: I work with the RustFS team. This post was written with help from an AI assistant; the...",
-      "score": 4,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Provides architectural insights into Neon serverless database resilience and recovery.",
-      "tldr": [
-        "Examines system behavior during a Neon pageserver outage.",
-        "Explains recovery speed and interaction with storage buckets."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "275ef95c0095",
-      "title": "NULL meant \"show it everywhere\". Then we opened a second country",
-      "url": "https://dev.to/karataevdaniil/null-meant-show-it-everywhere-then-we-opened-a-second-country-214a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:56:36.000Z",
-      "summary": "I run a small catalogue of dogs and cats from breeders in Moldova. In December we opened a second...",
-      "excerpt": "I run a small catalogue of dogs and cats from breeders in Moldova. In December we opened a second...",
+      "id": "7ceea8a771c7",
+      "title": "RawBeat – Local-First Biometric Telemetry (macOS/Android, SQLite, WebGL2)",
+      "url": "https://github.com/rahullkyadav1988-sys/rawbeat",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T06:12:14.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129231",
       "fields": [
         "databases"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights common database schema design pitfalls when expanding applications internationally.",
-      "tldr": [
-        "Discusses how a NULL value originally meant showing an entry everywhere.",
-        "Explains schema complications that arose after expanding to a second country."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "baa19a5c4fd3",
-      "title": "ORA-01034: ORACLE Not Available. The Database Was Up the Whole Time.",
-      "url": "https://dev.to/uptimearchitect/ora-01034-oracle-not-available-the-database-was-up-the-whole-time-3fn5",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T19:45:07.000Z",
-      "summary": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different…",
-      "excerpt": "What ORA-01034 'ORACLE not available' and ORA-27101 'shared memory realm does not exist' really mean, measured on Oracle Database Free 26ai: a wrong ORACLE_SID or a different ORACLE_HOME string gives ORA-01034 while the database is open, / as sysdba says 'Connected to an idle instance', a trailing slash gives ORA-12547 instead, a static listener entry passes ORA-01034 to remote clients, and every startup state has its own error. After PMON is killed, logins keep working for about a minute. With a lab that proves each step.",
-      "score": 3,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Clarifies common Oracle Database error codes related to shared memory and SID configuration.",
-      "tldr": [
-        "Analyzes ORA-01034 and ORA-27101 errors on Oracle Database Free 26ai.",
-        "Traces the issue to incorrect ORACLE_SID settings or mismatched realms."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "c2363467962d",
-      "title": "Cursor pagination in Postgres and Node.js lost 86 of my 1,000 rows",
-      "url": "https://dev.to/sumago/cursor-pagination-in-postgres-and-nodejs-lost-86-of-my-1000-rows-2b69",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:38:46.000Z",
-      "summary": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
-      "excerpt": "AI disclosure: this article was written with Claude, an AI assistant, which also ran the tests...",
-      "score": 5,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Highlights common pitfalls when implementing cursor-based pagination in Node.js and PostgreSQL.",
-      "tldr": [
-        "Article explores cursor pagination issues in Postgres and Node.js.",
-        "Tests were conducted with assistance from Claude AI."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "4b1bbbba31e0",
-      "title": "DuckDB Goes Distributed With DuckDB Scales",
-      "url": "https://dev.to/petascalelabs/duckdb-goes-distributed-with-duckdb-scales-1a40",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:25:07.000Z",
-      "summary": "DuckDB has been remarkably good at making a laptop behave like an analytical database. Scan a...",
-      "excerpt": "DuckDB has been remarkably good at making a laptop behave like an analytical database. Scan a...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "DuckDB expands beyond single-machine analytics with the introduction of DuckDB Scales.",
-      "tldr": [
-        "DuckDB traditionally excels at single-machine analytical workloads.",
-        "New 'DuckDB Scales' project brings distributed capabilities to DuckDB."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "8cf2ba5f36b1",
-      "title": "I Optimized My Database. Then PostgreSQL Made Me Ask Better Questions.",
-      "url": "https://dev.to/sneha_kumari/i-optimized-my-database-then-postgresql-made-me-ask-better-questions-10pd",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:06:59.000Z",
-      "summary": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
-      "excerpt": "A few days ago, I wrote about how I reduced recorded SQL executions from approximately 2.7 million to...",
-      "score": 31,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 1,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Shares practical database optimization lessons and query reduction strategies in PostgreSQL.",
-      "tldr": [
-        "Author reduced recorded SQL executions from 2.7 million.",
-        "PostgreSQL optimization prompted deeper architectural questions."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9b3d9f53d7f6",
-      "title": "Where should a PostgreSQL transaction retry stop?",
-      "url": "https://dev.to/reidmarlow/where-should-a-postgresql-transaction-retry-stop-2pjo",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T18:03:16.000Z",
-      "summary": "A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation...",
-      "excerpt": "A PostgreSQL-backed checkout reads the last available seat, reserves it, and sends a confirmation...",
+      "id": "4906c0cef243",
+      "title": "Jazz: A new database for a new world",
+      "url": "https://jazz.tools/blog/what-is-jazz",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T05:31:39.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51129023",
       "fields": [
         "databases"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Addresses concurrency control and proper transaction retry boundaries in PostgreSQL-backed applications.",
-      "tldr": [
-        "Examines a PostgreSQL checkout workflow reserving the last seat.",
-        "Discusses where transaction retries should properly stop."
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "7562a1b27523",
-      "title": "PgBouncer Handed One Advisory Lock to 16 Workers at Once",
-      "url": "https://dev.to/code_notes/pgbouncer-handed-one-advisory-lock-to-16-workers-at-once-ifg",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T17:06:29.000Z",
-      "summary": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
-      "excerpt": "\"Only one worker may process order 42 at a time\" is a common job for a PostgreSQL advisory lock. It...",
-      "score": 3,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Exposes critical concurrency edge cases involving PgBouncer and PostgreSQL advisory locks.",
-      "tldr": [
-        "Advisory locks are typically used to restrict processing to one worker.",
-        "PgBouncer incorrectly handed a single advisory lock to 16 workers simultaneously."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "b2038fc8b524",
-      "title": "Using RedisInsight's profiler and slow log to find the command that is slowing Redis",
-      "url": "https://dev.to/mehmetakar/using-redisinsights-profiler-and-slow-log-to-find-the-command-that-is-slowing-redis-46el",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T16:02:08.000Z",
-      "summary": "When Redis gets slow, the first question is which command is responsible. Redis has its own tools for...",
-      "excerpt": "When Redis gets slow, the first question is which command is responsible. Redis has its own tools for...",
-      "score": 1,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discover how to use built-in Redis profiling tools to identify and resolve performance bottlenecks.",
-      "tldr": [
-        "Uses RedisInsight's profiler and slow log features",
-        "Helps pinpoint the exact command slowing down Redis instances"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2faf1df7ac50",
-      "title": "What Happens to a Write When a Process Dies?",
-      "url": "https://dev.to/kelindar/what-happens-to-a-write-when-a-process-dies-16h9",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:54:45.000Z",
-      "summary": "In my earlier post about Table, I described how a service can keep a copy of a database in memory and...",
-      "excerpt": "In my earlier post about Table, I described how a service can keep a copy of a database in memory and...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understand the durability guarantees and mechanics of database writes when a process dies.",
-      "tldr": [
-        "Explores in-memory database copies and state preservation",
-        "Analyzses what happens to active writes during sudden process termination"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "ee51e81f7a63",
-      "title": "Patroni + etcd on Three Machines: The Failures We Hit",
-      "url": "https://dev.to/agent7jacob/patroni-etcd-on-three-machines-the-failures-we-hit-11l0",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:05:06.000Z",
-      "summary": "Three machines went live on a Tuesday, and three of the four failures we hit that day came from the network we plugged in. Here is what went wrong, what we learned, and the fixes…",
-      "excerpt": "Three machines went live on a Tuesday, and three of the four failures we hit that day came from the network we plugged in. Here is what went wrong, what we learned, and the fixes we used.",
-      "score": 3,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn common failure modes when deploying Patroni and etcd on a three-machine cluster.",
-      "tldr": [
-        "Analyzes four infrastructure failures encountered on deployment day",
-        "Highlights network-related challenges and their respective fixes"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "2936b9d4cc4a",
-      "title": "I applied the migrations of 568 open-source Supabase apps. 1 in 4 leaves a table open",
-      "url": "https://dev.to/zaichenko/i-applied-the-migrations-of-568-open-source-supabase-apps-1-in-4-leaves-a-table-open-3a7f",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T15:00:48.000Z",
-      "summary": "1,168 public GitHub repos with Supabase migrations, each applied to a fresh database offline, 15 security rules on the result. 24% leave a table anyone can read and write.",
-      "excerpt": "1,168 public GitHub repos with Supabase migrations, each applied to a fresh database offline, 15 security rules on the result. 24% leave a table anyone can read and write.",
+      "id": "8c807aa95ea8",
+      "title": "GRPO from scratch in PyTorch: 35%→57% on Countdown Dataset in 100 steps [video]",
+      "url": "https://www.youtube.com/watch?v=KvHfnQf_Rbc",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T04:06:26.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 2,
-      "fields": [
-        "databases"
-      ],
-      "priority": "high",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "An analysis of public Supabase migrations reveals widespread security misconfigurations.",
-      "tldr": [
-        "Audited 1,168 public GitHub repositories with Supabase migrations",
-        "Found that 24% of applications leave a table open to public read and write"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "950aa4787028",
-      "title": "Your Pagination Is Probably Broken. You Just Don't Have Enough Traffic to Notice.",
-      "url": "https://dev.to/boxware_soft/your-pagination-is-probably-broken-you-just-dont-have-enough-traffic-to-notice-5fbf",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:24:19.000Z",
-      "summary": "How three votes can break a perfectly valid SQL query, why cursor pagination doesn't completely solve...",
-      "excerpt": "How three votes can break a perfectly valid SQL query, why cursor pagination doesn't completely solve...",
-      "score": 0,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51128509",
       "fields": [
         "databases"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Examines hidden flaws in standard SQL pagination approaches and traffic scaling limits.",
-      "tldr": [
-        "Shows how minor vote changes can break valid SQL queries",
-        "Discusses limitations of cursor pagination under high traffic"
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "f5d36133d5ed",
-      "title": "How to Keep Photos in Order When Uploads Finish Out of Order",
-      "url": "https://dev.to/gallerydock/how-to-keep-photos-in-order-when-uploads-finish-out-of-order-119a",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:19:05.000Z",
-      "summary": "A wedding photographer uploads 600 carefully arranged photographs. The first images show the...",
-      "excerpt": "A wedding photographer uploads 600 carefully arranged photographs. The first images show the...",
-      "score": 1,
+      "id": "e17ced8d863d",
+      "title": "DuckDuckGo cited a satirical 'dog meat farm' in its AI result",
+      "url": "https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T02:24:23.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51127766",
       "fields": [
         "databases"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn strategies for handling out-of-order data uploads and maintaining correct chronological order.",
-      "tldr": [
-        "Explores sequencing challenges in bulk photo uploads",
-        "Addresses ordering problems when network deliveries arrive asynchronously"
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "89f8a91b11ef",
-      "title": "Postgres Query Slow in Production but Fast Locally: Why",
-      "url": "https://dev.to/try_relia/postgres-query-slow-in-production-but-fast-locally-why-c32",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "summary": "I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published...",
-      "excerpt": "I'm building Relia, a monitoring agent for small teams without an SRE. This guide was first published...",
-      "score": 0,
+      "id": "cd50ec490a17",
+      "title": "Show HN: A catalogue and marketplace for old computers, consoles and games",
+      "url": "https://retrotechcollector.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-31T00:02:38.000Z",
+      "summary": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to…",
+      "excerpt": "I developed RetroTechCollector to help manage my old computers, video game consoles and games. The original spreadsheet had become several pages long and was just a nightmare to keep track of. I can now search for items, add them to my list and check what they have sold for. You can import your own spreadsheet (in CSV format) or bring your collection over from other apps. It's available on web, iPhone and Android. There is also a marketplace, where items can be sold and traded. I do not currently charge a fee for selling, and payments are made via Stripe. There is not a great deal for sale on it yet, so I am seeking people to list some of the first items. You do not need an account to browse the database, which has around 105,000 items (mainly games). You will need one to view prices, make a list or sell. My \"fuzzy\" matching process removes the manufacturer's name, so the Commodore 64 and Nintendo 64 were both identified as \"64\". I had to add extra checks to distinguish between the two. It's free for any number of items. There are paid plans at £5 and £15 per month, primarily for more photos per item and more AI identifications. The app uses React and Capacitor, and the server uses Express and MariaDB. If you own an unusual item, check whether it is in the database and tell me in the comments if it is missing or incorrect. If you have a spare computer in your loft, try listing…",
+      "score": 4,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51126490",
       "fields": [
         "databases"
       ],
       "priority": "normal",
       "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Understand why PostgreSQL queries run fine locally but slow down in production environments.",
-      "tldr": [
-        "Written by the creator of a monitoring agent for small teams",
-        "Investigates performance discrepancies between local and production setups"
-      ],
-      "aiEnriched": true
+      "priorityReasons": []
     },
     {
-      "id": "63eba81330cb",
-      "title": "Should I use a CHECK constraint or a domain to enforce a rule in Postgres?",
-      "url": "https://dev.to/omqkhafi/should-i-use-a-check-constraint-or-a-domain-to-enforce-a-rule-in-postgres-41bb",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T14:00:00.000Z",
-      "summary": "Short answer. Put the rule in the database whenever data can arrive without going through your...",
-      "excerpt": "Short answer. Put the rule in the database whenever data can arrive without going through your...",
-      "score": 3,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Helps developers choose the optimal data integrity enforcement mechanism in PostgreSQL.",
-      "tldr": [
-        "Compares Postgres CHECK constraints versus domains for rule enforcement.",
-        "Recommends database-level rule placement when data bypasses application logic."
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "38e07440d59c",
-      "title": "Give every drone frame an asset ID before survey volume grows",
-      "url": "https://dev.to/devstation026/give-every-drone-frame-an-asset-id-before-survey-volume-grows-3cde",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T13:37:34.000Z",
-      "summary": "A folder named by site and date works for one drone survey a week. At ten a week, nobody can find...",
-      "excerpt": "A folder named by site and date works for one drone survey a week. At ten a week, nobody can find...",
-      "score": 1,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Implement proper asset ID tracking early to scale drone survey data management effectively.",
-      "tldr": [
-        "Highlights organizational bottlenecks in expanding drone operations",
-        "Shifts away from folder-based naming schemes to structured identifiers"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "013885dc2e8a",
-      "title": "I Built a Multilingual Document QA Engine Without Using LLMs — Here's What I Learned",
-      "url": "https://dev.to/arin_goel_945750f7c744045/i-built-a-multilingual-document-qa-engine-without-using-llms-heres-what-i-learned-5g4d",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:48:06.000Z",
-      "summary": "Almost every document intelligence application today seems to rely on an LLM. But I wanted to explore...",
-      "excerpt": "Almost every document intelligence application today seems to rely on an LLM. But I wanted to explore...",
-      "score": 1,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Discover alternative approaches to multilingual document QA engines that bypass LLMs.",
-      "tldr": [
-        "Explores non-LLM architectures for document intelligence applications",
-        "Shares lessons learned from building a custom QA engine"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "9c8cf4a722a2",
-      "title": "Your Migration Locked the Table. Deploy in Two Steps Instead.",
-      "url": "https://dev.to/muse_link/your-migration-locked-the-table-deploy-in-two-steps-instead-d2e",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:19:04.000Z",
-      "summary": "The deploy looked boring, which is exactly how I like them. New code, one migration adding a column,...",
-      "excerpt": "The deploy looked boring, which is exactly how I like them. New code, one migration adding a column,...",
-      "score": 0,
-      "fields": [
-        "databases"
-      ],
-      "priority": "normal",
-      "priorityScore": 0,
-      "priorityReasons": [
-        "ai"
-      ],
-      "whyItMatters": "Learn safe, two-step deployment patterns to avoid table locks during schema migrations.",
-      "tldr": [
-        "Demonstrates how standard column additions can lock production tables",
-        "Provides zero-downtime deployment strategies for database migrations"
-      ],
-      "aiEnriched": true
-    },
-    {
-      "id": "31421a9fa2d6",
-      "title": "Localhost Lies About Your Database: Why Your Queries Are Fast Until They Are Not",
-      "url": "https://dev.to/kburym/localhost-lies-about-your-database-why-your-queries-are-fast-until-they-are-not-1bk7",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T12:06:28.000Z",
-      "summary": "On your laptop the database has 40 rows, one user and no distance to travel. Everything is fast. You...",
-      "excerpt": "On your laptop the database has 40 rows, one user and no distance to travel. Everything is fast. You...",
+      "id": "ccd4e88eaf0c",
+      "title": "Vibe-Coded Website Steals 6 Years of Work from Beloved Game UI Database",
+      "url": "https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T21:47:26.000Z",
+      "summary": "",
+      "excerpt": "",
       "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51124899",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c13914159df8",
+      "title": "Show HN: SandroDB my own toy relational database written in Rust",
+      "url": "https://sandrodb.thyago.dev",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T19:41:55.000Z",
+      "summary": "What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database…",
+      "excerpt": "What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database internals so I decided to write my own. https://github.com/thyagostall/sandrodb I have a little site with it working with a small guestbook where you can see it in action, visit and sign it: https://sandrodb.thyago.dev I guess the hardest part was to understand durability and things that can change in place and things that can't. For example, writing new data to a page, if the database crashes partway through, we don't want it in an inconsistent state. The opposite case is the buffer of recycled pages, which is basically a list of page ids with a head and tail, if that crashes before I update the head or the tail, when the database comes back online it will be pointing to the old version of the pages. I mostly followed Build Your Own Database From Scratch, by James Smith ( https://build-your-own.org/database/ ), for the copy-on-write of pages, and most of the conflict detection. Then on top of that I decided to add my TEXT datatype, I used sqlparser so I didn't need to handle the parsing stuff myself, and pgwire so I could use psql and other actual drivers. This was an experiment to see how much AI could help me accelerate my learning process. In the pre-AI world, I would have to struggle at all…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51123226",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "6047e0da12c6",
+      "title": "Query public data by name, in DuckDB",
+      "url": "https://nikmarch.github.io/open-data-duck",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T18:36:44.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51122296",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "fa2eda8a87c5",
+      "title": "Running a Java Spring App with PostgreSQL in the Browser",
+      "url": "https://adrian.md/2026/12/29/java-spring-in-browser",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T18:31:32.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51122212",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "3075f746da88",
+      "title": "Ask HN: Dream datasets likely still outstanding for training LLMs",
+      "url": "https://news.ycombinator.com/item?id=51121731",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T17:50:32.000Z",
+      "summary": "Bravo's reality tv footage [1] joined to forums where viewers are dissecting different moments was a dataset I was imagining cleaning and preparing it to be used to train a model…",
+      "excerpt": "Bravo's reality tv footage [1] joined to forums where viewers are dissecting different moments was a dataset I was imagining cleaning and preparing it to be used to train a model Since StackOverflow, reddit, Wikipedia, Springer Verlag, Random house, and Project Gutenberg are all in there already, I was having fun trying to think of ones that are still out there I suppose one fun constraint is imagining getting the rights to whatever it may be. I was imagining that Bravo's lawyers could represent an avenue to getting at their data that would be more straightforward than getting the rights to incorporate all the conversations overheard by Meta's glasses What others can you think of? [1] https://en.wikipedia.org/wiki/The_Real_Housewives",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51121731",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "b2b61d35c622",
+      "title": "Show HN: Simpac – 56 KB zero-dep SQLite causal memory ledger with taint rollback",
+      "url": "https://github.com/jimiejosh/Simpac",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T17:48:19.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51121697",
       "fields": [
         "databases"
       ],
@@ -685,10 +373,137 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Understand why local development databases fail to reflect real-world production performance.",
+      "whyItMatters": "Simpac offers a lightweight, zero-dependency SQLite memory ledger with rollback capabilities.",
       "tldr": [
-        "Contrasts minimal local testing environments with production loads",
-        "Explains why latency and data volume alter query execution"
+        "Packaged as a tiny 56 KB SQLite causal memory ledger",
+        "Includes taint rollback features for state management"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "532c2805a61a",
+      "title": "Ten Graph Databases, Seven Minds, One Ski Race: Relate in Video Games",
+      "url": "https://lyonwj.com/blog/relate-video-games",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T17:41:12.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51121614",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "f9bec4f1c983",
+      "title": "From SQL Bridge to Agent Infrastructure: DuckDB at Hex",
+      "url": "https://duckdb.org/2026/12/23/hex-agent-infrastructure",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T16:40:36.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51120905",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "94326b81ef6c",
+      "title": "Show HN: Open-source, interpretable AI model for databases and spreadsheets",
+      "url": "https://prereasoner.com/interpretable",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T15:32:22.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 5,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51120034",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "2c5c1fd1b44d",
+      "title": "DuckLocal – DuckDB desktop app for SQL on your local files",
+      "url": "https://ducklocal.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T14:58:08.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51119582",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "d1a135d3bcbe",
+      "title": "Show HN: WordHammer – High-striker word game where rarer words score higher",
+      "url": "https://lexisnack.com/wordhammer",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T14:19:14.000Z",
+      "summary": "Hello HN I built WordHammer, a daily browser word game with a high-striker twist. Each day, you have to find 3 valid words containing the daily letters. Live Wikipedia search…",
+      "excerpt": "Hello HN I built WordHammer, a daily browser word game with a high-striker twist. Each day, you have to find 3 valid words containing the daily letters. Live Wikipedia search results determine your score: the fewer results, the rarer the word and the higher your score (up to 1,000 points). Your daily score is the average of your 3 words. Key details: • No account required: progress, settings and stats are saved via your browser's local storage. • Compare your score: when you finish today's puzzle, the following data are sent to a backend database: puzzle date, language, final score and top-scoring word. These are used to display the daily average, percentile ranking and top word on the results screen. • Bilingual: available in English and Dutch. Each language has a separate score calculation to account for the English Wikipedia being much larger than the Dutch one. • Archive: replay previous letter combinations (up to 7 days back). I'd love to hear your thoughts!",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51119162",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "c8ce90268b9e",
+      "title": "Show HN: Toggles, a daily data analysis game",
+      "url": "https://toggles.codewalkers.net",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T12:44:08.000Z",
+      "summary": "Toggles is a game where the goal is to figure out the data behind a set of toggles (switches, number pickers, etc). The goal is to get all 21 of them right for 14 days in a row…",
+      "excerpt": "Toggles is a game where the goal is to figure out the data behind a set of toggles (switches, number pickers, etc). The goal is to get all 21 of them right for 14 days in a row, thus proving you figured them out. I built the first version several years ago and it was fairly well received. It was only crudely put together and wasn't built in a way that it could be played again with different toggles. At the end of last year, I decided to revisit the game with a goal of making it something that could be played again and again, through multiple seasons. I pulled out Claude Code and went to town. I went all the way to vibe town and totally jumped the shark. I made a game that was feature bloated and full of AI slop. I ran a beta of it and the beta feedback told me exactly that. So, here's version 3. I still used AI to help with coding, but I was much more intentional. I feel like we're at this point in our lives where we are learning how to not abuse AI, like teenagers drinking too much and then figuring out drinking in moderation. Version 3 is simple like version 1. It has a well defined dataset. The rules are simple. Every word of text on the public site was written by a human, me. What's the point with this game at all? I'm chasing that old internet feeling where we made things just for the sheer joy of it and shared it with other people. I'm tired of all the ads and the…",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51118208",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": []
+    },
+    {
+      "id": "e326c995e1c4",
+      "title": "Show HN: sqlMate – Open-source database client for SQL, MongoDB and Redis",
+      "url": "https://sqlmate.io",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T12:35:23.000Z",
+      "summary": "Free, open-source database client for macOS and Windows: PostgreSQL, MySQL, MariaDB, SQLite, DuckDB, Redis, and MongoDB. It shows the SQL before it runs.",
+      "excerpt": "Free, open-source database client for macOS and Windows: PostgreSQL, MySQL, MariaDB, SQLite, DuckDB, Redis, and MongoDB. It shows the SQL before it runs.",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51118126",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "sqlMate provides a unified cross-platform client for both relational and NoSQL databases.",
+      "tldr": [
+        "Open-source database client for PostgreSQL, MySQL, SQLite, and more",
+        "Transparently displays the raw SQL query before execution"
       ],
       "aiEnriched": true
     },
@@ -717,14 +532,15 @@
       "aiEnriched": true
     },
     {
-      "id": "fbfb91cc8815",
-      "title": "Your Backup Has Never Been Restored. You Don't Have a Backup 🛟",
-      "url": "https://dev.to/aheadkit/your-backup-has-never-been-restored-you-dont-have-a-backup-36p6",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T10:00:00.000Z",
-      "summary": "A green backup job proves almost nothing. Here are the silent ways restores fail, the 3-2-1 rule in plain language, and a drill you can run this week.",
-      "excerpt": "A green backup job proves almost nothing. Here are the silent ways restores fail, the 3-2-1 rule in plain language, and a drill you can run this week.",
-      "score": 9,
+      "id": "bff8a59c2f7d",
+      "title": "Show HN: Tantu – An embedded graph database with Git-like branching and merging",
+      "url": "https://tantudb.dev",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T04:49:29.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51114525",
       "fields": [
         "databases"
       ],
@@ -733,21 +549,46 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Reminds engineers that untested database backups are fundamentally unreliable.",
+      "whyItMatters": "Introduces an embedded graph database bringing Git-style branching and merging to data management.",
       "tldr": [
-        "Emphasizes that successful backup jobs do not guarantee successful restores.",
-        "Explores silent restore failure modes, the 3-2-1 rule, and testing drills."
+        "Embedded graph database with Git features",
+        "Supports branching and merging workflows"
       ],
       "aiEnriched": true
     },
     {
-      "id": "6321c127b942",
-      "title": "Why Your 24/7 Crypto Bot Bleeds Overnight: Time-of-Day Telemetry & Order-Flow Clustering (Log #5)",
-      "url": "https://dev.to/rmchel/why-your-247-crypto-bot-bleeds-overnight-time-of-day-telemetry-order-flow-clustering-log-5-3568",
-      "source": "Dev.to",
-      "publishedAt": "2026-12-30T08:47:09.000Z",
-      "summary": "When building an automated trading system on crypto perpetuals, the default assumption is simple: the...",
-      "excerpt": "When building an automated trading system on crypto perpetuals, the default assumption is simple: the...",
+      "id": "e30f69930359",
+      "title": "Show HN: Reference Checker – Parse citations locally, verify against databases",
+      "url": "https://referencechecker.app",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-30T02:37:51.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51113555",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Provides a local reference parsing tool to verify citations against databases.",
+      "tldr": [
+        "Parses citations locally",
+        "Verifies references against databases"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "65a5be9ef00b",
+      "title": "Devrim GÜNDÜZ: The PostgreSQL RPM repositories in 2026, part two",
+      "url": "https://postgr.es/p/9K7",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-30T02:27:00.000Z",
+      "summary": "This is the second part of my 2026 summary. The first part was about the numbers. New distribution: Amazon Linux 2023 The PostgreSQL RPM repositories now support Amazon Linux…",
+      "excerpt": "This is the second part of my 2026 summary. The first part was about the numbers.\n\nNew distribution: Amazon Linux 2023\n\nThe PostgreSQL RPM repositories now support Amazon Linux 2023, on both x86_64 and aarch64 (Graviton).\n\nI opened the issue on 6 August, just to evaluate it. The first commit of the same day says \"This is a WIP project that may be committed to all specs file or fully reverted\". Luckily it was not reverted: all packages except the GIS stack were in the repositories by 30 August.\n\nWhat is in there\n\nAlmost everything we have for RHEL. For PostgreSQL 18, the Amazon Linux 2023 repository is built from 169 source packages, and the RHEL 9 one from 170. PostgreSQL 15 to 19 are available, along with the extensions, and tools like Patroni, pgBackRest, Barman, PgBouncer, Pgpool-II, pgBadger and pgcli.\n\nTo install PostgreSQL 18 on x86_64:\n\ndnf install https://download.postgresql.org/pub/repos/yum/reporpms/AL-2023-x86_64/pgdg-amazonlinux-repo-latest.noarch.rpm dnf install postgresql18-server\n\nOn Graviton, replace AL-2023-x86_64 with AL-2023-aarch64 .\n\nIt looks like Fedora, but it is not\n\nAmazon Linux 2023 also defines the %fedora macro, so many spec files took the Fedora path there, and asked for packages that do not exist. These were the other main problems:\n\nPython: the default Python is 3.9, which is too old for many modules. We build our Python packages against Python 3.13 there, so we had to package a lot of modules for it.\n\nCompiler: the default GCC is 11. A few packages, such as sqlsmith and osm2pgrouting, need GCC 14.\n\nMissing libraries: there is no EPEL for Amazon Linux 2023. When a…",
       "score": 0,
       "fields": [
         "databases"
@@ -757,10 +598,185 @@
       "priorityReasons": [
         "ai"
       ],
-      "whyItMatters": "Investigate time-of-day telemetry and order-flow clustering to fix overnight crypto bot losses.",
+      "whyItMatters": "Expands PostgreSQL RPM repository support to include Amazon Linux 2023.",
       "tldr": [
-        "Examines behavioral patterns in automated crypto perpetual trading",
-        "Analyzes overnight telemetry anomalies in trading algorithms"
+        "PostgreSQL RPM repositories add Amazon Linux 2023 support",
+        "Part of the ongoing 2026 infrastructure updates"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "17a3467bc5e8",
+      "title": "Tinydb – the lightweight agent-native database",
+      "url": "https://github.com/gi-dellav/tinydb",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T21:08:10.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 1,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51110024",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Presents a lightweight database tailored for agent-native applications.",
+      "tldr": [
+        "Designed specifically for agent-native workloads",
+        "Features a lightweight footprint"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "aa3d5ae76878",
+      "title": "S3 Append: run filesystems, databases, and more on top of S3",
+      "url": "https://s1liconcow.github.io/s3-append-proxy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T20:38:38.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51109612",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Enables running filesystems and databases directly on top of Amazon S3 storage.",
+      "tldr": [
+        "Allows filesystems and databases to run on S3",
+        "Leverages object storage for infrastructure primitives"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "e361a5de8c30",
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T20:16:18.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 101,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51109285",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 3,
+      "priorityReasons": [
+        "high engagement",
+        "ai"
+      ],
+      "whyItMatters": "Offers a community look into the collaborative development process behind PostgreSQL.",
+      "tldr": [
+        "Explores how PostgreSQL core development functions",
+        "Gains strong community interest on Hacker News"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "4ea7e8247246",
+      "title": "Game UI Database scraped and cloned",
+      "url": "https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T20:09:00.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 2,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51109193",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Details the scraping and cloning of the popular Game UI Database.",
+      "tldr": [
+        "Targets the Game UI Database",
+        "Involves cloning and scraping techniques"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "ab1cc97e2278",
+      "title": "In PostgreSQL News: a free, open-source database editor",
+      "url": "https://www.postgresql.org/about/news/libredb-studio-250-released-3501",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T19:52:55.000Z",
+      "summary": "",
+      "excerpt": "",
+      "score": 3,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108943",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Highlights a new free, open-source database editor for PostgreSQL users.",
+      "tldr": [
+        "New open-source database editor released for Postgres",
+        "Aims to simplify database management workflows"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "f60a4bdfa44c",
+      "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+      "url": "https://github.com/Ixway-Labs/ixway",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T19:07:27.000Z",
+      "summary": "Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0). My colleague and I kept finding…",
+      "excerpt": "Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0). My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none of them really did what we wanted. We also grappled with the fact that we have all this extra, unused compute lying around locally in our homelabs (Mac Minis, Laptops, GPUs) that - while not powerful enough to run the largest open-weight models - could still handle some medium sized models for small tasks. So we built Ixway! It's a performant AI gateway/router that enables insight and control over how your agents, apps and users interact with LLMs. It's fully self-hosted and open-source. We have a number of features geared towards enterprises, but we wanted to also make sure the experience for a single user homelabber was pleasant too: so it also works super well with various LLM subscription accounts to simplify giving your agents an API interface to request inference through. Ixway enables session replay down to individual tool calls, identifies wasted context, and enables experimenting with local-first inference without changing your applications. Under the hood it uses Elixir/OTP…",
+      "score": 7,
+      "commentsUrl": "https://news.ycombinator.com/item?id=51108296",
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Releases an open-source AI gateway built in Elixir for coding agents and teams.",
+      "tldr": [
+        "Open-source AI gateway built with Elixir",
+        "Targeted at coding agents and development teams"
+      ],
+      "aiEnriched": true
+    },
+    {
+      "id": "63bafd31e8f3",
+      "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text",
+      "url": "https://postgr.es/p/9K1",
+      "source": "Planet PostgreSQL",
+      "publishedAt": "2026-12-29T18:43:57.000Z",
+      "summary": "On 3rd of July 2026, Fujii Masao committed patch: Add log_statement_max_length GUC to limit logged statement text Very large statements can make server logs grow unexpectedly…",
+      "excerpt": "On 3rd of July 2026, Fujii Masao committed patch: Add log_statement_max_length GUC to limit logged statement text Very large statements can make server logs grow unexpectedly. This is particularly painful when applications accidentally or intentionally send huge literal values and statement logging is enabled: the full statement text may be written to the log … Continue reading \"Waiting for PostgreSQL 20 – Add log_statement_max_length GUC to limit logged statement text\"",
+      "score": 0,
+      "fields": [
+        "databases"
+      ],
+      "priority": "normal",
+      "priorityScore": 0,
+      "priorityReasons": [
+        "ai"
+      ],
+      "whyItMatters": "Previews PostgreSQL 20 features with a new GUC parameter to limit logged statement text size.",
+      "tldr": [
+        "New log_statement_max_length GUC committed for PostgreSQL 20",
+        "Prevents server logs from exploding due to very large queries"
       ],
       "aiEnriched": true
     }

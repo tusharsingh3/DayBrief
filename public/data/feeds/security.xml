@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DayBrief — Security</title>
+    <link>https://daybrief.tushar-singh.com/?fields=security</link>
+    <atom:link href="https://daybrief.tushar-singh.com/data/feeds/security.xml" rel="self" type="application/rss+xml" />
+    <description>Curated, deduplicated rolling news feed for Security from DayBrief.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 31 Dec 2026 17:36:47 GMT</lastBuildDate>
+    <item>
+      <title>Civoryx and the Business of AI Visibility</title>
+      <link>https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy</link>
+      <guid isPermaLink="true">https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy</guid>
+      <pubDate>Thu, 31 Dec 2026 17:35:11 GMT</pubDate>
+      <source url="https://cyberwatchdesk.com/reports/civoryx-ai-visibility-economy">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Made a new year wish you have to light yourself</title>
+      <link>https://anikalplabs.vercel.app/wish</link>
+      <guid isPermaLink="true">https://anikalplabs.vercel.app/wish</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:17 GMT</pubDate>
+      <source url="https://anikalplabs.vercel.app/wish">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Pruning constantterm/gln with static rules (tools and demo, &gt;15% WIP)</title>
+      <link>https://github.com/dan-blank/gln-compact</link>
+      <guid isPermaLink="true">https://github.com/dan-blank/gln-compact</guid>
+      <pubDate>Thu, 31 Dec 2026 17:33:11 GMT</pubDate>
+      <source url="https://github.com/dan-blank/gln-compact">Hacker News</source>
+      <description>I&apos;m using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line…</description>
+    </item>
+    <item>
+      <title>Stephen Wolfram: Physics doesn&apos;t explain the universe. Computation does [video]</title>
+      <link>https://www.youtube.com/watch?v=-2Iph3gm4kI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-2Iph3gm4kI</guid>
+      <pubDate>Thu, 31 Dec 2026 17:28:45 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=-2Iph3gm4kI">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Igotchu – Evidence-gated security and SEO audits for AI coding agents</title>
+      <link>https://abhijeeth12.github.io/igotchu</link>
+      <guid isPermaLink="true">https://abhijeeth12.github.io/igotchu</guid>
+      <pubDate>Thu, 31 Dec 2026 17:21:17 GMT</pubDate>
+      <source url="https://abhijeeth12.github.io/igotchu">Hacker News</source>
+    </item>
+    <item>
+      <title>US National Debt Reaches $40.86T</title>
+      <link>https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</link>
+      <guid isPermaLink="true">https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708</guid>
+      <pubDate>Thu, 31 Dec 2026 17:18:23 GMT</pubDate>
+      <source url="https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Science Signals – AI finds the 5 most important science papers daily</title>
+      <link>https://sciencesignals.com</link>
+      <guid isPermaLink="true">https://sciencesignals.com</guid>
+      <pubDate>Thu, 31 Dec 2026 17:14:38 GMT</pubDate>
+      <source url="https://sciencesignals.com">Hacker News</source>
+      <description>I made a simple website that looks over a couple thousand science papers released every day and finds the five that are the most important. I&apos;ve really been enjoying waking up to…</description>
+    </item>
+    <item>
+      <title>America&apos;s Deceptive War on Iran</title>
+      <link>https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran</link>
+      <guid isPermaLink="true">https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran</guid>
+      <pubDate>Thu, 31 Dec 2026 17:12:23 GMT</pubDate>
+      <source url="https://www.washingtonpost.com/national-security/interactive/2026/12/30/inside-trumps-deceptive-war-iran">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] France&apos;s ID agency suspends services after data breach</title>
+      <link>https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 17:07:16 GMT</pubDate>
+      <source url="https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31">Hacker News</source>
+      <description>France&apos;s official ID agency has been forced to suspend digital services due to a confirmed data breach.</description>
+    </item>
+    <item>
+      <title>[HIGH] Basecamp and HEY maker discloses data breach affecting 76,000 accounts</title>
+      <link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts</link>
+      <guid isPermaLink="true">https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts</guid>
+      <pubDate>Thu, 31 Dec 2026 17:06:52 GMT</pubDate>
+      <source url="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts">Hacker News</source>
+      <description>Basecamp and HEY disclosed a significant data breach impacting tens of thousands of user accounts.</description>
+    </item>
+    <item>
+      <title>Show HN: New Year&apos;s Bingo – make a bingo board of your goals for the year</title>
+      <link>https://newyearsbingo.app</link>
+      <guid isPermaLink="true">https://newyearsbingo.app</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:55 GMT</pubDate>
+      <source url="https://newyearsbingo.app">Hacker News</source>
+      <description>A few years ago at a New Year&apos;s Party, our friend brought a stack of paper bingo boards and suggested an activity where we all added 25 goals that we wanted to achieve in the…</description>
+    </item>
+    <item>
+      <title>Ask HN: Storing Data in DNA?</title>
+      <link>https://news.ycombinator.com/item?id=51135474</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135474</guid>
+      <pubDate>Thu, 31 Dec 2026 17:02:24 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135474">Hacker News</source>
+      <description>I&apos;ve just wrapped up a hobby project [1] around storing digital data in DNA. I couldn&apos;t really settle on a bull case for why one might want this, but some friends started emailing…</description>
+    </item>
+    <item>
+      <title>Find and read content on images of bank checks, pure Go no deps</title>
+      <link>https://github.com/Arrayscape/checkreader</link>
+      <guid isPermaLink="true">https://github.com/Arrayscape/checkreader</guid>
+      <pubDate>Thu, 31 Dec 2026 16:58:15 GMT</pubDate>
+      <source url="https://github.com/Arrayscape/checkreader">Hacker News</source>
+    </item>
+    <item>
+      <title>Nimony 6.0.0 – The final evolution of Nim</title>
+      <link>https://nimony.org/version_6_0_0.html</link>
+      <guid isPermaLink="true">https://nimony.org/version_6_0_0.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:39:45 GMT</pubDate>
+      <source url="https://nimony.org/version_6_0_0.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Microsoft&apos;s AI Chief: 15 predictions for 2027</title>
+      <link>https://x.com/mustafasuleyman/status/2137942334503370810</link>
+      <guid isPermaLink="true">https://x.com/mustafasuleyman/status/2137942334503370810</guid>
+      <pubDate>Thu, 31 Dec 2026 16:34:00 GMT</pubDate>
+      <source url="https://x.com/mustafasuleyman/status/2137942334503370810">Hacker News</source>
+      <description>We are living through the arrival of a force completely unlike us, an alien intelligence that’s on track to be far smarter and more capable than any human by the end of 2027. It’s…</description>
+    </item>
+    <item>
+      <title>What changed since Monday? Snapshots for files, processes and ports</title>
+      <link>https://news.ycombinator.com/item?id=51135075</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135075</guid>
+      <pubDate>Thu, 31 Dec 2026 16:33:34 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135075">Hacker News</source>
+      <description>Hi, I am a professional SWE worked in Java,C/C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of…</description>
+    </item>
+    <item>
+      <title>Tell HN: Happy New Year 2027 from before the Singularity</title>
+      <link>https://news.ycombinator.com/item?id=51135055</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51135055</guid>
+      <pubDate>Thu, 31 Dec 2026 16:31:50 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51135055">Hacker News</source>
+      <description>Leaving this here for the historians, the agents, and whoever tf is reading HN in 2037. For now, we’re still human, still curious, still building things left and right just to see…</description>
+    </item>
+    <item>
+      <title>How &quot;reverse game theory&quot; could keep AI agents in check</title>
+      <link>https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment</link>
+      <guid isPermaLink="true">https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment</guid>
+      <pubDate>Thu, 31 Dec 2026 16:30:39 GMT</pubDate>
+      <source url="https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Maiar – a mindmap-like environment for multi-agent work</title>
+      <link>https://github.com/freetonik/maiar</link>
+      <guid isPermaLink="true">https://github.com/freetonik/maiar</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:59 GMT</pubDate>
+      <source url="https://github.com/freetonik/maiar">Hacker News</source>
+      <description>I like Unreal Engine&apos;s blueprints (RIP), and always wanted something similar but even more visual and interactive for general software engineering. Most modern agentic tools look…</description>
+    </item>
+    <item>
+      <title>[HIGH] Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
+      <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
+      <guid isPermaLink="true">https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</guid>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 GMT</pubDate>
+      <source url="https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers">Hacker News</source>
+      <description>Claude chat titles were inadvertently transmitted in plaintext to third-party analytics via a cloaked subdomain.</description>
+    </item>
+    <item>
+      <title>I&apos;ve been buying unbanned Claude accounts for days. Here&apos;s what they&apos;re for</title>
+      <link>https://chinatter.com/p/v2ex-1268945</link>
+      <guid isPermaLink="true">https://chinatter.com/p/v2ex-1268945</guid>
+      <pubDate>Thu, 31 Dec 2026 16:16:58 GMT</pubDate>
+      <source url="https://chinatter.com/p/v2ex-1268945">Hacker News</source>
+    </item>
+    <item>
+      <title>I made a robot cover band Muscles play simulated instruments and voice boxes</title>
+      <link>https://neuronsforpeace.com</link>
+      <guid isPermaLink="true">https://neuronsforpeace.com</guid>
+      <pubDate>Thu, 31 Dec 2026 16:15:16 GMT</pubDate>
+      <source url="https://neuronsforpeace.com">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Anthropic confirms failed cyberattacks amid Google AI breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach</guid>
+      <pubDate>Thu, 31 Dec 2026 16:14:11 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach">BleepingComputer</source>
+      <description>Anthropic confirms cyberattacks targeting its infrastructure alongside a major breach of Google Gemini models.</description>
+    </item>
+    <item>
+      <title>Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training</title>
+      <link>https://github.com/kanishkpaul/mnistiny</link>
+      <guid isPermaLink="true">https://github.com/kanishkpaul/mnistiny</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:35 GMT</pubDate>
+      <source url="https://github.com/kanishkpaul/mnistiny">Hacker News</source>
+      <description>hi hn, i have been working on symbolic ai for a while now and there is a question i wanted to explore. if i already know what the digits 0 through 9 look like, how far can i get…</description>
+    </item>
+    <item>
+      <title>[HIGH] Any website could track 5M DuckDuckGo users (full writeup)</title>
+      <link>https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</link>
+      <guid isPermaLink="true">https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack</guid>
+      <pubDate>Thu, 31 Dec 2026 16:10:12 GMT</pubDate>
+      <source url="https://aisafe.io/blog/duckduckgo-privacy-extension-bridge-hijack">Hacker News</source>
+      <description>A critical vulnerability potentially allowed external websites to track millions of DuckDuckGo users.</description>
+    </item>
+    <item>
+      <title>Show HN: Are you smarter than a fruit fly larva? Chess nets in 25–188 KB</title>
+      <link>https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html</link>
+      <guid isPermaLink="true">https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:09:25 GMT</pubDate>
+      <source url="https://dasatomic.com/ai/2026/12/23/are-you-smarter-than-fruit-fly-larvae.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Who Even Used Google+?</title>
+      <link>https://exiledfan.substack.com/p/who-even-used-google</link>
+      <guid isPermaLink="true">https://exiledfan.substack.com/p/who-even-used-google</guid>
+      <pubDate>Thu, 31 Dec 2026 16:09:16 GMT</pubDate>
+      <source url="https://exiledfan.substack.com/p/who-even-used-google">Hacker News</source>
+    </item>
+    <item>
+      <title>D0wnp0ur: An exploit kit that uses hacked websites to attack iPhones on iOS 27</title>
+      <link>https://d0wnp0ur.com</link>
+      <guid isPermaLink="true">https://d0wnp0ur.com</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:27 GMT</pubDate>
+      <source url="https://d0wnp0ur.com">Hacker News</source>
+    </item>
+    <item>
+      <title>Milvus confirms credential stealer in its &quot;latest&quot; Docker images</title>
+      <link>https://milvus.io/blog/milvus-docker-images-security-advisory.md</link>
+      <guid isPermaLink="true">https://milvus.io/blog/milvus-docker-images-security-advisory.md</guid>
+      <pubDate>Thu, 31 Dec 2026 16:05:09 GMT</pubDate>
+      <source url="https://milvus.io/blog/milvus-docker-images-security-advisory.md">Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers race to weaponize recently discovered iOS vulnerabilities</title>
+      <link>https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31</link>
+      <guid isPermaLink="true">https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 15:53:05 GMT</pubDate>
+      <source url="https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Vail Resorts data breach exposed personal info of 8.9 million guests</title>
+      <link>https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests</guid>
+      <pubDate>Thu, 31 Dec 2026 15:49:47 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests">BleepingComputer</source>
+      <description>Nearly 9 million email addresses from Vail Resorts&apos; systems have been leaked after the Inception extortion gang published stolen data. [...]</description>
+    </item>
+    <item>
+      <title>Discovering D0wnp0ur: A New iOS 27 Exploit Kit in the Wild</title>
+      <link>https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild</link>
+      <guid isPermaLink="true">https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild</guid>
+      <pubDate>Thu, 31 Dec 2026 15:28:32 GMT</pubDate>
+      <source url="https://blog.report-uri.com/discovering-d0wnp0ur-a-new-ios-27-exploit-kit-in-the-wild">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</title>
+      <link>https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html</guid>
+      <pubDate>Thu, 31 Dec 2026 15:17:26 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">The Hacker News</source>
+      <description>ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform…</description>
+    </item>
+    <item>
+      <title>Phishers created fake video conference to fool CEO into giving up his password</title>
+      <link>https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643</link>
+      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643</guid>
+      <pubDate>Thu, 31 Dec 2026 15:08:26 GMT</pubDate>
+      <source url="https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Zoho confirms data breach after hackers compromise employee accounts</title>
+      <link>https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts</guid>
+      <pubDate>Thu, 31 Dec 2026 14:45:30 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts">BleepingComputer</source>
+      <description>Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]</description>
+    </item>
+    <item>
+      <title>CIA assessed Cuban-made drones couldn&apos;t reach U.S. mainland, officials say</title>
+      <link>https://www.cbsnews.com/news/cia-cuba-made-drones-us</link>
+      <guid isPermaLink="true">https://www.cbsnews.com/news/cia-cuba-made-drones-us</guid>
+      <pubDate>Thu, 31 Dec 2026 14:35:17 GMT</pubDate>
+      <source url="https://www.cbsnews.com/news/cia-cuba-made-drones-us">Hacker News</source>
+    </item>
+    <item>
+      <title>Digging Up the Root of Trust: A History of Hardware Security</title>
+      <link>https://bobacon.substack.com/p/digging-up-the-root-of-trust-a-history</link>
+      <guid isPermaLink="true">https://bobacon.substack.com/p/digging-up-the-root-of-trust-a-history</guid>
+      <pubDate>Thu, 31 Dec 2026 14:10:47 GMT</pubDate>
+      <source url="https://bobacon.substack.com/p/digging-up-the-root-of-trust-a-history">Hacker News</source>
+    </item>
+    <item>
+      <title>A deep dive into an NSO zero-click iMessage exploit (2021)</title>
+      <link>https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html</guid>
+      <pubDate>Thu, 31 Dec 2026 14:05:40 GMT</pubDate>
+      <source url="https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: Generating a Face from Voice</title>
+      <link>https://huggingface.co/spaces/ProgramComputer/Speech2Face</link>
+      <guid isPermaLink="true">https://huggingface.co/spaces/ProgramComputer/Speech2Face</guid>
+      <pubDate>Thu, 31 Dec 2026 13:59:11 GMT</pubDate>
+      <source url="https://huggingface.co/spaces/ProgramComputer/Speech2Face">Hacker News</source>
+      <description>Takes 6 second of voice and guesses a front-facing face I made it intending to be used by the CIA, FBI, NSA, etc.. Early training runs collapsed and yet reached top-10 accuracy of…</description>
+    </item>
+    <item>
+      <title>Kevin Buzzard explains different &quot;Riemann Hypotheses&quot;</title>
+      <link>https://leanprover.zulipchat.com</link>
+      <guid isPermaLink="true">https://leanprover.zulipchat.com</guid>
+      <pubDate>Thu, 31 Dec 2026 13:35:26 GMT</pubDate>
+      <source url="https://leanprover.zulipchat.com">Hacker News</source>
+    </item>
+    <item>
+      <title>Eighteen years on, Madoff clawbacks reach Julius Baer client accounts</title>
+      <link>https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html</link>
+      <guid isPermaLink="true">https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html</guid>
+      <pubDate>Thu, 31 Dec 2026 13:33:29 GMT</pubDate>
+      <source url="https://www.opalesque.com/fullarticle/717660/Eighteen_years_on_Madoff_clawbacks_reach_Julius_Baer766.html">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] 4chan has now banned real pornography site-wide</title>
+      <link>https://news.ycombinator.com/item?id=51131916</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51131916</guid>
+      <pubDate>Thu, 31 Dec 2026 12:31:39 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51131916">Hacker News</source>
+      <description>Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually…</description>
+    </item>
+    <item>
+      <title>GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</title>
+      <link>https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html</guid>
+      <pubDate>Thu, 31 Dec 2026 11:54:01 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</source>
+      <description>GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows…</description>
+    </item>
+    <item>
+      <title>Open-source Nvidia drivers reach 60% of proprietary driver performance</title>
+      <link>https://www.phoronix.com/review/nvidia-nouveau-eoy2026</link>
+      <guid isPermaLink="true">https://www.phoronix.com/review/nvidia-nouveau-eoy2026</guid>
+      <pubDate>Thu, 31 Dec 2026 11:13:53 GMT</pubDate>
+      <source url="https://www.phoronix.com/review/nvidia-nouveau-eoy2026">Hacker News</source>
+    </item>
+    <item>
+      <title>Show HN: A short, interactive intro to systems thinking</title>
+      <link>https://erkanerol.github.io/systems-thinking</link>
+      <guid isPermaLink="true">https://erkanerol.github.io/systems-thinking</guid>
+      <pubDate>Thu, 31 Dec 2026 10:56:46 GMT</pubDate>
+      <source url="https://erkanerol.github.io/systems-thinking">Hacker News</source>
+      <description>I made this to explain the basics of systems thinking through one small company: feedback loops, delays, limits, overshoot, tipping points and leverage points.</description>
+    </item>
+    <item>
+      <title>The Illusion of Reachability: Control-Flow Fidelity of SPEC CPU Train Workloads</title>
+      <link>https://arxiv.org/abs/2612.47579</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.47579</guid>
+      <pubDate>Thu, 31 Dec 2026 10:29:22 GMT</pubDate>
+      <source url="https://arxiv.org/abs/2612.47579">Hacker News</source>
+    </item>
+    <item>
+      <title>Apache Software Foundation Security Notice</title>
+      <link>https://infra.apache.org/blog/security-notice-2026.html</link>
+      <guid isPermaLink="true">https://infra.apache.org/blog/security-notice-2026.html</guid>
+      <pubDate>Thu, 31 Dec 2026 09:43:26 GMT</pubDate>
+      <source url="https://infra.apache.org/blog/security-notice-2026.html">Hacker News</source>
+    </item>
+    <item>
+      <title>How to Play Go: Rules Explained – Beginner Tutorial on Go Game, Baduk, Weiqi [video]</title>
+      <link>https://www.youtube.com/watch?v=oZTdT8MQexk</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=oZTdT8MQexk</guid>
+      <pubDate>Thu, 31 Dec 2026 08:53:06 GMT</pubDate>
+      <source url="https://www.youtube.com/watch?v=oZTdT8MQexk">Hacker News</source>
+    </item>
+    <item>
+      <title>[CRITICAL] Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
+      <link>https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:51:31 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html">The Hacker News</source>
+      <description>Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected…</description>
+    </item>
+    <item>
+      <title>[HIGH] CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:48:35 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html">The Hacker News</source>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and…</description>
+    </item>
+    <item>
+      <title>Tell HN: Security Incident at Zoho</title>
+      <link>https://news.ycombinator.com/item?id=51130131</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130131</guid>
+      <pubDate>Thu, 31 Dec 2026 08:43:54 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51130131">Hacker News</source>
+      <description>Another day, another breach. This time Zoho who provide email and CRM services among other things. Two employees fell victim to social engineering attack. Even in the edge of AI…</description>
+    </item>
+    <item>
+      <title>Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices</title>
+      <link>https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:34:19 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html">The Hacker News</source>
+      <description>Google has announced that it&apos;s upgrading Android&apos;s network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the…</description>
+    </item>
+    <item>
+      <title>[CRITICAL] New Vim flaw allows Linux, macOS command execution when opening files</title>
+      <link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened</link>
+      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:23 GMT</pubDate>
+      <source url="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened">BleepingComputer</source>
+      <description>A critical vulnerability in the Vim text editor lets attackers execute arbitrary OS commands via crafted files.</description>
+    </item>
+    <item>
+      <title>An iOS zero-click radio proximity exploit odyssey (2020)</title>
+      <link>https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html</link>
+      <guid isPermaLink="true">https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html</guid>
+      <pubDate>Thu, 31 Dec 2026 06:29:55 GMT</pubDate>
+      <source url="https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html">Hacker News</source>
+    </item>
+    <item>
+      <title>AI Security Tool</title>
+      <link>https://grrrds.com</link>
+      <guid isPermaLink="true">https://grrrds.com</guid>
+      <pubDate>Thu, 31 Dec 2026 03:57:18 GMT</pubDate>
+      <source url="https://grrrds.com">Hacker News</source>
+    </item>
+    <item>
+      <title>CS Junior Here</title>
+      <link>https://news.ycombinator.com/item?id=51128050</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51128050</guid>
+      <pubDate>Thu, 31 Dec 2026 03:03:37 GMT</pubDate>
+      <source url="https://news.ycombinator.com/item?id=51128050">Hacker News</source>
+      <description>Hi, I&apos;m a CS junior from India, and I have some doubts. I&apos;ve explored domains like robotics and ML. Which skills should I learn to get a job that pays well and is AI-proof? Also…</description>
+    </item>
+    <item>
+      <title>[CRITICAL] NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
+      <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</guid>
+      <pubDate>Thu, 31 Dec 2026 02:17:50 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">The Hacker News</source>
+      <description>NSA and CISA urge urgent action after NIST deprecated widely used cryptographic signature algorithms.</description>
+    </item>
+    <item>
+      <title>GitHub Actions degraded overnight due to emergency security fix</title>
+      <link>https://twitter.com/Vlad_GitHub/status/2138433630821396500</link>
+      <guid isPermaLink="true">https://twitter.com/Vlad_GitHub/status/2138433630821396500</guid>
+      <pubDate>Thu, 31 Dec 2026 01:43:46 GMT</pubDate>
+      <source url="https://twitter.com/Vlad_GitHub/status/2138433630821396500">Hacker News</source>
+    </item>
+    <item>
+      <title>[HIGH] Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
+      <link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:18:44 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">The Hacker News</source>
+      <description>Zoho confirmed a security breach where hackers stole customer data via compromised employee accounts.</description>
+    </item>
+    <item>
+      <title>[HIGH] AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+      <link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
+      <guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</guid>
+      <pubDate>Thu, 31 Dec 2026 01:14:13 GMT</pubDate>
+      <source url="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">The Hacker News</source>
+      <description>AI-assisted attackers abused the HaloPSA ticket API weeks before the Halo2Shell vulnerability disclosure.</description>
+    </item>
+  </channel>
+</rss>
