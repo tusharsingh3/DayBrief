@@ -25,6 +25,8 @@ export function extractParagraphs(input?: string, maxChars?: number): string;
 export function canonicalizeUrl(raw?: string): string;
 export function makeArticleId(url: string): string;
 export function extractTag(block: string, tagName: string): string;
+export function extractFeedHeader(xml?: string): string;
+export function isAtomFeed(xml?: string): boolean;
 export function extractAtomLink(block: string): string;
 export function looksLikeXmlFeed(text?: string): boolean;
 export function parseXmlFeed(

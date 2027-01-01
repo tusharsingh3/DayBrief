@@ -42,6 +42,7 @@ import {
   loadSavedArticles,
   loadStringArray,
   loadTheme,
+  normalizeArticle,
   saveJsonStorage,
   toSafeExternalUrl,
 } from './utils';
@@ -54,6 +55,10 @@ const STORAGE_THEME = 'daybrief:theme';
 const STORAGE_MUTED_SOURCES = 'daybrief:mutedSources';
 const STORAGE_MUTED_KEYWORDS = 'daybrief:mutedKeywords';
 const MAX_SAVED_ARTICLES = 200;
+const MAX_CUSTOM_FEEDS = 30;
+const CUSTOM_FETCH_CONCURRENCY = 4;
+const MAX_BACKUP_FILE_BYTES = 2 * 1024 * 1024;
+const VISIBILITY_CHECK_MIN_INTERVAL_MS = 2 * 60_000;
 const WINDOW_OPTIONS: WindowHoursOption[] = [6, 12, 24, 48];
 const POLL_INTERVAL_MS = 15 * 60_000;
 
@@ -194,38 +199,63 @@ export function App() {
     saveJsonStorage(STORAGE_THEME, dark ? 'dark' : 'light');
   }, [dark]);
 
-  // Fetch custom RSS feeds with AbortController and per-feed status tracking
+  // Fetch custom RSS feeds with AbortController, bounded concurrency, and per-feed status tracking
   useEffect(() => {
     saveJsonStorage(STORAGE_CUSTOM_FEEDS, customFeeds);
     if (customFeeds.length === 0) {
-      return;
+      let cleared = false;
+      Promise.resolve().then(() => {
+        if (cleared) return;
+        setCustomArticles((prev) => (prev.length === 0 ? prev : []));
+        setCustomFeedStatuses((prev) => (Object.keys(prev).length === 0 ? prev : {}));
+      });
+      return () => {
+        cleared = true;
+      };
     }
 
     const controller = new AbortController();
     let cancelled = false;
 
-    Promise.allSettled(
-      customFeeds.map(async (url) => {
-        const res = await fetch(`/api/rss?url=${encodeURIComponent(url)}`, {
-          signal: controller.signal,
-        });
-        const contentType = res.headers.get('content-type') || '';
-        if (!res.ok) {
-          let errMsg = 'Failed to fetch feed';
-          if (contentType.includes('application/json')) {
-            const errJson = (await res.json().catch(() => null)) as { error?: string } | null;
-            if (errJson?.error) errMsg = errJson.error;
+    const loadAll = async () => {
+      const results: PromiseSettledResult<{ url: string; source?: string; items: Article[] }>[] =
+        new Array(customFeeds.length);
+      let nextIdx = 0;
+      const worker = async () => {
+        while (nextIdx < customFeeds.length) {
+          const idx = nextIdx++;
+          const url = customFeeds[idx];
+          try {
+            const res = await fetch(`/api/rss?url=${encodeURIComponent(url)}`, {
+              signal: controller.signal,
+            });
+            const contentType = res.headers.get('content-type') || '';
+            if (!res.ok) {
+              let errMsg = 'Failed to fetch feed';
+              if (contentType.includes('application/json')) {
+                const errJson = (await res.json().catch(() => null)) as { error?: string } | null;
+                if (errJson?.error) errMsg = errJson.error;
+              }
+              throw new Error(errMsg);
+            }
+            if (!contentType.includes('application/json')) {
+              throw new Error('Invalid response from /api/rss proxy');
+            }
+            const json = (await res.json()) as { source?: string; items?: Article[] };
+            const items = Array.isArray(json.items) ? json.items.map(withPublishedMs) : [];
+            results[idx] = { status: 'fulfilled', value: { url, source: json.source, items } };
+          } catch (reason) {
+            results[idx] = { status: 'rejected', reason };
           }
-          throw new Error(errMsg);
         }
-        if (!contentType.includes('application/json')) {
-          throw new Error('Invalid response from /api/rss proxy');
-        }
-        const json = (await res.json()) as { source?: string; items?: Article[] };
-        const items = Array.isArray(json.items) ? json.items.map(withPublishedMs) : [];
-        return { url, source: json.source, items };
-      })
-    ).then((results) => {
+      };
+
+      const workers = Array.from(
+        { length: Math.min(CUSTOM_FETCH_CONCURRENCY, customFeeds.length) },
+        () => worker()
+      );
+      await Promise.all(workers);
+
       if (cancelled) return;
       const merged: Article[] = [];
       const statuses: Record<string, CustomFeedStatus> = {};
@@ -247,7 +277,9 @@ export function App() {
       });
       setCustomArticles(merged);
       setCustomFeedStatuses(statuses);
-    });
+    };
+
+    void loadAll();
 
     return () => {
       cancelled = true;
@@ -294,11 +326,15 @@ export function App() {
     };
   }, [retryToken]);
 
-  // Background meta.json polling for new stories toast
+  // Background meta.json polling for new stories toast (throttled on visibilitychange)
   useEffect(() => {
     if (!meta?.updatedAt) return;
-    const checkForUpdates = async () => {
+    let lastCheckedMs = Date.now();
+    const checkForUpdates = async (force = false) => {
       if (document.visibilityState !== 'visible') return;
+      const now = Date.now();
+      if (!force && now - lastCheckedMs < VISIBILITY_CHECK_MIN_INTERVAL_MS) return;
+      lastCheckedMs = now;
       try {
         const res = await fetch('/data/meta.json', { cache: 'no-store' });
         if (!res.ok) return;
@@ -315,9 +351,9 @@ export function App() {
         // silent background check
       }
     };
-    const id = window.setInterval(checkForUpdates, POLL_INTERVAL_MS);
+    const id = window.setInterval(() => void checkForUpdates(true), POLL_INTERVAL_MS);
     const onVisible = () => {
-      if (document.visibilityState === 'visible') void checkForUpdates();
+      if (document.visibilityState === 'visible') void checkForUpdates(false);
     };
     document.addEventListener('visibilitychange', onVisible);
     return () => {
@@ -371,7 +407,7 @@ export function App() {
     return activeFilterField;
   }, [selectedFields, customFeeds.length, activeFilterField]);
 
-  // Fetch missing built-in feeds with AbortController cancellation
+  // Fetch missing built-in feeds with AbortController and partial-failure tolerance
   useEffect(() => {
     if (!meta || selectedFields.length === 0) return;
 
@@ -381,7 +417,7 @@ export function App() {
     const controller = new AbortController();
     let cancelled = false;
 
-    Promise.all(
+    Promise.allSettled(
       missing.map(async (id) => {
         const res = await fetch(`/data/feeds/${id}.json`, { signal: controller.signal });
         if (!res.ok) {
@@ -397,21 +433,28 @@ export function App() {
     )
       .then((results) => {
         if (cancelled) return;
-        setError(null);
-        setFeeds((prev) => {
-          const next = { ...prev };
-          for (const r of results) next[r.id] = r.items;
-          return next;
-        });
-        setBriefs((prev) => {
-          const next = { ...prev };
-          for (const r of results) next[r.id] = r.brief;
-          return next;
-        });
-      })
-      .catch((err) => {
-        if (cancelled || err?.name === 'AbortError') return;
-        setError('Some feeds could not be loaded.');
+        const succeeded: Array<{ id: string; items: Article[]; brief?: FieldBrief }> = [];
+        let hadFailure = false;
+        for (const r of results) {
+          if (r.status === 'fulfilled') {
+            succeeded.push(r.value);
+          } else if ((r.reason as Error)?.name !== 'AbortError') {
+            hadFailure = true;
+          }
+        }
+        if (succeeded.length > 0) {
+          setFeeds((prev) => {
+            const next = { ...prev };
+            for (const r of succeeded) next[r.id] = r.items;
+            return next;
+          });
+          setBriefs((prev) => {
+            const next = { ...prev };
+            for (const r of succeeded) next[r.id] = r.brief;
+            return next;
+          });
+        }
+        setError(hadFailure ? 'Some feeds could not be loaded.' : null);
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -490,10 +533,20 @@ export function App() {
           const mergedFields = existing.fields.includes(fieldId)
             ? existing.fields
             : [...existing.fields, fieldId];
+          const prioRank = (p?: Article['priority']) =>
+            p === 'critical' ? 2 : p === 'high' ? 1 : 0;
+          const keepItemPriority = prioRank(item.priority) > prioRank(existing.priority);
+          const mergedAi = Boolean(existing.aiEnriched || item.aiEnriched);
           deduped.set(item.url, {
             ...existing,
             fields: mergedFields,
             score: Math.max(existing.score, item.score),
+            priority: keepItemPriority ? item.priority : existing.priority,
+            priorityScore: Math.max(existing.priorityScore ?? 0, item.priorityScore ?? 0),
+            whyItMatters: existing.whyItMatters || item.whyItMatters,
+            tldr:
+              (existing.tldr && existing.tldr.length > 0 ? existing.tldr : item.tldr) ?? undefined,
+            aiEnriched: mergedAi || undefined,
             commentsUrl: existing.commentsUrl || item.commentsUrl,
             relatedSources: existing.relatedSources ?? item.relatedSources,
           });
@@ -609,6 +662,10 @@ export function App() {
       saveJsonStorage(STORAGE_READ, next);
       return next;
     });
+  }, []);
+
+  const handleRowRef = useCallback((idx: number, el: HTMLLIElement | null) => {
+    itemRefs.current[idx] = el;
   }, []);
 
   const handleOpenArticle = useCallback(
@@ -768,6 +825,9 @@ export function App() {
   };
 
   const importBackup = async (file: File): Promise<{ ok: boolean; message: string }> => {
+    if (file.size > MAX_BACKUP_FILE_BYTES) {
+      return { ok: false, message: 'Backup file is too large (max 2 MB).' };
+    }
     try {
       const parsed = JSON.parse(await file.text()) as Record<string, unknown>;
       if (!parsed || typeof parsed !== 'object') {
@@ -777,7 +837,7 @@ export function App() {
         const urls = parsed.customFeeds.filter(
           (u): u is string => typeof u === 'string' && toSafeExternalUrl(u) !== null
         );
-        setCustomFeeds([...new Set(urls)]);
+        setCustomFeeds([...new Set(urls)].slice(0, MAX_CUSTOM_FEEDS));
       }
       if (Array.isArray(parsed.mutedSources)) {
         setMutedSources(parsed.mutedSources.filter((s): s is string => typeof s === 'string'));
@@ -791,18 +851,12 @@ export function App() {
         if (nextFields.length > 0) setSelectedFields(nextFields);
       }
       if (Array.isArray(parsed.savedArticles)) {
-        const validSaved = parsed.savedArticles
-          .filter(
-            (a): a is Article =>
-              Boolean(a) &&
-              typeof a === 'object' &&
-              typeof (a as Article).id === 'string' &&
-              typeof (a as Article).title === 'string' &&
-              typeof (a as Article).url === 'string' &&
-              toSafeExternalUrl((a as Article).url) !== null
-          )
-          .slice(0, MAX_SAVED_ARTICLES)
-          .map((a) => compactSavedArticle({ ...a, fields: Array.isArray(a.fields) ? a.fields : [] }));
+        const validSaved: Article[] = [];
+        for (const raw of parsed.savedArticles) {
+          if (validSaved.length >= MAX_SAVED_ARTICLES) break;
+          const normalized = normalizeArticle(raw);
+          if (normalized) validSaved.push(compactSavedArticle(normalized));
+        }
         setSavedArticles(validSaved);
         saveJsonStorage(STORAGE_SAVED, validSaved);
       }
@@ -1348,9 +1402,7 @@ export function App() {
                   isCopied={copiedId === item.id}
                   nowMs={nowMs}
                   fieldMap={fieldMap}
-                  onRef={(el) => {
-                    itemRefs.current[idx] = el;
-                  }}
+                  onRef={handleRowRef}
                   onOpen={handleOpenArticle}
                   onMuteSource={muteSource}
                   onToggleSave={toggleSave}

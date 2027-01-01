@@ -1,6 +1,7 @@
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import {
+  extractFeedHeader,
   extractTag,
   looksLikeXmlFeed,
   parseXmlFeed,
@@ -414,8 +415,9 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
       return res.status(422).json({ error: 'URL did not return a valid RSS or Atom feed' });
     }
 
+    const headerXml = extractFeedHeader(xml);
     const channelTitle =
-      stripHtml(extractTag(xml, 'title')) || validation.url.hostname.replace(/^www\./, '');
+      stripHtml(extractTag(headerXml, 'title')) || validation.url.hostname.replace(/^www\./, '');
     const nowMs = Date.now();
     const cutoffMs = nowMs - 48 * 3600 * 1000;
     const rawItems = parseXmlFeed(xml, channelTitle, {

@@ -152,7 +152,7 @@ export function ArticleModal({
             </div>
           )}
 
-          {article.tldr && article.tldr.length > 0 && (
+          {Array.isArray(article.tldr) && article.tldr.length > 0 && (
             <div className="mt-4">
               <div className="mb-1.5 text-[11px] font-semibold tracking-wider text-stone-500 uppercase dark:text-stone-400">
                 TL;DR
@@ -175,7 +175,7 @@ export function ArticleModal({
             )}
           </div>
 
-          {article.relatedSources && article.relatedSources.length > 0 && (
+          {Array.isArray(article.relatedSources) && article.relatedSources.length > 0 && (
             <div className="mt-5 rounded-xl border border-stone-200 bg-stone-50 p-3.5 dark:border-stone-800 dark:bg-stone-950/60">
               <div className="mb-2 text-[11px] font-semibold tracking-wider text-stone-600 uppercase dark:text-stone-400">
                 Also covered by {article.relatedSources.length} source{article.relatedSources.length > 1 ? 's' : ''}

@@ -1,4 +1,5 @@
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -20,6 +21,9 @@ const FEEDS_DIR = path.join(OUT_DIR, 'feeds');
 const ETAG_CACHE_PATH = path.join(ROOT, '.cache', 'feed-etags.json');
 
 const FETCH_TIMEOUT_MS = 12_000;
+const MAX_FETCH_BYTES = 5 * 1024 * 1024;
+const MAX_FETCH_RETRIES = 2;
+const HOST_MIN_INTERVAL_MS = 250;
 const MAX_ITEMS_PER_FIELD = 60;
 const FIELD_CONCURRENCY = 4;
 const USER_AGENT = 'DayBriefBot/1.0 (+https://daybrief.tushar-singh.com)';
@@ -147,38 +151,134 @@ async function saveEtagCache(cache) {
   }
 }
 
-async function fetchWithTimeout(url, asJson = false, etagCache = null) {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+const hostLastRequest = new Map();
+
+async function throttleHost(url) {
+  let host = '';
   try {
-    const headers = {
-      'User-Agent': USER_AGENT,
-      Accept: asJson
-        ? 'application/json'
-        : 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
-    };
-    const cached = !asJson && etagCache ? etagCache[url] : null;
-    if (cached?.etag) headers['If-None-Match'] = cached.etag;
-    if (cached?.lastModified) headers['If-Modified-Since'] = cached.lastModified;
-
-    const res = await fetch(url, { signal: controller.signal, headers });
-    if (res.status === 304) {
-      return { notModified: true, data: null };
-    }
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-    if (!asJson && etagCache) {
-      const etag = res.headers.get('etag');
-      const lastModified = res.headers.get('last-modified');
-      if (etag || lastModified) {
-        etagCache[url] = { ...(etag ? { etag } : {}), ...(lastModified ? { lastModified } : {}) };
-      }
-    }
-    const data = asJson ? await res.json() : await res.text();
-    return { notModified: false, data };
-  } finally {
-    clearTimeout(timer);
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return;
   }
+  const minInterval =
+    host === 'dev.to' || host === 'hn.algolia.com' ? 600 : HOST_MIN_INTERVAL_MS;
+  const now = Date.now();
+  const nextAllowed = Math.max(now, (hostLastRequest.get(host) ?? 0) + minInterval);
+  hostLastRequest.set(host, nextAllowed);
+  const waitMs = nextAllowed - now;
+  if (waitMs > 0) {
+    await new Promise((r) => setTimeout(r, waitMs));
+  }
+}
+
+function parseRetryAfterMs(headerVal, attempt) {
+  if (headerVal) {
+    const secs = Number(headerVal);
+    if (Number.isFinite(secs) && secs >= 0) {
+      return Math.min(secs * 1000, 15_000);
+    }
+    const dateMs = Date.parse(headerVal);
+    if (Number.isFinite(dateMs)) {
+      return Math.min(Math.max(0, dateMs - Date.now()), 15_000);
+    }
+  }
+  return Math.min(1000 * 2 ** (attempt - 1), 8_000);
+}
+
+async function readResponseTextWithLimit(res, maxBytes = MAX_FETCH_BYTES) {
+  const cl = Number(res.headers.get('content-length'));
+  if (Number.isFinite(cl) && cl > maxBytes) {
+    try {
+      await res.body?.cancel();
+    } catch {
+      // ignore cancel failure
+    }
+    throw new Error(`Response exceeds ${maxBytes} bytes`);
+  }
+  if (!res.body || typeof res.body.getReader !== 'function') {
+    const text = await res.text();
+    if (Buffer.byteLength(text, 'utf8') > maxBytes) {
+      throw new Error(`Response exceeds ${maxBytes} bytes`);
+    }
+    return text;
+  }
+  const reader = res.body.getReader();
+  const chunks = [];
+  let total = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel();
+        throw new Error(`Response exceeds ${maxBytes} bytes`);
+      }
+      chunks.push(value);
+    }
+  } finally {
+    reader.releaseLock();
+  }
+  return Buffer.concat(chunks.map((c) => Buffer.from(c))).toString('utf8');
+}
+
+/**
+ * Retain still-fresh cached items for a specific source when a fetch returns HTTP 304 or fails transiently.
+ */
+export function retainCachedItemsForSource(previousItems, sourceName, cutoffMs, nowMs) {
+  if (!Array.isArray(previousItems) || !sourceName) return [];
+  return previousItems
+    .filter((item) => {
+      if (!item || item.source !== sourceName) return false;
+      const ts = Date.parse(item.publishedAt);
+      return Number.isFinite(ts) && ts >= cutoffMs && ts <= nowMs + 5 * 60_000;
+    })
+    .map((item) => ({ ...item }));
+}
+
+async function fetchWithTimeout(url, asJson = false, etagCache = null) {
+  for (let attempt = 1; attempt <= MAX_FETCH_RETRIES + 1; attempt++) {
+    await throttleHost(url);
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+    try {
+      const headers = {
+        'User-Agent': USER_AGENT,
+        Accept: asJson
+          ? 'application/json'
+          : 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+      };
+      const cached = !asJson && etagCache ? etagCache[url] : null;
+      if (cached?.etag) headers['If-None-Match'] = cached.etag;
+      if (cached?.lastModified) headers['If-Modified-Since'] = cached.lastModified;
+
+      const res = await fetch(url, { signal: controller.signal, headers });
+      if (res.status === 304) {
+        return { notModified: true, data: null };
+      }
+      if ((res.status === 429 || res.status === 503) && attempt <= MAX_FETCH_RETRIES) {
+        const delayMs = parseRetryAfterMs(res.headers.get('retry-after'), attempt);
+        clearTimeout(timer);
+        await new Promise((r) => setTimeout(r, delayMs));
+        continue;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+
+      if (!asJson && etagCache) {
+        const etag = res.headers.get('etag');
+        const lastModified = res.headers.get('last-modified');
+        if (etag || lastModified) {
+          etagCache[url] = { ...(etag ? { etag } : {}), ...(lastModified ? { lastModified } : {}) };
+        }
+      }
+      const text = await readResponseTextWithLimit(res);
+      const data = asJson ? JSON.parse(text) : text;
+      return { notModified: false, data };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+  throw new Error('Fetch retry exhausted');
 }
 
 async function fetchSource(source, cutoffMs, nowMs, etagCache) {
@@ -272,8 +372,9 @@ async function fetchSource(source, cutoffMs, nowMs, etagCache) {
 
   if (source.type === 'rss') {
     const { notModified, data: xml } = await fetchWithTimeout(source.url, false, etagCache);
-    if (notModified || !xml) return [];
-    return parseXmlFeed(xml, source.name, { cutoffMs, nowMs });
+    if (notModified) return { notModified: true, items: [] };
+    if (!xml) return { notModified: false, items: [] };
+    return { notModified: false, items: parseXmlFeed(xml, source.name, { cutoffMs, nowMs }) };
   }
 
   throw new Error(`Unknown source type: ${source.type}`);
@@ -521,6 +622,17 @@ async function main() {
   const allForClustering = [];
 
   await runWithConcurrency(config.fields, FIELD_CONCURRENCY, async (field) => {
+    let previousItems = [];
+    try {
+      const prevRaw = await readFile(path.join(FEEDS_DIR, `${field.id}.json`), 'utf8');
+      const prevParsed = JSON.parse(prevRaw);
+      if (Array.isArray(prevParsed?.items)) {
+        previousItems = prevParsed.items;
+      }
+    } catch {
+      // first run or unreadable snapshot
+    }
+
     const results = await Promise.allSettled(
       field.sources.map((src) => fetchSource(src, cutoffMs, nowMs, etagCache))
     );
@@ -528,37 +640,59 @@ async function main() {
     const seen = new Map();
     const rawSourceStats = [];
 
+    const addItems = (list) => {
+      const recent = list.filter((item) => {
+        const ts = Date.parse(item.publishedAt);
+        return Number.isFinite(ts) && ts >= cutoffMs && ts <= nowMs + 5 * 60_000;
+      });
+      for (const item of recent) {
+        const existing = seen.get(item.url);
+        if (!existing) {
+          seen.set(item.url, { ...item, fields: [field.id] });
+        } else {
+          seen.set(item.url, {
+            ...existing,
+            score: Math.max(existing.score, item.score),
+            excerpt:
+              (item.excerpt || '').length > (existing.excerpt || '').length
+                ? item.excerpt
+                : existing.excerpt,
+            commentsUrl: item.commentsUrl || existing.commentsUrl,
+          });
+        }
+      }
+      return recent.length;
+    };
+
     results.forEach((result, i) => {
       const src = field.sources[i];
       if (result.status === 'fulfilled') {
-        const recent = result.value.filter((item) => {
-          const ts = Date.parse(item.publishedAt);
-          return Number.isFinite(ts) && ts >= cutoffMs && ts <= nowMs + 5 * 60_000;
-        });
-        for (const item of recent) {
-          const existing = seen.get(item.url);
-          if (!existing) {
-            seen.set(item.url, { ...item, fields: [field.id] });
-          } else {
-            seen.set(item.url, {
-              ...existing,
-              score: Math.max(existing.score, item.score),
-              excerpt: item.excerpt.length > existing.excerpt.length ? item.excerpt : existing.excerpt,
-              commentsUrl: item.commentsUrl || existing.commentsUrl,
-            });
-          }
-        }
+        const payload = result.value;
+        const isNotModified =
+          !Array.isArray(payload) && payload && typeof payload === 'object' && payload.notModified;
+        const freshItems = isNotModified
+          ? retainCachedItemsForSource(previousItems, src.name, cutoffMs, nowMs)
+          : Array.isArray(payload)
+            ? payload
+            : payload?.items ?? [];
+        const fetchedCount = addItems(freshItems);
         rawSourceStats.push({
           name: src.name,
           ok: true,
-          fetchedCount: recent.length,
+          fetchedCount,
+          ...(isNotModified ? { cached: true } : {}),
           ...(src.type === 'rss' && src.url ? { url: src.url } : {}),
         });
       } else {
+        const fallbackItems = retainCachedItemsForSource(previousItems, src.name, cutoffMs, nowMs);
+        if (fallbackItems.length > 0) {
+          addItems(fallbackItems);
+        }
         rawSourceStats.push({
           name: src.name,
           ok: false,
           error: result.reason?.message || 'Fetch failed',
+          ...(fallbackItems.length > 0 ? { retainedCount: fallbackItems.length } : {}),
           ...(src.type === 'rss' && src.url ? { url: src.url } : {}),
         });
       }

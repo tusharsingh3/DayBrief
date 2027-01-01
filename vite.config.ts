@@ -17,17 +17,20 @@ function localRssDevPlugin() {
         ) => void;
       };
     }) {
-      server.middlewares.use('/api/rss', async (req, res, next) => {
-        if (req.method !== 'GET') {
-          next();
-          return;
-        }
+      server.middlewares.use('/api/rss', async (req, res) => {
         try {
           const { default: rssHandler } = await import('./api/rss');
           const url = new URL(req.url || '/', 'http://localhost');
-          const query: Record<string, string> = {};
+          const query: Record<string, string | string[]> = {};
           url.searchParams.forEach((v, k) => {
-            query[k] = v;
+            const existing = query[k];
+            if (existing === undefined) {
+              query[k] = v;
+            } else if (Array.isArray(existing)) {
+              existing.push(v);
+            } else {
+              query[k] = [existing, v];
+            }
           });
           let statusCode = 200;
           const apiRes = {

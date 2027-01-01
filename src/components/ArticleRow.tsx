@@ -13,7 +13,7 @@ interface ArticleRowProps {
   isCopied: boolean;
   nowMs: number;
   fieldMap: Map<string, string>;
-  onRef: (el: HTMLLIElement | null) => void;
+  onRef: (idx: number, el: HTMLLIElement | null) => void;
   onOpen: (item: Article, idx: number) => void;
   onMuteSource: (source: string) => void;
   onToggleSave: (item: Article) => void;
@@ -40,7 +40,7 @@ export const ArticleRow = memo(function ArticleRow({
 
   return (
     <li
-      ref={onRef}
+      ref={(el) => onRef(idx, el)}
       className={`group -mx-2 rounded-lg px-2 py-4 transition ${
         isFocused ? 'bg-stone-200/45 dark:bg-stone-800/40' : ''
       } ${isRead ? 'opacity-60' : ''}`}

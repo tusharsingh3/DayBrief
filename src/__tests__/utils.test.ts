@@ -7,6 +7,7 @@ import {
   loadSavedArticles,
   loadStringArray,
   loadTheme,
+  normalizeArticle,
   parseOpmlUrls,
   toSafeExternalUrl,
 } from '../utils';
@@ -94,5 +95,32 @@ describe('Markdown escaping and OPML parsing', () => {
       </opml>
     `;
     expect(parseOpmlUrls(opml)).toEqual(['https://example.com/rss.xml?a=1&b=2']);
+  });
+});
+
+describe('normalizeArticle', () => {
+  it('normalizes partial or malformed backup articles safely', () => {
+    const out = normalizeArticle({
+      id: 'abc123',
+      title: 'Test Story',
+      url: 'https://example.com/story',
+      priority: 'urgent',
+      tldr: 'not-an-array',
+      relatedSources: [{ source: 'Bad', title: 'Bad', url: 'javascript:alert(1)' }],
+      score: 'high',
+    });
+    expect(out).not.toBeNull();
+    expect(out?.source).toBe('example.com');
+    expect(out?.summary).toBe('');
+    expect(out?.score).toBe(0);
+    expect(out?.priority).toBe('normal');
+    expect(out?.tldr).toBeUndefined();
+    expect(out?.relatedSources).toEqual([]);
+  });
+
+  it('rejects entries without safe http/https URLs or required id/title', () => {
+    expect(normalizeArticle({ id: '1', title: 'Bad', url: 'javascript:alert(1)' })).toBeNull();
+    expect(normalizeArticle({ id: '', title: 'Bad', url: 'https://example.com' })).toBeNull();
+    expect(normalizeArticle(null)).toBeNull();
   });
 });
