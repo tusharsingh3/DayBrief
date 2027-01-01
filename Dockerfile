@@ -5,7 +5,7 @@ COPY package.json package-lock.json ./
 RUN npm ci
 
 COPY . .
-RUN npm run build && npx tsc api/rss.ts --outDir dist-api --module ESNext --target ES2022 --moduleResolution bundler --skipLibCheck
+RUN npm run build && npx tsc api/rss.ts --strict --outDir dist-api --module ESNext --target ES2022 --moduleResolution bundler --skipLibCheck
 
 FROM node:22-alpine AS runner
 WORKDIR /app
