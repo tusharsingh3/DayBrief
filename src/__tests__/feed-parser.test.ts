@@ -86,4 +86,29 @@ describe('shared feed parser', () => {
     `;
     expect(extractFeedHeader(xml)).not.toContain('First Article Title');
   });
+
+  it('bounds source name, skips oversized URLs, and handles invalid inputs safely', () => {
+    const nowMs = Date.parse('2026-12-30T12:00:00Z');
+    const longSource = 'Source '.repeat(40);
+    const longPath = 'a'.repeat(2100);
+    const xml = `
+      <rss version="2.0"><channel>
+        <item>
+          <title>Oversized URL</title>
+          <link>https://example.com/${longPath}</link>
+          <pubDate>Wed, 30 Dec 2026 11:00:00 GMT</pubDate>
+        </item>
+        <item>
+          <title>Normal Story</title>
+          <link>https://example.com/ok</link>
+          <pubDate>Wed, 30 Dec 2026 11:00:00 GMT</pubDate>
+        </item>
+      </channel></rss>
+    `;
+    const items = parseXmlFeed(xml, longSource, { nowMs, cutoffMs: nowMs - 24 * 3600_000 });
+    expect(items).toHaveLength(1);
+    expect(items[0].source.length).toBeLessThanOrEqual(121);
+    expect(items[0].url).toBe('https://example.com/ok');
+    expect(parseXmlFeed('', 'Empty')).toEqual([]);
+  });
 });

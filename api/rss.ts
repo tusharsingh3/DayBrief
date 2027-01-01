@@ -56,6 +56,7 @@ function isPrivateIpv4(ip: string): boolean {
   if (a === 172 && b >= 16 && b <= 31) return true; // 172.16.0.0/12 RFC1918
   if (a === 192 && b === 0 && parts[2] === 0) return true; // 192.0.0.0/24 IETF protocol assignments
   if (a === 192 && b === 0 && parts[2] === 2) return true; // 192.0.2.0/24 TEST-NET-1
+  if (a === 192 && b === 88 && parts[2] === 99) return true; // 192.88.99.0/24 6to4 relay anycast (deprecated)
   if (a === 192 && b === 168) return true; // 192.168.0.0/16 RFC1918
   if (a === 198 && (b === 18 || b === 19)) return true; // 198.18.0.0/15 benchmarking
   if (a === 198 && b === 51 && parts[2] === 100) return true; // 198.51.100.0/24 TEST-NET-2
@@ -115,12 +116,44 @@ export function isPrivateOrReservedIp(rawIp: string): boolean {
     const groups = expandIpv6(cleaned);
     if (!groups) return true;
     const isZeroPrefix = groups.slice(0, 5).every((g) => g === 0);
-    // Unspecified (::) and Loopback (::1)
-    if (isZeroPrefix && groups[5] === 0 && groups[6] === 0 && (groups[7] === 0 || groups[7] === 1)) {
+    // Deprecated IPv4-compatible prefix ::/96 (also covers :: and ::1)
+    if (isZeroPrefix && groups[5] === 0) {
       return true;
     }
-    // IPv4-mapped (::ffff:a.b.c.d) or IPv4-compatible (::a.b.c.d)
-    if (isZeroPrefix && (groups[5] === 0xffff || groups[5] === 0)) {
+    // IPv4-mapped (::ffff:a.b.c.d) checked against IPv4 private/reserved rules
+    if (isZeroPrefix && groups[5] === 0xffff) {
+      const a = (groups[6] >> 8) & 0xff;
+      const b = groups[6] & 0xff;
+      const c = (groups[7] >> 8) & 0xff;
+      const d = groups[7] & 0xff;
+      return isPrivateIpv4(`${a}.${b}.${c}.${d}`);
+    }
+    // IPv4-translated (::ffff:0:a.b.c.d, RFC 2765) checked against IPv4 private/reserved rules
+    if (
+      groups[0] === 0 &&
+      groups[1] === 0 &&
+      groups[2] === 0 &&
+      groups[3] === 0 &&
+      groups[4] === 0xffff &&
+      groups[5] === 0
+    ) {
+      const a = (groups[6] >> 8) & 0xff;
+      const b = groups[6] & 0xff;
+      const c = (groups[7] >> 8) & 0xff;
+      const d = groups[7] & 0xff;
+      return isPrivateIpv4(`${a}.${b}.${c}.${d}`);
+    }
+    // NAT64 local-use prefix 64:ff9b:1::/48 (RFC 8215)
+    if (groups[0] === 0x0064 && groups[1] === 0xff9b && groups[2] === 0x0001) return true;
+    // NAT64 well-known prefix 64:ff9b::/96 checked against IPv4 rules
+    if (
+      groups[0] === 0x0064 &&
+      groups[1] === 0xff9b &&
+      groups[2] === 0 &&
+      groups[3] === 0 &&
+      groups[4] === 0 &&
+      groups[5] === 0
+    ) {
       const a = (groups[6] >> 8) & 0xff;
       const b = groups[6] & 0xff;
       const c = (groups[7] >> 8) & 0xff;
@@ -131,18 +164,14 @@ export function isPrivateOrReservedIp(rawIp: string): boolean {
     if ((groups[0] & 0xfe00) === 0xfc00) return true;
     // Link-local fe80::/10
     if ((groups[0] & 0xffc0) === 0xfe80) return true;
+    // Deprecated site-local fec0::/10
+    if ((groups[0] & 0xffc0) === 0xfec0) return true;
     // Multicast ff00::/8
     if ((groups[0] & 0xff00) === 0xff00) return true;
     // Documentation 2001:db8::/32
     if (groups[0] === 0x2001 && groups[1] === 0x0db8) return true;
-    // 6to4 2002::/16 embedding a private IPv4
-    if (groups[0] === 0x2002) {
-      const a = (groups[1] >> 8) & 0xff;
-      const b = groups[1] & 0xff;
-      const c = (groups[2] >> 8) & 0xff;
-      const d = groups[2] & 0xff;
-      if (isPrivateIpv4(`${a}.${b}.${c}.${d}`)) return true;
-    }
+    // 6to4 2002::/16 (deprecated/tunnel prefix)
+    if (groups[0] === 0x2002) return true;
     return false;
   }
   return true;
@@ -282,14 +311,22 @@ export function checkRateLimit(clientKey: string, nowMs = Date.now()): boolean {
   return consumeRateLimit(clientKey, nowMs).allowed;
 }
 
-async function readBodyWithLimit(response: Response, maxBytes: number): Promise<{ ok: true; text: string } | { ok: false }> {
+async function cancelResponseBody(response: Response): Promise<void> {
+  try {
+    await response.body?.cancel();
+  } catch {
+    // ignore cancel errors
+  }
+}
+
+async function readBodyWithLimit(
+  response: Response,
+  maxBytes: number,
+  signal?: AbortSignal,
+): Promise<{ ok: true; text: string } | { ok: false }> {
   const contentLength = Number(response.headers.get('content-length') || '');
   if (Number.isFinite(contentLength) && contentLength > maxBytes) {
-    try {
-      await response.body?.cancel();
-    } catch {
-      // ignore cancel errors
-    }
+    await cancelResponseBody(response);
     return { ok: false };
   }
 
@@ -304,6 +341,10 @@ async function readBodyWithLimit(response: Response, maxBytes: number): Promise<
   let total = 0;
   try {
     while (true) {
+      if (signal?.aborted) {
+        await reader.cancel().catch(() => {});
+        throw new Error('FETCH_TIMEOUT');
+      }
       const { done, value } = await reader.read();
       if (done) break;
       if (value) {
@@ -328,12 +369,15 @@ async function readBodyWithLimit(response: Response, maxBytes: number): Promise<
   return { ok: true, text: new TextDecoder('utf-8').decode(merged) };
 }
 
-async function fetchWithSafeRedirects(initialUrl: URL): Promise<Response> {
+async function fetchWithSafeRedirects(initialUrl: URL, signal: AbortSignal): Promise<Response> {
   let current = initialUrl;
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
+    if (signal.aborted) {
+      throw new Error('FETCH_TIMEOUT');
+    }
     const response = await fetch(current.toString(), {
       redirect: 'manual',
-      signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      signal,
       headers: {
         'User-Agent': 'DayBriefBot/1.0 (+https://daybrief.tushar-singh.com)',
         Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
@@ -342,6 +386,7 @@ async function fetchWithSafeRedirects(initialUrl: URL): Promise<Response> {
 
     if (response.status >= 300 && response.status < 400) {
       const location = response.headers.get('location');
+      await cancelResponseBody(response);
       if (!location || hop === MAX_REDIRECTS) {
         throw new Error('REDIRECT_LIMIT');
       }
@@ -359,6 +404,15 @@ async function fetchWithSafeRedirects(initialUrl: URL): Promise<Response> {
   throw new Error('REDIRECT_LIMIT');
 }
 
+function setRateLimitHeaders(
+  res: ApiResponse,
+  rl: { limit: number; remaining: number; resetAt: number },
+): void {
+  res.setHeader('X-RateLimit-Limit', String(rl.limit));
+  res.setHeader('X-RateLimit-Remaining', String(rl.remaining));
+  res.setHeader('X-RateLimit-Reset', String(Math.ceil(rl.resetAt / 1000)));
+}
+
 export default async function handler(req: ApiRequest, res: ApiResponse) {
   res.setHeader('X-Content-Type-Options', 'nosniff');
 
@@ -369,10 +423,8 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
 
   const clientIp = getClientIp(req);
   const rl = consumeRateLimit(`rss:${clientIp}`);
-  res.setHeader('X-RateLimit-Limit', String(rl.limit));
-  res.setHeader('X-RateLimit-Remaining', String(rl.remaining));
-  res.setHeader('X-RateLimit-Reset', String(Math.ceil(rl.resetAt / 1000)));
   if (!rl.allowed) {
+    setRateLimitHeaders(res, rl);
     res.setHeader('Retry-After', String(rl.retryAfterSec));
     res.setHeader('Cache-Control', 'no-store');
     return res.status(429).json({ error: 'Too many requests' });
@@ -380,38 +432,49 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
 
   const rawUrl = Array.isArray(req.query.url) ? req.query.url[0] : req.query.url;
   if (!rawUrl || rawUrl.length > 2048) {
+    setRateLimitHeaders(res, rl);
+    res.setHeader('Cache-Control', 'no-store');
     return res.status(400).json({ error: 'Missing or invalid url parameter' });
   }
 
   const validation = await validateTargetUrl(rawUrl);
   if (!validation.ok) {
+    setRateLimitHeaders(res, rl);
+    res.setHeader('Cache-Control', 'no-store');
     return res.status(400).json({ error: validation.reason });
   }
 
+  const controller = new AbortController();
+  const timeoutTimer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
   try {
-    const response = await fetchWithSafeRedirects(validation.url);
+    const response = await fetchWithSafeRedirects(validation.url, controller.signal);
     if (!response.ok) {
+      await cancelResponseBody(response);
+      setRateLimitHeaders(res, rl);
+      res.setHeader('Cache-Control', 'no-store');
       return res.status(502).json({ error: 'Unable to fetch upstream feed' });
     }
 
     const contentType = (response.headers.get('content-type') || '').toLowerCase().split(';')[0].trim();
     const typeAllowed = !contentType || ALLOWED_CONTENT_TYPES.includes(contentType);
     if (!typeAllowed) {
-      try {
-        await response.body?.cancel();
-      } catch {
-        // ignore cancel error
-      }
+      await cancelResponseBody(response);
+      setRateLimitHeaders(res, rl);
+      res.setHeader('Cache-Control', 'no-store');
       return res.status(415).json({ error: 'Unsupported feed content type' });
     }
 
-    const bodyResult = await readBodyWithLimit(response, MAX_RESPONSE_BYTES);
+    const bodyResult = await readBodyWithLimit(response, MAX_RESPONSE_BYTES, controller.signal);
     if (!bodyResult.ok) {
+      setRateLimitHeaders(res, rl);
+      res.setHeader('Cache-Control', 'no-store');
       return res.status(413).json({ error: 'Feed response exceeds size limit' });
     }
 
     const xml = bodyResult.text;
     if (!looksLikeXmlFeed(xml)) {
+      setRateLimitHeaders(res, rl);
+      res.setHeader('Cache-Control', 'no-store');
       return res.status(422).json({ error: 'URL did not return a valid RSS or Atom feed' });
     }
 
@@ -438,9 +501,16 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     return res.status(200).json({ source: channelTitle, items });
   } catch (err) {
+    setRateLimitHeaders(res, rl);
+    res.setHeader('Cache-Control', 'no-store');
     if (err instanceof Error && (err.message === 'DISALLOWED_REDIRECT' || err.message === 'REDIRECT_LIMIT')) {
       return res.status(400).json({ error: 'Invalid feed redirect' });
     }
+    if (err instanceof Error && (err.message === 'FETCH_TIMEOUT' || err.name === 'AbortError')) {
+      return res.status(504).json({ error: 'Feed request timed out' });
+    }
     return res.status(502).json({ error: 'Failed to fetch feed' });
+  } finally {
+    clearTimeout(timeoutTimer);
   }
 }

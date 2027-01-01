@@ -19,7 +19,12 @@ describe('SSRF protections in api/rss.ts', () => {
       '169.254.169.254',
       '172.16.0.1',
       '172.31.255.254',
+      '192.0.0.1',
+      '192.0.2.1',
+      '192.88.99.1',
       '192.168.1.1',
+      '198.51.100.1',
+      '203.0.113.1',
       '224.0.0.1',
       '240.0.0.1',
     ];
@@ -32,7 +37,9 @@ describe('SSRF protections in api/rss.ts', () => {
     const blocked = [
       '::',
       '::1',
+      '::93.184.216.34',
       'fe80::1',
+      'fec0::1',
       'fc00::1',
       'fd12:3456::1',
       'ff02::1',
@@ -40,7 +47,11 @@ describe('SSRF protections in api/rss.ts', () => {
       '::ffff:7f00:1',
       '::ffff:169.254.169.254',
       '::ffff:10.0.0.1',
+      '::ffff:0:127.0.0.1',
+      '64:ff9b:1::1',
+      '64:ff9b::127.0.0.1',
       '2002:7f00:1::',
+      '2002:5db8:d822::1',
     ];
     for (const ip of blocked) {
       expect(isPrivateOrReservedIp(ip), ip).toBe(true);
@@ -126,5 +137,67 @@ describe('Rate limiting and client IP extraction in api/rss.ts', () => {
     expect(headers['x-content-type-options']).toBe('nosniff');
     expect(headers['x-ratelimit-limit']).toBe('30');
     expect(headers['x-ratelimit-remaining']).toBe('0');
+  });
+
+  it('omits per-IP rate-limit headers on publicly cacheable 200 responses and cancels redirect streams', async () => {
+    const cancelSpy = { called: false };
+    const originalFetch = globalThis.fetch;
+    globalThis.fetch = async (input) => {
+      const url = String(input);
+      if (url.includes('redirect-start')) {
+        const body = new ReadableStream({
+          start() {},
+          cancel() {
+            cancelSpy.called = true;
+          },
+        });
+        return new Response(body, {
+          status: 302,
+          headers: { Location: 'https://93.184.216.34/final.xml' },
+        });
+      }
+      const xml = `<?xml version="1.0"?><rss version="2.0"><channel><title>OK Feed</title></channel></rss>`;
+      return new Response(xml, {
+        status: 200,
+        headers: { 'Content-Type': 'application/rss+xml' },
+      });
+    };
+
+    try {
+      const headers: Record<string, string> = {};
+      let statusCode = 0;
+      let payload: unknown = null;
+      const res = {
+        status(code: number) {
+          statusCode = code;
+          return this;
+        },
+        setHeader(k: string, v: string) {
+          headers[k.toLowerCase()] = v;
+        },
+        json(body: unknown) {
+          payload = body;
+        },
+      };
+
+      await handler(
+        {
+          method: 'GET',
+          query: { url: 'https://93.184.216.34/redirect-start' },
+          headers: { 'x-real-ip': '203.0.113.8' },
+        },
+        res,
+      );
+
+      expect(statusCode).toBe(200);
+      expect(cancelSpy.called).toBe(true);
+      expect(headers['cache-control']).toContain('public');
+      expect(headers['x-ratelimit-limit']).toBeUndefined();
+      expect(headers['x-ratelimit-remaining']).toBeUndefined();
+      expect(headers['x-ratelimit-reset']).toBeUndefined();
+      expect(payload).toEqual({ source: 'OK Feed', items: [] });
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
   });
 });
