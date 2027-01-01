@@ -1,10 +1,25 @@
 import { createHash } from 'node:crypto';
 
+const MAX_XML_CHARS = 2 * 1024 * 1024;
+const MAX_FIELD_INPUT_CHARS = 32 * 1024;
+const MAX_ITEM_BLOCK_CHARS = 64 * 1024;
+const MAX_PARSED_ITEMS = 200;
+const MAX_URL_LENGTH = 2048;
+const MAX_SOURCE_NAME_LENGTH = 120;
+const MAX_TITLE_LENGTH = 240;
+const MAX_SUMMARY_LENGTH = 180;
+const MAX_EXCERPT_LENGTH = 1600;
+
+function boundInput(input = '', maxChars = MAX_FIELD_INPUT_CHARS) {
+  const str = String(input ?? '');
+  return str.length > maxChars ? str.slice(0, maxChars) : str;
+}
+
 /**
  * Decode XML/HTML entities including numeric decimal and hex entities (with full astral Unicode support).
  */
 export function decodeEntities(input = '') {
-  return String(input)
+  return boundInput(input)
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
@@ -182,10 +197,39 @@ export function looksLikeXmlFeed(text = '') {
   );
 }
 
+function extractBlocksLinear(xml, tagName, maxBlocks) {
+  const lower = xml.toLowerCase();
+  const openToken = `<${tagName}`;
+  const closeToken = `</${tagName}>`;
+  const blocks = [];
+  let cursor = 0;
+
+  while (cursor < xml.length && blocks.length < maxBlocks) {
+    const start = lower.indexOf(openToken, cursor);
+    if (start === -1) break;
+    const afterName = start + openToken.length;
+    const nextChar = lower[afterName];
+    if (nextChar !== '>' && nextChar !== ' ' && nextChar !== '\t' && nextChar !== '\n' && nextChar !== '\r') {
+      cursor = afterName;
+      continue;
+    }
+    const openEnd = lower.indexOf('>', afterName);
+    if (openEnd === -1) break;
+    const closeStart = lower.indexOf(closeToken, openEnd + 1);
+    if (closeStart === -1) break;
+    const end = closeStart + closeToken.length;
+    blocks.push(xml.slice(start, Math.min(end, start + MAX_ITEM_BLOCK_CHARS)));
+    cursor = end;
+  }
+
+  return blocks;
+}
+
 /**
  * Parse RSS 2.0 or Atom XML into normalized DayBrief article items.
  */
 export function parseXmlFeed(xml, sourceName, options = {}) {
+  if (typeof xml !== 'string' || xml.length === 0) return [];
   const {
     maxItems = 100,
     cutoffMs = 0,
@@ -194,18 +238,22 @@ export function parseXmlFeed(xml, sourceName, options = {}) {
     defaultFields,
   } = options;
 
-  const isAtom = isAtomFeed(xml);
-  const pattern = isAtom ? /<entry(?:\s[^>]*)?>[\s\S]*?<\/entry>/gi : /<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi;
-  const blocks = xml.match(pattern) ?? [];
+  const safeMaxItems = Math.min(Math.max(0, Number(maxItems) || 0), MAX_PARSED_ITEMS);
+  if (safeMaxItems === 0) return [];
+
+  const boundedXml = boundInput(xml, MAX_XML_CHARS);
+  const safeSourceName = truncate(String(sourceName ?? ''), MAX_SOURCE_NAME_LENGTH);
+  const isAtom = isAtomFeed(boundedXml);
+  const blocks = extractBlocksLinear(boundedXml, isAtom ? 'entry' : 'item', safeMaxItems * 3);
   const items = [];
 
   for (const block of blocks) {
-    if (items.length >= maxItems) break;
+    if (items.length >= safeMaxItems) break;
 
     const title = stripHtml(extractTag(block, 'title'));
     const rawUrl = decodeEntities(isAtom ? extractAtomLink(block) : extractTag(block, 'link'));
     const url = canonicalizeUrl(rawUrl);
-    if (!title || !url || !/^https?:\/\//i.test(url)) continue;
+    if (!title || !url || url.length > MAX_URL_LENGTH || !/^https?:\/\//i.test(url)) continue;
 
     const dateStr =
       extractTag(block, 'pubDate') ||
@@ -232,15 +280,15 @@ export function parseXmlFeed(xml, sourceName, options = {}) {
 
     // Strip HTML cleanly BEFORE truncating so mid-tag cuts never happen
     const summaryText = stripHtml(rawShort);
-    const summary = summaryText && summaryText !== title ? truncate(summaryText, 180) : '';
-    const excerptRaw = extractParagraphs(rawLong, 1600);
+    const summary = summaryText && summaryText !== title ? truncate(summaryText, MAX_SUMMARY_LENGTH) : '';
+    const excerptRaw = extractParagraphs(rawLong, MAX_EXCERPT_LENGTH);
     const excerpt = excerptRaw && excerptRaw !== title ? excerptRaw : summary;
 
     const item = {
       id: makeArticleId(url),
-      title: truncate(title, 240),
+      title: truncate(title, MAX_TITLE_LENGTH),
       url,
-      source: sourceName,
+      source: safeSourceName,
       publishedAt: parsedDate.toISOString(),
       summary,
       excerpt,

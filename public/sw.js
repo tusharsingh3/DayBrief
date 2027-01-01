@@ -1,6 +1,6 @@
 const CACHE_NAME = 'daybrief-shell-v1';
 const DATA_CACHE = 'daybrief-data-v1';
-const SHELL_ASSETS = ['/', '/index.html', '/icon.svg', '/manifest.webmanifest', '/apple-touch-icon.png'];
+const SHELL_ASSETS = ['/', '/index.html', '/theme-init.js', '/icon.svg', '/manifest.webmanifest', '/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

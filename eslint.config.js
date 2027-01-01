@@ -23,6 +23,16 @@ export default tseslint.config(
     },
   },
   {
+    files: ['public/theme-init.js'],
+    languageOptions: {
+      globals: {
+        window: 'readonly',
+        document: 'readonly',
+        localStorage: 'readonly',
+      },
+    },
+  },
+  {
     files: ['scripts/**/*.mjs', 'shared/**/*.mjs'],
     languageOptions: {
       globals: {
