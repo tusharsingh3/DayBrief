@@ -3,6 +3,8 @@ import {
   canonicalizeUrl,
   decodeEntities,
   extractAtomLink,
+  extractFeedHeader,
+  isAtomFeed,
   parseXmlFeed,
   stripHtml,
 } from '../../shared/feed-parser.mjs';
@@ -55,5 +57,33 @@ describe('shared feed parser', () => {
     expect(items[0].title).toBe('Valid 🚀 Story');
     expect(items[0].url).toBe('https://example.com/valid');
     expect(items[0].summary).toBe('Read more about it.');
+  });
+
+  it('does not misclassify RSS 2.0 feeds containing <entry> text in description as Atom', () => {
+    const nowMs = Date.parse('2026-12-30T12:00:00Z');
+    const xml = `
+      <rss version="2.0"><channel>
+        <item>
+          <title>XML Guide</title>
+          <link>https://example.com/xml-guide</link>
+          <pubDate>Wed, 30 Dec 2026 11:00:00 GMT</pubDate>
+          <description><![CDATA[Use an <entry> element inside Atom feeds.]]></description>
+        </item>
+      </channel></rss>
+    `;
+    expect(isAtomFeed(xml)).toBe(false);
+    const items = parseXmlFeed(xml, 'Example', { nowMs, cutoffMs: nowMs - 24 * 3600_000 });
+    expect(items).toHaveLength(1);
+    expect(items[0].title).toBe('XML Guide');
+  });
+
+  it('extracts feed header before the first item so missing channel title does not leak item title', () => {
+    const xml = `
+      <rss version="2.0"><channel>
+        <description>No channel title</description>
+        <item><title>First Article Title</title></item>
+      </channel></rss>
+    `;
+    expect(extractFeedHeader(xml)).not.toContain('First Article Title');
   });
 });

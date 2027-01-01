@@ -43,15 +43,31 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(() =>
+          caches.match(request).then(
+            (cached) => cached || new Response('Offline', { status: 503, statusText: 'Service Unavailable' })
+          )
+        )
     );
     return;
   }
 
-  // Navigation requests: network-first, fallback to cached index.html
+  // Navigation requests: network-first (refreshing cached index.html), fallback to cached index.html
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request).catch(() => caches.match('/index.html'))
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
+          }
+          return response;
+        })
+        .catch(() =>
+          caches.match('/index.html').then(
+            (cached) => cached || new Response('Offline', { status: 503, statusText: 'Service Unavailable' })
+          )
+        )
     );
     return;
   }
@@ -67,7 +83,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => cached);
+        .catch(() => cached || new Response('Offline', { status: 503, statusText: 'Service Unavailable' }));
       return cached || network;
     })
   );

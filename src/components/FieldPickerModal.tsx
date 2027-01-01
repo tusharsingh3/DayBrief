@@ -78,9 +78,13 @@ export function FieldPickerModal({
     const file = e.target.files?.[0];
     e.target.value = '';
     if (!file) return;
+    if (file.size > 2 * 1024 * 1024) {
+      setFeedError('OPML file is too large (max 2 MB).');
+      return;
+    }
     try {
       const text = await file.text();
-      const urls = parseOpmlUrls(text);
+      const urls = parseOpmlUrls(text).slice(0, 30);
       if (urls.length === 0) {
         setFeedError('No RSS/Atom xmlUrl entries found in that OPML file.');
         return;
@@ -97,6 +101,10 @@ export function FieldPickerModal({
     const file = e.target.files?.[0];
     e.target.value = '';
     if (!file) return;
+    if (file.size > 2 * 1024 * 1024) {
+      setBackupMsg({ ok: false, text: 'Backup file is too large (max 2 MB).' });
+      return;
+    }
     const result = await onImportBackup(file);
     setBackupMsg({ ok: result.ok, text: result.message });
   };

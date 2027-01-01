@@ -119,6 +119,25 @@ export function extractTag(block, tagName) {
   return match ? match[1].trim() : '';
 }
 
+/**
+ * Extract feed-level header section before the first item/entry element.
+ */
+export function extractFeedHeader(xml = '') {
+  const firstEntry = xml.search(/<(?:item|entry)(?:\s|>)/i);
+  return firstEntry >= 0 ? xml.slice(0, firstEntry) : xml;
+}
+
+/**
+ * Detect whether an XML feed document is Atom rather than RSS / RDF.
+ */
+export function isAtomFeed(xml = '') {
+  const stripped = String(xml).replace(/<!--[\s\S]*?-->/g, '').trimStart();
+  if (/<(?:rss|rdf:rdf)\b/i.test(stripped.slice(0, 1024))) return false;
+  if (/<feed(?:\s|>)/i.test(stripped.slice(0, 1024))) return true;
+  if (/<item(?:\s|>)/i.test(stripped)) return false;
+  return /<entry(?:\s|>)/i.test(stripped);
+}
+
 function getXmlAttr(tag, attrName) {
   const re = new RegExp(`\\b${attrName}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i');
   const match = tag.match(re);
@@ -175,8 +194,8 @@ export function parseXmlFeed(xml, sourceName, options = {}) {
     defaultFields,
   } = options;
 
-  const isAtom = /<entry[\s>]/i.test(xml);
-  const pattern = isAtom ? /<entry[\s\S]*?<\/entry>/gi : /<item[\s\S]*?<\/item>/gi;
+  const isAtom = isAtomFeed(xml);
+  const pattern = isAtom ? /<entry(?:\s[^>]*)?>[\s\S]*?<\/entry>/gi : /<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi;
   const blocks = xml.match(pattern) ?? [];
   const items = [];
 
