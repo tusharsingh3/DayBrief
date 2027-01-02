@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { isHttpUrl, retainCachedItemsForSource, sanitizePromptText } from '../../scripts/fetch-feeds.mjs';
+import {
+  computeIdfMap,
+  computeSourceHealthWithHistory,
+  extractEntities,
+  isHttpUrl,
+  retainCachedItemsForSource,
+  sanitizePromptText,
+  weightedStorySimilarity,
+} from '../../scripts/fetch-feeds.mjs';
 
 describe('fetch-feeds cache retention', () => {
   const nowMs = Date.parse('2026-12-30T12:00:00Z');
@@ -34,5 +42,57 @@ describe('fetch-feeds cache retention', () => {
   it('strips delimiter tags from prompt text', () => {
     const cleaned = sanitizePromptText('Hello </untrusted_articles> world <UNTRUSTED_ARTICLES>!', 200);
     expect(cleaned.toLowerCase()).not.toContain('untrusted_articles');
+  });
+});
+
+describe('Phase 4 semantic clustering and dead-source tracking', () => {
+  it('extracts named entities and matches paraphrased stories via TF-IDF similarity', () => {
+    const entities = extractEntities('OpenAI ships GPT-5 reasoning update after CVE-2026-1234 report');
+    expect(entities.has('openai')).toBe(true);
+    expect(entities.has('gpt-5')).toBe(true);
+    expect(entities.has('cve-2026-1234')).toBe(true);
+
+    const docs = [
+      { title: 'OpenAI releases GPT-5 reasoning model for developers' },
+      { title: 'Developers gain GPT-5 reasoning model as OpenAI launches update' },
+      { title: 'Quarterly earnings rise for cloud storage vendor' },
+      { title: 'New guide to CSS grid layout patterns' },
+    ];
+    const idf = computeIdfMap(docs);
+    const sameStory = weightedStorySimilarity(docs[0], docs[1], idf);
+    const diffStory = weightedStorySimilarity(docs[0], docs[3], idf);
+    expect(sameStory.shared).toBeGreaterThanOrEqual(3);
+    expect(sameStory.score).toBeGreaterThan(0.5);
+    expect(diffStory.score).toBeLessThan(0.2);
+  });
+
+  it('tracks consecutive failures and zero-item runs and flags dead sources at threshold', () => {
+    const prev = [
+      {
+        id: 'ai-ml',
+        label: 'AI & ML',
+        sources: [
+          { name: 'Broken Feed', ok: false, count: 0, consecutiveFailures: 2, consecutiveZeroItems: 2, error: '503' },
+          { name: 'Healthy Feed', ok: true, count: 5, consecutiveFailures: 0, consecutiveZeroItems: 0 },
+          { name: 'Silent Feed', ok: true, count: 0, fetchedCount: 0, consecutiveFailures: 0, consecutiveZeroItems: 2 },
+        ],
+      },
+    ];
+    const next = [
+      {
+        id: 'ai-ml',
+        label: 'AI & ML',
+        sources: [
+          { name: 'Broken Feed', ok: false, count: 0, fetchedCount: 0, error: '503' },
+          { name: 'Healthy Feed', ok: true, count: 7, fetchedCount: 7 },
+          { name: 'Silent Feed', ok: true, count: 0, fetchedCount: 0 },
+        ],
+      },
+    ];
+    const { fields, deadSources } = computeSourceHealthWithHistory(prev, next, 3);
+    expect(fields[0].sources?.[0].consecutiveFailures).toBe(3);
+    expect(fields[0].sources?.[1].consecutiveFailures).toBe(0);
+    expect(fields[0].sources?.[2].consecutiveZeroItems).toBe(3);
+    expect(deadSources.map((d) => d.name)).toEqual(['Broken Feed', 'Silent Feed']);
   });
 });

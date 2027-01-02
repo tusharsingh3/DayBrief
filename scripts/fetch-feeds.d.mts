@@ -8,3 +8,39 @@ export function retainCachedItemsForSource<T extends { source?: string; publishe
   cutoffMs: number,
   nowMs: number
 ): T[];
+export function extractEntities(title?: string): Set<string>;
+export function computeIdfMap(docs?: Array<{ title?: string; tokens?: Set<string> }>): Map<string, number>;
+export function weightedStorySimilarity(
+  a: { title?: string; tokens?: Set<string>; entities?: Set<string> },
+  b: { title?: string; tokens?: Set<string>; entities?: Set<string> },
+  idfMap: Map<string, number>
+): { score: number; shared: number };
+interface HealthSourceStat {
+  name: string;
+  ok: boolean;
+  count?: number;
+  fetchedCount?: number;
+  error?: string;
+  consecutiveFailures?: number;
+  consecutiveZeroItems?: number;
+}
+interface HealthFieldEntry {
+  id: string;
+  label: string;
+  sources?: HealthSourceStat[];
+}
+export function computeSourceHealthWithHistory(
+  prevFields?: HealthFieldEntry[],
+  nextFields?: HealthFieldEntry[],
+  threshold?: number
+): {
+  fields: Array<HealthFieldEntry & { sources: Array<HealthSourceStat & { consecutiveFailures: number; consecutiveZeroItems: number }> }>;
+  deadSources: Array<{
+    fieldId: string;
+    fieldLabel: string;
+    name: string;
+    consecutiveFailures: number;
+    consecutiveZeroItems: number;
+    error?: string;
+  }>;
+};

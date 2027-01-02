@@ -5,6 +5,17 @@ export interface SourceStat {
   fetchedCount?: number;
   url?: string;
   error?: string;
+  consecutiveFailures?: number;
+  consecutiveZeroItems?: number;
+}
+
+export interface DeadSourceAlert {
+  fieldId: string;
+  fieldLabel: string;
+  name: string;
+  consecutiveFailures: number;
+  consecutiveZeroItems: number;
+  error?: string;
 }
 
 export interface FieldMeta {
@@ -24,6 +35,7 @@ export interface MetaData {
   criticalCount?: number;
   highCount?: number;
   aiEnrichedCount?: number;
+  deadSources?: DeadSourceAlert[];
   fields: FieldMeta[];
 }
 
