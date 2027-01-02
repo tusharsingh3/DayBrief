@@ -748,9 +748,12 @@ async function main() {
         title: item.title,
         url: item.url,
         tokens: titleTokens(item.title),
+        entities: extractEntities(item.title),
       });
     }
   });
+
+  const idfMap = computeIdfMap(allForClustering);
 
   await saveEtagCache(etagCache);
 
@@ -770,16 +773,15 @@ async function main() {
 
     const items = rawItems.map((item) => {
       const tok = titleTokens(item.title);
+      const ent = extractEntities(item.title);
       const relatedMap = new Map();
-      if (tok.size >= 3) {
+      if (tok.size >= 2) {
+        const selfDoc = { title: item.title, tokens: tok, entities: ent };
         for (const other of allForClustering) {
-          if (other.source === item.source || other.tokens.size < 3) continue;
+          if (other.source === item.source || other.tokens.size < 2) continue;
           if (other.url === item.url) continue;
-          let overlap = 0;
-          for (const w of tok) {
-            if (other.tokens.has(w)) overlap++;
-          }
-          if (overlap >= 3 && overlap / Math.min(tok.size, other.tokens.size) >= 0.5) {
+          const { score, shared } = weightedStorySimilarity(selfDoc, other, idfMap);
+          if (shared >= 2 && score >= 0.42) {
             if (!relatedMap.has(other.source)) {
               relatedMap.set(other.source, {
                 source: other.source,
@@ -899,6 +901,21 @@ async function main() {
 
   await pruneOrphanedFeedFiles(new Set(config.fields.map((f) => f.id)));
 
+  let prevFields = [];
+  try {
+    const prevRaw = await readFile(path.join(OUT_DIR, 'meta.json'), 'utf8');
+    prevFields = JSON.parse(prevRaw)?.fields ?? [];
+  } catch {
+    // first run or unreadable previous meta.json
+  }
+  const { fields: trackedFields, deadSources } = computeSourceHealthWithHistory(prevFields, metaFields, 3);
+  if (deadSources.length > 0) {
+    console.warn(`\nDead/failing source alert (${deadSources.length}):`);
+    for (const d of deadSources) {
+      console.warn(`  ! [${d.fieldId}] ${d.name} (failures:${d.consecutiveFailures}, zero:${d.consecutiveZeroItems})`);
+    }
+  }
+
   const meta = {
     updatedAt: new Date(nowMs).toISOString(),
     windowHours,
@@ -907,13 +924,104 @@ async function main() {
     criticalCount,
     highCount,
     aiEnrichedCount: aiEnrichedTotal,
-    fields: metaFields,
+    deadSources,
+    fields: trackedFields,
   };
 
   await writeFile(path.join(OUT_DIR, 'meta.json'), JSON.stringify(meta, null, 2));
   console.log(
     `\nDone. ${totalItems} items (${criticalCount} critical, ${highCount} high, ${aiEnrichedTotal} ai-enriched) across ${config.fields.length} fields.`
   );
+}
+
+export function extractEntities(title = '') {
+  const entities = new Set();
+  const matches = String(title).match(/\b(?:CVE-\d{4}-\d+|[A-Z][A-Za-z0-9]+(?:-[A-Za-z0-9]+)*|[A-Z]{2,})\b/g) || [];
+  const skip = new Set(['The', 'This', 'That', 'With', 'From', 'Your', 'How', 'Why', 'What', 'When', 'New', 'After', 'Over', 'Into']);
+  for (const m of matches) {
+    if (skip.has(m)) continue;
+    entities.add(m.toLowerCase());
+  }
+  return entities;
+}
+
+export function computeIdfMap(docs = []) {
+  const df = new Map();
+  const total = Math.max(1, docs.length);
+  for (const doc of docs) {
+    const tokens = doc.tokens ?? titleTokens(doc.title ?? '');
+    for (const t of tokens) {
+      df.set(t, (df.get(t) ?? 0) + 1);
+    }
+  }
+  const idf = new Map();
+  for (const [term, count] of df) {
+    idf.set(term, Math.log((total + 1) / (count + 1)) + 1);
+  }
+  return idf;
+}
+
+export function weightedStorySimilarity(a, b, idfMap) {
+  const tokA = a.tokens ?? titleTokens(a.title ?? '');
+  const tokB = b.tokens ?? titleTokens(b.title ?? '');
+  if (tokA.size < 2 || tokB.size < 2) return { score: 0, shared: 0 };
+  const entA = a.entities ?? extractEntities(a.title ?? '');
+  const entB = b.entities ?? extractEntities(b.title ?? '');
+
+  let shared = 0;
+  let dot = 0;
+  let normA = 0;
+  let normB = 0;
+  for (const t of tokA) {
+    const w = (idfMap.get(t) ?? 1) * (entA.has(t) ? 1.5 : 1);
+    normA += w * w;
+    if (tokB.has(t)) {
+      shared++;
+      const wb = (idfMap.get(t) ?? 1) * (entB.has(t) ? 1.5 : 1);
+      dot += w * wb;
+    }
+  }
+  for (const t of tokB) {
+    const w = (idfMap.get(t) ?? 1) * (entB.has(t) ? 1.5 : 1);
+    normB += w * w;
+  }
+  if (normA === 0 || normB === 0) return { score: 0, shared };
+  return { score: dot / (Math.sqrt(normA) * Math.sqrt(normB)), shared };
+}
+
+export function computeSourceHealthWithHistory(prevFields = [], nextFields = [], threshold = 3) {
+  const prevLookup = new Map();
+  for (const f of prevFields) {
+    for (const s of f.sources ?? []) {
+      prevLookup.set(`${f.id}::${s.name}`, s);
+    }
+  }
+  const deadSources = [];
+  const fields = nextFields.map((f) => ({
+    ...f,
+    sources: (f.sources ?? []).map((s) => {
+      const prev = prevLookup.get(`${f.id}::${s.name}`);
+      const consecutiveFailures = s.ok ? 0 : (prev?.consecutiveFailures ?? 0) + 1;
+      const fetched = s.fetchedCount ?? s.count ?? 0;
+      const consecutiveZeroItems = fetched > 0 ? 0 : (prev?.consecutiveZeroItems ?? 0) + 1;
+      if (consecutiveFailures >= threshold || consecutiveZeroItems >= threshold) {
+        deadSources.push({
+          fieldId: f.id,
+          fieldLabel: f.label,
+          name: s.name,
+          consecutiveFailures,
+          consecutiveZeroItems,
+          ...(s.error ? { error: s.error } : {}),
+        });
+      }
+      return {
+        ...s,
+        consecutiveFailures,
+        consecutiveZeroItems,
+      };
+    }),
+  }));
+  return { fields, deadSources };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

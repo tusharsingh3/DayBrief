@@ -45,6 +45,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+      issues: write
     steps:
       - uses: actions/checkout@v4
       - name: Download updated feed data
@@ -52,6 +53,26 @@ jobs:
         with:
           name: feed-data
           path: public/data
+      - name: Alert on dead sources (3+ consecutive failures or 0-item runs)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DEAD_COUNT=$(node -e "const m=require('./public/data/meta.json'); console.log((m.deadSources||[]).length)")
+          if [ "$DEAD_COUNT" -eq 0 ]; then
+            echo "All sources healthy."
+            exit 0
+          fi
+          BODY=$(node -e "
+            const m=require('./public/data/meta.json');
+            const rows=(m.deadSources||[]).map(d=>'- **['+d.fieldId+'] '+d.name+'** — failures: '+d.consecutiveFailures+', zero-item runs: '+d.consecutiveZeroItems+(d.error?' ('+d.error+')':''));
+            console.log('Automated alert from \`update-feeds.yml\` — '+rows.length+' source(s) have failed or returned 0 items for 3+ consecutive runs:\n\n'+rows.join('\n'));
+          ")
+          EXISTING=$(gh issue list --state open --search "[Source Health] in:title" --json number -q '.[0].number')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh issue create --title "[Source Health] Dead or zero-item feeds detected" --body "$BODY"
+          fi
       - name: Open and auto-merge feed update PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
